@@ -1,0 +1,970 @@
+{
+  "id": "flibuste",
+  "years": "1605–1697",
+  "from": 1605,
+  "to": 1697,
+  "chapter": "1",
+  "icon": "fort",
+  "title": {
+    "en": "Tortuga: buccaneers and freebooters",
+    "fr": "La Tortue : boucaniers et flibustiers",
+    "ht": "Latòti: boukanye ak flibistye"
+  },
+  "teaser": {
+    "en": "Spain empties its own coast, and hunters, sea raiders and sold servants move in. In seventy years their camp becomes a French colony counted head by head, and its raiders are paid in enslaved people.",
+    "fr": "L'Espagne vide sa propre côte, et des chasseurs, des coureurs de mer et des serviteurs vendus s'y installent. En soixante-dix ans, leur campement devient une colonie française comptée tête par tête, et ses flibustiers sont payés en personnes esclaves.",
+    "ht": "Espay vide pwòp kòt li, epi chasè, piyajè lanmè ak sèvitè yo vann vin enstale la. Nan swasanndizan, kan yo a tounen yon koloni franse yo konte tèt pa tèt, epi yo peye flibistye l yo ak moun esklav."
+  },
+  "heroes": [
+    "levasseur",
+    "exquemelin",
+    "dogeron",
+    "ducasse"
+  ],
+  "slides": [
+    {
+      "art": "flib-01-empty-coast",
+      "motif": "fire",
+      "mood": "dusk",
+      "date": {
+        "en": "1605–1606",
+        "fr": "1605–1606",
+        "ht": "1605–1606"
+      },
+      "place": {
+        "en": "North and west coasts of Hispaniola",
+        "fr": "Côtes nord et ouest d'Hispaniola",
+        "ht": "Kòt nò ak kòt lwès Ispayola"
+      },
+      "title": {
+        "en": "Spain empties its own coast",
+        "fr": "L'Espagne vide sa propre côte",
+        "ht": "Espay vide pwòp kòt li"
+      },
+      "lines": [
+        {
+          "en": "Since the mid-1500s the settlers of Puerto Plata, Montecristi, Bayajá and Yaguana have sold dried meat and hides to French, English and Dutch ships, against the king's monopoly. In 1604 Philip III orders the trade stopped by removing the people.",
+          "fr": "Depuis le milieu du XVIe siècle, les habitants de Puerto Plata, Montecristi, Bayajá et Yaguana vendent viande séchée et cuirs aux navires français, anglais et hollandais, contre le monopole du roi. En 1604, Philippe III ordonne d'arrêter ce commerce en retirant les gens.",
+          "ht": "Depi nan mitan ane 1500 yo, moun Puerto Plata, Montecristi, Bayajá ak Yaguana ap vann vyann seche ak po bèf bay bato franse, angle ak olandè, kont monopòl wa a. An 1604, Philippe III bay lòd pou sispann komès sa a: retire moun yo."
+        },
+        {
+          "en": "Governor Antonio de Osorio sets out in February 1605. The towns resist; 159 soldiers come from Puerto Rico in September. They burn houses, ranches, churches and fields, and march the people to two new towns near Santo Domingo, Bayaguana and Monte Plata.",
+          "fr": "Le gouverneur Antonio de Osorio part en février 1605. Les bourgs résistent ; 159 soldats arrivent de Porto Rico en septembre. Ils brûlent maisons, hattes, églises et cultures, et conduisent les habitants vers deux bourgs neufs près de Santo Domingo, Bayaguana et Monte Plata.",
+          "ht": "Gouvènè Antonio de Osorio pati an fevriye 1605. Bouk yo reziste; 159 sòlda soti Pòtoriko an septanm. Yo boule kay, bat bèt, legliz ak jaden, epi yo mennen moun yo nan de bouk nèf toupre Santo Domingo, Bayaguana ak Monte Plata."
+        },
+        {
+          "en": "Osorio reports the work done at the end of January 1606. About 120 ranches are destroyed. Of more than 100,000 animals only some 15 per cent are moved; the rest stay behind and run wild.",
+          "fr": "Osorio annonce la fin de l'opération fin janvier 1606. Environ 120 hattes sont détruites. Sur plus de 100 000 bêtes, 15 % à peine sont déplacées ; les autres restent sur place et deviennent sauvages.",
+          "ht": "Osorio fè konnen travay la fini nan fen janvye 1606. Anviwon 120 bat bèt kraze. Sou plis pase 100 000 bèt, se sèlman 15 pousan konsa yo deplase; rès yo rete dèyè epi yo tounen bèt mawon."
+        },
+        {
+          "en": "The north and the west of the island are now empty of Spaniards and full of cattle and pigs. That is the land the buccaneers find.",
+          "fr": "Le nord et l'ouest de l'île sont désormais vides d'Espagnols et pleins de bœufs et de cochons. C'est la terre que trouvent les boucaniers.",
+          "ht": "Nò ak lwès zile a vid kounye a: pa gen Panyòl, men yo plen bèf ak kochon. Se tè sa a boukanye yo jwenn."
+        }
+      ],
+      "more": [
+        {
+          "en": "Spanish historians call these removals the devastaciones de Osorio. The figures are those of Rafal Reichert's study of the island's garrison money, which follows Frank Moya Pons.",
+          "fr": "Les historiens espagnols appellent ces déplacements les devastaciones de Osorio. Les chiffres sont ceux de l'étude de Rafal Reichert sur le financement de la garnison de l'île, qui suit Frank Moya Pons.",
+          "ht": "Istoryen panyòl yo rele deplasman sa yo devastaciones de Osorio. Chif yo soti nan etid Rafal Reichert fè sou lajan ganizon zile a, ki suiv Frank Moya Pons."
+        }
+      ],
+      "src": [
+        "reichert"
+      ]
+    },
+    {
+      "art": "flib-02-boucan",
+      "motif": "fire",
+      "mood": "day",
+      "date": {
+        "en": "c. 1630",
+        "fr": "v. 1630",
+        "ht": "anviwon 1630"
+      },
+      "place": {
+        "en": "North coast of Hispaniola",
+        "fr": "Côte nord d'Hispaniola",
+        "ht": "Kòt nò Ispayola"
+      },
+      "title": {
+        "en": "Boucaniers: the men of the smoking frame",
+        "fr": "Boucaniers : les hommes du boucan",
+        "ht": "Boukanye: moun boukan yo"
+      },
+      "lines": [
+        {
+          "en": "About 1630, French and English driven from Saint-Christophe settle the north coast, which Charlevoix calls “presqu'entièrement abandonnée par les Castillans”. Dutch ships promise to buy their hides.",
+          "fr": "Vers 1630, des Français et des Anglais chassés de Saint-Christophe s'installent sur la côte nord, « presqu'entièrement abandonnée par les Castillans », écrit Charlevoix. Des navires hollandais promettent d'acheter leurs cuirs.",
+          "ht": "Anviwon 1630, Franse ak Angle yo te chase Sen Kristòf vin enstale sou kòt nò a, Charlevoix di ki « presqu'entièrement abandonnée par les Castillans ». Bato olandè pwomèt pou achte po bèf yo."
+        },
+        {
+          "en": "The boucan is a wooden grill for smoking meat. The word comes from Tupi mokaém; Jean de Léry prints “boucan” in 1578, and “boucanier” is first found in French in 1654. Most of the hunters, says Charlevoix, are Normans.",
+          "fr": "Le boucan est un gril de bois où l'on fume la viande. Le mot vient du tupi mokaém ; Jean de Léry imprime « boucan » en 1578, et « boucanier » n'est attesté en français qu'en 1654. La plupart des chasseurs, dit Charlevoix, sont normands.",
+          "ht": "Boukan an se yon gri an bwa pou fimen vyann. Mo a soti nan lang tupi, mokaém; Jean de Léry enprime « boucan » an 1578, epi « boucanier » parèt an franse pou premye fwa an 1654. Charlevoix di pifò chasè yo se Nòman."
+        },
+        {
+          "en": "They live in pairs: “ils appelloient cela s'emmateloter”. Two men hold everything in common. They hunt wild cattle with packs of 20 to 30 dogs and guns four and a half feet long, and each keeps indentured servants.",
+          "fr": "Ils vivent à deux : « ils appelloient cela s'emmateloter ». Deux hommes mettent tout en commun. Ils chassent le bœuf sauvage avec des meutes de 20 à 30 chiens et des fusils de quatre pieds et demi, et chacun a ses engagés.",
+          "ht": "Yo viv de pa de: « ils appelloient cela s'emmateloter ». De gason mete tout sa yo genyen ansanm. Yo chase bèf mawon ak 20 a 30 chen epi fizi kat pye edmi longè, e chak gen sèvitè angaje pa l."
+        },
+        {
+          "en": "Charlevoix sorts the coast into four kinds of men: boucaniers who hunt, flibustiers who raid at sea, habitants who plant, and engagés who serve them all.",
+          "fr": "Charlevoix range les gens de la côte en quatre sortes : les boucaniers qui chassent, les flibustiers qui courent la mer, les habitants qui plantent, et les engagés qui les servent tous.",
+          "ht": "Charlevoix separe moun kòt la an kat kalite: boukanye k ap chase, flibistye k ap piye sou lanmè, abitan k ap plante, ak angaje k ap sèvi yo tout."
+        }
+      ],
+      "more": [
+        {
+          "en": "Charlevoix, a Jesuit, writes a century later (1731) from the papers of the missionary Le Pers and the Navy's archives; he was never a buccaneer. Exquemelin gives another origin for the word, from the Caribs' way of smoking meat; the dictionaries follow the Tupi one. Charlevoix puts the hunters at “environ 3000 Hommes” about 1665, a figure no count supports.",
+          "fr": "Charlevoix, jésuite, écrit un siècle plus tard (1731) d'après les papiers du missionnaire Le Pers et les archives de la Marine ; il n'a jamais été boucanier. Exquemelin donne au mot une autre origine, la façon caraïbe de fumer la viande ; les dictionnaires retiennent l'origine tupi. Charlevoix évalue les chasseurs à « environ 3000 Hommes » vers 1665, chiffre qu'aucun dénombrement n'appuie.",
+          "ht": "Charlevoix, yon jezuit, ekri yon syèk apre (1731) apati papye misyonè Le Pers ak achiv Lamarin; li pa t janm boukanye. Exquemelin bay mo a yon lòt orijin, jan Karayib yo te konn fimen vyann; diksyonè yo kenbe orijin tupi a. Charlevoix di chasè yo te « environ 3000 Hommes » anviwon 1665, yon chif okenn resansman pa soutni."
+        }
+      ],
+      "disputed": [
+        3
+      ],
+      "src": [
+        "charlevoix",
+        "tlfi",
+        "exquemelin"
+      ]
+    },
+    {
+      "art": "flib-03-association",
+      "motif": "fleet",
+      "mood": "storm",
+      "date": {
+        "en": "1631–1635",
+        "fr": "1631–1635",
+        "ht": "1631–1635"
+      },
+      "place": {
+        "en": "Tortuga",
+        "fr": "La Tortue",
+        "ht": "Latòti"
+      },
+      "title": {
+        "en": "Tortuga is first an English island",
+        "fr": "La Tortue est d'abord une île anglaise",
+        "ht": "Latòti se yon zile angle anvan"
+      },
+      "lines": [
+        {
+          "en": "Tortuga lies off the north coast, eight leagues long by two wide in Charlevoix's measure, with one harbour on its south side. In May 1631 the English Puritans of the Providence Island Company take Anthony Hilton's settlers there under their charter and rename the island Association.",
+          "fr": "La Tortue fait face à la côte nord : huit lieues de long sur deux de large selon Charlevoix, avec un seul port, au sud. En mai 1631, les puritains anglais de la Providence Island Company prennent sous leur charte les colons d'Anthony Hilton et rebaptisent l'île Association.",
+          "ht": "Latòti anfas kòt nò a: uit lye longè sou de lye lajè dapre Charlevoix, ak yon sèl pò, bò sid la. An me 1631, puriten angle Providence Island Company yo pran kolon Anthony Hilton yo anba chat yo epi yo rebatize zile a Association."
+        },
+        {
+          "en": "The company wants dyewood. By February 1633 Hilton has bought 40 Africans to cut it. Slavery on Tortuga is as old as the settlement.",
+          "fr": "La compagnie veut du bois de teinture. En février 1633, Hilton a déjà acheté 40 Africains pour le couper. L'esclavage à la Tortue est aussi ancien que l'établissement.",
+          "ht": "Konpayi an vle bwa tenti. Nan fevriye 1633, Hilton gentan achte 40 Afriken pou koupe l. Esklavaj nan Latòti gen menm laj ak etablisman an."
+        },
+        {
+          "en": "In January 1635 a Spanish force under Ruy Fernández de Fuemayor lands. It finds about 600 men, women and children. Those caught are put to the sword and those who surrender are hanged; the governor flees to Virginia.",
+          "fr": "En janvier 1635, une troupe espagnole commandée par Ruy Fernández de Fuemayor débarque. Elle trouve environ 600 hommes, femmes et enfants. Ceux qu'on prend sont passés au fil de l'épée, ceux qui se rendent sont pendus ; le gouverneur fuit en Virginie.",
+          "ht": "An janvye 1635, yon twoup panyòl anba Ruy Fernández de Fuemayor debake. Li jwenn anviwon 600 gason, fanm ak timoun. Sa yo kenbe yo, yo touye yo ak epe; sa ki rann tèt yo, yo pann yo; gouvènè a kouri al Vijini."
+        },
+        {
+          "en": "The island fills again. In 1636 it holds about 80 Englishmen and 150 Africans; several of the Africans escape to the woods. By the end of 1639 some 300 people live there, mostly English.",
+          "fr": "L'île se repeuple. En 1636, on y compte environ 80 Anglais et 150 Africains ; plusieurs de ces Africains s'échappent dans les bois. Fin 1639, quelque 300 personnes y vivent, anglaises pour la plupart.",
+          "ht": "Zile a plen ankò. An 1636 gen anviwon 80 Angle ak 150 Afriken; plizyè nan Afriken yo sove al nan bwa. Nan fen 1639, apeprè 300 moun ap viv la, pifò se Angle."
+        }
+      ],
+      "more": [
+        {
+          "en": "This slide follows A. P. Newton, who read the Providence Island Company's own letter books. The French chroniclers knew little of the English years: Charlevoix dates the Spanish massacre to 1638 and calls the last English chief “Willis”, where the company's papers have a “President James”.",
+          "fr": "Cette page suit A. P. Newton, qui a lu les registres de lettres de la Providence Island Company. Les chroniqueurs français savaient peu de chose des années anglaises : Charlevoix date le massacre espagnol de 1638 et appelle le dernier chef anglais « Willis », là où les papiers de la compagnie nomment un « President James ».",
+          "ht": "Paj sa a suiv A. P. Newton, ki te li rejis lèt Providence Island Company an. Kwonikè franse yo pa t konn anpil sou ane angle yo: Charlevoix mete masak panyòl la an 1638 epi li rele dènye chèf angle a « Willis », alòske papye konpayi an pale de yon « President James »."
+        }
+      ],
+      "disputed": [
+        1
+      ],
+      "src": [
+        "newton",
+        "charlevoix"
+      ]
+    },
+    {
+      "art": "flib-04-fort-de-la-roche",
+      "motif": "fort",
+      "mood": "day",
+      "date": {
+        "en": "1640–1654",
+        "fr": "1640–1654",
+        "ht": "1640–1654"
+      },
+      "place": {
+        "en": "Tortuga",
+        "fr": "La Tortue",
+        "ht": "Latòti"
+      },
+      "title": {
+        "en": "Le Vasseur builds a fort on a rock",
+        "fr": "Le Vasseur bâtit un fort sur un rocher",
+        "ht": "Le Vasseur bati yon fò sou yon wòch"
+      },
+      "lines": [
+        {
+          "en": "Le Vasseur is a Calvinist and an engineer. Governor de Poincy sends him from Saint-Christophe with a secret promise of freedom of worship. He waits three months at Port-Margot, gathers 50 buccaneers and takes Tortuga from the English at the end of August 1640.",
+          "fr": "Le Vasseur est calviniste et ingénieur. Le gouverneur de Poincy l'envoie de Saint-Christophe avec la promesse secrète de la liberté de conscience. Il attend trois mois à Port-Margot, rallie 50 boucaniers et prend la Tortue aux Anglais à la fin d'août 1640.",
+          "ht": "Le Vasseur se yon kalvinis e yon enjenyè. Gouvènè de Poincy voye l soti Sen Kristòf ak yon pwomès an sekrè: libète relijyon. Li tann twa mwa Pòmago, li rasanble 50 boukanye epi li pran Latòti nan men Angle yo nan fen out 1640."
+        },
+        {
+          "en": "Above the harbour he builds the Fort de la Roche: a platform on a rock with room for 400 men, a spring inside, and an iron ladder as the only way up. In 1643 six Spanish ships land 500 to 600 men; an ambush kills 200 and the rest sail away.",
+          "fr": "Au-dessus du port, il bâtit le fort de la Roche : une plate-forme sur un rocher où logent 400 hommes, une source à l'intérieur, et pour seul accès une échelle de fer. En 1643, six navires espagnols débarquent 500 à 600 hommes ; une embuscade en tue 200 et le reste rembarque.",
+          "ht": "Anwo pò a, li bati fò de la Roche: yon platfòm sou yon wòch ki ka loje 400 gason, yon sous dlo anndan, e yon sèl jan pou monte, yon nechèl an fè. An 1643, sis bato panyòl debake 500 a 600 gason; yon anbiskad touye 200, rès la rebake."
+        },
+        {
+          "en": "Then he rules alone. He drives out the Catholics and keeps an iron cage he calls “son enfer” and a dungeon he calls “son purgatoire”. In 1652 two of his own men, Thibault and Martin, kill him.",
+          "fr": "Puis il règne seul. Il chasse les catholiques et garde une cage de fer qu'il nomme « son enfer » et un cachot, « son purgatoire ». En 1652, deux de ses hommes, Thibault et Martin, le tuent.",
+          "ht": "Apre sa li gouvène pou kont li. Li chase katolik yo epi li gen yon kaj an fè li rele « son enfer » ak yon kacho li rele « son purgatoire ». An 1652, de nan pwòp moun li yo, Thibault ak Martin, touye l."
+        },
+        {
+          "en": "His successor, the chevalier de Fontenay, is the first to call himself governor “pour le Roy”. In 1654 the Spaniards haul cannon up the mountain above the fort and he surrenders. Spain does not hold the island; the French return, and in 1665 it has a governor again.",
+          "fr": "Son successeur, le chevalier de Fontenay, est le premier à se dire gouverneur « pour le Roy ». En 1654, les Espagnols hissent du canon sur la montagne qui domine le fort et il capitule. L'Espagne ne garde pas l'île ; les Français reviennent, et en 1665 elle a de nouveau un gouverneur.",
+          "ht": "Moun ki ranplase l la, chevalye de Fontenay, se premye ki rele tèt li gouvènè « pour le Roy ». An 1654, Panyòl yo rale kanon monte sou mòn ki anwo fò a, epi li rann tèt li. Espay pa kenbe zile a; Franse yo retounen, e an 1665 li gen yon gouvènè ankò."
+        }
+      ],
+      "more": [
+        {
+          "en": "The story of Le Vasseur comes from du Tertre, who had it from Fontenay's brother Hotman, and from Charlevoix after him: both are his enemies' side. The surrender terms let Fontenay leave with “dix Nègres, qui étoient à lui”. The map shown here was drawn by the engineer François Blondel in 1667, with a plan and an elevation of the fort on its rock.",
+          "fr": "L'histoire de Le Vasseur vient de du Tertre, qui la tenait de Hotman, frère de Fontenay, puis de Charlevoix : c'est le camp de ses ennemis. La capitulation laisse Fontenay partir avec « dix Nègres, qui étoient à lui ». La carte montrée ici a été dressée par l'ingénieur François Blondel en 1667, avec un plan et une élévation du fort sur son rocher.",
+          "ht": "Istwa Le Vasseur a soti nan du Tertre, ki te tande l nan bouch Hotman, frè Fontenay, epi nan Charlevoix apre l: se kan lènmi l yo k ap pale. Kondisyon kapitilasyon an kite Fontenay pati ak « dix Nègres, qui étoient à lui ». Kat nou montre la a, se enjenyè François Blondel ki trase l an 1667, ak yon plan epi yon elevasyon fò a sou wòch li."
+        }
+      ],
+      "hero": "levasseur",
+      "archive": [
+        "flib-tortue-blondel-1667"
+      ],
+      "credit": {
+        "en": "François Blondel, L'Isle de la Tortue, 1667 (detail: the Fort de la Roche). Bibliothèque nationale de France.",
+        "fr": "François Blondel, L'Isle de la Tortue, 1667 (détail : le fort de la Roche). Bibliothèque nationale de France.",
+        "ht": "François Blondel, L'Isle de la Tortue, 1667 (detay: fò de la Roche). Bibliothèque nationale de France."
+      },
+      "src": [
+        "charlevoix",
+        "newton"
+      ]
+    },
+    {
+      "art": "flib-05-chasse-partie",
+      "motif": "coin",
+      "mood": "night",
+      "date": {
+        "en": "1660s",
+        "fr": "Années 1660",
+        "ht": "Ane 1660 yo"
+      },
+      "place": {
+        "en": "Tortuga and the Coast",
+        "fr": "La Tortue et la Côte",
+        "ht": "Latòti ak Lakòt"
+      },
+      "title": {
+        "en": "The custom of the coast",
+        "fr": "La coutume de la côte",
+        "ht": "Koutim lakòt la"
+      },
+      "lines": [
+        {
+          "en": "“Flibustier” is first found in French in 1666. It is the English freebooter, the Dutch vrijbuiter: a man who goes to sea for booty. On this coast the prey is Spanish.",
+          "fr": "« Flibustier » est attesté en français en 1666. C'est l'anglais freebooter, le néerlandais vrijbuiter : un homme qui prend la mer pour le butin. Sur cette côte, la proie est espagnole.",
+          "ht": "Mo « flibustier » parèt an franse an 1666. Se mo angle freebooter, mo olandè vrijbuiter: yon nonm ki pran lanmè pou biten. Sou kòt sa a, se Panyòl yo k ap piye."
+        },
+        {
+          "en": "Before sailing the crew writes a chasse-partie, signed by the captain and the men's deputies. Charlevoix calls the whole “une sorte de Gouvernement Démocratique”, and when a governor gives an order he hears: “ce n'est pas l'usage de la Côte”.",
+          "fr": "Avant le départ, l'équipage rédige une chasse-partie, signée du capitaine et des députés des hommes. Charlevoix y voit « une sorte de Gouvernement Démocratique », et quand un gouverneur donne un ordre on lui répond : « ce n'est pas l'usage de la Côte ».",
+          "ht": "Anvan yo pati, ekipaj la ekri yon chasse-partie, kapitèn nan ak depite ekipaj la siyen l. Charlevoix rele sa « une sorte de Gouvernement Démocratique », e lè yon gouvènè bay yon lòd, yo reponn li: « ce n'est pas l'usage de la Côte »."
+        },
+        {
+          "en": "The contract prices the body. In Exquemelin's text: “Pour la perte d'un œil, cent écus ou un Esclave”; a right hand, 200 écus or two slaves; both eyes, 600 écus or six slaves. The surgeon's chest is paid 200 écus, or two slaves.",
+          "fr": "Le contrat met le corps à prix. Chez Exquemelin : « Pour la perte d'un œil, cent écus ou un Esclave » ; une main droite, 200 écus ou deux esclaves ; les deux yeux, 600 écus ou six esclaves. Le coffre du chirurgien vaut 200 écus, ou deux esclaves.",
+          "ht": "Kontra a mete pri sou kò moun. Nan tèks Exquemelin an: « Pour la perte d'un œil, cent écus ou un Esclave »; yon men dwat, 200 ekou oswa de esklav; de je yo, 600 ekou oswa sis esklav. Kòf chirijyen an vo 200 ekou, oswa de esklav."
+        },
+        {
+          "en": "So the famous equality of the freebooters is an equality among those who sign. The people they capture are part of the booty: after L'Olonnais's raid on Maracaibo, “les esclaves qui avoient esté pris, furent vendus à l'encan”.",
+          "fr": "L'égalité fameuse des flibustiers est donc une égalité entre ceux qui signent. Les personnes qu'ils capturent font partie du butin : après le coup de L'Olonnais sur Maracaibo, « les esclaves qui avoient esté pris, furent vendus à l'encan ».",
+          "ht": "Kidonk egalite flibistye yo, moun pale de li anpil la, se yon egalite ant moun ki siyen yo. Moun yo kaptire yo fè pati biten an: apre atak L'Olonnais sou Maracaibo, « les esclaves qui avoient esté pris, furent vendus à l'encan »."
+        }
+      ],
+      "more": [
+        {
+          "en": "The price list is quoted from the French Exquemelin of 1686: “c'est au choix des estropiez de prendre de l'argent ou des Esclaves”. Charlevoix adds that crossing the tropic was held to free a man from every earlier bond, that men took new names, and the proverb that went with them: “on ne connoît les gens, que quand ils se marient”.",
+          "fr": "Le tarif est cité d'après l'Exquemelin français de 1686 : « c'est au choix des estropiez de prendre de l'argent ou des Esclaves ». Charlevoix ajoute que le passage du tropique passait pour délier un homme de toute obligation antérieure, qu'on y prenait un nouveau nom, et le proverbe qui allait avec : « on ne connoît les gens, que quand ils se marient ».",
+          "ht": "Lis pri a soti nan Exquemelin an franse 1686 la: « c'est au choix des estropiez de prendre de l'argent ou des Esclaves ». Charlevoix ajoute: yo te kwè lè yon nonm travèse twopik la, li lib anba tout angajman li te gen anvan; moun te pran yon non nèf, e te gen yon pwovèb pou sa: « on ne connoît les gens, que quand ils se marient »."
+        }
+      ],
+      "disputed": [
+        0
+      ],
+      "src": [
+        "exquemelin",
+        "charlevoix",
+        "tlfi"
+      ]
+    },
+    {
+      "art": "flib-06-sold",
+      "motif": "ledger",
+      "mood": "dusk",
+      "date": {
+        "en": "1666",
+        "fr": "1666",
+        "ht": "1666"
+      },
+      "place": {
+        "en": "Tortuga",
+        "fr": "La Tortue",
+        "ht": "Latòti"
+      },
+      "title": {
+        "en": "The witness is sold for three years",
+        "fr": "Le témoin est vendu pour trois ans",
+        "ht": "Yo vann temwen an pou twazan"
+      },
+      "lines": [
+        {
+          "en": "Alexandre Exquemelin leaves Le Havre on 2 May 1666 on the Saint-Jean, a ship of the West India Company. On Tortuga the company's agent puts the passengers up for sale: “on nous exposa en vente aux habitans”, thirty écus a head, three years of service.",
+          "fr": "Alexandre Exquemelin quitte Le Havre le 2 mai 1666 sur le Saint-Jean, navire de la Compagnie des Indes occidentales. À la Tortue, le commis de la compagnie met les passagers en vente : « on nous exposa en vente aux habitans », trente écus par tête, trois ans de service.",
+          "ht": "Alexandre Exquemelin kite Le Havre 2 me 1666 sou Saint-Jean, yon bato Konpayi Lèzend oksidantal la. Nan Latòti, komi konpayi an mete pasaje yo nan vant: « on nous exposa en vente aux habitans », trant ekou pa tèt, twazan sèvis."
+        },
+        {
+          "en": "These are the engagés. Ships from Dieppe bring them, writes Charlevoix, sold “pour trois ans, & dont on tiroit les mêmes services, qu'on auroit pû tirer des Esclaves”. Exquemelin is starved by his master and shut in a dungeon under the fort; an enslaved Black woman feeds him.",
+          "fr": "Ce sont les engagés. Des navires de Dieppe les amènent, écrit Charlevoix, vendus « pour trois ans, & dont on tiroit les mêmes services, qu'on auroit pû tirer des Esclaves ». Exquemelin est affamé par son maître et enfermé dans un cachot sous le fort ; une femme noire esclave le nourrit.",
+          "ht": "Se angaje yo. Bato ki soti Dieppe mennen yo, Charlevoix ekri, yo vann yo « pour trois ans, & dont on tiroit les mêmes services, qu'on auroit pû tirer des Esclaves ». Mèt Exquemelin kite l grangou epi li fèmen l nan yon kacho anba fò a; se yon fanm nwa esklav ki ba l manje."
+        },
+        {
+          "en": "The difference is the term. An engagé who lives three years is free and may become a hunter, a raider or a planter. The Africans beside him are held for life, and so are their children.",
+          "fr": "La différence, c'est le terme. L'engagé qui survit trois ans est libre et peut devenir chasseur, flibustier ou habitant. Les Africains à côté de lui sont tenus à vie, et leurs enfants aussi.",
+          "ht": "Diferans lan se dire a. Yon angaje ki rete vivan twazan vin lib; li ka tounen chasè, flibistye oswa abitan. Afriken ki bò kote l yo, yo kenbe yo pou tout lavi yo, ni pitit yo tou."
+        },
+        {
+          "en": "Freed, Exquemelin sails with the freebooters, probably as a surgeon. His book, printed in Dutch at Amsterdam in 1678, is the main witness to their life, and the only one for much of what it tells.",
+          "fr": "Libéré, Exquemelin s'embarque avec les flibustiers, sans doute comme chirurgien. Son livre, imprimé en néerlandais à Amsterdam en 1678, est le principal témoin de leur vie, et le seul pour une grande partie de ce qu'il raconte.",
+          "ht": "Lè li lib, Exquemelin anbake ak flibistye yo, gen lè kòm chirijyen. Liv li a, ki enprime an olandè Amstèdam an 1678, se pi gwo temwen sou lavi yo, e se sèl temwen pou yon bon pati nan sa l rakonte."
+        }
+      ],
+      "more": [
+        {
+          "en": "The French text we quote (Paris, 1686) was reworked by its editor and adds whole chapters to the Dutch original, De Americaensche Zee-Roovers; where the two differ the Dutch is closer to the author. Exquemelin says a planter of Saint-Christophe named Belleteste was reported to have killed 300 engagés: hearsay, which we do not use as a figure. The 1681 census finds 1,565 engagés on the coast.",
+          "fr": "Le texte français que nous citons (Paris, 1686) a été remanié par son éditeur et ajoute des chapitres entiers à l'original néerlandais, De Americaensche Zee-Roovers ; là où ils diffèrent, le néerlandais est plus proche de l'auteur. Exquemelin dit qu'un habitant de Saint-Christophe nommé Belleteste passait pour avoir tué 300 engagés : un ouï-dire, que nous ne retenons pas comme chiffre. Le dénombrement de 1681 trouve 1 565 engagés sur la côte.",
+          "ht": "Tèks franse nou site a (Pari, 1686), editè a te retravay li e li ajoute chapit antye sou orijinal olandè a, De Americaensche Zee-Roovers; kote de tèks yo pa dakò, olandè a pi pre otè a. Exquemelin di yo te rakonte yon abitan Sen Kristòf ki rele Belleteste te touye 300 angaje: se sa moun di, nou pa pran l kòm chif. Resansman 1681 la jwenn 1 565 angaje sou kòt la."
+        }
+      ],
+      "hero": "exquemelin",
+      "archive": [
+        "flib-exquemelin-frontispiece-1678"
+      ],
+      "disputed": [
+        0
+      ],
+      "src": [
+        "exquemelin",
+        "charlevoix",
+        "census1681"
+      ]
+    },
+    {
+      "art": "flib-07-dogeron",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "1665–1675",
+        "fr": "1665–1675",
+        "ht": "1665–1675"
+      },
+      "place": {
+        "en": "Tortuga and the Coast of Saint-Domingue",
+        "fr": "La Tortue et la Côte de Saint-Domingue",
+        "ht": "Latòti ak Lakòt Sendomeng"
+      },
+      "title": {
+        "en": "D'Ogeron plants a colony",
+        "fr": "D'Ogeron plante une colonie",
+        "ht": "D'Ogeron plante yon koloni"
+      },
+      "lines": [
+        {
+          "en": "Bertrand d'Ogeron, who has lived among the buccaneers, becomes governor for the West India Company in 1665. His task is to turn men who hunt and raid into men who stay.",
+          "fr": "Bertrand d'Ogeron, qui a vécu parmi les boucaniers, devient gouverneur pour la Compagnie des Indes occidentales en 1665. Sa tâche : faire d'hommes qui chassent et qui courent la mer des hommes qui restent.",
+          "ht": "Bertrand d'Ogeron, ki te viv nan mitan boukanye yo, vin gouvènè pou Konpayi Lèzend oksidantal la an 1665. Travay li: fè gason k ap chase ak k ap piye sou lanmè tounen gason ki rete."
+        },
+        {
+          "en": "In 1669 he reports to Colbert: “environ 400 hommes” when he arrived, “présentement plus de 1500”. He adds: “J'y ai fait passer chaque année à mes dépens 300 personnes.”",
+          "fr": "En 1669, il écrit à Colbert : « environ 400 hommes » à son arrivée, « présentement plus de 1500 ». Il ajoute : « J'y ai fait passer chaque année à mes dépens 300 personnes. »",
+          "ht": "An 1669, li ekri Colbert: « environ 400 hommes » lè l te rive, « présentement plus de 1500 ». Li ajoute: « J'y ai fait passer chaque année à mes dépens 300 personnes. »"
+        },
+        {
+          "en": "Women are part of the plan. The company sends fifty, who are, in Charlevoix's words, “d'abord vendues, & livrées à ceux, qui en offrirent davantage”. A second shipload follows, then none.",
+          "fr": "Les femmes font partie du plan. La compagnie en envoie cinquante, qui sont, écrit Charlevoix, « d'abord vendues, & livrées à ceux, qui en offrirent davantage ». Un second convoi suit, puis plus rien.",
+          "ht": "Fanm fè pati plan an. Konpayi an voye senkant, epi, jan Charlevoix ekri l, yo « d'abord vendues, & livrées à ceux, qui en offrirent davantage ». Yon dezyèm chajman vini, apre sa anyen ankò."
+        },
+        {
+          "en": "The crop is tobacco: “la seule marchandise” and “la seule monnoye du pays”. D'Ogeron dies in Paris at the turn of 1675–1676 without having been received by the king or the minister.",
+          "fr": "La culture, c'est le tabac : « la seule marchandise » et « la seule monnoye du pays ». D'Ogeron meurt à Paris au tournant de 1675–1676 sans avoir été reçu par le roi ni par le ministre.",
+          "ht": "Sa yo plante a se tabak: « la seule marchandise » ak « la seule monnoye du pays ». D'Ogeron mouri Pari nan fen 1675 oswa nan kòmansman 1676, san ni wa a ni minis la pa resevwa l."
+        }
+      ],
+      "more": [
+        {
+          "en": "Charlevoix also mentions women taken on as engagées for three years, a practice soon stopped. The much-repeated story that the women came from prisons and hospitals is not in the pages we read, and we leave it out. The colony's tobacco was later ruined, its governors wrote, by the royal tobacco monopoly, the Ferme du Tabac.",
+          "fr": "Charlevoix mentionne aussi des femmes prises comme engagées pour trois ans, pratique vite arrêtée. L'histoire souvent répétée selon laquelle ces femmes venaient des prisons et des hôpitaux ne se trouve pas dans les pages que nous avons lues, et nous la laissons de côté. Le tabac de la colonie fut ensuite ruiné, écrivent ses gouverneurs, par le monopole royal, la Ferme du Tabac.",
+          "ht": "Charlevoix pale tou de fanm yo te pran kòm angaje pou twazan, yon pratik yo te sispann byen vit. Istwa moun repete souvan an, ki di fanm sa yo te soti nan prizon ak lopital, pa nan paj nou li yo, kidonk nou kite l sou kote. Pita, gouvènè yo ekri, monopòl wa a sou tabak, Ferme du Tabac, kraze tabak koloni an."
+        }
+      ],
+      "hero": "dogeron",
+      "disputed": [
+        2,
+        3
+      ],
+      "src": [
+        "charlevoix"
+      ]
+    },
+    {
+      "art": "flib-08-census",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "May 1681",
+        "fr": "Mai 1681",
+        "ht": "Me 1681"
+      },
+      "place": {
+        "en": "Tortuga and the Coast of Saint-Domingue",
+        "fr": "La Tortue et la Côte de Saint-Domingue",
+        "ht": "Latòti ak Lakòt Sendomeng"
+      },
+      "title": {
+        "en": "The coast is counted",
+        "fr": "La côte est comptée",
+        "ht": "Yo konte lakòt la"
+      },
+      "lines": [
+        {
+          "en": "In May 1681, under governor Pouancey, a clerk draws up a “Dénombrement général de l'Isle de la Tortue et coste de St Domingue”. Its total: “6648 personnes”.",
+          "fr": "En mai 1681, sous le gouverneur Pouancey, un commis dresse un « Dénombrement général de l'Isle de la Tortue et coste de St Domingue ». Total : « 6648 personnes ».",
+          "ht": "An me 1681, sou gouvènè Pouancey, yon komi drese yon « Dénombrement général de l'Isle de la Tortue et coste de St Domingue ». Total la: « 6648 personnes »."
+        },
+        {
+          "en": "Tortuga itself holds 374 of them. Le Cap has 1,972 and Léogâne 1,598. The colony has already left its island for the plains of the big one.",
+          "fr": "La Tortue elle-même n'en compte que 374. Le Cap en a 1 972, Léogane 1 598. La colonie a déjà quitté son île pour les plaines de la grande.",
+          "ht": "Latòti menm gen 374 ladan yo sèlman. Okap gen 1 972, Leyogàn 1 598. Koloni an gentan kite ti zile l la pou plenn gwo zile a."
+        },
+        {
+          "en": "The census counts 1,565 engagés and 2,102 enslaved Black men, women and children. Slavery has overtaken indenture before sugar arrives.",
+          "fr": "Le dénombrement compte 1 565 engagés et 2 102 hommes, femmes et enfants noirs esclaves. L'esclavage a dépassé l'engagement avant même l'arrivée du sucre.",
+          "ht": "Resansman an konte 1 565 angaje ak 2 102 gason, fanm ak timoun nwa esklav. Esklavaj la gentan depase angajman an anvan menm sik la rive."
+        },
+        {
+          "en": "The freebooters are not in the columns. The clerk adds them in a sentence: “outre 1000 ou 1200 flibustiers”, whose trade is “de faire la Course sur les Espagnols”.",
+          "fr": "Les flibustiers ne sont pas dans les colonnes. Le commis les ajoute d'une phrase : « outre 1000 ou 1200 flibustiers », dont le métier est « de faire la Course sur les Espagnols ».",
+          "ht": "Flibistye yo pa nan kolòn yo. Komi a ajoute yo nan yon fraz: « outre 1000 ou 1200 flibustiers », ki gen pou metye « de faire la Course sur les Espagnols »."
+        }
+      ],
+      "more": [
+        {
+          "en": "We read the figures from the manuscript itself (Archives nationales d'outre-mer) and added the rows; they sum to the clerk's 6,648. The same page counts 2,970 Frenchmen able to bear arms, 13 chapels, and 8 priests, most of them “extrêmement libertins, et de mauvais exemple”. Of the enslaved, Charlevoix writes that in 1679 there were still few in the colony and that nearly all “avoient été presque tous enlevés aux Espagnols”: taken in raids, not bought from slave ships.",
+          "fr": "Nous avons lu les chiffres sur le manuscrit lui-même (Archives nationales d'outre-mer) et additionné les lignes ; elles donnent bien les 6 648 du commis. La même page compte 2 970 Français en état de porter les armes, 13 chapelles et 8 prêtres, la plupart « extrêmement libertins, et de mauvais exemple ». Des esclaves, Charlevoix écrit qu'en 1679 ils sont encore peu nombreux dans la colonie et qu'ils « avoient été presque tous enlevés aux Espagnols » : pris dans les courses, non achetés aux navires négriers.",
+          "ht": "Nou li chif yo sou maniskri a menm (Archives nationales d'outre-mer) epi nou adisyone liy yo; yo bay 6 648 komi a tout bon. Menm paj la konte 2 970 Franse ki ka pote zam, 13 chapèl ak 8 pè, pifò ladan yo « extrêmement libertins, et de mauvais exemple ». Sou esklav yo, Charlevoix ekri an 1679 pa t ko gen anpil nan koloni an, e yo « avoient été presque tous enlevés aux Espagnols »: yo te pran yo nan piyay, yo pa t achte yo nan bato negriye."
+        }
+      ],
+      "src": [
+        "census1681",
+        "charlevoix"
+      ]
+    },
+    {
+      "art": "flib-09-cartagena",
+      "motif": "fleet",
+      "mood": "fire",
+      "date": {
+        "en": "1691–1697",
+        "fr": "1691–1697",
+        "ht": "1691–1697"
+      },
+      "place": {
+        "en": "Saint-Domingue, Jamaica, Cartagena",
+        "fr": "Saint-Domingue, Jamaïque, Carthagène",
+        "ht": "Sendomeng, Jamayik, Kartajèn"
+      },
+      "title": {
+        "en": "The last raids pay for the plantations",
+        "fr": "Les dernières courses paient les plantations",
+        "ht": "Dènye piyay yo peye plantasyon yo"
+      },
+      "lines": [
+        {
+          "en": "Governor de Cussy is killed fighting the Spaniards on the plain of Limonade in 1691. His successor is Jean-Baptiste Ducasse, a slave trader who has become a naval officer.",
+          "fr": "Le gouverneur de Cussy est tué en combattant les Espagnols dans la savane de Limonade en 1691. Son successeur est Jean-Baptiste Ducasse, négrier devenu officier de marine.",
+          "ht": "Gouvènè de Cussy mouri nan batay kont Panyòl yo nan savann Limonad an 1691. Moun ki ranplase l la se Jean-Baptiste Ducasse, yon negriye ki vin ofisye marin."
+        },
+        {
+          "en": "In 1694 Ducasse leads the coast against Jamaica. The prize is people and machines: “3000 Nègres” by the memoir Charlevoix follows, with indigo and “chaudières à sucre”, the boilers of a sugar works.",
+          "fr": "En 1694, Ducasse mène la côte contre la Jamaïque. Le butin, ce sont des gens et des machines : « 3000 Nègres » d'après le mémoire que suit Charlevoix, avec de l'indigo et des « chaudières à sucre ».",
+          "ht": "An 1694, Ducasse mennen moun lakòt yo al atake Jamayik. Biten an se moun ak machin: « 3000 Nègres » dapre memwa Charlevoix suiv la, ak digo epi « chaudières à sucre », chodyè pou fè sik."
+        },
+        {
+          "en": "In 1697 the king's squadron under Pointis takes Cartagena with the men of the coast: by Pointis's count about 650 freebooters, 110 planters, 170 soldiers and 180 Black men. Refused their share, the freebooters go back alone and demand five million from the city.",
+          "fr": "En 1697, l'escadre du roi commandée par Pointis prend Carthagène avec les hommes de la côte : d'après Pointis, environ 650 flibustiers, 110 habitants, 170 soldats et 180 Noirs. Privés de leur part, les flibustiers retournent seuls exiger cinq millions de la ville.",
+          "ht": "An 1697, eskad wa a anba Pointis pran Kartajèn ak mesye lakòt yo: dapre kont Pointis, anviwon 650 flibistye, 110 abitan, 170 sòlda ak 180 Nwa. Yo refize ba yo pa yo; flibistye yo tounen pou kont yo al mande vil la senk milyon."
+        },
+        {
+          "en": "Peace is signed at Ryswick that September. Galiffet, the king's lieutenant under Ducasse, advises the king to pay what is owed “des Nègres” rather than “de l'Argent”, because they “engageroient ceux, qui n'étoient pas établis, à se faire Habitans”. The freebooter ends as a planter, and his wages are human beings.",
+          "fr": "La paix est signée à Ryswick en septembre. Galiffet, lieutenant de roi sous Ducasse, conseille au roi de payer ce qui est dû en « Nègres » plutôt qu'en « Argent », car ils « engageroient ceux, qui n'étoient pas établis, à se faire Habitans ». Le flibustier finit habitant, et sa solde, ce sont des êtres humains.",
+          "ht": "Yo siyen lapè Ryswick nan mwa septanm. Galiffet, lyetnan wa a anba Ducasse, konseye wa a pou l peye sa l dwe a an « Nègres » olye « Argent », paske yo « engageroient ceux, qui n'étoient pas établis, à se faire Habitans ». Flibistye a fini abitan, e salè l se moun."
+        }
+      ],
+      "more": [
+        {
+          "en": "Other accounts put the coast's contingent at Cartagena at 1,200 to 1,700 men. A contract with a trader named Aufroy for 2,000 Africans followed Galiffet's advice and failed. About 1699 Ducasse wrote that French ships had not brought an African to the coast in “dix-sept ou dix-huit ans”; the Atlantic trade to Saint-Domingue starts in earnest after him. Of Tortuga, Charlevoix writes in 1731: “il n'y a pas aujourd'hui une âme à la Tortue”.",
+          "fr": "D'autres récits portent le contingent de la côte à Carthagène à 1 200 ou 1 700 hommes. Un contrat passé avec un négociant nommé Aufroy pour 2 000 Africains suit l'avis de Galiffet et échoue. Vers 1699, Ducasse écrit que les navires français n'ont pas amené un Africain à la côte depuis « dix-sept ou dix-huit ans » ; la traite atlantique vers Saint-Domingue commence vraiment après lui. De la Tortue, Charlevoix écrit en 1731 : « il n'y a pas aujourd'hui une âme à la Tortue ».",
+          "ht": "Gen lòt istwa ki di moun lakòt yo te 1 200 oswa 1 700 Kartajèn. Yon kontra ak yon negosyan ki rele Aufroy pou 2 000 Afriken suiv konsèy Galiffet la, men li echwe. Anviwon 1699, Ducasse ekri bato franse pa mennen yon Afriken sou kòt la depi « dix-sept ou dix-huit ans »; latrèt atlantik pou Sendomeng kòmanse tout bon apre li. Sou Latòti, Charlevoix ekri an 1731: « il n'y a pas aujourd'hui une âme à la Tortue »."
+        }
+      ],
+      "hero": "ducasse",
+      "archive": [
+        "flib-carthagene-plan-1698",
+        "flib-ducasse-rigaud"
+      ],
+      "credit": {
+        "en": "Plan de la ville et rade de Cartagène et de ses forts, engraved by Le Pautre, 1698.",
+        "fr": "Plan de la ville et rade de Cartagène et de ses forts, gravé par Le Pautre, 1698.",
+        "ht": "Plan de la ville et rade de Cartagène et de ses forts, Le Pautre gravi l, 1698."
+      },
+      "disputed": [
+        4
+      ],
+      "src": [
+        "charlevoix"
+      ]
+    }
+  ],
+  "figures": {
+    "after": 7,
+    "date": {
+      "en": "1665–1681",
+      "fr": "1665–1681",
+      "ht": "1665–1681"
+    },
+    "credit": {
+      "en": "Figures: “Dénombrement général de l'Isle de la Tortue et coste de St Domingue”, May 1681 (Archives nationales d'outre-mer), read from the manuscript; d'Ogeron's memoir of 1669 as printed by Charlevoix (1731).",
+      "fr": "Chiffres : « Dénombrement général de l'Isle de la Tortue et coste de St Domingue », mai 1681 (Archives nationales d'outre-mer), lu sur le manuscrit ; mémoire de d'Ogeron de 1669 tel que l'imprime Charlevoix (1731).",
+      "ht": "Chif yo: « Dénombrement général de l'Isle de la Tortue et coste de St Domingue », me 1681 (Archives nationales d'outre-mer), nou li sou maniskri a; memwa d'Ogeron 1669 la jan Charlevoix enprime l (1731)."
+    },
+    "method": {
+      "en": "The census has nine columns and eight quarters. We copied each cell from the manuscript and checked that rows and columns both sum to the clerk's total of 6,648. The 1,000 to 1,200 freebooters are outside that total, by the document's own words. The categories and their words are the clerk's; “enslaved” is ours for his “nègres, négresses, négrillons et négrittes”. A governor's count is not a modern census: people in the woods, and those it did not suit a master to declare, are missing.",
+      "fr": "Le dénombrement a neuf colonnes et huit quartiers. Nous avons recopié chaque case du manuscrit et vérifié que lignes et colonnes donnent le total du commis, 6 648. Les 1 000 à 1 200 flibustiers sont hors de ce total, selon les termes mêmes du document. Les catégories et leurs mots sont ceux du commis ; « esclaves » est notre mot pour ses « nègres, négresses, négrillons et négrittes ». Le compte d'un gouverneur n'est pas un recensement moderne : il y manque les gens des bois et ceux qu'un maître n'avait pas intérêt à déclarer.",
+      "ht": "Resansman an gen nèf kolòn ak uit katye. Nou kopye chak kaz nan maniskri a epi nou verifye ni liy yo ni kolòn yo bay total komi a, 6 648. 1 000 a 1 200 flibistye yo pa nan total sa a, se dokiman an menm ki di sa. Kategori yo ak mo yo se pa komi a; « esklav » se mo pa nou pou « nègres, négresses, négrillons et négrittes » li yo. Kont yon gouvènè fè se pa yon resansman modèn: moun ki nan bwa yo, ak moun yon mèt pa t gen enterè deklare, pa ladan l."
+    },
+    "panels": [
+      {
+        "id": "census-who",
+        "kind": "bars",
+        "tab": {
+          "en": "Who",
+          "fr": "Qui",
+          "ht": "Kiyès"
+        },
+        "title": {
+          "en": "The coast counted, May 1681",
+          "fr": "La côte comptée, mai 1681",
+          "ht": "Lakòt yo konte a, me 1681"
+        },
+        "lead": {
+          "en": "6,648 people in nine columns. Enslaved people (2,102) already outnumber indentured servants (1,565).",
+          "fr": "6 648 personnes en neuf colonnes. Les esclaves (2 102) sont déjà plus nombreux que les engagés (1 565).",
+          "ht": "6 648 moun nan nèf kolòn. Esklav yo (2 102) gentan plis pase angaje yo (1 565)."
+        },
+        "unit": {
+          "en": "people",
+          "fr": "personnes",
+          "ht": "moun"
+        },
+        "src": [
+          "census1681"
+        ],
+        "data": [
+          {
+            "label": {
+              "en": "Heads of household (“maîtres de cases habitans”)",
+              "fr": "Maîtres de cases habitants",
+              "ht": "Mèt kay abitan"
+            },
+            "value": 1421
+          },
+          {
+            "label": {
+              "en": "Women",
+              "fr": "Femmes",
+              "ht": "Fanm"
+            },
+            "value": 435
+          },
+          {
+            "label": {
+              "en": "Children",
+              "fr": "Enfants",
+              "ht": "Timoun"
+            },
+            "value": 438
+          },
+          {
+            "label": {
+              "en": "Free servants and free people",
+              "fr": "Serviteurs et gens libres",
+              "ht": "Sèvitè ak moun lib"
+            },
+            "value": 477
+          },
+          {
+            "label": {
+              "en": "Indentured servants (engagés)",
+              "fr": "Serviteurs engagés",
+              "ht": "Sèvitè angaje"
+            },
+            "value": 1565,
+            "tone": "gold"
+          },
+          {
+            "label": {
+              "en": "Enslaved Black men",
+              "fr": "Hommes noirs esclaves (« nègres »)",
+              "ht": "Gason nwa esklav"
+            },
+            "value": 1063,
+            "tone": "red"
+          },
+          {
+            "label": {
+              "en": "Enslaved Black women",
+              "fr": "Femmes noires esclaves (« négresses »)",
+              "ht": "Fanm nwa esklav"
+            },
+            "value": 725,
+            "tone": "red"
+          },
+          {
+            "label": {
+              "en": "Enslaved Black children",
+              "fr": "Enfants noirs esclaves (« négrillons et négrittes »)",
+              "ht": "Timoun nwa esklav"
+            },
+            "value": 314,
+            "tone": "red"
+          },
+          {
+            "label": {
+              "en": "“Mestis et mulâtres, Indes et Indiennes”",
+              "fr": "« Mestis et mulâtres, Indes et Indiennes »",
+              "ht": "« Mestis et mulâtres, Indes et Indiennes »"
+            },
+            "value": 210,
+            "note": {
+              "en": "One column for people of mixed descent and Indigenous people; the census does not say who among them is free.",
+              "fr": "Une seule colonne pour les personnes d'ascendance mêlée et les autochtones ; le dénombrement ne dit pas qui parmi eux est libre.",
+              "ht": "Yon sèl kolòn pou moun san mele ak moun endijèn; resansman an pa di kiyès ladan yo ki lib."
+            }
+          }
+        ]
+      },
+      {
+        "id": "census-where",
+        "kind": "bars",
+        "tab": {
+          "en": "Where",
+          "fr": "Où",
+          "ht": "Ki kote"
+        },
+        "title": {
+          "en": "Eight quarters, one small island",
+          "fr": "Huit quartiers, une petite île",
+          "ht": "Uit katye, yon ti zile"
+        },
+        "lead": {
+          "en": "Tortuga gives the colony its name and holds 374 of its 6,648 people.",
+          "fr": "La Tortue donne son nom à la colonie et n'abrite que 374 de ses 6 648 habitants.",
+          "ht": "Latòti bay koloni an non l, men se 374 moun sèlman li genyen sou 6 648."
+        },
+        "unit": {
+          "en": "people",
+          "fr": "personnes",
+          "ht": "moun"
+        },
+        "src": [
+          "census1681"
+        ],
+        "data": [
+          {
+            "label": {
+              "en": "Le Cap",
+              "fr": "Le Cap",
+              "ht": "Okap"
+            },
+            "value": 1972
+          },
+          {
+            "label": {
+              "en": "Léogâne",
+              "fr": "Léogane",
+              "ht": "Leyogàn"
+            },
+            "value": 1598
+          },
+          {
+            "label": {
+              "en": "Petit-Goâve and Grand-Goâve",
+              "fr": "Petit et Grand Goâve",
+              "ht": "Tigwav ak Grangwav"
+            },
+            "value": 1096
+          },
+          {
+            "label": {
+              "en": "Port-de-Paix",
+              "fr": "Port-de-Paix",
+              "ht": "Pòdpè"
+            },
+            "value": 808
+          },
+          {
+            "label": {
+              "en": "Nippes and Rochelois",
+              "fr": "Nippes et Rochelois",
+              "ht": "Nip ak Wochlwa"
+            },
+            "value": 421
+          },
+          {
+            "label": {
+              "en": "Tortuga",
+              "fr": "La Tortue",
+              "ht": "Latòti"
+            },
+            "value": 374,
+            "tone": "gold"
+          },
+          {
+            "label": {
+              "en": "Grande-Anse and Grande Rivière",
+              "fr": "Grande-Anse et Grande Rivière",
+              "ht": "Grandans ak Grann Rivyè"
+            },
+            "value": 280
+          },
+          {
+            "label": {
+              "en": "Île-à-Vache",
+              "fr": "Île-à-Vache",
+              "ht": "Ilavach"
+            },
+            "value": 99
+          }
+        ]
+      },
+      {
+        "id": "growth",
+        "kind": "bars",
+        "tab": {
+          "en": "Growth",
+          "fr": "Croissance",
+          "ht": "Kwasans"
+        },
+        "title": {
+          "en": "From a camp to a colony",
+          "fr": "D'un campement à une colonie",
+          "ht": "Soti nan yon kan rive nan yon koloni"
+        },
+        "lead": {
+          "en": "Three counts in sixteen years. The first two are d'Ogeron's own round numbers, of men only.",
+          "fr": "Trois comptes en seize ans. Les deux premiers sont les chiffres ronds de d'Ogeron lui-même, et ne comptent que les hommes.",
+          "ht": "Twa kont nan sèzan. De premye yo se chif won d'Ogeron bay li menm, e se gason sèlman yo konte."
+        },
+        "unit": {
+          "en": "people",
+          "fr": "personnes",
+          "ht": "moun"
+        },
+        "src": [
+          "charlevoix",
+          "census1681"
+        ],
+        "data": [
+          {
+            "label": {
+              "en": "1665: “environ 400 hommes”",
+              "fr": "1665 : « environ 400 hommes »",
+              "ht": "1665: « environ 400 hommes »"
+            },
+            "value": 400,
+            "src": [
+              "charlevoix"
+            ],
+            "note": {
+              "en": "D'Ogeron's memoir of 1669, looking back to his arrival.",
+              "fr": "Mémoire de d'Ogeron de 1669, qui revient sur son arrivée.",
+              "ht": "Memwa d'Ogeron 1669 la, kote l sonje lè l te rive."
+            }
+          },
+          {
+            "label": {
+              "en": "1669: “plus de 1500”",
+              "fr": "1669 : « plus de 1500 »",
+              "ht": "1669: « plus de 1500 »"
+            },
+            "value": 1500,
+            "src": [
+              "charlevoix"
+            ]
+          },
+          {
+            "label": {
+              "en": "1681: census, everyone counted",
+              "fr": "1681 : dénombrement, tout le monde compté",
+              "ht": "1681: resansman, tout moun konte"
+            },
+            "value": 6648,
+            "src": [
+              "census1681"
+            ],
+            "tone": "gold"
+          },
+          {
+            "label": {
+              "en": "1681: freebooters, outside the census",
+              "fr": "1681 : flibustiers, hors dénombrement",
+              "ht": "1681: flibistye, andeyò resansman an"
+            },
+            "value": 1000,
+            "high": 1200,
+            "src": [
+              "census1681"
+            ],
+            "tone": "ink"
+          }
+        ]
+      }
+    ]
+  },
+  "disputed": [
+    {
+      "claim": {
+        "en": "Can Exquemelin be believed?",
+        "fr": "Peut-on croire Exquemelin ?",
+        "ht": "Èske nou ka kwè Exquemelin?"
+      },
+      "note": {
+        "en": "For what he saw, mostly: his own sale, the engagés, the contracts. For what he heard, much less. A. P. Newton, who checked him against the Providence Island Company's papers, found his account of early Tortuga, “where tested for this period, has proved worthless”: he garbles Le Vasseur's name and the dates. The tortures told of L'Olonnais rest on his book alone, and the French edition of 1686 was rewritten by its editor. We quote him for customs and prices, not for the horrors.",
+        "fr": "Pour ce qu'il a vu, plutôt oui : sa propre vente, les engagés, les contrats. Pour ce qu'il a entendu dire, beaucoup moins. A. P. Newton, qui l'a confronté aux papiers de la Providence Island Company, juge que son récit des débuts de la Tortue, « where tested for this period, has proved worthless » : il estropie le nom de Le Vasseur et les dates. Les supplices prêtés à L'Olonnais reposent sur son seul livre, et l'édition française de 1686 a été réécrite par son éditeur. Nous le citons pour les coutumes et les prix, non pour les horreurs.",
+        "ht": "Pou sa l te wè ak je l, wi pito: jan yo te vann li menm, angaje yo, kontra yo. Pou sa l te tande moun di, anpil mwens. A. P. Newton, ki konpare l ak papye Providence Island Company an, di istwa li bay sou kòmansman Latòti a, « where tested for this period, has proved worthless »: li defòme non Le Vasseur ak dat yo. Tout touman yo di L'Olonnais te fè moun yo chita sou liv li a sèlman, e edisyon franse 1686 la, editè a te reekri l. Nou site l pou koutim ak pri, pa pou orè yo."
+      },
+      "src": [
+        "newton",
+        "exquemelin"
+      ]
+    },
+    {
+      "claim": {
+        "en": "When did the Spaniards first sack Tortuga: 1635 or 1638?",
+        "fr": "Quand les Espagnols saccagent-ils la Tortue pour la première fois : 1635 ou 1638 ?",
+        "ht": "Ki lè Panyòl yo sakaje Latòti premye fwa: 1635 oswa 1638?"
+      },
+      "note": {
+        "en": "Charlevoix, following the French chroniclers, prints 1638. The Providence Island Company's letters, read by Newton, record the raid in January 1635 and the refugees who reached the company afterwards. We follow the papers written at the time.",
+        "fr": "Charlevoix, à la suite des chroniqueurs français, imprime 1638. Les lettres de la Providence Island Company, lues par Newton, enregistrent le coup de main en janvier 1635 et les réfugiés arrivés ensuite à la compagnie. Nous suivons les papiers écrits sur le moment.",
+        "ht": "Charlevoix, menm jan ak kwonikè franse yo, enprime 1638. Lèt Providence Island Company yo, Newton te li, anrejistre atak la an janvye 1635 ansanm ak refijye ki rive jwenn konpayi an apre. Nou suiv papye ki te ekri lè bagay la t ap pase a."
+      },
+      "src": [
+        "newton",
+        "charlevoix"
+      ]
+    },
+    {
+      "claim": {
+        "en": "Who were the women sent to Tortuga?",
+        "fr": "Qui étaient les femmes envoyées à la Tortue ?",
+        "ht": "Kiyès fanm yo te voye Latòti yo te ye?"
+      },
+      "note": {
+        "en": "What Charlevoix documents is small and blunt: fifty women sent by the company and handed to the highest bidders, a second such cargo, and some women indentured for three years. He gives no names and says nothing of where they came from. The later picture of shiploads of women taken from prisons belongs to legend until a document is shown; we found none.",
+        "fr": "Ce que documente Charlevoix est mince et cru : cinquante femmes envoyées par la compagnie et livrées aux plus offrants, un second convoi semblable, et quelques femmes engagées pour trois ans. Il ne donne aucun nom et ne dit rien de leur origine. L'image tardive de cargaisons de femmes tirées des prisons relève de la légende tant qu'un document n'est pas produit ; nous n'en avons trouvé aucun.",
+        "ht": "Sa Charlevoix dokimante a piti e li kri: senkant fanm konpayi an voye epi yo lage bay moun ki ofri plis lajan, yon dezyèm chajman konsa, ak kèk fanm angaje pou twazan. Li pa bay okenn non e li pa di anyen sou kote yo soti. Imaj ki vin pita a, bato plen fanm yo pran nan prizon, se lejand toutotan yo pa montre yon dokiman; nou pa jwenn okenn."
+      },
+      "src": [
+        "charlevoix"
+      ]
+    },
+    {
+      "claim": {
+        "en": "How many buccaneers were there?",
+        "fr": "Combien y avait-il de boucaniers ?",
+        "ht": "Konbyen boukanye ki te genyen?"
+      },
+      "note": {
+        "en": "Charlevoix says about 3,000 hunters around 1665. D'Ogeron, who governed them, counts about 400 men on Tortuga and the coast in that same year. The two may not count the same people: hunters scattered in the woods of the big island did not answer to a governor. The first real count is the census of 1681, and by then the hunters are not a column in it.",
+        "fr": "Charlevoix parle d'environ 3 000 chasseurs vers 1665. D'Ogeron, qui les gouverne, compte environ 400 hommes à la Tortue et sur la côte cette même année. Les deux ne comptent peut-être pas les mêmes gens : les chasseurs dispersés dans les bois de la grande île ne répondaient à aucun gouverneur. Le premier vrai compte est le dénombrement de 1681, et les chasseurs n'y ont déjà plus de colonne.",
+        "ht": "Charlevoix pale de anviwon 3 000 chasè vè 1665. D'Ogeron, ki t ap gouvène yo, konte anviwon 400 gason nan Latòti ak sou kòt la menm ane sa a. Petèt de kont yo pa konte menm moun: chasè ki te gaye nan bwa gwo zile a pa t reponn okenn gouvènè. Premye vre kont lan se resansman 1681 la, e lè sa a chasè yo pa gen kolòn ladan l ankò."
+      },
+      "src": [
+        "charlevoix",
+        "census1681"
+      ]
+    },
+    {
+      "claim": {
+        "en": "Did the Peace of Ryswick give France the west of the island?",
+        "fr": "La paix de Ryswick donne-t-elle à la France l'ouest de l'île ?",
+        "ht": "Èske lapè Ryswick la bay Lafrans lwès zile a?"
+      },
+      "note": {
+        "en": "Textbooks say so. The peace of September 1697 ended the war between France and Spain, and after it Spain no longer tried to drive the French out. We have not read a clause that names Saint-Domingue, and the line between the two colonies was drawn on the ground only in the 1770s. We say that the peace left the French in place, not that it ceded a territory.",
+        "fr": "Les manuels le disent. La paix de septembre 1697 met fin à la guerre entre la France et l'Espagne, et après elle l'Espagne ne cherche plus à chasser les Français. Nous n'avons lu aucune clause qui nomme Saint-Domingue, et la limite entre les deux colonies n'est tracée sur le terrain que dans les années 1770. Nous disons que la paix a laissé les Français en place, non qu'elle a cédé un territoire.",
+        "ht": "Liv lekòl yo di sa. Lapè septanm 1697 la mete fen nan lagè ant Lafrans ak Espay, e apre sa Espay pa chèche mete Franse yo deyò ankò. Nou pa li okenn kloz ki nonmen Sendomeng, e limit ant de koloni yo, se sèlman nan ane 1770 yo yo trase l sou tè a. Nou di lapè a kite Franse yo an plas, nou pa di li te sede yon teritwa."
+      },
+      "src": [
+        "charlevoix"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "charlevoix",
+      "short": "Charlevoix, Histoire de l'Isle Espagnole, II",
+      "label": "Pierre-François-Xavier de Charlevoix, Histoire de l'Isle Espagnole ou de S. Domingue, vol. II (Paris, 1731), books VII–XI",
+      "url": "https://archive.org/details/histoiredelislee02char"
+    },
+    {
+      "id": "exquemelin",
+      "short": "Exquemelin, Histoire des avanturiers",
+      "label": "Alexandre-Olivier Exquemelin, Histoire des avanturiers qui se sont signalez dans les Indes, vol. I (Paris, 1686); first printed in Dutch as De Americaensche Zee-Roovers (Amsterdam, 1678)",
+      "url": "https://fr.wikisource.org/wiki/Livre:Exquemelin_-_Histoire_des_avanturiers_qui_se_sont_signalez_dans_les_Indes,_tome_1.pdf"
+    },
+    {
+      "id": "newton",
+      "short": "Newton, Colonising Activities",
+      "label": "Arthur Percival Newton, The Colonising Activities of the English Puritans (New Haven: Yale University Press, 1914), chapters on Association (Tortuga)",
+      "url": "https://archive.org/details/colonisingactiv00newtgoog"
+    },
+    {
+      "id": "census1681",
+      "short": "Census of May 1681",
+      "label": "“Dénombrement général de l'Isle de la Tortue et coste de St Domingue”, May 1681, Archives nationales d'outre-mer; manuscript page reproduced and discussed at The Dream Variation (2024)",
+      "url": "https://thedreamvariation.blogspot.com/2024/09/early-censuses-of-saint-domingue-and.html"
+    },
+    {
+      "id": "reichert",
+      "short": "Reichert, Devastaciones de Osorio",
+      "label": "Rafal Reichert, “Las Devastaciones de Osorio y los situados novohispanos para la defensa de La Española”, Iberoamericana XVI, 63 (2016), pp. 131–147 (open access)",
+      "url": "https://doi.org/10.18441/ibam.16.2016.63.131-147"
+    },
+    {
+      "id": "tlfi",
+      "short": "Trésor de la langue française",
+      "label": "Trésor de la langue française informatisé (CNRTL), etymologies of “boucan”, “boucanier” and “flibustier”",
+      "url": "https://www.cnrtl.fr/etymologie/boucan"
+    }
+  ]
+}

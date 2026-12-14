@@ -1,0 +1,1149 @@
+{
+ "id": "oneisland",
+ "years": "1822–1844",
+ "from": 1822,
+ "to": 1844,
+ "icon": "scales",
+ "chapter": "7",
+ "title": {
+  "en": "One island, 1822–1844",
+  "fr": "Une seule île, 1822–1844",
+  "ht": "Yon sèl zile, 1822–1844"
+ },
+ "teaser": {
+  "en": "For twenty-two years one government at Port-au-Prince rules from Cap Tiburon to Cap Engaño. It enters without a battle and frees the last slaves of the island; it also brings an army, a foreign language and another country's debt. One country calls these years an occupation, the other a unification.",
+  "fr": "Pendant vingt-deux ans, un seul gouvernement, à Port-au-Prince, dirige l'île du cap Tiburon au cap Engaño. Il entre sans combat et libère les derniers esclaves de l'île ; il apporte aussi une armée, une langue étrangère et la dette d'un autre pays. Un pays appelle ces années une occupation, l'autre une unification.",
+  "ht": "Pandan venndezan, yon sèl gouvènman, nan Pòtoprens, dirije zile a depi kap Tibiwon rive kap Engaño. Li antre san batay e li libere dènye esklav zile a; li pote tou yon lame, yon lang etranje ak dèt yon lòt peyi. Yon peyi rele ane sa yo okipasyon, lòt la rele yo inifikasyon."
+ },
+ "heroes": [
+  "boyer",
+  "nunezcaceres",
+  "duarte",
+  "herard"
+ ],
+ "slides": [
+  {
+   "art": "isl-01-before",
+   "motif": "march",
+   "mood": "dusk",
+   "date": {
+    "en": "1795–1821",
+    "fr": "1795–1821",
+    "ht": "1795–1821"
+   },
+   "place": {
+    "en": "The east of the island",
+    "fr": "L'est de l'île",
+    "ht": "Pati lès zile a"
+   },
+   "title": {
+    "en": "1795–1821: the east changes flag four times",
+    "fr": "1795–1821 : l'est change quatre fois de drapeau",
+    "ht": "1795–1821: pati lès la chanje drapo kat fwa"
+   },
+   "lines": [
+    {
+     "en": "By the treaty of Basel, on 22 July 1795, Spain cedes to France its part of the island, the oldest European colony in the Americas. The French do not take possession. In January 1801 Toussaint Louverture does it in their name: he enters Santo Domingo and proclaims the abolition of slavery over the whole island.",
+     "fr": "Par le traité de Bâle, le 22 juillet 1795, l'Espagne cède à la France sa partie de l'île, la plus ancienne colonie européenne des Amériques. Les Français n'en prennent pas possession. En janvier 1801, Toussaint Louverture le fait en leur nom : il entre à Santo Domingo et proclame l'abolition de l'esclavage sur toute l'île.",
+     "ht": "Ak trete Bal la, 22 jiyè 1795, Espay bay Lafrans pati pa l nan zile a, pi ansyen koloni ewopeyen nan Amerik yo. Fransè yo pa vin pran l. Nan janvye 1801, Tousen Louvèti fè sa nan non yo: li antre Santo Domingo e li pwoklame esklavaj fini sou tout zile a."
+    },
+    {
+     "en": "The French army of 1802 keeps the east after its defeat in the west, and slavery returns there. In March 1805 Jean-Jacques Dessalines besieges Santo Domingo and withdraws. In 1808 and 1809 the inhabitants themselves drive out the French and hand the country back to Spain.",
+     "fr": "L'armée française de 1802 garde l'est après sa défaite à l'ouest, et l'esclavage y revient. En mars 1805, Jean-Jacques Dessalines assiège Santo Domingo et se retire. En 1808 et 1809, les habitants chassent eux-mêmes les Français et rendent le pays à l'Espagne.",
+     "ht": "Lame fransè 1802 a kenbe pati lès la apre l fin pèdi nan lwès, e esklavaj tounen la. Nan mas 1805, Jean-Jacques Desalin sènen Santo Domingo epi li retire kò l. An 1808 ak 1809, se abitan yo menm ki mete Fransè yo deyò e ki remèt peyi a bay Espay."
+    },
+    {
+     "en": "Spain, at war at home and in its continental colonies, sends neither money nor soldiers. Dominican historians call the twelve years from 1809 to 1821 “la España Boba”, foolish Spain.",
+     "fr": "L'Espagne, en guerre chez elle et dans ses colonies du continent, n'envoie ni argent ni soldats. Les historiens dominicains appellent les douze années de 1809 à 1821 « la España Boba », l'Espagne sotte.",
+     "ht": "Espay, ki nan lagè lakay li ak nan koloni l yo sou kontinan an, pa voye ni lajan ni sòlda. Istoryen dominiken yo rele douz ane 1809 rive 1821 yo « la España Boba », Espay egare a."
+    },
+    {
+     "en": "The colony is poor and thinly peopled: cattle ranches, tobacco in the Cibao, mahogany. A census of 1785 counts 152,640 inhabitants, of whom 30,000 are enslaved; wars and emigration have since emptied it. To the west, Jean-Pierre Boyer reunites the north and the south of Haiti in October 1820.",
+     "fr": "La colonie est pauvre et peu peuplée : des hattes à bétail, le tabac du Cibao, l'acajou. Un recensement de 1785 compte 152 640 habitants, dont 30 000 esclaves ; les guerres et l'émigration l'ont vidée depuis. À l'ouest, Jean-Pierre Boyer réunit le Nord et le Sud d'Haïti en octobre 1820.",
+     "ht": "Koloni an pòv e li pa gen anpil moun: bitasyon bèt, tabak nan Cibao, bwa kajou. Yon resansman 1785 konte 152 640 abitan, 30 000 ladan yo esklav; lagè ak moun ki pati vide l depi lè sa a. Nan lwès, Jean-Pierre Bwaye mete Nò ak Sid Ayiti ansanm nan oktòb 1820."
+    }
+   ],
+   "more": [
+    {
+     "en": "The dates of this page are those of the reference works; the chapters on Toussaint Louverture and on 1804–1820 tell the campaigns of 1801 and 1805 from the western side. The census of 1785 is the one Charles Mackenzie, British consul-general in Haiti in 1826–1827, prints in his Notes on Haiti (1830), vol. 2.",
+     "fr": "Les dates de cette page sont celles des ouvrages de référence ; les chapitres sur Toussaint Louverture et sur 1804-1820 racontent les expéditions de 1801 et de 1805 vues de l'ouest. Le recensement de 1785 est celui que Charles Mackenzie, consul général britannique en Haïti en 1826-1827, imprime dans ses Notes on Haiti (1830), t. 2.",
+     "ht": "Dat paj sa a se dat liv referans yo; chapit sou Tousen Louvèti ak sou 1804-1820 rakonte ekspedisyon 1801 ak 1805 yo jan yo wè yo depi lwès. Resansman 1785 la se sa Charles Mackenzie, konsil jeneral britanik ann Ayiti an 1826-1827, enprime nan Notes on Haiti (1830), t. 2."
+    }
+   ],
+   "src": [
+    "wikipedia",
+    "mackenzie",
+    "eller"
+   ]
+  },
+  {
+   "art": "isl-02-spanishhaiti",
+   "motif": "flag",
+   "mood": "night",
+   "date": {
+    "en": "November – December 1821",
+    "fr": "Novembre – décembre 1821",
+    "ht": "Novanm – desanm 1821"
+   },
+   "place": {
+    "en": "Monte Cristi, Dajabón, Santo Domingo",
+    "fr": "Monte Cristi, Dajabón, Santo Domingo",
+    "ht": "Monte Cristi, Dajabón, Santo Domingo"
+   },
+   "title": {
+    "en": "1821: two flags in three weeks, the Haitian and the Colombian",
+    "fr": "1821 : deux drapeaux en trois semaines, l'haïtien et le colombien",
+    "ht": "1821: de drapo nan twa semèn, ayisyen an ak kolonbyen an"
+   },
+   "lines": [
+    {
+     "en": "In November 1821 the towns of the north-west frontier move first. At Cap-Haïtien, on the 18th, General Magny receives a despatch dated 15 November from Diego Polanco, commandant of Monte Cristi: the inhabitants have raised the Haitian flag. Another, signed by Andrés Amarante and four inhabitants, comes from Dajabón.",
+     "fr": "En novembre 1821, les bourgs de la frontière du nord-ouest bougent les premiers. Au Cap-Haïtien, le 18, le général Magny reçoit une dépêche datée du 15 novembre de Diego Polanco, commandant de Monte Cristi : les habitants, écrit Beaubrun Ardouin, « avaient arboré le pavillon haïtien ». Une autre, signée d'Andrés Amarante et de quatre habitants, vient de Dajabón.",
+     "ht": "Nan novanm 1821, se bouk fwontyè nòdwès yo ki bouje anvan. Okap, jou 18 la, jeneral Magny resevwa yon depèch ki date 15 novanm, Diego Polanco, kòmandan Monte Cristi, voye: abitan yo leve drapo ayisyen an. Yon lòt, Andrés Amarante ak kat abitan siyen, soti Dajabón."
+    },
+    {
+     "en": "In the capital, the lawyer José Núñez de Cáceres, rector of the university and a senior official of the colony, acts in his turn. In the night of 30 November to 1 December 1821 his party takes the fortress and locks up the Spanish governor.",
+     "fr": "Dans la capitale, le juriste José Núñez de Cáceres, recteur de l'université et haut fonctionnaire de la colonie, agit à son tour. Dans la nuit du 30 novembre au 1er décembre 1821, son parti prend la forteresse et y enferme le gouverneur espagnol.",
+     "ht": "Nan kapital la, avoka José Núñez de Cáceres, rektè inivèsite a e gwo fonksyonè nan koloni an, aji nan tou pa l. Nan nuit 30 novanm pou 1ye desanm 1821, pati li a pran fò a e li fèmen gouvènè panyòl la ladan."
+    },
+    {
+     "en": "He proclaims the “Estado Independiente del Haití Español”, the Independent State of Spanish Haiti, raises the flag of Colombia and asks Simón Bolívar's republic to take the new state into its union. His constitution keeps slavery; he himself frees the dozen people he owns.",
+     "fr": "Il proclame l'« Estado Independiente del Haití Español », l'État indépendant d'Haïti espagnol, arbore le drapeau de la Colombie et demande à la république de Simón Bolívar de recevoir le nouvel État dans son union. Sa constitution maintient l'esclavage ; lui-même affranchit la douzaine de personnes qu'il possède.",
+     "ht": "Li pwoklame « Estado Independiente del Haití Español », Eta endepandan Ayiti panyòl, li leve drapo Kolonbi e li mande repiblik Simón Bolívar la resevwa nouvo Eta a nan inyon l. Konstitisyon l lan kenbe esklavaj; li menm, li libere douzèn moun li posede yo."
+    },
+    {
+     "en": "He says so himself: the movements, he writes in January, “comenzaron el 8 de Noviembre” at Dajabón, Beler and Monte Cristi, and the capital only went to meet a storm that would have reached it. By January, Santiago, Puerto Plata, La Vega, Azua, San Juan and Neiba have declared for Haiti.",
+     "fr": "Il le dit lui-même : les mouvements, écrit-il en janvier, « comenzaron el 8 de Noviembre », ont commencé le 8 novembre, à Dajabón, à Beler et à Monte Cristi, et la capitale n'a fait qu'aller au-devant d'un orage qui l'aurait atteinte. En janvier, Santiago, Puerto Plata, La Vega, Azua, San Juan et Neiba se sont déclarés pour Haïti.",
+     "ht": "Se li menm ki di sa: mouvman yo, li ekri nan janvye, « comenzaron el 8 de Noviembre », kòmanse 8 novanm, nan Dajabón, Beler ak Monte Cristi, e kapital la annik al kontre yon tanpèt ki t ap rive sou li kanmenm. Nan janvye, Santiago, Puerto Plata, La Vega, Azua, San Juan ak Neiba deklare pou Ayiti."
+    }
+   ],
+   "more": [
+    {
+     "en": "Ardouin, who was a Haitian official at the time, gives the despatches of 15 November after the Port-au-Prince newspaper La Concorde of 18 November 1821 (Études, vol. 9, pp. 102–103); he writes “Laxavon” for Dajabón. Núñez de Cáceres's proclamation of January 1822 is printed in Spanish by Mackenzie (vol. 2, appendix, p. 235). The two dates, 8 and 15 November, are not reconciled.",
+     "fr": "Ardouin, alors fonctionnaire haïtien, donne les dépêches du 15 novembre d'après le journal de Port-au-Prince La Concorde du 18 novembre 1821 (Études, t. 9, p. 102-103) ; il écrit « Laxavon » pour Dajabón. La proclamation de Núñez de Cáceres de janvier 1822 est imprimée en espagnol par Mackenzie (t. 2, appendice, p. 235). Les deux dates, 8 et 15 novembre, ne sont pas conciliées.",
+     "ht": "Ardouin, ki te fonksyonè ayisyen lè sa a, bay depèch 15 novanm yo dapre jounal Pòtoprens La Concorde 18 novanm 1821 (Études, t. 9, p. 102-103); li ekri « Laxavon » pou Dajabón. Pwoklamasyon Núñez de Cáceres janvye 1822 a, Mackenzie enprime l an panyòl (t. 2, apendis, p. 235). De dat yo, 8 ak 15 novanm, pa dakò youn ak lòt."
+    },
+    {
+     "en": "The list of towns is Anne Eller's, after Quisqueya Lora: Dajabón, Monte Cristi, Santiago, Las Caobas, Las Matas de Farfán, San Juan, Neiba, Azua, La Vega, Bánica, Hincha and Puerto Plata “all issued proclamations in support of the pending unification”. Lora notes that in the notarial papers of Higüey she found no document that uses the name “Haití Español”.",
+     "fr": "La liste des bourgs est celle d'Anne Eller, d'après Quisqueya Lora : Dajabón, Monte Cristi, Santiago, Las Caobas, Las Matas de Farfán, San Juan, Neiba, Azua, La Vega, Bánica, Hincha et Puerto Plata ont tous publié des proclamations en faveur de l'unification à venir. Lora note que, dans les papiers notariés de Higüey, elle n'a trouvé aucun document qui emploie le nom « Haití Español ».",
+     "ht": "Lis bouk yo se pa Anne Eller, dapre Quisqueya Lora: Dajabón, Monte Cristi, Santiago, Las Caobas, Las Matas de Farfán, San Juan, Neiba, Azua, La Vega, Bánica, Hincha ak Puerto Plata, yo tout pibliye pwoklamasyon pou inifikasyon ki t ap vini an. Lora note nan papye notè Higüey yo li pa jwenn okenn dokiman ki sèvi ak non « Haití Español »."
+    }
+   ],
+   "hero": "nunezcaceres",
+   "disputed": [
+    1
+   ],
+   "src": [
+    "ardouin",
+    "mackenzie",
+    "eller",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "isl-03-entry",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "9 February 1822",
+    "fr": "9 février 1822",
+    "ht": "9 fevriye 1822"
+   },
+   "place": {
+    "en": "Santo Domingo",
+    "fr": "Santo Domingo",
+    "ht": "Santo Domingo"
+   },
+   "title": {
+    "en": "9 February 1822: Boyer enters Santo Domingo without a battle",
+    "fr": "9 février 1822 : Boyer entre à Santo Domingo sans combat",
+    "ht": "9 fevriye 1822: Bwaye antre Santo Domingo san batay"
+   },
+   "lines": [
+    {
+     "en": "Boyer answers Núñez de Cáceres on 11 January 1822: he will come, and he comes to fulfil a duty that the Constitution of Haiti lays on him. Núñez has the letter translated into Spanish and printed, and raises the Haitian flag over Santo Domingo. On 28 January Boyer marches east with an army in two columns.",
+     "fr": "Boyer répond à Núñez de Cáceres le 11 janvier 1822 : il viendra, et il vient remplir un devoir que lui fait la Constitution d'Haïti. Núñez fait traduire la lettre en espagnol et l'imprime, puis arbore le pavillon haïtien sur Santo Domingo. Le 28 janvier, Boyer marche vers l'est avec une armée en deux colonnes.",
+     "ht": "Bwaye reponn Núñez de Cáceres 11 janvye 1822: l ap vini, e l ap vin ranpli yon devwa Konstitisyon Ayiti a mete sou do l. Núñez fè tradui lèt la an panyòl, li fè enprime l, e li leve drapo ayisyen an sou Santo Domingo. 28 janvye, Bwaye mache sou lès ak yon lame an de kolòn."
+    },
+    {
+     "en": "No town resists. On 9 February 1822 he enters Santo Domingo; Núñez de Cáceres makes a speech, swears fidelity to the Republic and has the keys of the city presented on a silver dish.",
+     "fr": "Aucun bourg ne résiste. Le 9 février 1822, il entre à Santo Domingo ; Núñez de Cáceres prononce un discours, jure fidélité à la République et fait présenter les clefs de la ville sur un plat d'argent.",
+     "ht": "Okenn bouk pa reziste. 9 fevriye 1822, li antre Santo Domingo; Núñez de Cáceres fè yon diskou, li sèmante fidelite bay Repiblik la e li fè prezante kle vil la sou yon plato ajan."
+    },
+    {
+     "en": "Boyer refuses them. Ardouin gives his words: “I do not accept them, because I have not come here as a conqueror”; it is not “the force of arms” that has brought him, “but the will of the inhabitants, who have freely called me”.",
+     "fr": "Boyer les refuse. Ardouin donne ses paroles : « Quant aux clefs de la ville qui me sont offertes, je ne les accepte point, parce que je ne suis pas venu ici en conquérant, que ce n'est pas la force des armes qui m'y a amené, mais bien la volonté des habitans qui m'ont librement appelé ».",
+     "ht": "Bwaye refize yo. Ardouin bay pawòl li: « je ne les accepte point, parce que je ne suis pas venu ici en conquérant », mwen pa aksepte yo, paske mwen pa vin isit la tankou yon konkeran; se pa « la force des armes » ki mennen l, « mais bien la volonté des habitans qui m'ont librement appelé », se volonte abitan yo ki rele l lib e libè."
+    },
+    {
+     "en": "The army that makes the words possible is large: 12,000 men, writes the Dominican historian Quisqueya Lora; 20,000, writes Francisco Henríquez Vásquez. For twenty-two years, until 27 February 1844, one government at Port-au-Prince rules the whole island.",
+     "fr": "L'armée qui rend ces paroles possibles est nombreuse : 12 000 hommes, écrit l'historienne dominicaine Quisqueya Lora ; 20 000, écrit Francisco Henríquez Vásquez. Pendant vingt-deux ans, jusqu'au 27 février 1844, un seul gouvernement, à Port-au-Prince, dirige toute l'île.",
+     "ht": "Lame ki fè pawòl sa yo posib la gwo: 12 000 gason, istoryèn dominikèn Quisqueya Lora ekri; 20 000, Francisco Henríquez Vásquez ekri. Pandan venndezan, jis 27 fevriye 1844, yon sèl gouvènman, nan Pòtoprens, dirije tout zile a."
+    }
+   ],
+   "more": [
+    {
+     "en": "The scene of the keys is in Ardouin, Études, vol. 9, pp. 149–150; he adds that the same ceremony had been performed for Toussaint Louverture in 1801, and that Boyer regretted not having understood all of the Spanish speech. The words are given here in our translation; the French text is his. Boyer names Tomás Bobadilla, a lawyer of the city, government commissioner at the civil court: the same man will write the manifesto of separation in 1844.",
+     "fr": "La scène des clefs est dans Ardouin, Études, t. 9, p. 149-150 ; il ajoute que la même cérémonie avait eu lieu pour Toussaint Louverture en 1801, et que Boyer regretta de n'avoir pas compris tout le discours espagnol. Boyer nomme Tomás Bobadilla, juriste de la ville, commissaire du gouvernement près le tribunal civil : le même homme écrira le manifeste de la séparation en 1844.",
+     "ht": "Sèn kle yo nan Ardouin, Études, t. 9, p. 149-150; li ajoute yo te fè menm seremoni an pou Tousen Louvèti an 1801, e Bwaye te regrèt li pa t konprann tout diskou panyòl la. Bwaye nonmen Tomás Bobadilla, yon avoka nan vil la, komisè gouvènman bò kote tribinal sivil la: se menm nonm sa a ki pral ekri manifès separasyon an an 1844."
+    }
+   ],
+   "hero": "boyer",
+   "archive": [
+    "isl-hayti-map-lucas-1823"
+   ],
+   "disputed": [
+    1
+   ],
+   "src": [
+    "ardouin",
+    "lora",
+    "henriquez"
+   ]
+  },
+  {
+   "art": "isl-04-freedom",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "February 1822",
+    "fr": "Février 1822",
+    "ht": "Fevriye 1822"
+   },
+   "place": {
+    "en": "Santo Domingo and Higüey",
+    "fr": "Santo Domingo et Higüey",
+    "ht": "Santo Domingo ak Higüey"
+   },
+   "title": {
+    "en": "1822: slavery ends in the east; how many are freed depends on who counts",
+    "fr": "1822 : l'esclavage finit à l'est ; le nombre des affranchis dépend de qui compte",
+    "ht": "1822: esklavaj fini nan lès; kantite moun ki libere depann de kiyès k ap konte"
+   },
+   "lines": [
+    {
+     "en": "The Constitution of Haiti admits only free men on its soil. “Partout où l'armée haïtienne passait”, writes Ardouin, “elle brisait les fers des esclaves.” On 17 February a tree of liberty is planted on the cathedral square of Santo Domingo, and the vicar-general José Aybar blesses it.",
+     "fr": "La Constitution d'Haïti n'admet sur son sol que des hommes libres. « Partout où l'armée haïtienne passait », écrit Ardouin, « elle brisait les fers des esclaves. » Le 17 février, un arbre de la liberté est planté sur la place de la cathédrale de Santo Domingo, et le vicaire général José Aybar le bénit.",
+     "ht": "Konstitisyon Ayiti a aksepte sèlman moun lib sou tè li. « Partout où l'armée haïtienne passait », Ardouin ekri, « elle brisait les fers des esclaves »: tout kote lame ayisyen an pase, esklav yo vin lib. 17 fevriye, yo plante yon pye bwa libète sou plas katedral Santo Domingo, e vikè jeneral José Aybar beni l."
+    },
+    {
+     "en": "It is the second abolition in the east, after Toussaint Louverture's in 1801, and the last. Boyer's proclamation says it in Spanish: “sobre este suelo de libertad ya no hay esclavos”, on this soil of liberty there are no more slaves, “and we all form but one family”.",
+     "fr": "C'est la seconde abolition à l'est, après celle de Toussaint Louverture en 1801, et la dernière. La proclamation de Boyer le dit en espagnol : « sobre este suelo de libertad ya no hay esclavos », sur ce sol de liberté il n'y a plus d'esclaves, « et nous ne formons tous qu'une seule famille ».",
+     "ht": "Se dezyèm abolisyon nan lès, apre pa Tousen Louvèti a an 1801, e se dènye a. Pwoklamasyon Bwaye a di l an panyòl: « sobre este suelo de libertad ya no hay esclavos », sou tè libète sa a pa gen esklav ankò, « e nou tout fè yon sèl fanmi »."
+    },
+    {
+     "en": "Nobody counted the freed. The Dominican historian Roberto Cassá puts them at about 8,000, some eleven per cent of the population. A French description of about 1790 gave 15,000 enslaved people in the colony; the census of 1785, 30,000.",
+     "fr": "Personne n'a compté les affranchis. L'historien dominicain Roberto Cassá les estime à 8 000 environ, soit onze pour cent de la population. Une description française des années 1790 donnait 15 000 esclaves dans la colonie ; le recensement de 1785, 30 000.",
+     "ht": "Pèsonn pa t konte moun ki libere yo. Istoryen dominiken Roberto Cassá estime yo anviwon 8 000, sa vle di onz pousan popilasyon an. Yon deskripsyon fransè ane 1790 yo te bay 15 000 esklav nan koloni an; resansman 1785 la, 30 000."
+    },
+    {
+     "en": "In the notary's registers of Higüey, Lora finds what freedom looks like on paper: 55 contracts signed between July and September 1822, in which 37 landowners engage 99 people, “very probably” their former slaves, in exchange for keep, a plot or a quarter of the crop. Maria Cecilia Ulrickson finds owners who hide the people they hold.",
+     "fr": "Dans les registres du notaire de Higüey, Lora trouve à quoi ressemble la liberté sur le papier : 55 contrats signés entre juillet et septembre 1822, par lesquels 37 propriétaires engagent 99 personnes, « très probablement » leurs anciens esclaves, contre l'entretien, une parcelle ou le quart de la récolte. Maria Cecilia Ulrickson trouve des maîtres qui cachent ceux qu'ils détiennent.",
+     "ht": "Nan rejis notè Higüey yo, Lora jwenn ki figi libète genyen sou papye: 55 kontra ki siyen ant jiyè ak septanm 1822, kote 37 mèt tè angaje 99 moun, « trè pwobableman » ansyen esklav yo, an echanj manje ak rad, yon moso tè oswa yon ka nan rekòt la. Maria Cecilia Ulrickson jwenn mèt ki kache moun yo kenbe yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The tree of liberty and the blessing are in Ardouin, vol. 9, pp. 154–155. Lora quotes the proclamation, which she dates 9 January 1822, from Frank Moya Pons; we did not see the original. Cassá's figure reaches us through a master's thesis (Gustavo de Pena, Vanderbilt University, 2011), not from his own book. The figure of 15,000 is the one Lora, in another article, takes from Moreau de Saint-Méry and the traveller Dorvo Soulastre.",
+     "fr": "L'arbre de la liberté et la bénédiction sont dans Ardouin, t. 9, p. 154-155. Lora cite la proclamation, qu'elle date du 9 janvier 1822, d'après Frank Moya Pons ; nous n'avons pas vu l'original, et le français donné ici est notre traduction de l'espagnol. Le chiffre de Cassá nous parvient par un mémoire de maîtrise (Gustavo de Pena, université Vanderbilt, 2011), non par son propre livre. Le chiffre de 15 000 est celui que Lora, dans un autre article, tire de Moreau de Saint-Méry et du voyageur Dorvo Soulastre.",
+     "ht": "Pye bwa libète a ak benediksyon an nan Ardouin, t. 9, p. 154-155. Lora site pwoklamasyon an, li mete l nan dat 9 janvye 1822, dapre Frank Moya Pons; nou pa wè orijinal la. Chif Cassá a rive jwenn nou nan yon memwa metriz (Gustavo de Pena, inivèsite Vanderbilt, 2011), pa nan pwòp liv li. Chif 15 000 lan se sa Lora, nan yon lòt atik, pran nan Moreau de Saint-Méry ak vwayajè Dorvo Soulastre."
+    },
+    {
+     "en": "Eller writes that in the capital many freedmen joined “the African Battalion, two regiments of freedmen in the city”, and that “emancipation proceeded smoothly”. Ulrickson, who read parish and property records, says that slaveholders “often avoided complying with emancipation by hiding evidence that they had slaves”, across the several abolitions between 1793 and 1822. We read a university's account of her research, not her dissertation.",
+     "fr": "Eller écrit que, dans la capitale, beaucoup d'affranchis entrent dans « le Bataillon africain, deux régiments d'affranchis de la ville », et que l'émancipation « se déroule sans heurt ». Ulrickson, qui a lu les registres paroissiaux et fonciers, dit que les maîtres « évitaient souvent de se conformer à l'émancipation en cachant les preuves qu'ils avaient des esclaves », au fil des abolitions successives entre 1793 et 1822. Nous avons lu la présentation de ses recherches par une université, non sa thèse.",
+     "ht": "Eller ekri nan kapital la anpil moun ki fèk lib antre nan « Batayon afriken an, de rejiman moun lib nan vil la », e emansipasyon an « pase san pwoblèm ». Ulrickson, ki li rejis pawas ak rejis tè, di mèt yo « souvan te evite respekte emansipasyon an lè yo kache prèv yo te gen esklav », atravè plizyè abolisyon ki fèt ant 1793 ak 1822. Nou li prezantasyon yon inivèsite fè sou rechèch li, pa tèz li."
+    }
+   ],
+   "disputed": [
+    2
+   ],
+   "src": [
+    "ardouin",
+    "lora",
+    "clio182",
+    "depena",
+    "ulrickson",
+    "eller",
+    "mackenzie"
+   ]
+  },
+  {
+   "art": "isl-05-language",
+   "motif": "cell",
+   "mood": "dusk",
+   "date": {
+    "en": "1822–1830",
+    "fr": "1822–1830",
+    "ht": "1822–1830"
+   },
+   "place": {
+    "en": "Santo Domingo",
+    "fr": "Santo Domingo",
+    "ht": "Santo Domingo"
+   },
+   "title": {
+    "en": "1823: the university closes, the young men are drafted, the acts are in French",
+    "fr": "1823 : l'université ferme, les jeunes gens sont enrôlés, les actes sont en français",
+    "ht": "1823: inivèsite a fèmen, yo anwole jèn gason yo, papye Leta yo an franse"
+   },
+   "lines": [
+    {
+     "en": "The university of Santo Domingo, founded in the sixteenth century, does not survive the union. Ardouin writes that in 1822 it “fut rétablie avec plusieurs professeurs de mérite”. García writes that it ended in 1823, when the government stopped the salaries of the cathedral canons who taught there.",
+     "fr": "L'université de Santo Domingo, fondée au XVIe siècle, ne survit pas à l'union. Ardouin écrit qu'en 1822 elle « fut rétablie avec plusieurs professeurs de mérite ». García écrit qu'elle finit en 1823, quand le gouvernement supprime le traitement des chanoines de la cathédrale qui y enseignaient.",
+     "ht": "Inivèsite Santo Domingo a, ki fonde nan sèzyèm syèk la, pa siviv inyon an. Ardouin ekri an 1822 li « fut rétablie avec plusieurs professeurs de mérite », yo remete l sou pye ak plizyè bon pwofesè. García ekri li fini an 1823, lè gouvènman an koupe salè chanwàn katedral ki t ap anseye ladan yo."
+    },
+    {
+     "en": "The same year the students become soldiers. Every citizen from sixteen to sixty belongs to the national guard; on 12 June 1823, at a review on the cathedral square, General Borgella picks out the sturdiest young men and forms two battalions. They become the 31st and 32nd regiments of the Haitian line.",
+     "fr": "La même année, les étudiants deviennent soldats. Tout citoyen de seize à soixante ans appartient à la garde nationale ; le 12 juin 1823, lors d'une revue sur la place de la cathédrale, le général Borgella fait sortir des rangs les jeunes gens les plus robustes et forme deux bataillons. Ils deviennent les 31e et 32e régiments de ligne haïtiens.",
+     "ht": "Menm ane a, etidyan yo tounen sòlda. Tout sitwayen ki gen sèz rive swasant an nan gad nasyonal la; 12 jen 1823, nan yon revi sou plas katedral la, jeneral Borgella rale jèn gason ki pi djanm yo nan ran yo e li fè de batayon. Yo tounen 31yèm ak 32yèm rejiman lame ayisyen an."
+    },
+    {
+     "en": "The Republic speaks French. The deputies of the east sit at Port-au-Prince in a Chamber whose debates they do not follow: Boyer gives them an interpreter, Dr José María Caminero. Years later a deputy of Santiago still excuses himself before the Chamber for his poor French.",
+     "fr": "La République parle français. Les députés de l'est siègent à Port-au-Prince dans une Chambre dont ils ne suivent pas les débats : Boyer leur donne un interprète, le docteur José María Caminero. Des années plus tard, un député de Santiago s'excuse encore devant la Chambre de mal parler le français.",
+     "ht": "Repiblik la pale franse. Depite pati lès yo chita Pòtoprens nan yon Chanm kote yo pa ka swiv deba yo: Bwaye ba yo yon entèprèt, doktè José María Caminero. Plizyè ane apre, yon depite Santiago toujou ap mande Chanm nan eskiz paske li pa pale franse byen."
+    },
+    {
+     "en": "In 1827 Mackenzie meets at Santo Domingo the canon Francisco González, “the last rector of the university”, and notes that the schools “had been abolished, as well as the university”. García puts it in one image: the doors of the lecture rooms closed for good, and the doors of the barracks opened.",
+     "fr": "En 1827, Mackenzie rencontre à Santo Domingo le chanoine Francisco González, « le dernier recteur de l'université », et note que les écoles « avaient été supprimées, ainsi que l'université ». García le dit d'une image : les portes des salles de cours se ferment pour toujours, et celles des casernes s'ouvrent.",
+     "ht": "An 1827, Mackenzie kontre Santo Domingo chanwàn Francisco González, « dènye rektè inivèsite a », e li note lekòl yo « te aboli, menm jan ak inivèsite a ». García di l ak yon imaj: pòt sal klas yo fèmen pou toutbon, e pòt kazèn yo louvri."
+    }
+   ],
+   "more": [
+    {
+     "en": "García, vol. 2, pp. 108–109: the order stopping the canons' salaries is notified on 12 February 1823; Núñez de Cáceres, “tireless supporter” of the university, sails with his family on 17 April; the review is of 12 June. Ardouin's sentence is in vol. 9, p. 154; the deputy who excuses himself, Raphaël Servando Rodríguez, in vol. 10, p. 189. Mackenzie, vol. 1, pp. 251–254.",
+     "fr": "García, t. 2, p. 108-109 : l'ordre supprimant le traitement des chanoines est notifié le 12 février 1823 ; Núñez de Cáceres, « infatigable soutien » de l'université, s'embarque avec sa famille le 17 avril ; la revue est du 12 juin. La phrase d'Ardouin est au t. 9, p. 154 ; le député qui s'excuse, Raphaël Servando Rodríguez, au t. 10, p. 189. Mackenzie, t. 1, p. 251-254.",
+     "ht": "García, t. 2, p. 108-109: lòd ki koupe salè chanwàn yo rive 12 fevriye 1823; Núñez de Cáceres, ki te « soutyen san pran souf » inivèsite a, anbake ak fanmi l 17 avril; revi a se 12 jen. Fraz Ardouin an nan t. 9, p. 154; depite ki mande eskiz la, Raphaël Servando Rodríguez, nan t. 10, p. 189. Mackenzie, t. 1, p. 251-254."
+    },
+    {
+     "en": "It is often written that a decree made French the only language of official acts in the east. We did not find its text or its date in the sources we read, and so do not give one. What they show is the practice: laws printed in French, a Chamber that debates in French, and local acts that notaries in Higüey go on writing in Spanish.",
+     "fr": "On écrit souvent qu'un décret a fait du français la seule langue des actes officiels à l'est. Nous n'en avons trouvé ni le texte ni la date dans les sources que nous avons lues, et n'en donnons donc pas. Ce qu'elles montrent, c'est l'usage : des lois imprimées en français, une Chambre qui délibère en français, et des actes locaux que les notaires de Higüey continuent d'écrire en espagnol.",
+     "ht": "Yo souvan ekri yon dekrè te fè franse tounen sèl lang papye ofisyèl yo nan lès. Nou pa jwenn ni tèks li ni dat li nan sous nou li yo, kidonk nou pa bay youn. Sa sous yo montre se pratik la: lwa ki enprime an franse, yon Chanm ki diskite an franse, e papye lokal notè Higüey yo kontinye ekri an panyòl."
+    }
+   ],
+   "disputed": [
+    3
+   ],
+   "src": [
+    "ardouin",
+    "garcia",
+    "mackenzie",
+    "depena",
+    "lora"
+   ]
+  },
+  {
+   "art": "isl-06-land",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "1822–1826",
+    "fr": "1822–1826",
+    "ht": "1822–1826"
+   },
+   "place": {
+    "en": "Port-au-Prince and the east",
+    "fr": "Port-au-Prince et l'est",
+    "ht": "Pòtoprens ak pati lès la"
+   },
+   "title": {
+    "en": "1824–1826: the land, the Church's property and the Code Rural",
+    "fr": "1824–1826 : la terre, les biens de l'Église et le Code rural",
+    "ht": "1824–1826: tè a, byen Legliz ak Kòd riral la"
+   },
+   "lines": [
+    {
+     "en": "In the east most land is held in common: families own shares of a ranch, the “terrenos comuneros”, without fixed bounds. The government in Port-au-Prince wants measured plots and titles. The first quarrel of the union is there, and the first hope: in 1822 Boyer promises state land to those who will cultivate it.",
+     "fr": "À l'est, la terre est le plus souvent tenue en commun : les familles possèdent des parts d'une hatte, les « terrenos comuneros », sans bornes fixes. Le gouvernement de Port-au-Prince veut des parcelles arpentées et des titres. La première querelle de l'union est là, et le premier espoir : en 1822, Boyer promet des terres de l'État à ceux qui les cultiveront.",
+     "ht": "Nan lès, pifò tè se tè an komen: fanmi yo gen pòsyon nan yon bitasyon bèt, « terrenos comuneros » yo, san bòn fiks. Gouvènman Pòtoprens lan vle moso tè ki apante, ak tit. Se la premye kont inyon an ye, e premye espwa a: an 1822, Bwaye pwomèt tè Leta bay moun ki va kiltive yo."
+    },
+    {
+     "en": "The law of 8 July 1824 declares national property, in the east, the land that belonged to no private owner before 9 February 1822; the property and rents of the convents, monasteries, hospitals and churches; and the property of the absent who do not return and swear fidelity. Agents are to draw up a general register.",
+     "fr": "La loi du 8 juillet 1824 déclare biens nationaux, à l'est, les terres qui n'appartenaient à aucun particulier avant le 9 février 1822 ; les biens et les rentes des couvents, monastères, hôpitaux et églises ; et les biens des absents qui ne reviennent pas prêter serment de fidélité. Des agents doivent dresser un cadastre général.",
+     "ht": "Lwa 8 jiyè 1824 la deklare byen nasyonal, nan lès, tè ki pa t pou okenn patikilye anvan 9 fevriye 1822; byen ak rant kouvan, monastè, lopital ak legliz yo; e byen moun ki absan ki pa tounen vin sèmante fidelite. Ajan dwe fè yon kadas jeneral."
+    },
+    {
+     "en": "The Church loses its estates; the state offers its clergy a stipend instead. The archbishop, Pedro Valera y Jiménez, refuses it. Charles Mackenzie, who visits him in 1827, finds a man of sixty-nine in a stripped palace, who “had refused the stipend”.",
+     "fr": "L'Église perd ses domaines ; l'État offre à la place un traitement à son clergé. L'archevêque, Pedro Valera y Jiménez, le refuse. Charles Mackenzie, qui lui rend visite en 1827, trouve un homme de soixante-neuf ans dans un palais dépouillé, qui « avait refusé le traitement ».",
+     "ht": "Legliz pèdi domèn li yo; Leta ofri klèje a yon salè nan plas yo. Achevèk la, Pedro Valera y Jiménez, refize l. Charles Mackenzie, ki al wè l an 1827, jwenn yon nonm swasantnèf an nan yon palè ki vid, ki « te refize salè a »."
+    },
+    {
+     "en": "The Code Rural of 6 May 1826 then applies to the whole island: it ties cultivators to the estates and, in the east, sets rules for the cattle ranches. The chapter tells what it did in the west. In the east, where smallholders and herdsmen had never worked for a plantation, it could hardly be enforced.",
+     "fr": "Le Code rural du 6 mai 1826 s'applique ensuite à toute l'île : il attache les cultivateurs aux habitations et, à l'est, règle l'administration des hattes. Le chapitre raconte ce qu'il fit à l'ouest. À l'est, où petits cultivateurs et gardiens de bétail n'avaient jamais travaillé pour une plantation, il ne put guère être appliqué.",
+     "ht": "Apre sa, Kòd riral 6 me 1826 la aplike sou tout zile a: li mare kiltivatè yo ak bitasyon yo e, nan lès, li bay règ pou bitasyon bèt yo. Chapit la rakonte sa l te fè nan lwès. Nan lès, kote ti kiltivatè ak gadò bèt pa t janm travay pou yon plantasyon, yo pa t rive aplike l vre."
+    }
+   ],
+   "more": [
+    {
+     "en": "The terms of the law of 8 July 1824 and the date of the Code are those given by José Gabriel García, Compendio de la historia de Santo Domingo, vol. 2 (1894), pp. 118–119 and 129. García is the founder of Dominican national history and writes of “la dominación haitiana”; he reads the law as made “for the benefit of the treasury”. Mackenzie's visit is in his vol. 1, pp. 251–254; he adds that the decree of 8 July 1824 “abolished” the monastic orders.",
+     "fr": "Les termes de la loi du 8 juillet 1824 et la date du Code sont ceux que donne José Gabriel García, Compendio de la historia de Santo Domingo, t. 2 (1894), p. 118-119 et 129. García est le fondateur de l'histoire nationale dominicaine et écrit « la dominación haitiana » ; il lit la loi comme faite au profit du fisc. La visite de Mackenzie est dans son t. 1, p. 251-254 ; il ajoute que le décret du 8 juillet 1824 a aboli les ordres monastiques.",
+     "ht": "Tèm lwa 8 jiyè 1824 la ak dat Kòd la se sa José Gabriel García bay, Compendio de la historia de Santo Domingo, t. 2 (1894), p. 118-119 ak 129. García se fondatè istwa nasyonal dominiken an e li ekri « la dominación haitiana »; li li lwa a tankou yon lwa ki fèt pou kès Leta. Vizit Mackenzie a nan t. 1 li, p. 251-254; li ajoute dekrè 8 jiyè 1824 la te aboli òd monastik yo."
+    },
+    {
+     "en": "That the Code could hardly be enforced in the east is the judgment of recent historians, not of a document we read: Eller writes that “in eastern cattle country, little changed”, and Andrew Walker describes an island-wide class of proprietors, officers and officials who “embraced an ill-fated state campaign to revive large-scale commercial agriculture”, while people of African descent “invoked Haitian law” to claim land.",
+     "fr": "Que le Code n'ait guère pu être appliqué à l'est est le jugement d'historiens récents, non d'un document que nous ayons lu : Eller écrit que, dans le pays des hattes, « peu de choses changent », et Andrew Walker décrit une classe de propriétaires, d'officiers et de fonctionnaires, commune à toute l'île, qui épouse l'effort manqué de l'État pour relancer la grande agriculture commerciale, tandis que les descendants d'Africains « invoquent la loi haïtienne » pour réclamer des terres.",
+     "ht": "Si Kòd la pa t rive aplike vre nan lès, se jijman istoryen jodi a, pa yon dokiman nou li: Eller ekri nan peyi bitasyon bèt yo « pa gen gwo bagay ki chanje », e Andrew Walker dekri yon klas mèt tè, ofisye ak fonksyonè sou tout zile a ki mache ak efò Leta a, ki pa t reyisi, pou relanse gwo agrikilti komèsyal la, pandan desandan Afriken yo « envoke lalwa ayisyen an » pou reklame tè."
+    }
+   ],
+   "src": [
+    "garcia",
+    "mackenzie",
+    "walker",
+    "eller"
+   ]
+  },
+  {
+   "art": "isl-07-samana",
+   "motif": "fleet",
+   "mood": "day",
+   "date": {
+    "en": "1824–1825",
+    "fr": "1824–1825",
+    "ht": "1824–1825"
+   },
+   "place": {
+    "en": "Samaná, Puerto Plata, Santo Domingo",
+    "fr": "Samaná, Puerto Plata, Santo Domingo",
+    "ht": "Samaná, Puerto Plata, Santo Domingo"
+   },
+   "title": {
+    "en": "1824: free Black Americans come to Santo Domingo, Puerto Plata and Samaná",
+    "fr": "1824 : des Noirs libres des États-Unis viennent à Santo Domingo, à Puerto Plata et à Samaná",
+    "ht": "1824: Nwa lib Etazini vini Santo Domingo, Puerto Plata ak Samaná"
+   },
+   "lines": [
+    {
+     "en": "In 1824 Boyer invites the free people of colour of the United States to become Haitian. He answers the questions of Loring D. Dewey, agent in New York of the American Colonization Society, and on 25 May sends an agent, Jonathas Granville, with instructions: passage paid, four months of food, land to those who will work it.",
+     "fr": "En 1824, Boyer invite les gens de couleur libres des États-Unis à devenir haïtiens. Il répond aux questions de Loring D. Dewey, agent à New York de l'American Colonization Society, et envoie le 25 mai un agent, Jonathas Granville, avec des instructions : passage payé, quatre mois de vivres, de la terre à qui la cultivera.",
+     "ht": "An 1824, Bwaye envite moun koulè lib Etazini yo vin Ayisyen. Li reponn kesyon Loring D. Dewey, ajan American Colonization Society nan New York, e 25 me li voye yon ajan, Jonathas Granville, ak enstriksyon: pasaj peye, kat mwa manje, tè pou moun ki va travay li."
+    },
+    {
+     "en": "The instructions plan for 6,000 people in the first year and say where they are to go. Some 2,400 are meant for the east: 1,200 around Santo Domingo, 1,000 by Puerto Plata for the Cibao, 200 at Samaná, and forty craftsmen, carpenters, caulkers and sailmakers, for a shipyard on the peninsula.",
+     "fr": "Les instructions prévoient 6 000 personnes la première année et disent où elles iront. Quelque 2 400 sont destinées à l'est : 1 200 autour de Santo Domingo, 1 000 par Puerto Plata pour le Cibao, 200 à Samaná, et quarante artisans, charpentiers, calfats et voiliers, pour un chantier naval dans la presqu'île.",
+     "ht": "Enstriksyon yo prevwa 6 000 moun pou premye ane a e yo di ki kote yo prale. Anviwon 2 400 se pou lès: 1 200 bò Santo Domingo, 1 000 pa Puerto Plata pou Cibao, 200 Samaná, ak karant atizan, chapant, kalfa ak moun ki fè vwal, pou yon chantye bato nan prèskil la."
+    },
+    {
+     "en": "The first ships reach Port-au-Prince on 10 September 1824; others land at Santo Domingo on 29 November and 4 December and are lodged in the cloister of the former convent of the Mercedes. They are Methodists; the government gives them the disused church of San Francisco.",
+     "fr": "Les premiers navires atteignent Port-au-Prince le 10 septembre 1824 ; d'autres abordent à Santo Domingo le 29 novembre et le 4 décembre, et l'on loge les arrivants dans le cloître de l'ancien couvent de la Merci. Ils sont méthodistes ; le gouvernement leur donne l'église désaffectée de San Francisco.",
+     "ht": "Premye bato yo rive Pòtoprens 10 septanm 1824; gen lòt ki debake Santo Domingo 29 novanm ak 4 desanm, e yo loje moun yo nan klwat ansyen kouvan Mercedes la. Se metodis yo ye; gouvènman an ba yo legliz San Francisco, ki pa t sèvi ankò."
+    },
+    {
+     "en": "Many die of fever or sail home within a year, and in 1825 Boyer stops paying passages. Those of Samaná stay. In 1894 García writes that their descendants form “a respectable majority” of the population of the north-west of the peninsula.",
+     "fr": "Beaucoup meurent des fièvres ou repartent dans l'année, et en 1825 Boyer cesse de payer les passages. Ceux de Samaná restent. En 1894, García écrit que leurs descendants forment « une respectable majorité » de la population du nord-ouest de la presqu'île.",
+     "ht": "Anpil mouri ak lafyèv oswa yo retounen lakay yo nan menm ane a, e an 1825 Bwaye sispann peye pasaj. Moun Samaná yo rete. An 1894, García ekri desandan yo fè « yon majorite respektab » nan popilasyon nòdwès prèskil la."
+    }
+   ],
+   "more": [
+    {
+     "en": "Dewey printed the exchange at once: Correspondence relative to the emigration to Hayti, of the free people of colour, in the United States (New York, Mahlon Day, 1824). The distribution by district is article XVII of Boyer's instructions, the shipyard article XIII; García gives the same figures in Spanish (vol. 2, pp. 121–122) and adds that most of those of the capital “murieron de tifus” or went back. The date of 10 September is Ardouin's (vol. 9).",
+     "fr": "Dewey imprime aussitôt l'échange : Correspondence relative to the emigration to Hayti, of the free people of colour, in the United States (New York, Mahlon Day, 1824). La répartition par arrondissement est l'article XVII des instructions de Boyer, le chantier naval l'article XIII ; García donne les mêmes chiffres en espagnol (t. 2, p. 121-122) et ajoute que la plupart de ceux de la capitale « murieron de tifus », sont morts du typhus, ou sont repartis. La date du 10 septembre est celle d'Ardouin (t. 9).",
+     "ht": "Dewey enprime echanj lan menm lè a: Correspondence relative to the emigration to Hayti, of the free people of colour, in the United States (New York, Mahlon Day, 1824). Repatisyon pa awondisman an se atik XVII enstriksyon Bwaye yo, chantye bato a se atik XIII; García bay menm chif yo an panyòl (t. 2, p. 121-122) e li ajoute pifò moun kapital la « murieron de tifus », mouri ak tifis, oswa retounen. Dat 10 septanm lan se pa Ardouin (t. 9)."
+    },
+    {
+     "en": "How many came to the whole island is not settled: 6,000 were planned; a thesis after the historian Dennis Hidalgo speaks of 6,000 relocated between 1824 and 1826; Sara Fanning writes of “as many as 13,000” who set sail. No source we read counts those who reached Samaná itself.",
+     "fr": "Combien sont venus dans l'île entière n'est pas établi : 6 000 étaient prévus ; un mémoire, d'après l'historien Dennis Hidalgo, parle de 6 000 personnes installées entre 1824 et 1826 ; Sara Fanning écrit que « jusqu'à 13 000 » ont pris la mer. Aucune source que nous ayons lue ne compte ceux qui ont atteint Samaná même.",
+     "ht": "Konbyen ki te vini sou tout zile a pa etabli: yo te prevwa 6 000; yon memwa, dapre istoryen Dennis Hidalgo, pale de 6 000 moun ki enstale ant 1824 ak 1826; Sara Fanning ekri « jiska 13 000 » te pran lanmè. Okenn sous nou li pa konte moun ki te rive Samaná menm."
+    }
+   ],
+   "hero": "boyer",
+   "archive": [
+    "isl-dewey-emigration-title-1824"
+   ],
+   "src": [
+    "dewey",
+    "garcia",
+    "ardouin",
+    "fanning",
+    "depena"
+   ]
+  },
+  {
+   "art": "isl-08-indemnity",
+   "motif": "coin",
+   "mood": "storm",
+   "date": {
+    "en": "1825–1827",
+    "fr": "1825–1827",
+    "ht": "1825–1827"
+   },
+   "place": {
+    "en": "Port-au-Prince and the east",
+    "fr": "Port-au-Prince et l'est",
+    "ht": "Pòtoprens ak pati lès la"
+   },
+   "title": {
+    "en": "1826: the east is taxed for a debt it never owed France",
+    "fr": "1826 : l'est est imposé pour une dette qu'il n'a jamais due à la France",
+    "ht": "1826: yo takse pati lès la pou yon dèt li pa t janm dwe Lafrans"
+   },
+   "lines": [
+    {
+     "en": "On 17 April 1825 Charles X recognises the independence of “la partie française de Saint-Domingue” for 150 million francs, owed to the former colonists. The capsule “The Debt of Independence” tells it in full; we do not repeat it here. The ordinance names the French part only: Spain's former colony had owed France nothing.",
+     "fr": "Le 17 avril 1825, Charles X reconnaît l'indépendance de « la partie française de Saint-Domingue » contre 150 millions de francs, dus aux anciens colons. La capsule « La dette de l'indépendance » le raconte en entier ; nous ne le répétons pas ici. L'ordonnance ne nomme que la partie française : l'ancienne colonie de l'Espagne ne devait rien à la France.",
+     "ht": "17 avril 1825, Charles X rekonèt endepandans « la partie française de Saint-Domingue », pati fransè Sendomeng lan, pou 150 milyon fran, pou ansyen kolon yo. Kapsil « Dèt endepandans lan » rakonte l an antye; nou pa repete l isit la. Òdonans lan nonmen pati fransè a sèlman: ansyen koloni Espay la pa t dwe Lafrans anyen."
+    },
+    {
+     "en": "A law of 26 February 1826 declares the indemnity a national debt, and another that spring lays an extraordinary contribution on every citizen of the island, sorted into classes by fortune. García gives the quotas of the east: Santo Domingo 186,499 pesos, La Vega 78,000, Santiago 77,051, Puerto Plata 44,928, Azua 35,000, San Juan 31,123.",
+     "fr": "Une loi du 26 février 1826 déclare l'indemnité dette nationale, et une autre, ce printemps-là, frappe d'une contribution extraordinaire tous les citoyens de l'île, rangés en classes selon leur fortune. García donne les quotes-parts de l'est : Santo Domingo 186 499 pesos, La Vega 78 000, Santiago 77 051, Puerto Plata 44 928, Azua 35 000, San Juan 31 123.",
+     "ht": "Yon lwa 26 fevriye 1826 deklare endamnite a dèt nasyonal, e yon lòt, menm prentan an, mete yon kontribisyon ekstraòdinè sou tout sitwayen zile a, ki klase dapre fòtin yo. García bay pòsyon pati lès la: Santo Domingo 186 499 peso, La Vega 78 000, Santiago 77 051, Puerto Plata 44 928, Azua 35 000, San Juan 31 123."
+    },
+    {
+     "en": "His sentence has stayed in Dominican memory: the Dominicans helped to pay the sum “con el sudor de su frente, aunque con dolor de su corazón”, with the sweat of their brow, though with pain in their heart. A later historian calls it “a debt that was theirs and theirs alone”, the Haitians'.",
+     "fr": "Sa phrase est restée dans la mémoire dominicaine : les Dominicains ont contribué à payer la somme « con el sudor de su frente, aunque con dolor de su corazón », à la sueur de leur front, quoique la douleur au cœur. Un historien plus tardif parle d'« une dette qui était la leur et la leur seulement », celle des Haïtiens.",
+     "ht": "Fraz li a rete nan memwa dominiken an: Dominiken yo te ede peye sòm nan « con el sudor de su frente, aunque con dolor de su corazón », ak swe fwon yo, menm si kè yo t ap fè yo mal. Yon istoryen ki vin apre rele l « yon dèt ki te pou yo e pou yo sèlman », pou Ayisyen yo."
+    },
+    {
+     "en": "How much was collected is another matter. Eller writes that Dominicans “could not have been eager to assume that obligation as their own, although evidence seems to suggest that the levies occurred infrequently”. García notes that in 1827 the troops stationed in the east are paid in paper money for the first time.",
+     "fr": "Ce qui fut réellement perçu est une autre question. Eller écrit que les Dominicains ne pouvaient guère être empressés d'assumer cette obligation comme la leur, mais que, d'après les indices, les levées « furent peu fréquentes ». García note qu'en 1827 les troupes stationnées à l'est sont payées pour la première fois en papier-monnaie.",
+     "ht": "Konbyen yo te ranmase vre, se yon lòt kesyon. Eller ekri Dominiken yo pa t ka prese pran obligasyon sa a pou pa yo, men, dapre sa prèv yo sanble montre, yo pa t leve taks la souvan. García note an 1827 yo peye twoup ki nan lès yo ak lajan papye pou premye fwa."
+    }
+   ],
+   "more": [
+    {
+     "en": "García, vol. 2, pp. 128–129. He speaks of a contribution of thirty million pesos payable in ten years, from 1 January 1827 to 31 December 1836; the figure for Monte Cristi is illegible in the copy we read, and he does not say whether the quotas are yearly. Ardouin (vol. 10, pp. 28–31) gives the Haitian laws on the “contribution extraordinaire” and the first loan of thirty million francs. The phrase “una deuda innoble que era suya y solamente suya” is Francisco Henríquez Vásquez's.",
+     "fr": "García, t. 2, p. 128-129. Il parle d'une contribution de trente millions de pesos payable en dix ans, du 1er janvier 1827 au 31 décembre 1836 ; le chiffre de Monte Cristi est illisible dans l'exemplaire que nous avons lu, et il ne dit pas si les quotes-parts sont annuelles. Ardouin (t. 10, p. 28-31) donne les lois haïtiennes sur la « contribution extraordinaire » et le premier emprunt de trente millions de francs. La formule « una deuda innoble que era suya y solamente suya » est de Francisco Henríquez Vásquez.",
+     "ht": "García, t. 2, p. 128-129. Li pale de yon kontribisyon trant milyon peso pou peye nan dizan, soti 1ye janvye 1827 rive 31 desanm 1836; chif Monte Cristi a pa lizib nan egzanplè nou li a, e li pa di si pòsyon yo se pou chak ane. Ardouin (t. 10, p. 28-31) bay lwa ayisyen yo sou « contribution extraordinaire » la ak premye prè trant milyon fran an. Pawòl « una deuda innoble que era suya y solamente suya » la se pa Francisco Henríquez Vásquez."
+    },
+    {
+     "en": "To share out the contribution, the government laid before the Chamber a return of the population by district, which Mackenzie saw: it gave the east 71,223 inhabitants, against 61,468 in the “census” of 1824, which he distrusted. The panel of figures gives the counts side by side.",
+     "fr": "Pour répartir la contribution, le gouvernement soumet à la Chambre un état de la population par arrondissement, que Mackenzie a vu : il donne à l'est 71 223 habitants, contre 61 468 dans le « recensement » de 1824, dont il se méfie. Le tableau des chiffres met les comptes côte à côte.",
+     "ht": "Pou separe kontribisyon an, gouvènman an prezante Chanm nan yon eta popilasyon pa awondisman, Mackenzie te wè: li bay pati lès la 71 223 abitan, kont 61 468 nan « resansman » 1824 la, li pa t fè konfyans. Tablo chif yo mete kont yo kòt a kòt."
+    }
+   ],
+   "hero": "charlesx",
+   "archive": [
+    "ordonnance-1825-archives-nationales-p1"
+   ],
+   "src": [
+    "garcia",
+    "eller1844",
+    "henriquez",
+    "ardouin",
+    "mackenzie"
+   ]
+  },
+  {
+   "art": "isl-09-trinitaria",
+   "motif": "fire",
+   "mood": "night",
+   "date": {
+    "en": "16 July 1838 – July 1843",
+    "fr": "16 juillet 1838 – juillet 1843",
+    "ht": "16 jiyè 1838 – jiyè 1843"
+   },
+   "place": {
+    "en": "Santo Domingo, Les Cayes, Cap-Haïtien",
+    "fr": "Santo Domingo, Les Cayes, Le Cap-Haïtien",
+    "ht": "Santo Domingo, Okay, Okap"
+   },
+   "title": {
+    "en": "1838–1843: La Trinitaria, the earthquake, and one revolution for two peoples",
+    "fr": "1838–1843 : La Trinitaria, le séisme, et une révolution pour deux peuples",
+    "ht": "1838–1843: La Trinitaria, tranbleman tè a, ak yon sèl revolisyon pou de pèp"
+   },
+   "lines": [
+    {
+     "en": "On 16 July 1838, at Santo Domingo, Juan Pablo Duarte, a merchant's son of twenty-five back from Europe, founds with eight friends a secret society, La Trinitaria. Its members know one another by the words “Dios, Patria y Libertad” and swear to free the country “del poder de los haitianos”.",
+     "fr": "Le 16 juillet 1838, à Santo Domingo, Juan Pablo Duarte, fils de négociant, vingt-cinq ans, revenu d'Europe, fonde avec huit amis une société secrète, La Trinitaria. Ses membres se reconnaissent aux mots « Dios, Patria y Libertad » et jurent de délivrer la patrie « del poder de los haitianos », du pouvoir des Haïtiens.",
+     "ht": "16 jiyè 1838, Santo Domingo, Juan Pablo Duarte, pitit yon komèsan, vennsenk an, ki fèk tounen sot Ewòp, fonde ak uit zanmi yon sosyete sekrè, La Trinitaria. Manm yo rekonèt youn lòt ak mo « Dios, Patria y Libertad », Bondye, Patri ak Libète, e yo sèmante pou yo delivre peyi a « del poder de los haitianos », anba pouvwa Ayisyen yo."
+    },
+    {
+     "en": "Duarte is an officer of the Haitian national guard, and his allies of 1843 will be Haitians. On 7 May 1842, at half past five in the afternoon, an earthquake destroys Cap-Haïtien, where about 5,000 people die, half the town, and Santiago and La Vega in the east. Boyer's government, twenty-four years old, does not recover.",
+     "fr": "Duarte est officier de la garde nationale haïtienne, et ses alliés de 1843 seront des Haïtiens. Le 7 mai 1842, à cinq heures et demie du soir, un séisme détruit le Cap-Haïtien, où meurent environ 5 000 personnes, la moitié de la ville, ainsi que Santiago et La Vega à l'est. Le gouvernement de Boyer, vieux de vingt-quatre ans, ne s'en relève pas.",
+     "ht": "Duarte se ofisye nan gad nasyonal ayisyen an, e alye l yo an 1843 pral Ayisyen. 7 me 1842, senk è edmi apremidi, yon tranbleman tè kraze Okap, kote anviwon 5 000 moun mouri, mwatye vil la, ansanm ak Santiago ak La Vega nan lès. Gouvènman Bwaye a, ki gen vennkat an, pa leve ankò."
+    },
+    {
+     "en": "The opposition of the south prepares its rising at Les Cayes. On 26 January 1843, Ardouin notes, there arrives “un jeune homme nommé Ramon Mella”, sent by the opponents of Santo Domingo. Boyer falls in March. On the 24th, at Santo Domingo, Dominicans and Haitians march together to the cry of “viva la reforma”.",
+     "fr": "L'opposition du Sud prépare son soulèvement aux Cayes. Le 26 janvier 1843, note Ardouin, y arrive « un jeune homme nommé Ramon Mella, envoyé par les opposans » de Santo Domingo. Boyer tombe en mars. Le 24, à Santo Domingo, Dominicains et Haïtiens marchent ensemble au cri de « viva la reforma ».",
+     "ht": "Opozisyon Sid la ap pare soulèvman l Okay. 26 janvye 1843, Ardouin note, « un jeune homme nommé Ramon Mella » rive la, yon jèn gason opozan Santo Domingo yo voye. Bwaye tonbe nan mwa mas. Jou 24 la, Santo Domingo, Dominiken ak Ayisyen mache ansanm, y ap rele « viva la reforma »."
+    },
+    {
+     "en": "The alliance lasts four months. The new master of Haiti, General Charles Rivière-Hérard, wants the island one and indivisible; the Trinitarios want to leave it. In July 1843 he crosses the east with his army and arrests the separatists. Duarte escapes by sea.",
+     "fr": "L'alliance dure quatre mois. Le nouveau maître d'Haïti, le général Charles Rivière-Hérard, veut l'île une et indivisible ; les trinitaires veulent en sortir. En juillet 1843, il traverse l'est avec son armée et arrête les séparatistes. Duarte s'échappe par la mer.",
+     "ht": "Alyans lan dire kat mwa. Nouvo mèt Ayiti a, jeneral Charles Rivière-Hérard, vle zile a rete youn e endivizib; trinitè yo vle soti ladan. Nan jiyè 1843, li travèse pati lès la ak lame l e li arete separatis yo. Duarte chape pa lanmè."
+    }
+   ],
+   "more": [
+    {
+     "en": "The founding of La Trinitaria is told by García (vol. 2, book on the years 1837–1842), who had it from the survivors: nine members, a flag of red and blue quarters crossed in white, the oath. The date of 16 July 1838, Duarte's rank and his departure in August 1843 are given here after Wikipedia. The hour of the earthquake is García's (pp. 183–184); the count of the dead at Cap-Haïtien is the one seismologists still use, after a compilation of 1912, with 200 dead at Santiago and 200 at Port-de-Paix.",
+     "fr": "La fondation de La Trinitaria est racontée par García (t. 2, livre sur les années 1837-1842), qui la tenait des survivants : neuf membres, un drapeau à quartiers rouges et bleus traversés d'une croix blanche, le serment. La date du 16 juillet 1838, le grade de Duarte et son départ en août 1843 sont donnés ici d'après Wikipédia. L'heure du séisme est celle de García (p. 183-184) ; le compte des morts du Cap-Haïtien est celui que les sismologues emploient encore, d'après une compilation de 1912, avec 200 morts à Santiago et 200 à Port-de-Paix.",
+     "ht": "Se García ki rakonte fondasyon La Trinitaria (t. 2, liv sou ane 1837-1842), li te tande l nan bouch moun ki te la: nèf manm, yon drapo ak kare wouj e ble ak yon kwa blan ki travèse l, sèman an. Dat 16 jiyè 1838 la, grad Duarte ak depa l nan mwa out 1843, nou bay yo isit la dapre Wikipedya. Lè tranbleman tè a se pa García (p. 183-184); kont mò Okap la se sa sismològ yo sèvi ak li toujou, dapre yon konpilasyon 1912, ak 200 mò Santiago e 200 Pòdpè."
+    },
+    {
+     "en": "García names the two groups of 24 March 1843: the Dominicans behind Ramón Mella, Francisco del Rosario Sánchez, Pedro Alejandrino Pina and Juan Isidro Pérez; the Haitian reformers before the house of the commandant Henri Étienne Desgrotte. He adds that the two parties, once victorious, would stand again “each at the foot of its own flag: separation, and the political indivisibility of the island”. The chapter tells the revolution of 1843 in the west.",
+     "fr": "García nomme les deux groupes du 24 mars 1843 : les Dominicains derrière Ramón Mella, Francisco del Rosario Sánchez, Pedro Alejandrino Pina et Juan Isidro Pérez ; les réformistes haïtiens devant la maison du commandant Henri Étienne Desgrotte. Il ajoute que les deux partis, une fois vainqueurs, se retrouveraient « chacun au pied de son drapeau : la séparation, et l'indivisibilité politique de l'île ». Le chapitre raconte la révolution de 1843 à l'ouest.",
+     "ht": "García nonmen de gwoup 24 mas 1843 yo: Dominiken yo dèyè Ramón Mella, Francisco del Rosario Sánchez, Pedro Alejandrino Pina ak Juan Isidro Pérez; refòmis ayisyen yo devan kay kòmandan Henri Étienne Desgrotte. Li ajoute de pati yo, yon fwa yo genyen, t ap kanpe ankò « chak moun nan pye drapo pa l: separasyon, ak zile a ki pa ka divize politikman ». Chapit la rakonte revolisyon 1843 a nan lwès."
+    }
+   ],
+   "hero": "duarte",
+   "archive": [
+    "isl-duarte-rey-1873"
+   ],
+   "src": [
+    "garcia",
+    "ardouin",
+    "gailler",
+    "wikipedia",
+    "eller1844"
+   ]
+  },
+  {
+   "art": "isl-10-1844",
+   "motif": "fort",
+   "mood": "fire",
+   "date": {
+    "en": "27 February – 30 March 1844",
+    "fr": "27 février – 30 mars 1844",
+    "ht": "27 fevriye – 30 mas 1844"
+   },
+   "place": {
+    "en": "Santo Domingo, Azua, Santiago",
+    "fr": "Santo Domingo, Azua, Santiago",
+    "ht": "Santo Domingo, Azua, Santiago"
+   },
+   "title": {
+    "en": "1844: 27 February at the Puerta del Conde; Azua, 19 March; Santiago, 30 March",
+    "fr": "1844 : le 27 février à la Puerta del Conde ; Azua, 19 mars ; Santiago, 30 mars",
+    "ht": "1844: 27 fevriye nan Puerta del Conde; Azua, 19 mas; Santiago, 30 mas"
+   },
+   "lines": [
+    {
+     "en": "A manifesto dated 16 January 1844, written by Tomás Bobadilla, lists the grievances of twenty-two years and announces “separation”; it avoids the word independence. In the night of 27 February, at Santo Domingo, Ramón Mella fires the shot that gives the signal and Francisco del Rosario Sánchez raises a new flag at the Puerta del Conde. Duarte is in exile.",
+     "fr": "Un manifeste daté du 16 janvier 1844, rédigé par Tomás Bobadilla, énumère les griefs de vingt-deux ans et annonce la « séparation » ; il évite le mot d'indépendance. Dans la nuit du 27 février, à Santo Domingo, Ramón Mella tire le coup de feu du signal et Francisco del Rosario Sánchez hisse un nouveau drapeau à la Puerta del Conde. Duarte est en exil.",
+     "ht": "Yon manifès ki date 16 janvye 1844, Tomás Bobadilla ekri, bay lis plent venndezan yo e li anonse « separasyon »; li evite mo endepandans lan. Nan nuit 27 fevriye, Santo Domingo, Ramón Mella tire kout zam ki bay siyal la e Francisco del Rosario Sánchez monte yon nouvo drapo nan Puerta del Conde. Duarte ann egzil."
+    },
+    {
+     "en": "The Haitian garrison, under General Desgrotte, capitulates through the French consul, Juchereau de Saint-Denys. President Hérard marches east on two roads: himself by the south towards Azua, General Jean-Louis Pierrot by the north towards Santiago.",
+     "fr": "La garnison haïtienne, sous le général Desgrotte, capitule par l'entremise du consul de France, Juchereau de Saint-Denys. Le président Hérard marche vers l'est par deux routes : lui-même par le sud vers Azua, le général Jean-Louis Pierrot par le nord vers Santiago.",
+     "ht": "Ganizon ayisyen an, anba jeneral Desgrotte, kapitile pa mwayen konsil Lafrans, Juchereau de Saint-Denys. Prezidan Hérard mache sou lès pa de wout: li menm pa sid sou Azua, jeneral Jean-Louis Pierrot pa nò sou Santiago."
+    },
+    {
+     "en": "At Azua, on 19 March, the rancher Pedro Santana and his men fight Hérard's army for three hours and drive it back; Santana then withdraws and leaves him the town. At Santiago, on 30 March, General José María Imbert stops Pierrot in a fight that lasts from noon to five. The victor's report claims “no less than 600” Haitian dead.",
+     "fr": "À Azua, le 19 mars, l'éleveur Pedro Santana et ses hommes combattent trois heures l'armée d'Hérard et la repoussent ; Santana se retire ensuite et lui laisse le bourg. À Santiago, le 30 mars, le général José María Imbert arrête Pierrot dans un combat qui dure de midi à cinq heures. Le rapport du vainqueur revendique « pas moins de 600 » morts haïtiens.",
+     "ht": "Azua, 19 mas, mèt bèt Pedro Santana ak mesye l yo goumen twa zè ak lame Hérard la e yo fè l fè bak; apre sa Santana retire kò l e li kite bouk la ba li. Santiago, 30 mas, jeneral José María Imbert kanpe Pierrot nan yon batay ki dire depi midi jis senk è. Rapò moun ki genyen an di gen « pa mwens pase 600 » mò ayisyen."
+    },
+    {
+     "en": "Pierrot learns under a flag of truce what has happened at Azua and turns back towards Cap-Haïtien, where the north is about to rise against Hérard. On 3 May 1844 Hérard is overthrown at Port-au-Prince. Haitian armies return in 1845, 1849 and 1855–1856 and are beaten each time; chapter VII tells it.",
+     "fr": "Pierrot apprend sous pavillon parlementaire ce qui s'est passé à Azua et rebrousse chemin vers le Cap-Haïtien, où le Nord s'apprête à se soulever contre Hérard. Le 3 mai 1844, Hérard est renversé à Port-au-Prince. Des armées haïtiennes reviennent en 1845, en 1849 et en 1855-1856 et sont battues chaque fois ; le chapitre VII le raconte.",
+     "ht": "Pierrot aprann anba drapo palmantè sa k pase Azua e li vire tounen sou Okap, kote Nò a pral leve kont Hérard. 3 me 1844, yo ranvèse Hérard nan Pòtoprens. Lame ayisyen tounen an 1845, an 1849 ak an 1855-1856 e yo bat yo chak fwa; chapit VII rakonte sa."
+    }
+   ],
+   "more": [
+    {
+     "en": "The numbers of 1844 come almost wholly from the Dominican side. Imbert's report, as the Curaçao newspapers printed it, gives Pierrot 4,000 men; later accounts give him 10,000 or more. For Azua the reference works give between fifty and a thousand Haitian dead. García himself, no friend of Santana, calls 19 March his “discutible triunfo” and 30 March Imbert's “so heroic, so complete”.",
+     "fr": "Les chiffres de 1844 viennent presque tous du côté dominicain. Le rapport d'Imbert, tel que l'impriment les journaux de Curaçao, donne 4 000 hommes à Pierrot ; des récits plus tardifs lui en donnent 10 000 ou davantage. Pour Azua, les ouvrages de référence donnent entre cinquante et mille morts haïtiens. García lui-même, qui n'aime pas Santana, appelle le 19 mars son « discutible triunfo », son triomphe discutable, et le 30 mars celui d'Imbert, « si héroïque, si complet ».",
+     "ht": "Chif 1844 yo soti prèske tout bò kote dominiken an. Rapò Imbert a, jan jounal Curaçao yo enprime l, bay Pierrot 4 000 gason; istwa ki vin apre ba li 10 000 oswa plis. Pou Azua, liv referans yo bay ant senkant ak mil mò ayisyen. García li menm, ki pa renmen Santana, rele 19 mas la « discutible triunfo » li, yon viktwa moun ka diskite, e 30 mas la viktwa Imbert, « tèlman ewoyik, tèlman konplè »."
+    },
+    {
+     "en": "Eller, who translated the documents of 1843–1844, notes that Bobadilla's manifesto “rewrites history”: it grants that many Dominicans welcomed 1822, then tells twenty-two years of decline. The shot at the Puerta de la Misericordia and the flag at the Puerta del Conde are the Dominican national account of the night, given here after Wikipedia. The French consul hoped for a protectorate and the bay of Samaná; that story is not told here.",
+     "fr": "Eller, qui a traduit les documents de 1843-1844, note que le manifeste de Bobadilla « réécrit l'histoire » : il concède que beaucoup de Dominicains ont bien accueilli 1822, puis raconte vingt-deux ans de déclin. Le coup de feu de la Puerta de la Misericordia et le drapeau de la Puerta del Conde sont le récit national dominicain de la nuit, donné ici d'après Wikipédia. Le consul de France espérait un protectorat et la baie de Samaná ; cette histoire n'est pas racontée ici.",
+     "ht": "Eller, ki tradui dokiman 1843-1844 yo, note manifès Bobadilla a « reekri istwa »: li admèt anpil Dominiken te byen resevwa 1822, apre sa li rakonte venndezan n ap desann. Kout zam Puerta de la Misericordia a ak drapo Puerta del Conde a se istwa nasyonal dominiken an sou nuit la, nou bay li isit la dapre Wikipedya. Konsil Lafrans lan t ap espere yon pwotektora ak bè Samaná; istwa sa a pa rakonte isit la."
+    }
+   ],
+   "hero": "herard",
+   "archive": [
+    "isl-herard-clay-1843"
+   ],
+   "disputed": [
+    4
+   ],
+   "src": [
+    "eller1844",
+    "clio182",
+    "garcia",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "isl-11-words",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "1844 – today",
+    "fr": "1844 – aujourd'hui",
+    "ht": "1844 – jodi a"
+   },
+   "place": {
+    "en": "Santo Domingo and Port-au-Prince",
+    "fr": "Santo Domingo et Port-au-Prince",
+    "ht": "Santo Domingo ak Pòtoprens"
+   },
+   "title": {
+    "en": "Since 1844: “occupation” in one country, “unification” in the other",
+    "fr": "Depuis 1844 : « occupation » dans un pays, « unification » dans l'autre",
+    "ht": "Depi 1844: « okipasyon » nan yon peyi, « inifikasyon » nan lòt la"
+   },
+   "lines": [
+    {
+     "en": "The Dominican Republic celebrates its independence on 27 February: the day it left Haiti, not a day it left Spain. Its first national historian, José Gabriel García, writes in 1894 of “la insoportable dominación haitiana”.",
+     "fr": "La République dominicaine fête son indépendance le 27 février : le jour où elle a quitté Haïti, non un jour où elle a quitté l'Espagne. Son premier historien national, José Gabriel García, écrit en 1894 « la insoportable dominación haitiana », l'insupportable domination haïtienne.",
+     "ht": "Repiblik dominikèn fete endepandans li 27 fevriye: jou li te kite Ayiti a, pa yon jou li te kite Espay. Premye istoryen nasyonal li, José Gabriel García, ekri an 1894 « la insoportable dominación haitiana », dominasyon ayisyen moun pa t ka sipòte a."
+    },
+    {
+     "en": "The Haitian government of the time and its historian Beaubrun Ardouin write “la réunion de l'Est”: an island made one, by the will of its inhabitants, against the return of the slave-owning powers. In 1953 Jean Price-Mars gives two volumes to the relations of the two republics.",
+     "fr": "Le gouvernement haïtien du temps et son historien Beaubrun Ardouin écrivent « la réunion de l'Est » : une île rendue une, par la volonté de ses habitants, contre le retour des puissances esclavagistes. En 1953, Jean Price-Mars consacre deux volumes aux relations des deux républiques.",
+     "ht": "Gouvènman ayisyen epòk la ak istoryen l Beaubrun Ardouin ekri « la réunion de l'Est », pati lès la ki vin jwenn rès la: yon zile ki fè youn, ak volonte abitan l yo, kont retou pisans ki gen esklav yo. An 1953, Jean Price-Mars bay de volim sou relasyon de repiblik yo."
+    },
+    {
+     "en": "In 1972 Frank Moya Pons publishes La dominación haitiana, 1822–1844, long the only Dominican book given wholly to the period, and warns both peoples that “it is no use to go on living with our backs to our history”. Quisqueya Lora keeps “occupation” for the first weeks, when the army was there, and finds in Higüey a transition “without great traumas”.",
+     "fr": "En 1972, Frank Moya Pons publie La dominación haitiana, 1822-1844, longtemps le seul livre dominicain entièrement consacré à la période, et avertit les deux peuples : « de nada nos sirve seguir viviendo de espaldas a nuestra historia », il ne sert à rien de continuer à vivre le dos tourné à notre histoire. Quisqueya Lora réserve « occupation » aux premières semaines, quand l'armée était là, et trouve à Higüey une transition « sans grands traumatismes ».",
+     "ht": "An 1972, Frank Moya Pons pibliye La dominación haitiana, 1822-1844, ki rete lontan sèl liv dominiken ki konsakre nèt pou peryòd la, e li avèti de pèp yo: « de nada nos sirve seguir viviendo de espaldas a nuestra historia », sa pa sèvi nou anyen pou n kontinye viv do nou vire bay istwa nou. Quisqueya Lora kenbe « okipasyon » pou premye semèn yo, lè lame a te la, e li jwenn nan Higüey yon tranzisyon « san gwo chòk »."
+    },
+    {
+     "en": "Anne Eller and Andrew Walker write “Unification”, and Maria Cecilia Ulrickson follows emancipation through the parish registers. For Walker it ends less from “latent nationalist opposition” than from conflicts inside the east “over access to land, labor, and resources”. Each word keeps something true: the appeals of 1821 and the abolition; the army, the taxes and the language.",
+     "fr": "Anne Eller et Andrew Walker écrivent « Unification », et Maria Cecilia Ulrickson suit l'émancipation dans les registres paroissiaux. Pour Walker, elle finit moins par une « opposition nationaliste latente » que par des conflits internes à l'est « pour l'accès à la terre, au travail et aux ressources ». Chaque mot garde quelque chose de vrai : les appels de 1821 et l'abolition ; l'armée, les impôts et la langue.",
+     "ht": "Anne Eller ak Andrew Walker ekri « Inifikasyon », e Maria Cecilia Ulrickson swiv emansipasyon an nan rejis pawas yo. Pou Walker, li fini mwens akòz yon « opozisyon nasyonalis ki te kache » pase akòz konfli anndan pati lès la menm « pou jwenn tè, travay ak resous ». Chak mo kenbe yon bagay ki vre: apèl 1821 yo ak abolisyon an; lame a, taks yo ak lang lan."
+    }
+   ],
+   "more": [
+    {
+     "en": "What we opened and what we did not: we read Ardouin, García, Mackenzie, the introduction of Eller's We Dream Together (2016) and her translations of 1843–1844, Lora's article on Higüey, and Walker's and Ulrickson's own summaries of their research. We could not open Madiou's volumes on these years, Price-Mars's La République d'Haïti et la République dominicaine (1953), Moya Pons's book, Lora's book Transición, or the two dissertations. Their positions are given as others report them.",
+     "fr": "Ce que nous avons ouvert et ce que nous n'avons pas ouvert : nous avons lu Ardouin, García, Mackenzie, l'introduction de We Dream Together d'Eller (2016) et ses traductions de 1843-1844, l'article de Lora sur Higüey, et les présentations que Walker et Ulrickson donnent eux-mêmes de leurs recherches. Nous n'avons pu ouvrir ni les volumes de Madiou sur ces années, ni La République d'Haïti et la République dominicaine de Price-Mars (1953), ni le livre de Moya Pons, ni le livre de Lora, Transición, ni les deux thèses. Leurs positions sont données telles que d'autres les rapportent.",
+     "ht": "Sa nou louvri ak sa nou pa louvri: nou li Ardouin, García, Mackenzie, entwodiksyon We Dream Together Eller a (2016) ak tradiksyon li yo pou 1843-1844, atik Lora sou Higüey, e rezime Walker ak Ulrickson fè yo menm sou rechèch yo. Nou pa t ka louvri volim Madiou yo sou ane sa yo, La République d'Haïti et la République dominicaine Price-Mars la (1953), liv Moya Pons lan, liv Lora a, Transición, ni de tèz yo. Nou bay pozisyon yo jan lòt moun rapòte yo."
+    },
+    {
+     "en": "Eller sums up the state of knowledge in a sentence: “Polemic as it is understudied, the Unification period demands further research.” The Dominican poet Blas Jiménez, whom Lora quotes, said it otherwise: it was the time when “todos éramos haitianos”, we were all Haitians.",
+     "fr": "Eller résume l'état des connaissances en une phrase : la période de l'Unification, aussi polémique que peu étudiée, « demande de nouvelles recherches ». Le poète dominicain Blas Jiménez, que cite Lora, le disait autrement : c'était le temps où « todos éramos haitianos », nous étions tous haïtiens.",
+     "ht": "Eller rezime sa moun konnen nan yon fraz: peryòd Inifikasyon an, ki fè anpil diskisyon e ki pa etidye ase, « mande plis rechèch ». Powèt dominiken Blas Jiménez, Lora site, te di l yon lòt jan: se te tan kote « todos éramos haitianos », nou tout te Ayisyen."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "garcia",
+    "ardouin",
+    "lora",
+    "eller",
+    "eller1844",
+    "walker",
+    "ulrickson"
+   ]
+  }
+ ],
+ "figures": {
+  "after": 3,
+  "date": {
+   "en": "1785–1826",
+   "fr": "1785–1826",
+   "ht": "1785–1826"
+  },
+  "credit": {
+   "en": "Figures as given by Charles Mackenzie (1830), Beaubrun Ardouin (1860), Loring D. Dewey (1824), Quisqueya Lora (2011), Roberto Cassá as reported by Gustavo de Pena (2011), and Sara Fanning (2018).",
+   "fr": "Chiffres tels que les donnent Charles Mackenzie (1830), Beaubrun Ardouin (1860), Loring D. Dewey (1824), Quisqueya Lora (2011), Roberto Cassá cité par Gustavo de Pena (2011), et Sara Fanning (2018).",
+   "ht": "Chif yo jan Charles Mackenzie (1830), Beaubrun Ardouin (1860), Loring D. Dewey (1824), Quisqueya Lora (2011), Roberto Cassá jan Gustavo de Pena site l (2011), ak Sara Fanning (2018) bay yo."
+  },
+  "method": {
+   "en": "No census of the east worthy of the name exists between 1785 and the 1860s. Each figure below was produced for a purpose: a colonial count, a minister's letter, a return made to share out a tax, a plan of emigration. They are set side by side as their authors give them; none is ours.",
+   "fr": "Il n'existe aucun recensement de l'est digne de ce nom entre 1785 et les années 1860. Chaque chiffre ci-dessous a été produit pour un usage : un dénombrement colonial, la lettre d'un ministre, un état dressé pour répartir un impôt, un plan d'émigration. Ils sont mis côte à côte tels que leurs auteurs les donnent ; aucun n'est de nous.",
+   "ht": "Pa gen okenn resansman pati lès la ki merite non sa a ant 1785 ak ane 1860 yo. Chak chif anba a te fèt pou yon bezwen: yon kont kolonyal, lèt yon minis, yon eta ki fèt pou separe yon taks, yon plan emigrasyon. Nou mete yo kòt a kòt jan otè yo bay yo; okenn pa soti nan nou."
+  },
+  "panels": [
+   {
+    "id": "freed",
+    "kind": "bars",
+    "src": [
+     "mackenzie",
+     "clio182",
+     "depena"
+    ],
+    "unit": {
+     "en": "People held in slavery in the east, by source",
+     "fr": "Personnes tenues en esclavage à l'est, selon la source",
+     "ht": "Moun yo te kenbe nan esklavaj nan lès, dapre sous la"
+    },
+    "tab": {
+     "en": "The enslaved",
+     "fr": "Les esclaves",
+     "ht": "Esklav yo"
+    },
+    "title": {
+     "en": "How many people did 1822 free?",
+     "fr": "Combien de personnes 1822 a-t-il libérées ?",
+     "ht": "Konbyen moun 1822 te libere?"
+    },
+    "lead": {
+     "en": "From 30,000 to 8,000: the first two figures are colonial counts made thirty years before, the third a historian's estimate for 1822. Nobody counted on the day.",
+     "fr": "De 30 000 à 8 000 : les deux premiers chiffres sont des comptes coloniaux antérieurs de trente ans, le troisième l'estimation d'un historien pour 1822. Personne n'a compté le jour même.",
+     "ht": "Soti 30 000 rive 8 000: de premye chif yo se kont kolonyal ki fèt trant an anvan, twazyèm lan se estimasyon yon istoryen pou 1822. Pèsonn pa t konte jou a menm."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Census of 1785 (Mackenzie)",
+       "fr": "Recensement de 1785 (Mackenzie)",
+       "ht": "Resansman 1785 (Mackenzie)"
+      },
+      "value": 30000,
+      "src": [
+       "mackenzie"
+      ],
+      "note": {
+       "en": "30,000 slaves out of 152,640 inhabitants, as printed by Mackenzie in 1830.",
+       "fr": "30 000 esclaves sur 152 640 habitants, tels que les imprime Mackenzie en 1830.",
+       "ht": "30 000 esklav sou 152 640 abitan, jan Mackenzie enprime l an 1830."
+      }
+     },
+     {
+      "label": {
+       "en": "About 1790 (Moreau de Saint-Méry, Soulastre, after Lora)",
+       "fr": "Vers 1790 (Moreau de Saint-Méry, Soulastre, d'après Lora)",
+       "ht": "Bò 1790 (Moreau de Saint-Méry, Soulastre, dapre Lora)"
+      },
+      "value": 15000,
+      "src": [
+       "clio182"
+      ],
+      "note": {
+       "en": "15,000 enslaved in a population of 125,000, before the wars and the two abolitions of 1793–1801.",
+       "fr": "15 000 esclaves pour 125 000 habitants, avant les guerres et les deux abolitions de 1793-1801.",
+       "ht": "15 000 esklav nan yon popilasyon 125 000, anvan lagè yo ak de abolisyon 1793-1801 yo."
+      }
+     },
+     {
+      "label": {
+       "en": "1822 (Roberto Cassá, through de Pena)",
+       "fr": "1822 (Roberto Cassá, par de Pena)",
+       "ht": "1822 (Roberto Cassá, atravè de Pena)"
+      },
+      "value": 8000,
+      "src": [
+       "depena"
+      ],
+      "note": {
+       "en": "“Eight thousand slaves or about eleven percent of the total population”: second-hand; we did not open Cassá.",
+       "fr": "« Huit mille esclaves, soit environ onze pour cent de la population totale » : de seconde main ; nous n'avons pas ouvert Cassá.",
+       "ht": "« Uit mil esklav, anviwon onz pousan popilasyon total la »: dezyèm men; nou pa louvri Cassá."
+      }
+     }
+    ]
+   },
+   {
+    "id": "population",
+    "kind": "bars",
+    "src": [
+     "mackenzie",
+     "ardouin"
+    ],
+    "unit": {
+     "en": "Inhabitants of the east, by source",
+     "fr": "Habitants de l'est, selon la source",
+     "ht": "Abitan pati lès la, dapre sous la"
+    },
+    "tab": {
+     "en": "The population",
+     "fr": "La population",
+     "ht": "Popilasyon an"
+    },
+    "title": {
+     "en": "How many people lived in the east in the 1820s?",
+     "fr": "Combien d'habitants à l'est dans les années 1820 ?",
+     "ht": "Konbyen moun ki t ap viv nan lès nan ane 1820 yo?"
+    },
+    "lead": {
+     "en": "Between 61,000 and 100,000, against more than 700,000 in the west: perhaps one inhabitant of the island in ten. The lowest figures are the government's own.",
+     "fr": "Entre 61 000 et 100 000, contre plus de 700 000 à l'ouest : peut-être un habitant de l'île sur dix. Les chiffres les plus bas sont ceux du gouvernement lui-même.",
+     "ht": "Ant 61 000 ak 100 000, kont plis pase 700 000 nan lwès: petèt yon abitan zile a sou dis. Chif ki pi ba yo se chif gouvènman an menm."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Haitian “census” of 1824",
+       "fr": "« Recensement » haïtien de 1824",
+       "ht": "« Resansman » ayisyen 1824"
+      },
+      "value": 61468,
+      "src": [
+       "mackenzie"
+      ],
+      "note": {
+       "en": "61,468 of 935,335 for the island; Mackenzie distrusts the whole count.",
+       "fr": "61 468 sur 935 335 pour l'île ; Mackenzie se méfie de tout le compte.",
+       "ht": "61 468 sou 935 335 pou zile a; Mackenzie pa fè tout kont lan konfyans."
+      }
+     },
+     {
+      "label": {
+       "en": "Return made to share out the indemnity tax, 1826",
+       "fr": "État dressé pour répartir l'impôt de l'indemnité, 1826",
+       "ht": "Eta ki fèt pou separe taks endamnite a, 1826"
+      },
+      "value": 71223,
+      "src": [
+       "mackenzie"
+      ],
+      "note": {
+       "en": "Unpublished return laid before the Chamber, seen by Mackenzie.",
+       "fr": "État inédit soumis à la Chambre, vu par Mackenzie.",
+       "ht": "Eta ki pa pibliye, yo prezante Chanm nan, Mackenzie te wè l."
+      }
+     },
+     {
+      "label": {
+       "en": "Secretary-general Inginac, 5 March 1822",
+       "fr": "Le secrétaire général Inginac, 5 mars 1822",
+       "ht": "Sekretè jeneral Inginac, 5 mas 1822"
+      },
+      "value": 80000,
+      "src": [
+       "ardouin"
+      ],
+      "note": {
+       "en": "“80,000 souls” in the whole east, in a letter printed in La Concorde on 7 April 1822 (Ardouin, vol. 9, p. 155, note).",
+       "fr": "« 80 000 âmes » dans tout l'Est, dans une lettre imprimée par La Concorde le 7 avril 1822 (Ardouin, t. 9, p. 155, note).",
+       "ht": "« 80 000 nanm » nan tout Lès la, nan yon lèt La Concorde enprime 7 avril 1822 (Ardouin, t. 9, p. 155, nòt)."
+      }
+     },
+     {
+      "label": {
+       "en": "Estimate reported by Mackenzie, before 1822",
+       "fr": "Estimation rapportée par Mackenzie, avant 1822",
+       "ht": "Estimasyon Mackenzie rapòte, anvan 1822"
+      },
+      "value": 100000,
+      "src": [
+       "mackenzie"
+      ],
+      "note": {
+       "en": "The number “is supposed to have dwindled to one hundred thousand, immediately before the annexation”.",
+       "fr": "On suppose, écrit-il, que le nombre était tombé à cent mille juste avant l'annexion.",
+       "ht": "Li ekri yo sipoze kantite a te desann nan san mil jis anvan aneksyon an."
+      }
+     }
+    ]
+   },
+   {
+    "id": "emigrants",
+    "kind": "bars",
+    "src": [
+     "dewey",
+     "depena",
+     "fanning"
+    ],
+    "unit": {
+     "en": "Free Black Americans, whole island, by source",
+     "fr": "Noirs libres des États-Unis, île entière, selon la source",
+     "ht": "Nwa lib Etazini, tout zile a, dapre sous la"
+    },
+    "tab": {
+     "en": "The Americans",
+     "fr": "Les Américains",
+     "ht": "Ameriken yo"
+    },
+    "title": {
+     "en": "How many Americans came in 1824–1826?",
+     "fr": "Combien d'Américains sont venus en 1824-1826 ?",
+     "ht": "Konbyen Ameriken ki te vini an 1824-1826?"
+    },
+    "lead": {
+     "en": "A plan, an estimate of those settled and an estimate of those who sailed. For Samaná alone the plan said 200, with forty craftsmen; no source we read counts those who arrived.",
+     "fr": "Un plan, une estimation des installés et une estimation des partants. Pour Samaná seule, le plan disait 200, avec quarante artisans ; aucune source que nous ayons lue ne compte les arrivés.",
+     "ht": "Yon plan, yon estimasyon moun ki enstale ak yon estimasyon moun ki pati. Pou Samaná sèlman, plan an te di 200, ak karant atizan; okenn sous nou li pa konte moun ki rive."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Boyer's instructions, 1824: planned for the first year",
+       "fr": "Instructions de Boyer, 1824 : prévus la première année",
+       "ht": "Enstriksyon Bwaye, 1824: prevwa pou premye ane a"
+      },
+      "value": 6000,
+      "src": [
+       "dewey"
+      ],
+      "note": {
+       "en": "Article XVII: 6,000 in eight districts, of whom 2,400 in the east.",
+       "fr": "Article XVII : 6 000 dans huit arrondissements, dont 2 400 à l'est.",
+       "ht": "Atik XVII: 6 000 nan uit awondisman, 2 400 ladan yo nan lès."
+      }
+     },
+     {
+      "label": {
+       "en": "Settled 1824–1826 (Hidalgo, through de Pena)",
+       "fr": "Installés en 1824-1826 (Hidalgo, par de Pena)",
+       "ht": "Enstale 1824-1826 (Hidalgo, atravè de Pena)"
+      },
+      "value": 6000,
+      "src": [
+       "depena"
+      ],
+      "note": {
+       "en": "“Six thousand freed blacks” relocated from Baltimore, New York, Philadelphia and Boston; hundreds returned. Second-hand.",
+       "fr": "« Six mille Noirs affranchis » venus de Baltimore, New York, Philadelphie et Boston ; des centaines repartent. De seconde main.",
+       "ht": "« Sis mil Nwa lib » ki soti Baltimore, New York, Philadelphia ak Boston; plizyè santèn retounen. Dezyèm men."
+      }
+     },
+     {
+      "label": {
+       "en": "Set sail (Sara Fanning)",
+       "fr": "Partis (Sara Fanning)",
+       "ht": "Pati (Sara Fanning)"
+      },
+      "value": 13000,
+      "src": [
+       "fanning"
+      ],
+      "note": {
+       "en": "“As many as 13,000 African American emigrants set sail for Haiti in the mid 1820s.”",
+       "fr": "« Jusqu'à 13 000 émigrants afro-américains ont pris la mer pour Haïti au milieu des années 1820. »",
+       "ht": "« Jiska 13 000 emigran afwo-ameriken te pran lanmè pou Ayiti nan mitan ane 1820 yo. »"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "disputed": [
+  {
+   "claim": {
+    "en": "Occupation or unification?",
+    "fr": "Occupation ou unification ?",
+    "ht": "Okipasyon oswa inifikasyon?"
+   },
+   "note": {
+    "en": "Dominican schoolbooks say “la ocupación haitiana” or “la dominación haitiana”, the words of José Gabriel García (1894), kept by Frank Moya Pons in the title of his book of 1972. Haitian writers from Beaubrun Ardouin on say “la réunion de l'Est”, and recent historians writing in English, Anne Eller and Andrew Walker among them, say “the Unification”. “Occupation” carries the army of 1822, the taxes, the closed university and the campaigns of 1844–1856; it leaves out the towns that raised the Haitian flag before any soldier came, and the people freed. “Unification” carries those; it leaves out that the east was never asked again. Quisqueya Lora, as Eller reports her, limits “occupation” to the first weeks, when the troops were present. We use both words, each for what it describes.",
+    "fr": "Les manuels dominicains disent « la ocupación haitiana » ou « la dominación haitiana », les mots de José Gabriel García (1894), que Frank Moya Pons garde dans le titre de son livre de 1972. Les auteurs haïtiens, depuis Beaubrun Ardouin, disent « la réunion de l'Est », et les historiens récents de langue anglaise, dont Anne Eller et Andrew Walker, disent « the Unification ». « Occupation » porte l'armée de 1822, les impôts, l'université fermée et les expéditions de 1844-1856 ; le mot laisse de côté les bourgs qui ont arboré le drapeau haïtien avant l'arrivée d'aucun soldat, et les personnes libérées. « Unification » porte ceux-là ; le mot laisse de côté que l'est ne fut plus jamais consulté. Quisqueya Lora, selon Eller, limite « occupation » aux premières semaines, quand les troupes étaient présentes. Nous employons les deux mots, chacun pour ce qu'il décrit.",
+    "ht": "Liv lekòl dominiken yo di « la ocupación haitiana » oswa « la dominación haitiana », mo José Gabriel García (1894), Frank Moya Pons kenbe nan tit liv 1972 li a. Otè ayisyen yo, depi Beaubrun Ardouin, di « la réunion de l'Est », e istoryen jodi a ki ekri ann angle, tankou Anne Eller ak Andrew Walker, di « the Unification ». « Okipasyon » pote lame 1822 a, taks yo, inivèsite ki fèmen an ak ekspedisyon 1844-1856 yo; mo a kite deyò bouk ki te leve drapo ayisyen an anvan okenn sòlda rive, ak moun ki te libere yo. « Inifikasyon » pote sa yo; mo a kite deyò yo pa t janm mande pati lès la avi l ankò. Quisqueya Lora, dapre Eller, kenbe « okipasyon » pou premye semèn yo sèlman, lè twoup yo te la. Nou sèvi ak toude mo yo, chak pou sa l dekri."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did the east call Boyer, or was it made to?",
+    "fr": "L'est a-t-il appelé Boyer, ou y fut-il contraint ?",
+    "ht": "Èske pati lès la te rele Bwaye, oswa yo te fòse l?"
+   },
+   "note": {
+    "en": "Boyer said he came because the inhabitants “m'ont librement appelé”, and Ardouin prints the despatches of November 1821 from Monte Cristi and Dajabón. Eller counts twelve towns that issued proclamations for Haiti, and Walker sees in 1822 the outcome of “a decades-long antislavery revolution led by Santo Domingo's majority of free people of African descent”. Francisco Henríquez Vásquez answers that the appeals lack authenticity: they were “fabricadas, impuestas”, obtained by Haitian agents and by the fear of an army of 20,000. Both can be true of different towns. Núñez de Cáceres, who had most reason to deny it, wrote that the movement began on the frontier without him.",
+    "fr": "Boyer dit qu'il vient parce que les habitants « m'ont librement appelé », et Ardouin imprime les dépêches de novembre 1821 venues de Monte Cristi et de Dajabón. Eller compte douze bourgs qui ont publié des proclamations pour Haïti, et Walker voit dans 1822 l'aboutissement d'une révolution antiesclavagiste de plusieurs décennies, menée par la majorité de libres d'ascendance africaine de Santo Domingo. Francisco Henríquez Vásquez répond que ces appels manquent d'authenticité : ils furent « fabricadas, impuestas », fabriqués, imposés, obtenus par des agents haïtiens et par la crainte d'une armée de 20 000 hommes. Les deux peuvent être vrais de bourgs différents. Núñez de Cáceres, qui avait le plus de raisons de le nier, a écrit que le mouvement avait commencé à la frontière, sans lui.",
+    "ht": "Bwaye di li vini paske abitan yo « m'ont librement appelé », rele l lib e libè, e Ardouin enprime depèch novanm 1821 ki soti Monte Cristi ak Dajabón. Eller konte douz bouk ki pibliye pwoklamasyon pou Ayiti, e Walker wè nan 1822 rezilta yon revolisyon kont esklavaj ki dire plizyè dizèn ane, majorite moun lib desandan Afriken nan Santo Domingo te mennen. Francisco Henríquez Vásquez reponn apèl sa yo pa otantik: yo te « fabricadas, impuestas », fabrike, enpoze, ajan ayisyen ak laperèz yon lame 20 000 gason te fè yo bay. Toude ka vre pou bouk diferan. Núñez de Cáceres, ki te gen plis rezon pou l nye sa, ekri mouvman an te kòmanse sou fwontyè a, san li."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many people were freed in 1822?",
+    "fr": "Combien de personnes furent libérées en 1822 ?",
+    "ht": "Konbyen moun ki te libere an 1822?"
+   },
+   "note": {
+    "en": "No list was made. Roberto Cassá's estimate, about 8,000 or eleven per cent of the population, is the one most often repeated, and it reaches us second-hand. It would mean that slavery had shrunk by half or more since the colonial counts of 15,000 (about 1790) and 30,000 (1785): by flight, by the abolition of 1801, by owners who emigrated with the people they held. In Higüey Lora can name 99 people in 55 contracts. Ulrickson's work on the parish registers suggests that some people remained in bondage after the law had freed them, so that even the true number of slaves on 9 February 1822 would not be the number of those who became free.",
+    "fr": "Aucune liste ne fut dressée. L'estimation de Roberto Cassá, environ 8 000, soit onze pour cent de la population, est la plus répétée, et elle nous parvient de seconde main. Elle voudrait dire que l'esclavage avait diminué de moitié ou davantage depuis les comptes coloniaux de 15 000 (vers 1790) et de 30 000 (1785) : par la fuite, par l'abolition de 1801, par les maîtres qui ont émigré avec ceux qu'ils détenaient. À Higüey, Lora peut nommer 99 personnes dans 55 contrats. Les travaux d'Ulrickson sur les registres paroissiaux suggèrent que certains sont restés en servitude après que la loi les eut libérés : même le vrai nombre des esclaves au 9 février 1822 ne serait donc pas celui des personnes devenues libres.",
+    "ht": "Pa t gen okenn lis ki fèt. Estimasyon Roberto Cassá a, anviwon 8 000, sa vle di onz pousan popilasyon an, se li yo plis repete, e li rive jwenn nou dezyèm men. Sa ta vle di esklavaj te desann mwatye oswa plis depi kont kolonyal 15 000 (bò 1790) ak 30 000 (1785) yo: ak moun ki sove, ak abolisyon 1801 an, ak mèt ki pati ansanm ak moun yo te kenbe yo. Nan Higüey, Lora ka nonmen 99 moun nan 55 kontra. Travay Ulrickson sou rejis pawas yo fè konprann gen moun ki rete nan esklavaj apre lalwa te fin libere yo: kidonk menm vrè kantite esklav 9 fevriye 1822 a pa ta kantite moun ki vin lib vre."
+   }
+  },
+  {
+   "claim": {
+    "en": "Who closed the university of Santo Domingo?",
+    "fr": "Qui a fermé l'université de Santo Domingo ?",
+    "ht": "Kiyès ki fèmen inivèsite Santo Domingo a?"
+   },
+   "note": {
+    "en": "Ardouin says the Haitian government re-established it in 1822. García says it died early in 1823 for want of teachers, when the canons' salaries were stopped, and that the young men were then drafted. A thesis that follows Moya Pons puts the cause in the draft of December 1823, which took the students. Mackenzie, on the spot in 1827, says only that it “had been abolished”. No decree of closure is cited by any of them. The Dominican account speaks of a closure by the occupier; the documents we read show an institution that was first kept, then left without professors, pay or pupils.",
+    "fr": "Ardouin dit que le gouvernement haïtien l'a rétablie en 1822. García dit qu'elle est morte au début de 1823 faute de professeurs, quand le traitement des chanoines fut supprimé, et que les jeunes gens furent alors enrôlés. Un mémoire qui suit Moya Pons en met la cause dans la conscription de décembre 1823, qui prit les étudiants. Mackenzie, sur place en 1827, dit seulement qu'elle « avait été supprimée ». Aucun d'eux ne cite un décret de fermeture. Le récit dominicain parle d'une fermeture par l'occupant ; les documents que nous avons lus montrent une institution d'abord maintenue, puis laissée sans professeurs, sans traitements et sans élèves.",
+    "ht": "Ardouin di gouvènman ayisyen an te remete l sou pye an 1822. García di li mouri nan kòmansman 1823 paske pa t gen pwofesè, lè yo koupe salè chanwàn yo, e apre sa yo anwole jèn gason yo. Yon memwa ki swiv Moya Pons mete kòz la nan anwolman desanm 1823 a, ki pran etidyan yo. Mackenzie, ki te sou plas an 1827, di sèlman li « te aboli ». Okenn nan yo pa site yon dekrè ki fèmen l. Istwa dominiken an pale de yon fèmti okipan an fè; dokiman nou li yo montre yon enstitisyon yo kenbe anvan, apre sa yo kite l san pwofesè, san salè e san elèv."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many fought and died at Azua and Santiago?",
+    "fr": "Combien de combattants et de morts à Azua et à Santiago ?",
+    "ht": "Konbyen moun ki te goumen e ki te mouri Azua ak Santiago?"
+   },
+   "note": {
+    "en": "For Santiago, the report of General Imbert, printed in Curaçao within weeks, gives the Haitians 4,000 men and “no less than 600” dead; the reference works now give Pierrot 10,000 men, 600 to 715 dead, and the Dominicans one wounded. For Azua they give Hérard 10,000 men, and his dead range from “about 50” left on the field to 1,000 in an American diplomatic paper. All these figures come from the victors or their friends. We found no Haitian count of either battle, and García, a Dominican, thought the victory of Azua “discutible”.",
+    "fr": "Pour Santiago, le rapport du général Imbert, imprimé à Curaçao dans les semaines qui suivent, donne aux Haïtiens 4 000 hommes et « pas moins de 600 » morts ; les ouvrages de référence donnent aujourd'hui à Pierrot 10 000 hommes, de 600 à 715 morts, et aux Dominicains un blessé. Pour Azua, ils donnent à Hérard 10 000 hommes, et ses morts vont d'« environ 50 » laissés sur le terrain à 1 000 dans une pièce diplomatique américaine. Tous ces chiffres viennent des vainqueurs ou de leurs amis. Nous n'avons trouvé aucun compte haïtien de l'une ou l'autre bataille, et García, dominicain, jugeait la victoire d'Azua « discutible ».",
+    "ht": "Pou Santiago, rapò jeneral Imbert a, ki enprime Curaçao kèk semèn apre, bay Ayisyen yo 4 000 gason ak « pa mwens pase 600 » mò; liv referans yo jodi a bay Pierrot 10 000 gason, 600 rive 715 mò, e Dominiken yo yon sèl blese. Pou Azua, yo bay Hérard 10 000 gason, e mò li yo soti « anviwon 50 » ki rete sou teren an rive 1 000 nan yon papye diplomatik ameriken. Tout chif sa yo soti nan men moun ki genyen yo oswa zanmi yo. Nou pa jwenn okenn kont ayisyen pou youn oswa lòt batay la, e García, yon Dominiken, te jije viktwa Azua a « discutible »."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ardouin",
+   "short": "Ardouin, 1860",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 9 (Paris, 1860): pp. 102–103 (the despatches of 15 November 1821), p. 111 note, pp. 149–155 (9 February 1822, the keys, the university, the tree of liberty, Inginac's letter), the instructions to Granville; vol. 10, pp. 28–31 and 189; vol. 11, pp. 220–221 and 252–253 (Ramón Mella at Les Cayes, 26 January 1843)",
+   "url": "https://archive.org/details/etudessurlhistoi09ardo"
+  },
+  {
+   "id": "garcia",
+   "short": "García, 1894",
+   "label": "José Gabriel García, Compendio de la historia de Santo Domingo, 3rd ed., vol. 2 (Santo Domingo, Imprenta de García Hermanos, 1894): pp. 108–109 (the university, the review of 12 June 1823), 118–119 (law of 8 July 1824), 121–122 (the American emigrants), 128–129 (the indemnity and the Code rural), 183–184 (the earthquake); the chapters on La Trinitaria, 24 March 1843 and 1844",
+   "url": "https://archive.org/details/compendiodelahi02garcgoog"
+  },
+  {
+   "id": "mackenzie",
+   "short": "Mackenzie, 1830",
+   "label": "Charles Mackenzie, Notes on Haiti, made during a residence in that republic, 2 vols (London, Colburn and Bentley, 1830): vol. 1, pp. 251–254 and 266 (Santo Domingo in 1827); vol. 2, pp. 107–116 (population returns) and appendix, p. 235 (proclamation of Núñez de Cáceres, January 1822)",
+   "url": "https://archive.org/details/notesonhaitimade02mack"
+  },
+  {
+   "id": "dewey",
+   "short": "Dewey, 1824",
+   "label": "Loring D. Dewey, Correspondence relative to the emigration to Hayti, of the free people of colour, in the United States, together with the instructions to the agent sent out by President Boyer (New York, Mahlon Day, 1824)",
+   "url": "https://archive.org/details/correspondencere00dewe"
+  },
+  {
+   "id": "eller",
+   "short": "Eller, 2016",
+   "label": "Anne Eller, We Dream Together: Dominican Independence, Haiti, and the Fight for Caribbean Freedom (Durham, Duke University Press, 2016): introduction and its notes 1 and 20, in the publisher's extract; we did not read the rest of the book",
+   "url": "https://assets-us-01.kc-usercontent.com:443/f7ca9afb-82c2-002a-a423-84e111d5b498/c7f095b6-08ec-4524-8578-1749bf911904/978-0-8223-6237-1_601.pdf"
+  },
+  {
+   "id": "eller1844",
+   "short": "Eller, Haiti DOI",
+   "label": "Anne Eller, “Boyer Falls, Separation Begins, 1844”, introduction and translated documents for the project Haiti: Declarations of Independence (2020)",
+   "url": "https://haitidoi.com/wp-content/uploads/2020/08/eller-translations-and-intro.pdf"
+  },
+  {
+   "id": "lora",
+   "short": "Lora, 2009",
+   "label": "Quisqueya Lora Hugi, “El Higüey haitiano, 1822–1844”, Estudios Sociales, no. 151 (Santo Domingo, 2009), pp. 35–51: the contracts of July–September 1822; quotes Boyer's proclamation and the preface of Frank Moya Pons, La dominación haitiana, 1822–1844 (1972), which we could not open",
+   "url": "https://estudiossociales.bono.edu.do/index.php/es/article/download/64/61/121"
+  },
+  {
+   "id": "clio182",
+   "short": "Clío 182, 2011",
+   "label": "Clío, journal of the Academia Dominicana de la Historia, no. 182 (July–December 2011): Quisqueya Lora Hugi, “El sonido de la libertad: 30 años de agitaciones y conspiraciones en Santo Domingo, 1791–1821”, p. 134 (the enslaved about 1790); and Adriano Miguel Tejada, “Duarte, la prensa de Curazao y la Independencia Dominicana”, pp. 155–161 (the capitulation, Azua, General Imbert's report on 30 March 1844)",
+   "url": "https://academiadominicanahistoria.org.do/wp-content/uploads/2017/07/182-1.pdf"
+  },
+  {
+   "id": "henriquez",
+   "short": "Henríquez, 1998",
+   "label": "Francisco Henríquez Vásquez, on the events of 1821–1822 and the indemnity, Clío, no. 159 (Academia Dominicana de la Historia, 1998), pp. 3–24",
+   "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/ppcodice/CLIO-1998-159-003-024.pdf"
+  },
+  {
+   "id": "depena",
+   "short": "de Pena, 2011",
+   "label": "Gustavo de Pena, master's thesis on Haiti and Santo Domingo, 1822–1844 (Vanderbilt University, 2011): cited for what it reports of Roberto Cassá (the enslaved in 1822), Dennis Hidalgo (the emigrants), Frank Moya Pons and Jean Price-Mars, whose books we could not open",
+   "url": "https://ir.vanderbilt.edu/bitstreams/c4d8eade-ad59-4017-875a-1fb295b9d1ea/download"
+  },
+  {
+   "id": "walker",
+   "short": "Walker, Wesleyan",
+   "label": "Andrew Walker, research statement for the book manuscript “Strains of Unity” on the 1822–1844 unification (Wesleyan University, faculty page). We could not open his dissertation (University of Michigan, 2018)",
+   "url": "https://awalker.faculty.wesleyan.edu/"
+  },
+  {
+   "id": "ulrickson",
+   "short": "Ulrickson, Kellogg Institute",
+   "label": "Kellogg Institute for International Studies, University of Notre Dame, article on the research of Maria Cecilia Ulrickson into emancipation in Santo Domingo, 1793–1822. We could not open her dissertation",
+   "url": "https://kellogg.nd.edu/node/60867"
+  },
+  {
+   "id": "gailler",
+   "short": "Gailler et al., 2015",
+   "label": "Audrey Gailler, Eric Calais, Hélène Hébert, Clément Roy and Emile Okal, “Tsunami scenarios and hazard assessment along the northern coast of Haiti”, Geophysical Journal International 203 (2015), p. 2288: the earthquake of 7 May 1842 and its dead, after Scherer (1912)",
+   "url": "https://www.earth.northwestern.edu/people/emile/PDF/EAO237.pdf"
+  },
+  {
+   "id": "fanning",
+   "short": "Fanning, 2018",
+   "label": "Sara Fanning, abstract of a paper on the African American emigrants to Haiti of the 1820s, annual meeting of the American Historical Association (2018). Her book Caribbean Crossing (New York University Press, 2015) we could not open",
+   "url": "https://aha.confex.com/aha/2018/webprogram/Paper23235.html"
+  },
+  {
+   "id": "wikipedia",
+   "short": "Wikipedia",
+   "label": "Wikipedia (Spanish): “España Boba”, “José Núñez de Cáceres”, “Juan Pablo Duarte”, “La Trinitaria”, “Independencia de la República Dominicana”; (English): “Battle of Azua”, “Battle of Santiago (1844)”, “Charles Rivière-Hérard”: used for dates of birth, death and office, 22 July 1795, January 1801, March 1805, 1808–1809, 16 July 1838, July–August 1843, the night of 27 February 1844, 3 May 1844, and the figures of the reference works for the two battles",
+   "url": "https://es.wikipedia.org/wiki/Juan_Pablo_Duarte"
+  }
+ ]
+}

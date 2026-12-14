@@ -1,0 +1,2689 @@
+{
+  "title": {
+    "en": "Haiti: Age of Freedom",
+    "fr": "Haïti : l’Âge de la liberté",
+    "ht": "Ayiti: Epòk Libète"
+  },
+  "tagline": {
+    "en": "The history of Haiti, chapter by chapter, on an interactive map.",
+    "fr": "L'histoire d'Haïti, chapitre par chapitre, sur une carte interactive.",
+    "ht": "Istwa Ayiti, chapit pa chapit, sou yon kat entèaktif."
+  },
+  "intro": {
+    "en": "Eight chapters, from the first enslaved Africans brought to the island to the end of the American occupation in 1934. Battles are retraced on the field, the map shows who ruled and when, and every fact is sourced. All eight chapters are open, from 1492 to 1934, each with its capsules.",
+    "fr": "Huit chapitres, des premiers Africains réduits en esclavage amenés sur l'île à la fin de l'occupation américaine en 1934. Les batailles sont retracées sur le terrain, la carte montre qui gouvernait et quand, et chaque fait est sourcé. Les huit chapitres sont ouverts, de 1492 à 1934, chacun avec ses capsules.",
+    "ht": "Uit chapit, depi premye Afriken yo te mennen sou zile a kòm esklav rive nan fen okipasyon ameriken an an 1934. Batay yo retrase sou teren an, kat la montre ki moun ki t ap dirije ak ki lè, epi chak enfòmasyon gen sous li. Tout uit chapit yo louvri, depi 1492 rive 1934, yo chak ak kapsil pa yo."
+  },
+  "mapNote": {
+    "en": "",
+    "fr": "",
+    "ht": ""
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "n": 1,
+      "from": 1492,
+      "to": 1697,
+      "ready": true,
+      "years": "1492–1697",
+      "anchor": [
+        -69.9,
+        18.47
+      ],
+      "medallion": [
+        -69.75,
+        17.92
+      ],
+      "title": {
+        "en": "The First Chains",
+        "fr": "Les premières chaînes",
+        "ht": "Premye chenn yo"
+      },
+      "teaser": {
+        "en": "The Taíno call their island Ayiti. Within a generation of Columbus's landing their world is destroyed, and from 1501–1502 enslaved Africans are shipped to Santo Domingo to replace them. A century later French buccaneers settle the west.",
+        "fr": "Les Taïnos appellent leur île Ayiti. En une génération après l'arrivée de Colomb, leur monde est détruit, et dès 1501-1502 des Africains réduits en esclavage sont envoyés à Santo Domingo pour les remplacer. Un siècle plus tard, des boucaniers français s'installent à l'ouest.",
+        "ht": "Tayino yo rele zile yo a Ayiti. Nan yon sèl jenerasyon apre Kolon debake, monn yo a detwi, epi depi 1501-1502 yo voye Afriken nan esklavaj Santo Domingo pou ranplase yo. Yon syèk apre, boukanye fransè enstale nan lwès."
+      }
+    },
+    {
+      "id": "2",
+      "n": 2,
+      "from": 1697,
+      "to": 1791,
+      "ready": true,
+      "years": "1697–1791",
+      "anchor": [
+        -73.75,
+        18.2
+      ],
+      "medallion": [
+        -73.95,
+        17.78
+      ],
+      "title": {
+        "en": "Sugar and Slavery",
+        "fr": "Le sucre et l'esclavage",
+        "ht": "Sik ak esklavaj"
+      },
+      "teaser": {
+        "en": "French Saint-Domingue becomes the richest colony in the world: about two fifths of the sugar and at least half of the coffee that reach Europe. The price is paid by the hundreds of thousands of Africans deported there. Some escape to the mountains; one of them, Makandal, makes the colony tremble.",
+        "fr": "Saint-Domingue devient la plus riche colonie du monde : environ deux cinquièmes du sucre et au moins la moitié du café qui arrivent en Europe. Le prix en est payé par les centaines de milliers d'Africains qui y sont déportés. Certains s'enfuient dans les mornes ; l'un d'eux, Makandal, fait trembler la colonie.",
+        "ht": "Sendomeng vin koloni ki pi rich sou latè: anviwon de senkyèm sik ak omwen mwatye kafe ki rive ann Ewòp. Se plizyè santèn milye Afriken yo depòte la ki peye pri a. Gen ladan yo ki sove nan mòn; youn nan yo, Makandal, fè koloni an tranble."
+      }
+    },
+    {
+      "id": "3",
+      "n": 3,
+      "from": 1791,
+      "to": 1793,
+      "ready": true,
+      "years": "1791–1793",
+      "anchor": [
+        -72.25,
+        19.7
+      ],
+      "medallion": [
+        -72.5,
+        20.27
+      ],
+      "title": {
+        "en": "The Night of Fire",
+        "fr": "La nuit du feu",
+        "ht": "Nuit dife a"
+      },
+      "teaser": {
+        "en": "August 1791. Tradition places a ceremony at Bois Caïman, led by Boukman and Cécile Fatiman. Days later the Northern Plain rises: the largest slave uprising in history has begun.",
+        "fr": "Août 1791. La tradition situe une cérémonie au Bois Caïman, menée par Boukman et Cécile Fatiman. Quelques jours plus tard, la Plaine du Nord se soulève : la plus grande révolte d'esclaves de l'histoire a commencé.",
+        "ht": "Out 1791. Tradisyon an di gen yon seremoni nan Bwa Kayiman, ak Boukman ak Sesil Fatiman alatèt. Kèk jou apre, Plèn di Nò leve kanpe: pi gwo revòlt esklav nan listwa kòmanse."
+      }
+    },
+    {
+      "id": "4",
+      "n": 4,
+      "from": 1793,
+      "to": 1802,
+      "ready": true,
+      "years": "1793–1802",
+      "anchor": [
+        -72.48,
+        19.48
+      ],
+      "medallion": [
+        -73.15,
+        19.4
+      ],
+      "title": {
+        "en": "Toussaint Louverture",
+        "fr": "Toussaint Louverture",
+        "ht": "Tousen Louvèti"
+      },
+      "teaser": {
+        "en": "Slavery is abolished in Saint-Domingue in 1793 and by the French Convention in 1794. A former slave from the Bréda plantation becomes the master of the colony, drives out the British, takes Santo Domingo and gives the island a constitution.",
+        "fr": "L'esclavage est aboli à Saint-Domingue en 1793, puis par la Convention en 1794. Un ancien esclave de l'habitation Bréda devient le maître de la colonie, chasse les Anglais, prend Santo Domingo et donne une constitution à l'île.",
+        "ht": "Yo aboli esklavaj Sendomeng an 1793, epi Konvansyon an aboli l an 1794. Yon ansyen esklav bitasyon Breda vin mèt koloni an, li mete Anglè yo deyò, li pran Santo Domingo epi li bay zile a yon konstitisyon."
+      }
+    },
+    {
+      "id": "5",
+      "n": 5,
+      "from": 1802,
+      "to": 1804,
+      "ready": true,
+      "years": "1802–1804",
+      "anchor": [
+        -72.224,
+        19.733
+      ],
+      "medallion": [
+        -71.8,
+        20.25
+      ],
+      "title": {
+        "en": "Liberty or Death",
+        "fr": "La liberté ou la mort",
+        "ht": "Libète oswa lanmò"
+      },
+      "teaser": {
+        "en": "Bonaparte sends an army to take the colony back. Two years later, at Vertières, it is beaten.",
+        "fr": "Bonaparte envoie une armée reprendre la colonie. Deux ans plus tard, à Vertières, elle est battue.",
+        "ht": "Bonapat voye yon lame pou reprann koloni an. Dezan apre, nan Vètyè, lame sa a pèdi."
+      }
+    },
+    {
+      "id": "6",
+      "n": 6,
+      "from": 1804,
+      "to": 1825,
+      "ready": true,
+      "years": "1804–1825",
+      "anchor": [
+        -72.34,
+        18.55
+      ],
+      "medallion": [
+        -72.25,
+        17.85
+      ],
+      "title": {
+        "en": "The First Free Nation",
+        "fr": "La première nation libre",
+        "ht": "Premye nasyon lib la"
+      },
+      "teaser": {
+        "en": "Dessalines is assassinated in 1806 and the country splits: Christophe's kingdom in the north, with its Citadelle, and Pétion's republic in the south, which helps Bolívar free South America. Boyer reunites Haiti in 1820.",
+        "fr": "Dessalines est assassiné en 1806 et le pays se divise : le royaume de Christophe au nord, avec sa Citadelle, et la république de Pétion au sud, qui aide Bolívar à libérer l'Amérique du Sud. Boyer réunifie Haïti en 1820.",
+        "ht": "Yo asasinen Desalin an 1806 epi peyi a divize: wayòm Kristòf nan nò, ak Sitadèl li, ak repiblik Petyon nan sid, ki ede Boliva libere Amerik di Sid. Bwaye reyini Ayiti an 1820."
+      }
+    },
+    {
+      "id": "7",
+      "n": 7,
+      "from": 1825,
+      "to": 1915,
+      "ready": true,
+      "years": "1825–1915",
+      "anchor": [
+        -72.36,
+        18.56
+      ],
+      "medallion": [
+        -73.05,
+        18.57
+      ],
+      "title": {
+        "en": "The Price of Freedom",
+        "fr": "Le prix de la liberté",
+        "ht": "Pri libète a"
+      },
+      "teaser": {
+        "en": "In 1825 a French squadron anchors off Port-au-Prince with an ordinance from Charles X: 150 million francs to compensate the former slave owners, in exchange for recognition. Haiti will pay for generations.",
+        "fr": "En 1825, une escadre française mouille devant Port-au-Prince avec une ordonnance de Charles X : 150 millions de francs pour indemniser les anciens colons, en échange de la reconnaissance. Haïti paiera pendant des générations.",
+        "ht": "An 1825, yon eskad fransè jete lank devan Pòtoprens ak yon òdonans Chal X: 150 milyon fran pou dedomaje ansyen kolon yo, an echanj rekonesans. Ayiti ap peye pandan plizyè jenerasyon."
+      }
+    },
+    {
+      "id": "8",
+      "n": 8,
+      "from": 1915,
+      "to": 1934,
+      "ready": true,
+      "years": "1915–1934",
+      "anchor": [
+        -72.01,
+        19.14
+      ],
+      "medallion": [
+        -71.7,
+        18.98
+      ],
+      "title": {
+        "en": "The Occupation",
+        "fr": "L'Occupation",
+        "ht": "Okipasyon an"
+      },
+      "teaser": {
+        "en": "On 28 July 1915 US Marines land at Port-au-Prince. They will stay nineteen years. In the mountains the Cacos take up arms behind Charlemagne Péralte.",
+        "fr": "Le 28 juillet 1915, les Marines américains débarquent à Port-au-Prince. Ils resteront dix-neuf ans. Dans les mornes, les Cacos prennent les armes derrière Charlemagne Péralte.",
+        "ht": "28 jiyè 1915, Marin ameriken yo debake Pòtoprens. Y ap rete diznèf an. Nan mòn yo, Kako yo pran zam dèyè Chalmay Peral."
+      }
+    }
+  ],
+  "events": [
+    {
+      "year": 1492.93,
+      "date": {
+        "en": "5–6 Dec 1492",
+        "fr": "5-6 déc. 1492",
+        "ht": "5-6 des. 1492"
+      },
+      "label": {
+        "en": "Columbus reaches the north-west coast of the island",
+        "fr": "Colomb atteint la côte nord-ouest de l'île",
+        "ht": "Kolon rive sou kòt nòdwès zile a"
+      },
+      "place": "mole"
+    },
+    {
+      "year": 1496.5,
+      "date": {
+        "en": "1496",
+        "fr": "1496",
+        "ht": "1496"
+      },
+      "label": {
+        "en": "Santo Domingo is founded",
+        "fr": "Fondation de Santo Domingo",
+        "ht": "Yo fonde Santo Domingo"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1502,
+      "date": {
+        "en": "1501–1502",
+        "fr": "1501-1502",
+        "ht": "1501-1502"
+      },
+      "label": {
+        "en": "First enslaved Africans shipped to Hispaniola, under Governor Ovando",
+        "fr": "Premiers Africains réduits en esclavage envoyés à Hispaniola, sous le gouverneur Ovando",
+        "ht": "Premye Afriken nan esklavaj yo voye Ispayola, sou gouvènè Ovando"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1503.6,
+      "date": {
+        "en": "1503",
+        "fr": "1503",
+        "ht": "1503"
+      },
+      "label": {
+        "en": "Massacre of Jaragua; the Taíno leader Anacaona is hanged soon after",
+        "fr": "Massacre du Xaragua ; la cacique taïno Anacaona est pendue peu après",
+        "ht": "Masak Zaragwa; yo pann kasik tayino Anakaona yon ti tan apre"
+      }
+    },
+    {
+      "year": 1511.97,
+      "date": {
+        "en": "21 Dec 1511",
+        "fr": "21 déc. 1511",
+        "ht": "21 des. 1511"
+      },
+      "label": {
+        "en": "Montesino's sermon at Santo Domingo: “Are these not men?”",
+        "fr": "Sermon de Montesino à Santo Domingo : « Ceux-ci ne sont-ils pas des hommes ? »",
+        "ht": "Sèmon Montesino nan Santo Domingo: « Èske moun sa yo pa moun? »"
+      }
+    },
+    {
+      "year": 1518.95,
+      "date": {
+        "en": "1518–1519",
+        "fr": "1518-1519",
+        "ht": "1518-1519"
+      },
+      "label": {
+        "en": "Smallpox; the first licence to carry 4,000 Africans",
+        "fr": "La variole ; première licence pour transporter 4 000 Africains",
+        "ht": "Lavaryòl; premye lisans pou pote 4 000 Afriken"
+      }
+    },
+    {
+      "year": 1519.5,
+      "date": {
+        "en": "1519",
+        "fr": "1519",
+        "ht": "1519"
+      },
+      "label": {
+        "en": "Enriquillo takes his people into the Bahoruco",
+        "fr": "Enriquillo emmène les siens dans le Bahoruco",
+        "ht": "Enriquillo mennen moun li yo nan Bawouko"
+      }
+    },
+    {
+      "year": 1521.98,
+      "date": {
+        "en": "26 Dec 1521",
+        "fr": "26 déc. 1521",
+        "ht": "26 des. 1521"
+      },
+      "label": {
+        "en": "First recorded rising of enslaved Africans, on Diego Colón's sugar estate",
+        "fr": "Premier soulèvement connu d'Africains esclaves, sur la sucrerie de Diego Colón",
+        "ht": "Premye soulèvman Afriken esklav yo anrejistre, sou bitasyon sik Diego Colón"
+      }
+    },
+    {
+      "year": 1533.5,
+      "date": {
+        "en": "1533",
+        "fr": "1533",
+        "ht": "1533"
+      },
+      "label": {
+        "en": "Charles V makes peace with Enriquillo in the Bahoruco",
+        "fr": "Charles Quint fait la paix avec Enriquillo dans le Bahoruco",
+        "ht": "Chal Ken fè lapè ak Anrikiyo nan Bawouko"
+      }
+    },
+    {
+      "year": 1533.6,
+      "date": {
+        "en": "Aug 1533",
+        "fr": "août 1533",
+        "ht": "out 1533"
+      },
+      "label": {
+        "en": "Peace between Charles V and “Don Enrique”",
+        "fr": "Paix entre Charles Quint et « Don Enrique »",
+        "ht": "Lapè ant Charles V ak « Don Enrique »"
+      }
+    },
+    {
+      "year": 1605.5,
+      "date": {
+        "en": "1605–1606",
+        "fr": "1605-1606",
+        "ht": "1605-1606"
+      },
+      "label": {
+        "en": "Spain empties the north and west of the island",
+        "fr": "L'Espagne vide le nord et l'ouest de l'île",
+        "ht": "Lespay vide nò ak lwès zile a"
+      }
+    },
+    {
+      "year": 1606.08,
+      "date": {
+        "en": "Jan 1606",
+        "fr": "janv. 1606",
+        "ht": "janv. 1606"
+      },
+      "label": {
+        "en": "Osorio finishes emptying the north and west coasts",
+        "fr": "Osorio achève de vider les côtes nord et ouest",
+        "ht": "Osorio fin vide kòt nò ak kòt lwès"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1625.5,
+      "date": {
+        "en": "1625",
+        "fr": "1625",
+        "ht": "1625"
+      },
+      "label": {
+        "en": "French and English buccaneers settle on Tortuga",
+        "fr": "Des boucaniers français et anglais s'installent à la Tortue",
+        "ht": "Boukanye fransè ak anglè enstale Latòti"
+      },
+      "place": "tortue"
+    },
+    {
+      "year": 1635.05,
+      "date": {
+        "en": "Jan 1635",
+        "fr": "janv. 1635",
+        "ht": "janv. 1635"
+      },
+      "label": {
+        "en": "Spanish raid on the English of Tortuga",
+        "fr": "Coup de main espagnol contre les Anglais de la Tortue",
+        "ht": "Atak panyòl sou Angle Latòti yo"
+      },
+      "place": "tortue"
+    },
+    {
+      "year": 1640.66,
+      "date": {
+        "en": "Aug 1640",
+        "fr": "août 1640",
+        "ht": "out 1640"
+      },
+      "label": {
+        "en": "Le Vasseur takes Tortuga and builds the Fort de la Roche",
+        "fr": "Le Vasseur prend la Tortue et bâtit le fort de la Roche",
+        "ht": "Le Vasseur pran Latòti epi li bati fò de la Roche"
+      },
+      "place": "tortue"
+    },
+    {
+      "year": 1665.43,
+      "date": {
+        "en": "6 June 1665",
+        "fr": "6 juin 1665",
+        "ht": "6 jen 1665"
+      },
+      "label": {
+        "en": "D'Ogeron, the king's governor, lands on Tortuga",
+        "fr": "D'Ogeron, gouverneur du roi, débarque à la Tortue",
+        "ht": "D'Ogeron, gouvènè wa a, debake Latòti"
+      }
+    },
+    {
+      "year": 1665.5,
+      "date": {
+        "en": "1665",
+        "fr": "1665",
+        "ht": "1665"
+      },
+      "label": {
+        "en": "D'Ogeron governor of Tortuga and the Coast",
+        "fr": "D'Ogeron gouverneur de la Tortue et de la Côte",
+        "ht": "D'Ogeron gouvènè Latòti ak Lakòt"
+      },
+      "place": "tortue"
+    },
+    {
+      "year": 1679.5,
+      "date": {
+        "en": "1679",
+        "fr": "1679",
+        "ht": "1679"
+      },
+      "label": {
+        "en": "Padrejean: first rising of the enslaved in the French colony",
+        "fr": "Padrejean : premier soulèvement d'esclaves dans la colonie française",
+        "ht": "Padrejan: premye soulèvman esklav nan koloni fransè a"
+      }
+    },
+    {
+      "year": 1681.38,
+      "date": {
+        "en": "May 1681",
+        "fr": "mai 1681",
+        "ht": "me 1681"
+      },
+      "label": {
+        "en": "Census of the coast: 6,648 people, 2,102 of them enslaved",
+        "fr": "Dénombrement de la côte : 6 648 personnes, dont 2 102 esclaves",
+        "ht": "Resansman lakòt la: 6 648 moun, 2 102 ladan yo esklav"
+      },
+      "place": "tortue"
+    },
+    {
+      "year": 1685.2,
+      "date": {
+        "en": "1685",
+        "fr": "1685",
+        "ht": "1685"
+      },
+      "label": {
+        "en": "The Code Noir sets the law of slavery in the French colonies",
+        "fr": "Le Code noir fixe le droit de l'esclavage dans les colonies françaises",
+        "ht": "Kòd Nwa a tabli lwa esklavaj nan koloni fransè yo"
+      }
+    },
+    {
+      "year": 1697.3,
+      "date": {
+        "en": "1697",
+        "fr": "1697",
+        "ht": "1697"
+      },
+      "label": {
+        "en": "The freebooters at the sack of Cartagena",
+        "fr": "Les flibustiers au sac de Carthagène",
+        "ht": "Flibistye yo nan sakaj Kartajèn"
+      },
+      "place": "tortue"
+    },
+    {
+      "year": 1697.72,
+      "date": {
+        "en": "20 Sept 1697",
+        "fr": "20 sept. 1697",
+        "ht": "20 sept. 1697"
+      },
+      "label": {
+        "en": "Treaty of Ryswick: Spain accepts the French colony of Saint-Domingue",
+        "fr": "Traité de Ryswick : l'Espagne accepte la colonie française de Saint-Domingue",
+        "ht": "Trete Rizwik: Espay aksepte koloni fransè Sendomeng lan"
+      }
+    },
+    {
+      "year": 1758.05,
+      "date": {
+        "en": "20 Jan 1758",
+        "fr": "20 janv. 1758",
+        "ht": "20 janv. 1758"
+      },
+      "label": {
+        "en": "The maroon leader Makandal is burned at Cap-Français",
+        "fr": "Le chef marron Makandal est brûlé au Cap-Français",
+        "ht": "Yo boule chèf mawon Makandal nan Okap"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1776.51,
+      "date": {
+        "en": "4 July 1776",
+        "fr": "4 juillet 1776",
+        "ht": "4 jiyè 1776"
+      },
+      "label": {
+        "en": "The thirteen American colonies declare their independence from Britain",
+        "fr": "Les treize colonies américaines déclarent leur indépendance",
+        "ht": "Trèz koloni ameriken yo deklare endepandans yo kont Angletè"
+      },
+      "world": "usa"
+    },
+    {
+      "year": 1777.4,
+      "date": {
+        "en": "1777",
+        "fr": "1777",
+        "ht": "1777"
+      },
+      "label": {
+        "en": "Treaty of Aranjuez fixes the border between the two colonies",
+        "fr": "Le traité d'Aranjuez fixe la frontière entre les deux colonies",
+        "ht": "Trete Aranjwez fikse fwontyè ant de koloni yo"
+      }
+    },
+    {
+      "year": 1779.77,
+      "date": {
+        "en": "9 Oct 1779",
+        "fr": "9 oct. 1779",
+        "ht": "9 okt 1779"
+      },
+      "label": {
+        "en": "Siege of Savannah: more than 500 free men of colour from Saint-Domingue fight for American independence",
+        "fr": "Siège de Savannah : plus de 500 libres de couleur de Saint-Domingue combattent pour l'indépendance américaine",
+        "ht": "Syèj Savannah: plis pase 500 moun lib koulè ki soti Sendomeng goumen pou endepandans Ameriken yo"
+      },
+      "world": "usa"
+    },
+    {
+      "year": 1783.67,
+      "date": {
+        "en": "3 Sept 1783",
+        "fr": "3 sept. 1783",
+        "ht": "3 sept 1783"
+      },
+      "label": {
+        "en": "Treaty of Paris: Britain recognises the United States. The war leaves France deep in debt",
+        "fr": "Traité de Paris : la Grande-Bretagne reconnaît les États-Unis. La guerre laisse la France lourdement endettée",
+        "ht": "Trete Pari: Angletè rekonèt Etazini. Lagè a kite Lafrans ak anpil dèt"
+      },
+      "world": "usa"
+    },
+    {
+      "year": 1785.5,
+      "date": {
+        "en": "1785",
+        "fr": "1785",
+        "ht": "1785"
+      },
+      "label": {
+        "en": "After eighty-five years of failed expeditions, the French and the Spanish negotiate with the maroons of the Maniel, in the Bahoruco mountains",
+        "fr": "Après quatre-vingt-cinq ans d'expéditions manquées, Français et Espagnols négocient avec les marrons du Maniel, dans les montagnes du Bahoruco",
+        "ht": "Apre katrevensenk an ekspedisyon ki echwe, Fransè ak Panyòl negosye ak mawon Manyèl yo, nan mòn Bawouko"
+      }
+    },
+    {
+      "year": 1789.1,
+      "date": {
+        "en": "1789",
+        "fr": "1789",
+        "ht": "1789"
+      },
+      "label": {
+        "en": "More than 400,000 people are enslaved in Saint-Domingue",
+        "fr": "Plus de 400 000 personnes sont esclaves à Saint-Domingue",
+        "ht": "Plis pase 400 000 moun nan esklavaj Sendomeng"
+      }
+    },
+    {
+      "year": 1789.535,
+      "date": {
+        "en": "14 July 1789",
+        "fr": "14 juillet 1789",
+        "ht": "14 jiyè 1789"
+      },
+      "label": {
+        "en": "The storming of the Bastille: the French Revolution begins",
+        "fr": "Prise de la Bastille : la Révolution française commence",
+        "ht": "Pèp Pari pran Bastiy la: Revolisyon fransè a kòmanse"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1789.65,
+      "date": {
+        "en": "26 Aug 1789",
+        "fr": "26 août 1789",
+        "ht": "26 out 1789"
+      },
+      "label": {
+        "en": "Declaration of the Rights of Man: “Men are born and remain free and equal in rights.” Whether it holds in the colonies is fought over at once",
+        "fr": "Déclaration des droits de l'homme : « Les hommes naissent et demeurent libres et égaux en droits. » Sa portée dans les colonies est aussitôt disputée",
+        "ht": "Deklarasyon dwa moun: « Tout moun fèt epi rete lib ak egal nan dwa. » Lamenm, gen batay pou konnen si l vo nan koloni yo"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1790.5,
+      "date": {
+        "en": "1790",
+        "fr": "1790",
+        "ht": "1790"
+      },
+      "label": {
+        "en": "The peak of the slave trade: at least 40,000 Africans are landed in Saint-Domingue in one year",
+        "fr": "Le sommet de la traite : au moins 40 000 Africains sont débarqués à Saint-Domingue en une seule année",
+        "ht": "Somè trèt la: omwen 40 000 Afriken debake Sendomeng nan yon sèl ane"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1791.13,
+      "date": {
+        "en": "Feb 1791",
+        "fr": "Février 1791",
+        "ht": "Fevriye 1791"
+      },
+      "label": {
+        "en": "Vincent Ogé and Jean-Baptiste Chavannes, back from Paris to claim the rights of free men of colour, are executed at Le Cap",
+        "fr": "Vincent Ogé et Jean-Baptiste Chavannes, revenus de Paris réclamer les droits des libres de couleur, sont exécutés au Cap",
+        "ht": "Yo egzekite Vensan Oje ak Jan-Batis Chavann Okap: yo te tounen soti Pari pou reklame dwa moun lib koulè yo"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1791.62,
+      "date": {
+        "en": "14 Aug 1791",
+        "fr": "14 août 1791",
+        "ht": "14 out 1791"
+      },
+      "label": {
+        "en": "Bois Caïman ceremony, by tradition",
+        "fr": "Cérémonie du Bois Caïman, selon la tradition",
+        "ht": "Seremoni Bwa Kayiman, dapre tradisyon an"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1791.645,
+      "date": {
+        "en": "22–23 Aug 1791",
+        "fr": "22-23 août 1791",
+        "ht": "22-23 out 1791"
+      },
+      "label": {
+        "en": "The enslaved of the Northern Plain rise",
+        "fr": "Les esclaves de la Plaine du Nord se soulèvent",
+        "ht": "Esklav Plèn di Nò yo leve kanpe"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1792.26,
+      "date": {
+        "en": "4 April 1792",
+        "fr": "4 avril 1792",
+        "ht": "4 avril 1792"
+      },
+      "label": {
+        "en": "Paris grants full citizenship to free people of colour, and sends the commissioners Sonthonax and Polverel to enforce it",
+        "fr": "Paris accorde la pleine citoyenneté aux libres de couleur et envoie les commissaires Sonthonax et Polverel pour l'imposer",
+        "ht": "Pari bay moun lib koulè yo tout dwa sitwayen, epi li voye komisè Sonthonax ak Polverel pou fè respekte l"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1792.72,
+      "date": {
+        "en": "21 Sept 1792",
+        "fr": "21 sept. 1792",
+        "ht": "21 sept 1792"
+      },
+      "label": {
+        "en": "France abolishes the monarchy and becomes a republic",
+        "fr": "La France abolit la royauté et devient une république",
+        "ht": "Lafrans aboli wayote a epi li vin yon repiblik"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1793.1,
+      "date": {
+        "en": "Feb – March 1793",
+        "fr": "Février – mars 1793",
+        "ht": "Fevriye – mas 1793"
+      },
+      "label": {
+        "en": "The Republic, which has executed Louis XVI, goes to war with Britain and Spain. Toussaint and other insurgent leaders fight on the Spanish side",
+        "fr": "La République, qui a exécuté Louis XVI, entre en guerre contre l'Angleterre et l'Espagne. Toussaint et d'autres chefs insurgés combattent dans le camp espagnol",
+        "ht": "Repiblik la, ki te egzekite Lwi XVI, antre nan lagè ak Angletè ak Espay. Tousen ak lòt chèf ensije yo goumen bò kote Espay"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1793.47,
+      "date": {
+        "en": "20–23 June 1793",
+        "fr": "20–23 juin 1793",
+        "ht": "20–23 jen 1793"
+      },
+      "label": {
+        "en": "Battle and burning of Cap-Français: the commissioners offer freedom to those who fight for the Republic",
+        "fr": "Bataille et incendie du Cap-Français : les commissaires offrent la liberté à ceux qui se battent pour la République",
+        "ht": "Batay ak dife Okap: komisè yo ofri libète bay moun ki goumen pou Repiblik la"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1793.66,
+      "date": {
+        "en": "29 Aug 1793",
+        "fr": "29 août 1793",
+        "ht": "29 out 1793"
+      },
+      "label": {
+        "en": "Sonthonax proclaims abolition in the North",
+        "fr": "Sonthonax proclame l'abolition dans le Nord",
+        "ht": "Sontonaks pwoklame abolisyon nan Nò"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1793.72,
+      "date": {
+        "en": "19–22 Sept 1793",
+        "fr": "19-22 sept. 1793",
+        "ht": "19-22 sept 1793"
+      },
+      "place": "jeremie",
+      "label": {
+        "en": "Planters hand Jérémie and the Môle Saint-Nicolas to the British",
+        "fr": "Des planteurs livrent Jérémie et le Môle Saint-Nicolas aux Britanniques",
+        "ht": "Plantè lage Jeremi ak Mòl Sen Nikola nan men Anglè yo"
+      }
+    },
+    {
+      "year": 1793.73,
+      "date": {
+        "en": "24 Sept 1793",
+        "fr": "24 sept. 1793",
+        "ht": "24 sept 1793"
+      },
+      "label": {
+        "en": "At Le Cap, Jean-Baptiste Belley, Jean-Baptiste Mills and Louis Dufay are elected to represent Saint-Domingue in the Convention",
+        "fr": "Au Cap, Jean-Baptiste Belley, Jean-Baptiste Mills et Louis Dufay sont élus pour représenter Saint-Domingue à la Convention",
+        "ht": "Okap, yo eli Jan-Batis Bele, Jan-Batis Mills ak Lwi Difay pou reprezante Sendomeng nan Konvansyon an"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1794.085,
+      "date": {
+        "en": "3 Feb 1794",
+        "fr": "3 févr. 1794",
+        "ht": "3 fevriye 1794"
+      },
+      "label": {
+        "en": "Belley, a Black man born on Gorée in Africa, takes his seat in the Convention as a deputy for Saint-Domingue",
+        "fr": "Belley, homme noir né à Gorée, en Afrique, prend place à la Convention comme député de Saint-Domingue",
+        "ht": "Bele, yon nonm nwa ki fèt Gore, ann Afrik, chita nan Konvansyon an kòm depite Sendomeng"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1794.09,
+      "date": {
+        "en": "4 Feb 1794",
+        "fr": "4 févr. 1794",
+        "ht": "4 fevr. 1794"
+      },
+      "label": {
+        "en": "The French Convention abolishes slavery",
+        "fr": "La Convention abolit l'esclavage",
+        "ht": "Konvansyon an aboli esklavaj"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1794.36,
+      "date": {
+        "en": "May 1794",
+        "fr": "mai 1794",
+        "ht": "me 1794"
+      },
+      "label": {
+        "en": "Toussaint Louverture joins the Republic",
+        "fr": "Toussaint Louverture passe à la République",
+        "ht": "Tousen Louvèti pase nan kan Repiblik la"
+      },
+      "place": "gonaives"
+    },
+    {
+      "year": 1794.42,
+      "date": {
+        "en": "4 Jun 1794",
+        "fr": "4 juin 1794",
+        "ht": "4 jen 1794"
+      },
+      "label": {
+        "en": "The British take Port-au-Prince",
+        "fr": "Les Anglais prennent Port-au-Prince",
+        "ht": "Anglè yo pran Pòtoprens"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1795.56,
+      "date": {
+        "en": "22 July 1795",
+        "fr": "22 juil. 1795",
+        "ht": "22 jiyè 1795"
+      },
+      "label": {
+        "en": "Treaty of Basel: Spain cedes Santo Domingo to France",
+        "fr": "Traité de Bâle : l'Espagne cède Santo Domingo à la France",
+        "ht": "Trete Bal: Espay bay Lafrans Santo Domingo"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1796.25,
+      "date": {
+        "en": "1 Apr 1796",
+        "fr": "1er avr. 1796",
+        "ht": "1ye avr. 1796"
+      },
+      "label": {
+        "en": "Toussaint made lieutenant-governor after the Villatte affair",
+        "fr": "Toussaint lieutenant au gouvernement après l'affaire Villatte",
+        "ht": "Tousen lyetnan gouvènman apre zafè Villatte la"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1797.65,
+      "date": {
+        "en": "24 Aug 1797",
+        "fr": "24 août 1797",
+        "ht": "24 out 1797"
+      },
+      "label": {
+        "en": "Toussaint has Sonthonax put on a ship for France",
+        "fr": "Toussaint fait embarquer Sonthonax pour la France",
+        "ht": "Tousen fè anbake Sonthonax pou Lafrans"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1798.665,
+      "date": {
+        "en": "31 Aug 1798",
+        "fr": "31 août 1798",
+        "ht": "31 out 1798"
+      },
+      "place": "mole",
+      "label": {
+        "en": "Secret convention between Maitland and Toussaint; the last British troops leave the Môle in October",
+        "fr": "Convention secrète entre Maitland et Toussaint ; les dernières troupes britanniques quittent le Môle en octobre",
+        "ht": "Konvansyon sekrè ant Maitland ak Tousen; dènye twoup anglè yo kite Mòl la an oktòb"
+      }
+    },
+    {
+      "year": 1798.82,
+      "date": {
+        "en": "27 Oct 1798",
+        "fr": "27 oct. 1798",
+        "ht": "27 okt. 1798"
+      },
+      "label": {
+        "en": "The agent Hédouville is driven out",
+        "fr": "L'agent Hédouville est chassé",
+        "ht": "Yo mete ajan Hédouville deyò"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1799.46,
+      "date": {
+        "en": "18 Jun 1799",
+        "fr": "18 juin 1799",
+        "ht": "18 jen 1799"
+      },
+      "label": {
+        "en": "The War of the South begins: Toussaint against Rigaud",
+        "fr": "Début de la guerre du Sud : Toussaint contre Rigaud",
+        "ht": "Lagè Sid la kòmanse: Tousen kont Rigo"
+      }
+    },
+    {
+      "year": 1799.49,
+      "date": {
+        "en": "26 Jun 1799",
+        "fr": "26 juin 1799",
+        "ht": "26 jen 1799"
+      },
+      "label": {
+        "en": "President Adams reopens American trade with Toussaint's ports",
+        "fr": "Le président Adams rouvre le commerce américain avec les ports de Toussaint",
+        "ht": "Prezidan Adams relouvri komès ameriken ak pò Tousen yo"
+      },
+      "world": "usa"
+    },
+    {
+      "year": 1799.86,
+      "date": {
+        "en": "9 Nov 1799",
+        "fr": "9 nov. 1799",
+        "ht": "9 nov 1799"
+      },
+      "label": {
+        "en": "Napoleon Bonaparte seizes power in Paris (18 Brumaire)",
+        "fr": "Napoléon Bonaparte prend le pouvoir à Paris (18 Brumaire)",
+        "ht": "Napoleyon Bonapat pran pouvwa a Pari (18 Brimè)"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1800.2,
+      "date": {
+        "en": "13 Mar 1800",
+        "fr": "13 mars 1800",
+        "ht": "13 mas 1800"
+      },
+      "label": {
+        "en": "Jacmel falls after a four-month siege",
+        "fr": "Jacmel tombe après quatre mois de siège",
+        "ht": "Jakmèl tonbe apre kat mwa syèj"
+      },
+      "place": "jacmel"
+    },
+    {
+      "year": 1800.58,
+      "date": {
+        "en": "Aug 1800",
+        "fr": "août 1800",
+        "ht": "out 1800"
+      },
+      "label": {
+        "en": "Rigaud has sailed; Toussaint enters Les Cayes",
+        "fr": "Rigaud s'est embarqué ; Toussaint entre aux Cayes",
+        "ht": "Rigo anbake; Tousen antre Okay"
+      },
+      "place": "cayes"
+    },
+    {
+      "year": 1800.78,
+      "date": {
+        "en": "12 Oct 1800",
+        "fr": "12 oct. 1800",
+        "ht": "12 okt. 1800"
+      },
+      "label": {
+        "en": "Toussaint's labour regulation: the estates under army discipline",
+        "fr": "Règlement de culture de Toussaint : les habitations sous discipline militaire",
+        "ht": "Règleman kilti Tousen an: bitasyon yo anba disiplin militè"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1801.07,
+      "date": {
+        "en": "27 Jan 1801",
+        "fr": "27 janv. 1801",
+        "ht": "27 janv. 1801"
+      },
+      "label": {
+        "en": "Toussaint enters Santo Domingo and ends slavery in the East",
+        "fr": "Toussaint entre à Santo Domingo et abolit l'esclavage dans l'Est",
+        "ht": "Tousen antre Santo Domingo e li fini ak esklavaj nan Lès"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1801.1,
+      "date": {
+        "en": "5 Feb 1801",
+        "fr": "5 févr. 1801",
+        "ht": "5 fev 1801"
+      },
+      "place": "sd",
+      "label": {
+        "en": "Toussaint convenes a Central Assembly of ten deputies to write a constitution",
+        "fr": "Toussaint convoque une Assemblée centrale de dix députés pour écrire une constitution",
+        "ht": "Tousen konvoke yon Asanble santral dis depite pou ekri yon konstitisyon"
+      }
+    },
+    {
+      "year": 1801.52,
+      "date": {
+        "en": "July 1801",
+        "fr": "Juil. 1801",
+        "ht": "Jiyè 1801"
+      },
+      "label": {
+        "en": "Toussaint's constitution: slavery abolished for ever",
+        "fr": "Constitution de Toussaint : l'esclavage aboli à jamais",
+        "ht": "Konstitisyon Tousen: esklavaj aboli pou tout tan"
+      }
+    },
+    {
+      "year": 1801.75,
+      "date": {
+        "en": "1 Oct 1801",
+        "fr": "1er oct. 1801",
+        "ht": "1ye okt. 1801"
+      },
+      "label": {
+        "en": "France and Britain sign preliminaries of peace in London",
+        "fr": "La France et l'Angleterre signent à Londres des préliminaires de paix",
+        "ht": "Lafrans ak Angletè siyen preliminè lapè nan Lonn"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1801.81,
+      "date": {
+        "en": "Oct–Nov 1801",
+        "fr": "oct.–nov. 1801",
+        "ht": "okt.–nov. 1801"
+      },
+      "label": {
+        "en": "Rising in the North; General Moyse is shot",
+        "fr": "Soulèvement dans le Nord ; le général Moyse est fusillé",
+        "ht": "Soulèvman nan Nò; yo fizye jeneral Moyse"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1801.88,
+      "date": {
+        "en": "18 Nov 1801",
+        "fr": "18 nov. 1801",
+        "ht": "18 nov 1801"
+      },
+      "world": "france",
+      "label": {
+        "en": "Bonaparte answers Toussaint's constitution: he sends Leclerc as captain-general, with an army",
+        "fr": "Bonaparte répond à la constitution de Toussaint : il envoie Leclerc comme capitaine général, avec une armée",
+        "ht": "Bonaparte reponn konstitisyon Tousen an: li voye Leclerc kòm kapitèn jeneral, ak yon lame"
+      }
+    },
+    {
+      "year": 1801.95,
+      "date": {
+        "en": "Dec 1801",
+        "fr": "déc. 1801",
+        "ht": "des. 1801"
+      },
+      "label": {
+        "en": "Leclerc's fleet sails from Brest",
+        "fr": "La flotte de Leclerc quitte Brest",
+        "ht": "Flòt Leclerc la kite Brès"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1802.09,
+      "date": {
+        "en": "Feb 1802",
+        "fr": "Févr. 1802",
+        "ht": "Fevr. 1802"
+      },
+      "label": {
+        "en": "Leclerc's expedition lands; Le Cap burns",
+        "fr": "L'expédition Leclerc débarque ; Le Cap brûle",
+        "ht": "Ekspedisyon Leklè debake; Okap boule"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1802.23,
+      "date": {
+        "en": "4–24 March 1802",
+        "fr": "4-24 mars 1802",
+        "ht": "4-24 mas 1802"
+      },
+      "label": {
+        "en": "Siege of Crête-à-Pierrot",
+        "fr": "Siège de la Crête-à-Pierrot",
+        "ht": "Syèj Lakrèt-a-Pyewo"
+      }
+    },
+    {
+      "year": 1802.385,
+      "date": {
+        "en": "20 May 1802",
+        "fr": "20 mai 1802",
+        "ht": "20 me 1802"
+      },
+      "label": {
+        "en": "Bonaparte's law keeps slavery where it was never abolished. Guadeloupe is put back in chains that summer",
+        "fr": "Une loi de Bonaparte maintient l'esclavage là où il n'a pas été aboli. La Guadeloupe y est remise l'été suivant",
+        "ht": "Yon lwa Bonapat kenbe esklavaj kote yo pa t janm aboli l. Nan ete a, yo remete Gwadloup nan chenn"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1802.43,
+      "date": {
+        "en": "7 June 1802",
+        "fr": "7 juin 1802",
+        "ht": "7 jen 1802"
+      },
+      "label": {
+        "en": "Toussaint Louverture is arrested and deported",
+        "fr": "Toussaint Louverture est arrêté et déporté",
+        "ht": "Yo arete Tousen Louvèti epi yo depòte l"
+      }
+    },
+    {
+      "year": 1803.27,
+      "date": {
+        "en": "7 April 1803",
+        "fr": "7 avril 1803",
+        "ht": "7 avril 1803"
+      },
+      "label": {
+        "en": "Toussaint dies at the Fort de Joux",
+        "fr": "Toussaint meurt au fort de Joux",
+        "ht": "Tousen mouri nan Fò de Jou"
+      }
+    },
+    {
+      "year": 1803.33,
+      "date": {
+        "en": "30 April 1803",
+        "fr": "30 avril 1803",
+        "ht": "30 avril 1803"
+      },
+      "label": {
+        "en": "Louisiana Purchase: his army dying in Saint-Domingue, Bonaparte sells Louisiana to the United States",
+        "fr": "Vente de la Louisiane : son armée décimée à Saint-Domingue, Bonaparte vend la Louisiane aux États-Unis",
+        "ht": "Vant Lwizyàn: lame l ap fin mouri Sendomeng, Bonapat vann Lwizyàn bay Etazini"
+      },
+      "world": "usa"
+    },
+    {
+      "year": 1803.38,
+      "date": {
+        "en": "May 1803",
+        "fr": "Mai 1803",
+        "ht": "Me 1803"
+      },
+      "label": {
+        "en": "Arcahaie: one command under Dessalines, one flag",
+        "fr": "Arcahaie : un seul commandement sous Dessalines, un seul drapeau",
+        "ht": "Akayè: yon sèl kòmandman anba Desalin, yon sèl drapo"
+      }
+    },
+    {
+      "year": 1803.88,
+      "date": {
+        "en": "18 Nov 1803",
+        "fr": "18 nov. 1803",
+        "ht": "18 nov. 1803"
+      },
+      "label": {
+        "en": "Battle of Vertières",
+        "fr": "Bataille de Vertières",
+        "ht": "Batay Vètyè"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1804,
+      "date": {
+        "en": "1 Jan 1804",
+        "fr": "1er janv. 1804",
+        "ht": "1ye janv. 1804"
+      },
+      "label": {
+        "en": "Independence is proclaimed at Gonaïves",
+        "fr": "L'indépendance est proclamée aux Gonaïves",
+        "ht": "Yo pwoklame endepandans Gonayiv"
+      },
+      "place": "gonaives"
+    },
+    {
+      "year": 1804.32,
+      "date": {
+        "en": "28 Apr 1804",
+        "fr": "28 avr. 1804",
+        "ht": "28 avr. 1804"
+      },
+      "label": {
+        "en": "Dessalines's proclamation after the killing of the French: “I have avenged America”",
+        "fr": "Proclamation de Dessalines après le massacre des Français : « J'ai vengé l'Amérique »",
+        "ht": "Pwoklamasyon Desalin apre masak Fransè yo: « Mwen vanje Lamerik »"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1804.77,
+      "date": {
+        "en": "8 Oct 1804",
+        "fr": "8 oct. 1804",
+        "ht": "8 okt. 1804"
+      },
+      "label": {
+        "en": "Dessalines is crowned emperor as Jacques I",
+        "fr": "Dessalines est couronné empereur sous le nom de Jacques Ier",
+        "ht": "Yo kouwone Desalin anperè sou non Jak Premye"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1805.24,
+      "date": {
+        "en": "28 Mar 1805",
+        "fr": "28 mars 1805",
+        "ht": "28 mas 1805"
+      },
+      "label": {
+        "en": "Dessalines lifts the siege of Santo Domingo",
+        "fr": "Dessalines lève le siège de Santo Domingo",
+        "ht": "Desalin leve syèj Santo Domingo"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1805.38,
+      "date": {
+        "en": "20 May 1805",
+        "fr": "20 mai 1805",
+        "ht": "20 me 1805"
+      },
+      "label": {
+        "en": "Imperial constitution: slavery abolished for ever, all Haitians named “Blacks”",
+        "fr": "Constitution impériale : l'esclavage aboli à jamais, tous les Haïtiens nommés « Noirs »",
+        "ht": "Konstitisyon enperyal: esklavaj aboli pou tout tan, tout Ayisyen rele « Nwa »"
+      }
+    },
+    {
+      "year": 1806.16,
+      "date": {
+        "en": "28 Feb 1806",
+        "fr": "28 févr. 1806",
+        "ht": "28 fev. 1806"
+      },
+      "label": {
+        "en": "The United States Congress suspends trade with independent Haiti",
+        "fr": "Le Congrès des États-Unis suspend le commerce avec Haïti indépendante",
+        "ht": "Kongrè Etazini sispann komès ak Ayiti endepandan"
+      },
+      "world": "usa"
+    },
+    {
+      "year": 1806.19,
+      "date": {
+        "en": "12 March 1806",
+        "fr": "12 mars 1806",
+        "ht": "12 mas 1806"
+      },
+      "label": {
+        "en": "Miranda raises his three-coloured flag on the Leander, off Jacmel",
+        "fr": "Miranda hisse son drapeau tricolore sur le Leander, devant Jacmel",
+        "ht": "Miranda monte drapo twa koulè li sou Leander, devan Jakmèl"
+      },
+      "place": "jacmel"
+    },
+    {
+      "year": 1806.79,
+      "date": {
+        "en": "17 Oct 1806",
+        "fr": "17 oct. 1806",
+        "ht": "17 okt. 1806"
+      },
+      "label": {
+        "en": "Dessalines is assassinated at Pont-Rouge",
+        "fr": "Dessalines est assassiné au Pont-Rouge",
+        "ht": "Yo asasinen Desalin nan Pon Wouj"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1806.99,
+      "date": {
+        "en": "27 Dec 1806",
+        "fr": "27 déc. 1806",
+        "ht": "27 des. 1806"
+      },
+      "label": {
+        "en": "Constitution of the Republic of Haiti at Port-au-Prince",
+        "fr": "Constitution de la République d'Haïti à Port-au-Prince",
+        "ht": "Konstitisyon Repiblik d Ayiti, Pòtoprens"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1807.13,
+      "date": {
+        "en": "1807",
+        "fr": "1807",
+        "ht": "1807"
+      },
+      "label": {
+        "en": "The country splits: Christophe in the north, Pétion in the south",
+        "fr": "Le pays se divise : Christophe au nord, Pétion au sud",
+        "ht": "Peyi a divize: Kristòf nan nò, Petyon nan sid"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1809.99,
+      "date": {
+        "en": "30 Dec 1809",
+        "fr": "30 déc. 1809",
+        "ht": "30 des. 1809"
+      },
+      "label": {
+        "en": "Pétion begins giving state land to soldiers and officers",
+        "fr": "Pétion commence à donner des terres de l'État aux soldats et aux officiers",
+        "ht": "Petyon kòmanse bay sòlda ak ofisye tè Leta"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1811.42,
+      "date": {
+        "en": "2 Jun 1811",
+        "fr": "2 juin 1811",
+        "ht": "2 jen 1811"
+      },
+      "label": {
+        "en": "Christophe is crowned King Henry I; Marie-Louise is queen",
+        "fr": "Christophe est couronné roi sous le nom de Henry Ier ; Marie-Louise est reine",
+        "ht": "Yo kouwone Kristòf wa sou non Anri Premye; Mari-Lwiz se rèn"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1812.45,
+      "date": {
+        "en": "15 Jun 1812",
+        "fr": "15 juin 1812",
+        "ht": "15 jen 1812"
+      },
+      "label": {
+        "en": "The king's army gives up the siege of Port-au-Prince",
+        "fr": "L'armée du roi abandonne le siège de Port-au-Prince",
+        "ht": "Lame wa a abandone syèj Pòtoprens"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1814.79,
+      "date": {
+        "en": "Oct 1814",
+        "fr": "Oct. 1814",
+        "ht": "Okt. 1814"
+      },
+      "label": {
+        "en": "Vastey's Le Système colonial dévoilé is printed at Cap-Henry",
+        "fr": "Le Système colonial dévoilé de Vastey est imprimé au Cap-Henry",
+        "ht": "Yo enprime Le Système colonial dévoilé Vastey a Okap Anri"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1814.87,
+      "date": {
+        "en": "Nov 1814",
+        "fr": "Nov. 1814",
+        "ht": "Nov. 1814"
+      },
+      "label": {
+        "en": "Agents of Louis XVIII in Haiti: Pétion offers an indemnity, Christophe tries one as a spy",
+        "fr": "Des agents de Louis XVIII en Haïti : Pétion offre une indemnité, Christophe en fait juger un comme espion",
+        "ht": "Ajan Lwi XVIII an Ayiti: Petyon ofri yon endamnite, Kristòf fè jije youn kòm espyon"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1816,
+      "date": {
+        "en": "Jan 1816",
+        "fr": "Janv. 1816",
+        "ht": "Janv. 1816"
+      },
+      "label": {
+        "en": "Pétion gives Bolívar arms and money, against a pledge to free the enslaved",
+        "fr": "Pétion donne armes et argent à Bolívar, contre la promesse de libérer les esclaves",
+        "ht": "Petyon bay Boliva zam ak lajan, kont pwomès pou l libere esklav yo"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1816.27,
+      "date": {
+        "en": "April 1816",
+        "fr": "Avril 1816",
+        "ht": "Avril 1816"
+      },
+      "label": {
+        "en": "Bolívar's expedition sails from Les Cayes",
+        "fr": "L'expédition de Bolívar part des Cayes",
+        "ht": "Ekspedisyon Boliva a kite Okay"
+      },
+      "place": "cayes"
+    },
+    {
+      "year": 1816.42,
+      "date": {
+        "en": "2 Jun 1816",
+        "fr": "2 juin 1816",
+        "ht": "2 jen 1816"
+      },
+      "label": {
+        "en": "The Republic's revised constitution: a president for life, asylum for Africans and Indians",
+        "fr": "Constitution révisée de la République : un président à vie, l'asile pour les Africains et les Indiens",
+        "ht": "Konstitisyon Repiblik la revize: yon prezidan pou tout lavi, azil pou Afriken ak Endyen"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1816.51,
+      "date": {
+        "en": "6 July 1816",
+        "fr": "6 juil. 1816",
+        "ht": "6 jiyè 1816"
+      },
+      "label": {
+        "en": "At Ocumare, Bolívar proclaims the emancipation of the slaves of Venezuela",
+        "fr": "À Ocumare, Bolívar proclame l'émancipation des esclaves du Venezuela",
+        "ht": "Nan Ocumare, Boliva pwoklame emansipasyon esklav Venezyela yo"
+      }
+    },
+    {
+      "year": 1818.24,
+      "date": {
+        "en": "29 Mar 1818",
+        "fr": "29 mars 1818",
+        "ht": "29 mas 1818"
+      },
+      "label": {
+        "en": "Pétion dies; Boyer is elected president",
+        "fr": "Pétion meurt ; Boyer est élu président",
+        "ht": "Petyon mouri; yo eli Bwaye prezidan"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1820.13,
+      "date": {
+        "en": "18 Feb 1820",
+        "fr": "18 févr. 1820",
+        "ht": "18 fev. 1820"
+      },
+      "label": {
+        "en": "End of Goman's thirteen-year rising in the Grande-Anse",
+        "fr": "Fin des treize ans d'insurrection de Goman dans la Grande-Anse",
+        "ht": "Fen trèz an ensireksyon Goman nan Grandans"
+      },
+      "place": "jeremie"
+    },
+    {
+      "year": 1820.77,
+      "date": {
+        "en": "8 Oct 1820",
+        "fr": "8 oct. 1820",
+        "ht": "8 okt. 1820"
+      },
+      "label": {
+        "en": "King Christophe dies; Boyer reunites Haiti",
+        "fr": "Mort du roi Christophe ; Boyer réunifie Haïti",
+        "ht": "Wa Kristòf mouri; Bwaye reyini Ayiti"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1820.8,
+      "date": {
+        "en": "18 Oct 1820",
+        "fr": "18 oct. 1820",
+        "ht": "18 okt. 1820"
+      },
+      "label": {
+        "en": "Vastey and the prince royal are killed at Le Cap",
+        "fr": "Vastey et le prince royal sont tués au Cap",
+        "ht": "Yo touye Vastey ak prens wayal la Okap"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1821.92,
+      "date": {
+        "en": "1 Dec 1821",
+        "fr": "1er déc. 1821",
+        "ht": "1ye des. 1821"
+      },
+      "label": {
+        "en": "Núñez de Cáceres proclaims the Independent State of Spanish Haiti",
+        "fr": "Núñez de Cáceres proclame l'État indépendant d'Haïti espagnol",
+        "ht": "Núñez de Cáceres pwoklame Eta endepandan Ayiti panyòl"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1822.11,
+      "date": {
+        "en": "9 Feb 1822",
+        "fr": "9 févr. 1822",
+        "ht": "9 fevr. 1822"
+      },
+      "label": {
+        "en": "Boyer enters Santo Domingo: one government for the whole island",
+        "fr": "Boyer entre à Santo Domingo : un seul gouvernement pour toute l'île",
+        "ht": "Bwaye antre Santo Domingo: yon sèl gouvènman pou tout zile a"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1824.54,
+      "date": {
+        "en": "15 July 1824",
+        "fr": "15 juil. 1824",
+        "ht": "15 jiyè 1824"
+      },
+      "label": {
+        "en": "Colombia declines the alliance proposed by Haiti",
+        "fr": "La Colombie décline l'alliance proposée par Haïti",
+        "ht": "Kolonbi refize alyans Ayiti pwopoze a"
+      }
+    },
+    {
+      "year": 1824.58,
+      "date": {
+        "en": "31 Jul 1824",
+        "fr": "31 juil. 1824",
+        "ht": "31 jiyè 1824"
+      },
+      "label": {
+        "en": "Paris: talks on recognition break off; Haiti had offered up to 100 million francs",
+        "fr": "Paris : rupture des négociations sur la reconnaissance ; Haïti avait offert jusqu'à 100 millions de francs",
+        "ht": "Pari: pale sou rekonesans lan kase; Ayiti te ofri jiska 100 milyon fran"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1825.29,
+      "date": {
+        "en": "17 April 1825",
+        "fr": "17 avril 1825",
+        "ht": "17 avril 1825"
+      },
+      "label": {
+        "en": "Ordinance of Charles X: 150 million francs for recognition",
+        "fr": "Ordonnance de Charles X : 150 millions de francs pour la reconnaissance",
+        "ht": "Òdonans Chal X: 150 milyon fran pou rekonesans"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1826.35,
+      "date": {
+        "en": "6 May 1826",
+        "fr": "6 mai 1826",
+        "ht": "6 me 1826"
+      },
+      "label": {
+        "en": "The Code Rural binds cultivators to the estates; the peasants do not obey it",
+        "fr": "Le Code rural attache les cultivateurs aux habitations ; les paysans ne s'y plient pas",
+        "ht": "Kòd riral la mare kiltivatè yo sou bitasyon; peyizan yo pa obeyi l"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1838.12,
+      "date": {
+        "en": "12 Feb 1838",
+        "fr": "12 févr. 1838",
+        "ht": "12 fevr. 1838"
+      },
+      "label": {
+        "en": "The indemnity is reduced to 90 million francs",
+        "fr": "L'indemnité est ramenée à 90 millions de francs",
+        "ht": "Yo desann endamnite a a 90 milyon fran"
+      }
+    },
+    {
+      "year": 1838.54,
+      "date": {
+        "en": "16 July 1838",
+        "fr": "16 juil. 1838",
+        "ht": "16 jiyè 1838"
+      },
+      "label": {
+        "en": "Juan Pablo Duarte founds La Trinitaria at Santo Domingo",
+        "fr": "Juan Pablo Duarte fonde La Trinitaria à Santo Domingo",
+        "ht": "Juan Pablo Duarte fonde La Trinitaria nan Santo Domingo"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1842.35,
+      "date": {
+        "en": "7 May 1842",
+        "fr": "7 mai 1842",
+        "ht": "7 me 1842"
+      },
+      "label": {
+        "en": "An earthquake destroys Cap-Haïtien; about 5,000 dead, writes Ardouin",
+        "fr": "Un séisme détruit le Cap-Haïtien ; environ 5 000 morts, écrit Ardouin",
+        "ht": "Yon tranblemanntè kraze Okap; anviwon 5 000 mò, dapre Ardouin"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1843.2,
+      "date": {
+        "en": "13 March 1843",
+        "fr": "13 mars 1843",
+        "ht": "13 mas 1843"
+      },
+      "label": {
+        "en": "Boyer abdicates after the rising of Praslin, having governed twenty-five years",
+        "fr": "Boyer abdique après le soulèvement de Praslin, au bout de vingt-cinq ans de pouvoir",
+        "ht": "Bwaye kite pouvwa a apre soulèvman Praslen an, apre vennsenkan"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1844.16,
+      "date": {
+        "en": "27 Feb 1844",
+        "fr": "27 févr. 1844",
+        "ht": "27 fevr. 1844"
+      },
+      "label": {
+        "en": "The east declares independence as the Dominican Republic",
+        "fr": "L'est proclame son indépendance : la République dominicaine",
+        "ht": "Lès la pwoklame endepandans li: Repiblik Dominikèn"
+      },
+      "place": "sd"
+    },
+    {
+      "year": 1844.24,
+      "date": {
+        "en": "30 March 1844",
+        "fr": "30 mars 1844",
+        "ht": "30 mas 1844"
+      },
+      "label": {
+        "en": "The Haitian army of the north is stopped at Santiago",
+        "fr": "L'armée haïtienne du Nord est arrêtée à Santiago",
+        "ht": "Yo kanpe lame ayisyen Nò a nan Santiago"
+      },
+      "place": "santiago"
+    },
+    {
+      "year": 1844.26,
+      "date": {
+        "en": "5 April 1844",
+        "fr": "5 avril 1844",
+        "ht": "5 avril 1844"
+      },
+      "label": {
+        "en": "Acaau and the “army of sufferers” take Les Cayes",
+        "fr": "Acaau et « l'armée souffrante » prennent Les Cayes",
+        "ht": "Akao ak « lame soufran » an pran Okay"
+      },
+      "place": "cayes"
+    },
+    {
+      "year": 1849.65,
+      "date": {
+        "en": "26 August 1849",
+        "fr": "26 août 1849",
+        "ht": "26 out 1849"
+      },
+      "label": {
+        "en": "President Soulouque is proclaimed Emperor Faustin I",
+        "fr": "Le président Soulouque est proclamé empereur sous le nom de Faustin Ier",
+        "ht": "Yo pwoklame prezidan Soulouk anperè sou non Fosten I"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1859.04,
+      "date": {
+        "en": "15 January 1859",
+        "fr": "15 janvier 1859",
+        "ht": "15 janvye 1859"
+      },
+      "label": {
+        "en": "Geffrard enters Port-au-Prince: the empire falls, the republic is restored",
+        "fr": "Geffrard entre à Port-au-Prince : l'empire tombe, la république est rétablie",
+        "ht": "Jefra antre Pòtoprens: anpi a tonbe, repiblik la tounen"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1860.24,
+      "date": {
+        "en": "28 March 1860",
+        "fr": "28 mars 1860",
+        "ht": "28 mas 1860"
+      },
+      "label": {
+        "en": "Concordat between Haiti and the Holy See",
+        "fr": "Concordat entre Haïti et le Saint-Siège",
+        "ht": "Konkòda ant Ayiti ak Vatikan"
+      }
+    },
+    {
+      "year": 1861.53,
+      "date": {
+        "en": "July 1861",
+        "fr": "juillet 1861",
+        "ht": "jiyè 1861"
+      },
+      "label": {
+        "en": "Spain, back in Santo Domingo, sends Admiral Rubalcava to demand an indemnity under the guns of his squadron",
+        "fr": "L'Espagne, revenue à Santo Domingo, envoie l'amiral Rubalcava exiger une indemnité sous les canons de son escadre",
+        "ht": "Espay, ki tounen Santo Domingo, voye amiral Rubalcava mande yon endemnite anba kanon eskad li"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1862.43,
+      "date": {
+        "en": "5 June 1862",
+        "fr": "5 juin 1862",
+        "ht": "5 jen 1862"
+      },
+      "label": {
+        "en": "The United States recognises Haiti, 58 years after its independence",
+        "fr": "Les États-Unis reconnaissent Haïti, 58 ans après son indépendance",
+        "ht": "Etazini rekonèt Ayiti, 58 an apre endepandans li"
+      },
+      "world": "usa"
+    },
+    {
+      "year": 1865.81,
+      "date": {
+        "en": "23 October 1865",
+        "fr": "23 octobre 1865",
+        "ht": "23 oktòb 1865"
+      },
+      "label": {
+        "en": "The British warship Bulldog fires on Cap-Haïtien, held by Salnave",
+        "fr": "Le navire de guerre britannique Bulldog tire sur le Cap-Haïtien, tenu par Salnave",
+        "ht": "Bato lagè britanik Bulldog tire sou Okap, ki nan men Salnav"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1870.04,
+      "date": {
+        "en": "15 January 1870",
+        "fr": "15 janvier 1870",
+        "ht": "15 janvye 1870"
+      },
+      "label": {
+        "en": "President Salnave is shot on the ruins of the National Palace after two years of civil war",
+        "fr": "Le président Salnave est fusillé sur les ruines du Palais national, après deux ans de guerre civile",
+        "ht": "Yo fizye prezidan Salnav sou dekonm Palè nasyonal la, apre dezan lagè sivil"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1872.44,
+      "date": {
+        "en": "11 June 1872",
+        "fr": "11 juin 1872",
+        "ht": "11 jen 1872"
+      },
+      "label": {
+        "en": "Captain Batsch seizes two Haitian warships until a German claim is paid",
+        "fr": "Le capitaine Batsch saisit deux navires de guerre haïtiens jusqu'au paiement d'une créance allemande",
+        "ht": "Kapitèn Batsch sezi de bato lagè ayisyen jiskaske yo peye yon dèt Alman ap reklame"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1879.81,
+      "date": {
+        "en": "23 October 1879",
+        "fr": "23 octobre 1879",
+        "ht": "23 oktòb 1879"
+      },
+      "label": {
+        "en": "Lysius Salomon is elected president; the Banque Nationale d'Haïti opens under him in 1881",
+        "fr": "Lysius Salomon est élu président ; la Banque Nationale d'Haïti ouvre sous lui en 1881",
+        "ht": "Yo eli Lysius Salomon prezidan; Bank Nasyonal d Ayiti louvri sou li an 1881"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1883.5,
+      "date": {
+        "en": "1880s",
+        "fr": "Années 1880",
+        "ht": "Ane 1880 yo"
+      },
+      "label": {
+        "en": "The indemnity is paid off; the loans taken to pay it run until 1947",
+        "fr": "L'indemnité est soldée ; les emprunts contractés pour la payer courent jusqu'en 1947",
+        "ht": "Endamnite a fin peye; prè yo te pran pou peye l yo dire jiska 1947"
+      }
+    },
+    {
+      "year": 1885.4,
+      "date": {
+        "en": "1885",
+        "fr": "1885",
+        "ht": "1885"
+      },
+      "label": {
+        "en": "Anténor Firmin publishes De l'égalité des races humaines in Paris",
+        "fr": "Anténor Firmin publie à Paris De l'égalité des races humaines",
+        "ht": "Anténor Firmin pibliye De l'égalité des races humaines nan Pari"
+      },
+      "world": "france"
+    },
+    {
+      "year": 1891.31,
+      "date": {
+        "en": "April 1891",
+        "fr": "avril 1891",
+        "ht": "avril 1891"
+      },
+      "label": {
+        "en": "Haiti refuses to lease the Môle Saint-Nicolas to the United States",
+        "fr": "Haïti refuse de louer le Môle Saint-Nicolas aux États-Unis",
+        "ht": "Ayiti refize lwe Etazini Mòl Sen Nikola"
+      },
+      "place": "mole"
+    },
+    {
+      "year": 1897.93,
+      "date": {
+        "en": "6 December 1897",
+        "fr": "6 décembre 1897",
+        "ht": "6 desanm 1897"
+      },
+      "label": {
+        "en": "The Lüders affair: two German warships give Haiti four hours to pay $20,000 and salute their flag",
+        "fr": "L'affaire Lüders : deux navires de guerre allemands donnent quatre heures à Haïti pour payer 20 000 dollars et saluer leur drapeau",
+        "ht": "Zafè Lüders: de bato lagè alman bay Ayiti kat è pou l peye 20 000 dola epi salye drapo yo"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1902.68,
+      "date": {
+        "en": "6 September 1902",
+        "fr": "6 septembre 1902",
+        "ht": "6 septanm 1902"
+      },
+      "label": {
+        "en": "Admiral Killick blows up the Crête-à-Pierrot rather than hand her to the German gunboat Panther",
+        "fr": "L'amiral Killick fait sauter la Crête-à-Pierrot plutôt que de la livrer à la canonnière allemande Panther",
+        "ht": "Amiral Killick fè Crête-à-Pierrot la sote pito l pa lage l bay kannonyè alman Panther"
+      },
+      "place": "gonaives"
+    },
+    {
+      "year": 1904.0,
+      "date": {
+        "en": "1 January 1904",
+        "fr": "1er janvier 1904",
+        "ht": "1ye janvye 1904"
+      },
+      "label": {
+        "en": "Centenary of independence; “La Dessalinienne” becomes the national anthem",
+        "fr": "Centenaire de l'indépendance ; « La Dessalinienne » devient l'hymne national",
+        "ht": "Santnè endepandans lan; « La Dessalinienne » vin im nasyonal la"
+      },
+      "place": "gonaives"
+    },
+    {
+      "year": 1908.2,
+      "date": {
+        "en": "15 March 1908",
+        "fr": "15 mars 1908",
+        "ht": "15 mas 1908"
+      },
+      "label": {
+        "en": "Massillon Coicou and his brothers are shot at Port-au-Prince",
+        "fr": "Massillon Coicou et ses frères sont fusillés à Port-au-Prince",
+        "ht": "Yo fizye Massillon Coicou ak frè l yo nan Pòtoprens"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1914.96,
+      "date": {
+        "en": "17 Dec 1914",
+        "fr": "17 déc. 1914",
+        "ht": "17 des. 1914"
+      },
+      "label": {
+        "en": "US Marines carry $500,000 in gold from Haiti's national bank to New York",
+        "fr": "Des Marines emportent à New York 500 000 dollars en or de la banque nationale d'Haïti",
+        "ht": "Marin ameriken pote 500 000 dola lò bank nasyonal Ayiti a ale Nouyòk"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1915.57,
+      "date": {
+        "en": "28 July 1915",
+        "fr": "28 juil. 1915",
+        "ht": "28 jiyè 1915"
+      },
+      "label": {
+        "en": "US Marines land at Port-au-Prince",
+        "fr": "Les Marines américains débarquent à Port-au-Prince",
+        "ht": "Marin ameriken yo debake Pòtoprens"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1915.71,
+      "date": {
+        "en": "16 Sept 1915",
+        "fr": "16 sept. 1915",
+        "ht": "16 sept. 1915"
+      },
+      "label": {
+        "en": "The Haitian-American Convention gives the United States the customs, the treasury and the police",
+        "fr": "La Convention haïtiano-américaine donne aux États-Unis les douanes, le Trésor et la police",
+        "ht": "Konvansyon ayisyano-ameriken an bay Etazini ladwann, kès Leta ak lapolis"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1915.88,
+      "date": {
+        "en": "17 Nov 1915",
+        "fr": "17 nov. 1915",
+        "ht": "17 nov. 1915"
+      },
+      "label": {
+        "en": "The Marines take Fort Rivière: the first Caco war ends",
+        "fr": "Les Marines prennent le Fort Rivière : fin de la première guerre des Cacos",
+        "ht": "Marin yo pran Fò Rivyè: premye lagè Kako yo fini"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1917.46,
+      "date": {
+        "en": "19 June 1917",
+        "fr": "19 juin 1917",
+        "ht": "19 jen 1917"
+      },
+      "label": {
+        "en": "The National Assembly, which refuses to let foreigners own land, is dissolved; no parliament sits until 1930",
+        "fr": "L'Assemblée nationale, qui refuse la propriété aux étrangers, est dissoute ; plus de parlement jusqu'en 1930",
+        "ht": "Yo kraze Asanble nasyonal la, ki refize kite etranje posede tè; pa gen palman ankò jouk 1930"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1918.45,
+      "date": {
+        "en": "12 June 1918",
+        "fr": "12 juin 1918",
+        "ht": "12 jen 1918"
+      },
+      "label": {
+        "en": "A constitution allowing foreigners to own land is adopted by plebiscite: 98,225 to 768",
+        "fr": "Une constitution ouvrant la propriété aux étrangers est adoptée par plébiscite : 98 225 voix contre 768",
+        "ht": "Yon konstitisyon ki kite etranje posede tè pase nan plebisit: 98 225 vwa kont 768"
+      }
+    },
+    {
+      "year": 1918.75,
+      "date": {
+        "en": "1 Oct 1918",
+        "fr": "1er oct. 1918",
+        "ht": "1ye okt. 1918"
+      },
+      "label": {
+        "en": "The corvée is ended by order; it goes on around Hinche, where the Cacos rise",
+        "fr": "La corvée est supprimée par ordre ; elle continue autour de Hinche, où les Cacos se soulèvent",
+        "ht": "Yo sispann kòve a ak yon lòd; li kontinye bò Ench, kote Kako yo leve"
+      }
+    },
+    {
+      "year": 1919.83,
+      "date": {
+        "en": "31 Oct 1919",
+        "fr": "31 oct. 1919",
+        "ht": "31 okt. 1919"
+      },
+      "label": {
+        "en": "Charlemagne Péralte, leader of the Cacos, is killed",
+        "fr": "Charlemagne Péralte, chef des Cacos, est tué",
+        "ht": "Yo touye Chalmay Peral, chèf Kako yo"
+      }
+    },
+    {
+      "year": 1920.38,
+      "date": {
+        "en": "19 May 1920",
+        "fr": "19 mai 1920",
+        "ht": "19 me 1920"
+      },
+      "label": {
+        "en": "Benoît Batraville is killed: the second Caco war ends",
+        "fr": "Benoît Batraville est tué : fin de la seconde guerre des Cacos",
+        "ht": "Yo touye Benwa Batravil: dezyèm lagè Kako yo fini"
+      }
+    },
+    {
+      "year": 1922.28,
+      "date": {
+        "en": "1922",
+        "fr": "1922",
+        "ht": "1922"
+      },
+      "label": {
+        "en": "General Russell becomes High Commissioner; Louis Borno is elected by the Council of State; the loan of 1922 is sold in New York",
+        "fr": "Le général Russell devient haut-commissaire ; Louis Borno est élu par le Conseil d'État ; l'emprunt de 1922 est placé à New York",
+        "ht": "Jeneral Russell vin o komisè; Konsèy Deta a eli Lwi Bòno; yo vann prè 1922 a Nouyòk"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1928.5,
+      "date": {
+        "en": "1928",
+        "fr": "1928",
+        "ht": "1928"
+      },
+      "label": {
+        "en": "Jean Price-Mars publishes Ainsi parla l'Oncle",
+        "fr": "Jean Price-Mars publie Ainsi parla l'Oncle",
+        "ht": "Jan Prismas pibliye Ainsi parla l'Oncle"
+      }
+    },
+    {
+      "year": 1929.83,
+      "date": {
+        "en": "31 Oct 1929",
+        "fr": "31 oct. 1929",
+        "ht": "31 okt. 1929"
+      },
+      "label": {
+        "en": "The students of Damien strike; within weeks the country follows",
+        "fr": "Les étudiants de Damien se mettent en grève ; en quelques semaines le pays suit",
+        "ht": "Etidyan Damyen yo fè grèv; nan kèk semèn peyi a suiv yo"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1929.93,
+      "date": {
+        "en": "6 Dec 1929",
+        "fr": "6 déc. 1929",
+        "ht": "6 des. 1929"
+      },
+      "label": {
+        "en": "Marines fire on protesting peasants at Marchaterre, near Les Cayes",
+        "fr": "Les Marines tirent sur des paysans qui manifestent à Marchaterre, près des Cayes",
+        "ht": "Marin yo tire sou peyizan k ap manifeste nan Machatè, toupre Okay"
+      },
+      "place": "cayes"
+    },
+    {
+      "year": 1930.88,
+      "date": {
+        "en": "18 Nov 1930",
+        "fr": "18 nov. 1930",
+        "ht": "18 nov. 1930"
+      },
+      "label": {
+        "en": "After the first legislative elections since 1917, Sténio Vincent is elected president",
+        "fr": "Après les premières élections législatives depuis 1917, Sténio Vincent est élu président",
+        "ht": "Apre premye eleksyon lejislatif depi 1917, yo eli Stenyo Vensan prezidan"
+      },
+      "place": "pap"
+    },
+    {
+      "year": 1934.51,
+      "date": {
+        "en": "5 July 1934",
+        "fr": "5 juillet 1934",
+        "ht": "5 jiyè 1934"
+      },
+      "label": {
+        "en": "President Franklin Roosevelt lands at Cap-Haïtien and announces the departure of the Marines",
+        "fr": "Le président Franklin Roosevelt débarque au Cap-Haïtien et annonce le départ des Marines",
+        "ht": "Prezidan Franklin Roosevelt debake Okap epi l anonse Marin yo prale"
+      },
+      "place": "cap"
+    },
+    {
+      "year": 1934.62,
+      "date": {
+        "en": "15 Aug 1934",
+        "fr": "15 août 1934",
+        "ht": "15 out 1934"
+      },
+      "label": {
+        "en": "The last Marines leave Haiti",
+        "fr": "Les derniers Marines quittent Haïti",
+        "ht": "Dènye Marin yo kite Ayiti"
+      }
+    }
+  ],
+  "polities": [
+    {
+      "id": "taino",
+      "color": "#6f9a3a",
+      "name": {
+        "en": "Taíno chiefdoms",
+        "fr": "Caciquats taïnos",
+        "ht": "Kasika tayino yo"
+      }
+    },
+    {
+      "id": "spain",
+      "color": "#d0a11e",
+      "name": {
+        "en": "Spain",
+        "fr": "Espagne",
+        "ht": "Espay"
+      }
+    },
+    {
+      "id": "france",
+      "color": "#3a5cae",
+      "name": {
+        "en": "France",
+        "fr": "France",
+        "ht": "Lafrans"
+      }
+    },
+    {
+      "id": "haiti",
+      "color": "#b3202c",
+      "name": {
+        "en": "Haiti",
+        "fr": "Haïti",
+        "ht": "Ayiti"
+      }
+    },
+    {
+      "id": "north",
+      "color": "#7b2d8e",
+      "name": {
+        "en": "State, then Kingdom of Haiti (Christophe)",
+        "fr": "État, puis Royaume d'Haïti (Christophe)",
+        "ht": "Eta, apre sa Wayòm Ayiti (Kristòf)"
+      }
+    },
+    {
+      "id": "republic",
+      "color": "#d0672a",
+      "name": {
+        "en": "Republic of Haiti (Pétion, Boyer)",
+        "fr": "République d'Haïti (Pétion, Boyer)",
+        "ht": "Repiblik Ayiti (Petyon, Bwaye)"
+      }
+    },
+    {
+      "id": "dominican",
+      "color": "#2e8b7a",
+      "name": {
+        "en": "Dominican Republic",
+        "fr": "République dominicaine",
+        "ht": "Repiblik Dominikèn"
+      }
+    },
+    {
+      "id": "haiti_us",
+      "color": "#6a5a6e",
+      "name": {
+        "en": "Haiti under US occupation",
+        "fr": "Haïti sous occupation américaine",
+        "ht": "Ayiti anba okipasyon ameriken"
+      }
+    },
+    {
+      "id": "dr_us",
+      "color": "#5f7f86",
+      "name": {
+        "en": "Dominican Republic under US occupation",
+        "fr": "République dominicaine sous occupation américaine",
+        "ht": "Repiblik Dominikèn anba okipasyon ameriken"
+      }
+    }
+  ],
+  "eras": [
+    {
+      "from": 1492,
+      "regions": {
+        "north": "taino",
+        "south": "taino",
+        "plateauN": "taino",
+        "plateauS": "taino",
+        "east": "taino"
+      },
+      "caption": {
+        "en": "The island of the Taíno. The Spanish conquest begins.",
+        "fr": "L'île des Taïnos. La conquête espagnole commence.",
+        "ht": "Zile Tayino yo. Konkèt espayòl la kòmanse."
+      }
+    },
+    {
+      "from": 1504,
+      "regions": {
+        "north": "spain",
+        "south": "spain",
+        "plateauN": "spain",
+        "plateauS": "spain",
+        "east": "spain"
+      },
+      "caption": {
+        "en": "Spanish Hispaniola. From the 1620s French buccaneers and planters settle the west coast.",
+        "fr": "Hispaniola espagnole. Dès les années 1620, boucaniers et planteurs français s'installent sur la côte ouest.",
+        "ht": "Ispayola espayòl. Depi ane 1620 yo, boukanye ak plantè fransè enstale sou kòt lwès la."
+      }
+    },
+    {
+      "from": 1697.72,
+      "regions": {
+        "north": "france",
+        "south": "france",
+        "plateauN": "spain",
+        "plateauS": "spain",
+        "east": "spain"
+      },
+      "caption": {
+        "en": "French Saint-Domingue in the west, Spanish Santo Domingo in the east.",
+        "fr": "Saint-Domingue française à l'ouest, Santo Domingo espagnole à l'est.",
+        "ht": "Sendomeng fransè nan lwès, Santo Domingo espayòl nan lès."
+      }
+    },
+    {
+      "from": 1795.56,
+      "regions": {
+        "north": "france",
+        "south": "france",
+        "plateauN": "france",
+        "plateauS": "france",
+        "east": "france"
+      },
+      "caption": {
+        "en": "The whole island is French on paper. Toussaint takes possession of the east in January 1801.",
+        "fr": "Toute l'île est française sur le papier. Toussaint prend possession de l'est en janvier 1801.",
+        "ht": "Tout zile a fransè sou papye. Tousen pran pati lès la an janvye 1801."
+      }
+    },
+    {
+      "from": 1804,
+      "regions": {
+        "north": "haiti",
+        "south": "haiti",
+        "plateauN": "haiti",
+        "plateauS": "haiti",
+        "east": "france"
+      },
+      "caption": {
+        "en": "Independent Haiti. A French garrison still holds Santo Domingo.",
+        "fr": "Haïti indépendante. Une garnison française tient encore Santo Domingo.",
+        "ht": "Ayiti endepandan. Yon ganizon fransè toujou kenbe Santo Domingo."
+      }
+    },
+    {
+      "from": 1807.13,
+      "regions": {
+        "north": "north",
+        "south": "republic",
+        "plateauN": "north",
+        "plateauS": "republic",
+        "east": "france"
+      },
+      "caption": {
+        "en": "Two Haitis: Christophe's state in the north, Pétion's republic in the south.",
+        "fr": "Deux Haïti : l'État de Christophe au nord, la république de Pétion au sud.",
+        "ht": "De Ayiti: Eta Kristòf la nan nò, repiblik Petyon an nan sid."
+      }
+    },
+    {
+      "from": 1809.5,
+      "regions": {
+        "north": "north",
+        "south": "republic",
+        "plateauN": "north",
+        "plateauS": "republic",
+        "east": "spain"
+      },
+      "caption": {
+        "en": "Two Haitis; the east is Spanish again from 1809.",
+        "fr": "Deux Haïti ; l'est redevient espagnol en 1809.",
+        "ht": "De Ayiti; lès la tounen espayòl an 1809."
+      }
+    },
+    {
+      "from": 1820.8,
+      "regions": {
+        "north": "republic",
+        "south": "republic",
+        "plateauN": "republic",
+        "plateauS": "republic",
+        "east": "spain"
+      },
+      "caption": {
+        "en": "Boyer reunites north and south.",
+        "fr": "Boyer réunifie le nord et le sud.",
+        "ht": "Bwaye reyini nò ak sid."
+      }
+    },
+    {
+      "from": 1822.11,
+      "regions": {
+        "north": "republic",
+        "south": "republic",
+        "plateauN": "republic",
+        "plateauS": "republic",
+        "east": "republic"
+      },
+      "caption": {
+        "en": "One government for the whole island, from Port-au-Prince, for twenty-two years.",
+        "fr": "Un seul gouvernement pour toute l'île, depuis Port-au-Prince, pendant vingt-deux ans.",
+        "ht": "Yon sèl gouvènman pou tout zile a, depi Pòtoprens, pandan venndezan."
+      }
+    },
+    {
+      "from": 1844.16,
+      "regions": {
+        "north": "haiti",
+        "south": "haiti",
+        "plateauN": "haiti",
+        "plateauS": "haiti",
+        "east": "dominican"
+      },
+      "caption": {
+        "en": "Haiti and the Dominican Republic.",
+        "fr": "Haïti et la République dominicaine.",
+        "ht": "Ayiti ak Repiblik Dominikèn."
+      }
+    },
+    {
+      "from": 1861.2,
+      "regions": {
+        "north": "haiti",
+        "south": "haiti",
+        "plateauN": "haiti",
+        "plateauS": "haiti",
+        "east": "spain"
+      },
+      "caption": {
+        "en": "Spain annexes the Dominican Republic again, until 1865.",
+        "fr": "L'Espagne annexe de nouveau la République dominicaine, jusqu'en 1865.",
+        "ht": "Espay anekse Repiblik Dominikèn ankò, jiska 1865."
+      }
+    },
+    {
+      "from": 1865.5,
+      "regions": {
+        "north": "haiti",
+        "south": "haiti",
+        "plateauN": "haiti",
+        "plateauS": "haiti",
+        "east": "dominican"
+      },
+      "caption": {
+        "en": "Haiti and the Dominican Republic.",
+        "fr": "Haïti et la République dominicaine.",
+        "ht": "Ayiti ak Repiblik Dominikèn."
+      }
+    },
+    {
+      "from": 1915.57,
+      "regions": {
+        "north": "haiti_us",
+        "south": "haiti_us",
+        "plateauN": "haiti_us",
+        "plateauS": "haiti_us",
+        "east": "dominican"
+      },
+      "caption": {
+        "en": "US Marines occupy Haiti.",
+        "fr": "Les Marines américains occupent Haïti.",
+        "ht": "Marin ameriken yo okipe Ayiti."
+      }
+    },
+    {
+      "from": 1916.4,
+      "regions": {
+        "north": "haiti_us",
+        "south": "haiti_us",
+        "plateauN": "haiti_us",
+        "plateauS": "haiti_us",
+        "east": "dr_us"
+      },
+      "caption": {
+        "en": "The United States occupies both countries of the island.",
+        "fr": "Les États-Unis occupent les deux pays de l'île.",
+        "ht": "Etazini okipe toude peyi zile a."
+      }
+    },
+    {
+      "from": 1924.7,
+      "regions": {
+        "north": "haiti_us",
+        "south": "haiti_us",
+        "plateauN": "haiti_us",
+        "plateauS": "haiti_us",
+        "east": "dominican"
+      },
+      "caption": {
+        "en": "The Marines leave the Dominican Republic in 1924; Haiti remains occupied.",
+        "fr": "Les Marines quittent la République dominicaine en 1924 ; Haïti reste occupée.",
+        "ht": "Marin yo kite Repiblik Dominikèn an 1924; Ayiti rete okipe."
+      }
+    },
+    {
+      "from": 1934.62,
+      "regions": {
+        "north": "haiti",
+        "south": "haiti",
+        "plateauN": "haiti",
+        "plateauS": "haiti",
+        "east": "dominican"
+      },
+      "caption": {
+        "en": "The occupation of Haiti ends.",
+        "fr": "L'occupation d'Haïti prend fin.",
+        "ht": "Okipasyon Ayiti a fini."
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "cap",
+      "lon": -72.2,
+      "lat": 19.76,
+      "names": [
+        {
+          "from": 1670,
+          "name": "Cap-Français"
+        },
+        {
+          "from": 1804,
+          "name": "Cap-Haïtien"
+        }
+      ]
+    },
+    {
+      "id": "navidad",
+      "lon": -72.02,
+      "lat": 19.69,
+      "names": [
+        {
+          "from": 1492.98,
+          "name": "La Navidad"
+        },
+        {
+          "from": 1494,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "id": "pap",
+      "lon": -72.34,
+      "lat": 18.55,
+      "names": [
+        {
+          "from": 1749,
+          "name": "Port-au-Prince"
+        }
+      ]
+    },
+    {
+      "id": "sd",
+      "lon": -69.9,
+      "lat": 18.47,
+      "names": [
+        {
+          "from": 1496,
+          "name": "Santo Domingo"
+        }
+      ]
+    },
+    {
+      "id": "gonaives",
+      "lon": -72.68,
+      "lat": 19.45,
+      "names": [
+        {
+          "from": 1700,
+          "name": "Gonaïves"
+        }
+      ]
+    },
+    {
+      "id": "cayes",
+      "lon": -73.75,
+      "lat": 18.2,
+      "names": [
+        {
+          "from": 1726,
+          "name": "Les Cayes"
+        }
+      ]
+    },
+    {
+      "id": "jeremie",
+      "lon": -74.12,
+      "lat": 18.65,
+      "names": [
+        {
+          "from": 1756,
+          "name": "Jérémie"
+        }
+      ]
+    },
+    {
+      "id": "mole",
+      "lon": -73.38,
+      "lat": 19.8,
+      "names": [
+        {
+          "from": 1492.93,
+          "name": "Môle Saint-Nicolas"
+        }
+      ]
+    },
+    {
+      "id": "jacmel",
+      "lon": -72.53,
+      "lat": 18.23,
+      "names": [
+        {
+          "from": 1698,
+          "name": "Jacmel"
+        }
+      ]
+    },
+    {
+      "id": "santiago",
+      "lon": -70.7,
+      "lat": 19.45,
+      "names": [
+        {
+          "from": 1504,
+          "name": "Santiago"
+        }
+      ]
+    },
+    {
+      "id": "tortue",
+      "lon": -72.8,
+      "lat": 20.04,
+      "names": [
+        {
+          "from": 1625,
+          "name": "La Tortue"
+        },
+        {
+          "from": 1697,
+          "name": ""
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "port-au-prince-bellin-1764",
+      "place": "pap",
+      "from": 1749,
+      "focus": [
+        0.31,
+        0.55
+      ]
+    },
+    {
+      "id": "port-au-prince-poirson-1804",
+      "place": "pap",
+      "from": 1790,
+      "focus": [
+        0.5,
+        0.43
+      ]
+    },
+    {
+      "id": "ville-du-cap-bellin-1764",
+      "place": "cap",
+      "from": 1670,
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "id": "cap-francais-phelipeau-1785",
+      "place": "cap",
+      "from": 1785,
+      "focus": [
+        0.42,
+        0.52
+      ]
+    },
+    {
+      "id": "rainsford-plan-cape-francois-1805",
+      "place": "cap",
+      "from": 1802,
+      "focus": [
+        0.45,
+        0.45
+      ]
+    }
+  ],
+  "far": [
+    {
+      "id": "goree",
+      "name": {
+        "en": "Gorée",
+        "fr": "Gorée",
+        "ht": "Gore"
+      },
+      "where": {
+        "en": "Senegal",
+        "fr": "Sénégal",
+        "ht": "Senegal"
+      },
+      "km": 5800,
+      "at": [
+        -68.62,
+        19.42
+      ],
+      "capsule": "belley"
+    }
+  ]
+}

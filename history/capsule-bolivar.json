@@ -1,0 +1,805 @@
+{
+  "id": "bolivar",
+  "years": "1806–1826",
+  "from": 1806,
+  "to": 1826,
+  "chapter": "6",
+  "icon": "quill",
+  "heroes": [
+    "bolivar",
+    "petion",
+    "marion",
+    "boyer"
+  ],
+  "title": {
+    "en": "Bolívar in Haiti",
+    "fr": "Bolívar en Haïti",
+    "ht": "Boliva ann Ayiti"
+  },
+  "teaser": {
+    "en": "At the end of 1815 a beaten Venezuelan general lands at Les Cayes. President Pétion gives him muskets, powder, a printing press and ships, and asks one thing in return: the freedom of the enslaved. Ten years later the republics he helped to found hold their congress without Haiti.",
+    "fr": "Fin 1815, un général vénézuélien vaincu débarque aux Cayes. Le président Pétion lui donne des fusils, de la poudre, une presse et des navires, et demande une seule chose en retour : la liberté des esclaves. Dix ans plus tard, les républiques qu'il a aidé à fonder tiennent leur congrès sans Haïti.",
+    "ht": "Nan fen 1815, yon jeneral venezyelyen ki pèdi lagè debake Okay. Prezidan Petyon ba li fizi, poud, yon près ak bato, epi li mande yon sèl bagay an retou: libète esklav yo. Dizan pita, repiblik li ede fonde yo fè kongrè yo san Ayiti."
+  },
+  "slides": [
+    {
+      "art": "bol-01-leander-jacmel",
+      "motif": "flag",
+      "mood": "day",
+      "date": {
+        "en": "February–March 1806",
+        "fr": "Février-mars 1806",
+        "ht": "Fevriye-mas 1806"
+      },
+      "place": {
+        "en": "The roads of Jacmel",
+        "fr": "Rade de Jacmel",
+        "ht": "Rad Jakmèl"
+      },
+      "title": {
+        "en": "1806: Miranda raises his colours off Jacmel",
+        "fr": "1806 : Miranda hisse ses couleurs devant Jacmel",
+        "ht": "1806: Miranda monte koulè li devan Jakmèl"
+      },
+      "lines": [
+        {
+          "en": "In February 1806 the ship Leander, out of New York, anchors off Jacmel. On board is Francisco de Miranda of Caracas, with some 200 volunteers recruited in the United States. He means to take Venezuela from Spain.",
+          "fr": "En février 1806, le navire Leander, parti de New York, mouille devant Jacmel. À son bord, Francisco de Miranda, de Caracas, et quelque 200 volontaires recrutés aux États-Unis. Il veut enlever le Venezuela à l'Espagne.",
+          "ht": "An fevriye 1806, bato Leander, ki soti New York, jete lank devan Jakmèl. Abò l gen Francisco de Miranda, moun Karakas, ak anviwon 200 volontè li rekrite Etazini. Li vle rache Venezyela nan men Espay."
+        },
+        {
+          "en": "Haiti has been independent for two years. The historian Thomas Madiou writes that the emperor Jean-Jacques Dessalines orders General Magloire Ambroise, at Jacmel, to receive Miranda, to supply him with arms and munitions and to let him recruit young Haitians.",
+          "fr": "Haïti est indépendante depuis deux ans. L'historien Thomas Madiou écrit que l'empereur Jean-Jacques Dessalines ordonne au général Magloire Ambroise, à Jacmel, d'accueillir Miranda, de lui fournir armes et munitions et de le laisser recruter de jeunes Haïtiens.",
+          "ht": "Ayiti endepandan depi dezan. Istoryen Thomas Madiou ekri anperè Jan-Jak Desalin bay jeneral Magloire Ambroise, nan Jakmèl, lòd pou l resevwa Miranda, ba li zam ak minisyon epi kite l rekrite jèn Ayisyen."
+        },
+        {
+          "en": "On 12 March 1806 James Biggs, an officer of the expedition, notes on board: “This day the Columbian colours were displayed on board for the first time.” The flags of Venezuela, Colombia and Ecuador descend from this ensign of three colours.",
+          "fr": "Le 12 mars 1806, James Biggs, officier de l'expédition, note à bord que les couleurs « colombiennes » sont déployées ce jour-là pour la première fois. Les drapeaux du Venezuela, de la Colombie et de l'Équateur descendent de ce pavillon à trois couleurs.",
+          "ht": "12 mas 1806, James Biggs, yon ofisye ekspedisyon an, ekri abò bato a se jou sa a yo deplwaye koulè « kolonbyen » yo pou premye fwa. Drapo Venezyela, Kolonbi ak Ekwatè soti nan paviyon twa koulè sa a."
+        },
+        {
+          "en": "Miranda sails on 28 March with the Leander and two hired schooners, the Bee and the Bacchus. The landing in Venezuela fails. Ten years later another man of Caracas comes to the same southern coast.",
+          "fr": "Miranda appareille le 28 mars avec le Leander et deux goélettes louées, la Bee et le Bacchus. Le débarquement au Venezuela échoue. Dix ans plus tard, un autre homme de Caracas arrive sur la même côte du Sud.",
+          "ht": "Miranda leve lank 28 mas ak Leander epi de gwelèt li lwe, Bee ak Bacchus. Debakman nan Venezyela a echwe. Dizan pita, yon lòt moun Karakas rive sou menm kòt Sid la."
+        }
+      ],
+      "more": [
+        {
+          "en": "Biggs's letters were printed at Boston in 1808. He writes of the flag: “This ensign is formed of the three primary colours which predominate in the rainbow.” He describes a flag hoisted on a ship, with a gun fired and toasts drunk, not a ceremony on shore. The dates of the anchoring (18–19 February), of the officers' oath (24 March) and of the sailing (28 March) are those established from Biggs and the other journals by Ildefonso Méndez Salcedo in 2007.",
+          "fr": "Les lettres de Biggs sont imprimées à Boston en 1808. Il écrit que le pavillon est formé des trois couleurs primaires qui dominent dans l'arc-en-ciel. Il décrit un pavillon hissé sur un navire, un coup de canon et des toasts, non une cérémonie à terre. Les dates du mouillage (18-19 février), du serment des officiers (24 mars) et du départ (28 mars) sont celles qu'établit Ildefonso Méndez Salcedo en 2007 d'après Biggs et les autres journaux de bord.",
+          "ht": "Lèt Biggs yo enprime Boston an 1808. Li ekri paviyon an fèt ak twa koulè prensipal ki domine nan lakansyèl. Li dekri yon paviyon yo monte sou yon bato, yon kout kanno ak vè yo leve, pa yon seremoni atè. Dat lank lan (18-19 fevriye), dat sèman ofisye yo (24 mas) ak dat depa a (28 mas) se sa Ildefonso Méndez Salcedo etabli an 2007 dapre Biggs ak lòt jounal abò yo."
+        },
+        {
+          "en": "That the flag was sewn at Jacmel, and that Alexandre Pétion advised Miranda, is tradition. François Dalencour, who defends Pétion's part, himself writes “según todas las probabilidades”. Madiou names Dessalines, not Pétion, and puts the sailing “dans les premiers jours de Mars”.",
+          "fr": "Que le drapeau ait été cousu à Jacmel, et qu'Alexandre Pétion ait conseillé Miranda, relève de la tradition. François Dalencour, qui défend le rôle de Pétion, écrit lui-même « según todas las probabilidades ». Madiou nomme Dessalines, non Pétion, et place le départ « dans les premiers jours de Mars ».",
+          "ht": "Lè yo di drapo a te koud Jakmèl, epi Alexandre Pétion te konseye Miranda, se tradisyon. François Dalencour, ki defann wòl Petyon, ekri li menm « según todas las probabilidades ». Madiou nonmen Desalin, pa Petyon, e li mete depa a « dans les premiers jours de Mars »."
+        }
+      ],
+      "hero": "dessalines",
+      "archive": [
+        "miranda-biggs-title-1808"
+      ],
+      "disputed": [
+        0
+      ],
+      "src": [
+        "biggs",
+        "mendez",
+        "madiou3",
+        "dalencour"
+      ]
+    },
+    {
+      "art": "bol-02-cayes-refugees",
+      "motif": "fleet",
+      "mood": "dusk",
+      "date": {
+        "en": "December 1815 – January 1816",
+        "fr": "Décembre 1815 – janvier 1816",
+        "ht": "Desanm 1815 – janvye 1816"
+      },
+      "place": {
+        "en": "Les Cayes",
+        "fr": "Les Cayes",
+        "ht": "Okay"
+      },
+      "title": {
+        "en": "Winter 1815: Les Cayes takes in the defeated of Cartagena",
+        "fr": "Hiver 1815 : les Cayes accueillent les vaincus de Carthagène",
+        "ht": "Ivè 1815: Okay resevwa moun ki pèdi Katajèn yo"
+      },
+      "lines": [
+        {
+          "en": "In December 1815 Cartagena de Indias, the last great port of the insurgents of New Granada, falls to the Spanish army of General Pablo Morillo. Those who can leave by sea. On 6 January 1816 the squadron of Commodore Louis Aury, ten ships, reaches Les Cayes.",
+          "fr": "En décembre 1815, Carthagène des Indes, dernier grand port des insurgés de la Nouvelle-Grenade, tombe devant l'armée espagnole du général Pablo Morillo. Ceux qui le peuvent partent par mer. Le 6 janvier 1816, l'escadre du commodore Louis Aury, dix navires, atteint les Cayes.",
+          "ht": "An desanm 1815, Katajèn dèzEnd, dènye gwo pò ensije Nouvèl Grenad yo, tonbe devan lame espayòl jeneral Pablo Morillo. Moun ki kapab pati sou lanmè. 6 janvye 1816, eskad komodò Louis Aury a, dis bato, rive Okay."
+        },
+        {
+          "en": "It carries officers and, writes the historian Beaubrun Ardouin, “numerous families” who lack everything. The historian Ada Ferrer counts as many as 600 families of the independence party at Les Cayes that winter.",
+          "fr": "Elle porte des officiers et, écrit l'historien Beaubrun Ardouin, « de nombreuses familles » qui manquent de tout. L'historienne Ada Ferrer compte jusqu'à 600 familles du parti de l'indépendance aux Cayes cet hiver-là.",
+          "ht": "Li pote ofisye epi, jan istoryen Beaubrun Ardouin ekri, « de nombreuses familles » ki manke tout bagay. Istoryèn Ada Ferrer konte jiska 600 fanmi pati endepandans lan Okay ivè sa a."
+        },
+        {
+          "en": "Simón Bolívar, thirty-two, of Caracas, twice driven out of Venezuela, has come from Jamaica a few days before them. He lands at Les Cayes in the last days of December 1815.",
+          "fr": "Simón Bolívar, trente-deux ans, de Caracas, deux fois chassé du Venezuela, est venu de la Jamaïque quelques jours avant eux. Il débarque aux Cayes dans les derniers jours de décembre 1815.",
+          "ht": "Simón Bolívar, trannde zan, moun Karakas, yo chase l de fwa nan Venezyela, soti Jamayik kèk jou anvan yo. Li debake Okay nan dènye jou desanm 1815."
+        },
+        {
+          "en": "The town takes them in. General Ignace Marion commands the district. On 26 January President Alexandre Pétion orders him to give the refugees a daily ration of bread and salt meat: “It is an act of humanity, worthy of the government of the Republic.”",
+          "fr": "La ville les accueille. Le général Ignace Marion commande l'arrondissement. Le 26 janvier, le président Alexandre Pétion lui ordonne de donner aux réfugiés une ration quotidienne de pain et de salaison : « C'est un acte d'humanité, digne du gouvernement de la République. »",
+          "ht": "Vil la resevwa yo. Jeneral Ignace Marion kòmande awondisman an. 26 janvye, prezidan Alexandre Pétion ba li lòd pou l bay refijye yo yon rasyon pen ak vyann sale chak jou: « C'est un acte d'humanité, digne du gouvernement de la République. »"
+        }
+      ],
+      "more": [
+        {
+          "en": "Ardouin (vol. 8, pp. 180–183) and Daniel O'Leary, Bolívar's aide-de-camp in later years, agree on “the last days of December” for Bolívar and on 6 January for the squadron. The Spanish Wikipedia gives 24 December for the landing; we did not find the document behind that day.",
+          "fr": "Ardouin (t. 8, p. 180-183) et Daniel O'Leary, aide de camp de Bolívar dans les années suivantes, s'accordent sur « les derniers jours de décembre » pour Bolívar et sur le 6 janvier pour l'escadre. Wikipédia en espagnol donne le 24 décembre pour le débarquement ; nous n'avons pas trouvé le document qui fonde ce jour.",
+          "ht": "Ardouin (t. 8, p. 180-183) ak Daniel O'Leary, èd de kan Bolívar nan ane ki vin apre yo, dakò sou « dènye jou desanm » pou Bolívar ak sou 6 janvye pou eskad la. Wikipedya an espayòl bay 24 desanm pou debakman an; nou pa jwenn dokiman ki dèyè jou sa a."
+        },
+        {
+          "en": "Senator Marion aîné wrote an account of these months in 1842, printed at Port-au-Prince by Joseph Courtois. We read it in the Spanish translation published at Caracas in 1876. He says the people of Les Cayes housed the refugees and that the rations lasted three months.",
+          "fr": "Le sénateur Marion aîné écrit en 1842 un récit de ces mois, imprimé à Port-au-Prince chez Joseph Courtois. Nous l'avons lu dans la traduction espagnole publiée à Caracas en 1876. Il dit que les habitants des Cayes logent les réfugiés et que les rations durent trois mois.",
+          "ht": "Senatè Marion aîné ekri an 1842 yon istwa mwa sa yo, Joseph Courtois enprime l Pòtoprens. Nou li l nan tradiksyon espayòl ki parèt Karakas an 1876. Li di moun Okay bay refijye yo kote pou yo rete e rasyon yo dire twa mwa."
+        }
+      ],
+      "hero": "marion",
+      "src": [
+        "ardouin8",
+        "oleary",
+        "blanco",
+        "ferrer",
+        "wikies"
+      ]
+    },
+    {
+      "art": "bol-03-one-condition",
+      "motif": "dawn",
+      "mood": "day",
+      "date": {
+        "en": "January 1816",
+        "fr": "Janvier 1816",
+        "ht": "Janvye 1816"
+      },
+      "place": {
+        "en": "Port-au-Prince, the president's house",
+        "fr": "Port-au-Prince, chez le président",
+        "ht": "Pòtoprens, lakay prezidan an"
+      },
+      "title": {
+        "en": "January 1816: Pétion sets one condition",
+        "fr": "Janvier 1816 : Pétion pose une seule condition",
+        "ht": "Janvye 1816: Petyon mete yon sèl kondisyon"
+      },
+      "lines": [
+        {
+          "en": "Bolívar goes up to Port-au-Prince at the turn of the year. Robert Sutherland, a British merchant of the town, opens doors for him: O'Leary writes that he was “of much use” to him. By 4 January, says Ardouin, Pétion has already seen Bolívar.",
+          "fr": "Bolívar monte à Port-au-Prince au tournant de l'année. Robert Sutherland, négociant britannique de la ville, lui ouvre les portes : O'Leary écrit qu'il lui fut « de mucha utilidad ». Le 4 janvier, dit Ardouin, « Pétion avait déjà vu Bolivar ».",
+          "ht": "Bolívar monte Pòtoprens nan chanjman ane a. Robert Sutherland, yon negosyan britanik nan vil la, louvri pòt pou li: O'Leary ekri li te « de mucha utilidad » pou li. 4 janvye, dapre Ardouin, « Pétion avait déjà vu Bolivar »."
+        },
+        {
+          "en": "Pétion has been president of the Republic of Haiti since 1807. He governs the West and the South; Henry Christophe is king in the North. France has not given up its claim to the country, and no power recognises it.",
+          "fr": "Pétion est président de la République d'Haïti depuis 1807. Il gouverne l'Ouest et le Sud ; Henry Christophe est roi dans le Nord. La France n'a pas renoncé à ses prétentions sur le pays, et aucune puissance ne le reconnaît.",
+          "ht": "Petyon se prezidan Repiblik d Ayiti depi 1807. Li gouvène Lwès ak Sid; Anri Kristòf se wa nan Nò. Lafrans pa janm lage pretansyon l sou peyi a, e okenn pwisans pa rekonèt li."
+        },
+        {
+          "en": "He promises arms and asks one thing. In Ardouin's words, Bolívar must promise to proclaim “the general liberty of all the slaves of the province of Venezuela and of all others that he should succeed in uniting under the flags of independence”.",
+          "fr": "Il promet des armes et demande une chose. Selon les mots d'Ardouin, Bolívar doit promettre de proclamer « la liberté générale de tous les esclaves de la province de Venezuela et de toutes autres qu'il réussirait à réunir sous les drapeaux de l'indépendance ».",
+          "ht": "Li pwomèt zam epi li mande yon sèl bagay. Dapre mo Ardouin, Bolívar dwe pwomèt pou l pwoklame « la liberté générale de tous les esclaves de la province de Venezuela et de toutes autres qu'il réussirait à réunir sous les drapeaux de l'indépendance »."
+        },
+        {
+          "en": "Bolívar, born into a family of planters and slave-owners, agrees. Ada Ferrer names a second promise: captives found on slave ships taken as prizes are to be brought to Haiti.",
+          "fr": "Bolívar, né dans une famille de planteurs propriétaires d'esclaves, accepte. Ada Ferrer nomme une seconde promesse : les captifs trouvés sur les navires négriers pris en mer seront conduits en Haïti.",
+          "ht": "Bolívar, ki fèt nan yon fanmi plantè ki te gen esklav, dakò. Ada Ferrer nonmen yon dezyèm pwomès: kaptif yo jwenn sou bato negriye yo kenbe sou lanmè, y ap mennen yo ann Ayiti."
+        }
+      ],
+      "more": [
+        {
+          "en": "No minute of the meetings is known to us. The condition is reported by Ardouin (vol. 8, p. 184), who knew the men of Pétion's government, by Senator Marion aîné, and it is confirmed by Bolívar's own letter of 8 February 1816, which speaks of “the decrees that I must issue for the liberty of the slaves”. The Spanish Wikipedia dates the first interview 2 January.",
+          "fr": "Nous ne connaissons aucun procès-verbal de ces entretiens. La condition est rapportée par Ardouin (t. 8, p. 184), qui a connu les hommes du gouvernement de Pétion, par le sénateur Marion aîné, et elle est confirmée par la lettre de Bolívar du 8 février 1816, qui parle des « décrets que je dois expédier pour la liberté des esclaves ». Wikipédia en espagnol date la première entrevue du 2 janvier.",
+          "ht": "Nou pa konnen okenn pwosè vèbal reyinyon sa yo. Se Ardouin (t. 8, p. 184), ki te konnen mesye gouvènman Petyon yo, ak senatè Marion aîné ki rapòte kondisyon an, e lèt Bolívar 8 fevriye 1816 la konfime l: li pale de « décrets que je dois expédier pour la liberté des esclaves ». Wikipedya an espayòl mete premye rankont lan 2 janvye."
+        },
+        {
+          "en": "The reference on the subject is Paul Verna, Pétion y Bolívar (Caracas, 1969). We could not open it; we cite it only through Ada Ferrer and Daniel Gutiérrez Ardila.",
+          "fr": "La référence sur le sujet est Paul Verna, Pétion y Bolívar (Caracas, 1969). Nous n'avons pas pu l'ouvrir ; nous ne le citons qu'à travers Ada Ferrer et Daniel Gutiérrez Ardila.",
+          "ht": "Liv referans sou sijè a se Paul Verna, Pétion y Bolívar (Karakas, 1969). Nou pa t ka louvri l; nou site l sèlman atravè Ada Ferrer ak Daniel Gutiérrez Ardila."
+        }
+      ],
+      "hero": "petion",
+      "archive": [
+        "petion-jcb-c1807-1818"
+      ],
+      "src": [
+        "ardouin8",
+        "oleary",
+        "blanco",
+        "ferrer",
+        "wikies"
+      ]
+    },
+    {
+      "art": "bol-04-arsenal",
+      "motif": "ledger",
+      "mood": "night",
+      "date": {
+        "en": "26 January – 7 March 1816",
+        "fr": "26 janvier – 7 mars 1816",
+        "ht": "26 janvye – 7 mas 1816"
+      },
+      "place": {
+        "en": "The arsenal of Les Cayes",
+        "fr": "Arsenal des Cayes",
+        "ht": "Asenal Okay"
+      },
+      "title": {
+        "en": "What Pétion gives: muskets, powder, a press, and silence",
+        "fr": "Ce que donne Pétion : des fusils, de la poudre, une presse, et le silence",
+        "ht": "Sa Petyon bay: fizi, poud, yon près, ak silans"
+      },
+      "lines": [
+        {
+          "en": "On 26 January 1816 Pétion writes to General Marion to hand over 2,000 muskets with their bayonets. They are to leave the arsenal as if sent to the Grande-Anse. “It is fitting that this should not get out”, he adds.",
+          "fr": "Le 26 janvier 1816, Pétion écrit au général Marion de délivrer 2 000 fusils avec leurs baïonnettes. Ils sortiront de l'arsenal « comme envoi fait à la Grande-Anse ». Il ajoute : « Il est à propos que cela ne transpire pas. »",
+          "ht": "26 janvye 1816, Petyon ekri jeneral Marion pou l delivre 2 000 fizi ak bayonèt yo. Y ap soti nan asenal la « comme envoi fait à la Grande-Anse ». Li ajoute: « Il est à propos que cela ne transpire pas. »"
+        },
+        {
+          "en": "On 7 March he adds, failing made cartridges, 100 quintals of powder and 150 of lead, which must seem to be sent to Jérémie. Another letter grants a portable printing press, if the Republic can spare it.",
+          "fr": "Le 7 mars, il ajoute, faute de cartouches faites, 100 quintaux de poudre et 150 de plomb, qui doivent paraître envoyés à Jérémie. Une autre lettre accorde une presse portative, si la République peut s'en passer.",
+          "ht": "7 mas, li ajoute, si pa gen katouch tou fèt, 100 kental poud ak 150 kental plon, ki dwe sanble y ap voye yo Jeremi. Yon lòt lèt akòde yon ti près pòtatif, si Repiblik la ka fè san li."
+        },
+        {
+          "en": "Senator Marion aîné and Ardouin give the same total: 4,000 muskets, 15,000 pounds of powder, as much lead, flints, a printing press and provisions. Marion adds money, “whose full sum we do not know”. Ada Ferrer, following Paul Verna, writes 6,000 muskets.",
+          "fr": "Le sénateur Marion aîné et Ardouin donnent le même total : 4 000 fusils, 15 000 livres de poudre, autant de plomb, des pierres à fusil, une presse à imprimer et des provisions. Marion ajoute de l'argent, dont il dit ignorer la somme entière. Ada Ferrer, d'après Paul Verna, écrit 6 000 fusils.",
+          "ht": "Senatè Marion aîné ak Ardouin bay menm total la: 4 000 fizi, 15 000 liv poud, menm kantite plon, pyè fizi, yon près pou enprime ak pwovizyon. Marion ajoute lajan, li di li pa konnen tout sòm nan. Ada Ferrer, dapre Paul Verna, ekri 6 000 fizi."
+        },
+        {
+          "en": "Haitians embark as well, soldiers and sailors. Marion says the authorities had orders to put no obstacle in their way and to close their eyes. General Jérôme Borgella declines Bolívar's offer of a command: “My country may have need of my services.”",
+          "fr": "Des Haïtiens embarquent aussi, militaires et marins. Marion dit que les autorités ont l'ordre de n'y mettre aucun obstacle et de fermer les yeux. Le général Jérôme Borgella décline le commandement que lui offre Bolívar : « Mon pays pourra avoir besoin de mes services. »",
+          "ht": "Ayisyen anbake tou, militè ak maren. Marion di otorite yo gen lòd pou yo pa mete okenn baryè e pou yo fèmen je yo. Jeneral Jérôme Borgella refize kòmandman Bolívar ofri l la: « Mon pays pourra avoir besoin de mes services. »"
+        }
+      ],
+      "more": [
+        {
+          "en": "Pétion's letters to Marion are printed in Spanish translation in Blanco and Azpurúa's Documentos (vol. V, pp. 384–385); Ardouin quotes parts of them in French (vol. 8, pp. 183–186), and the French words above are his. Part of the arms came from the stock of the shipowner Louis Brion: the letter of 26 January speaks of muskets he had deposited in the arsenal of Les Cayes, and that of 25 February lets him take back 1,500 muskets he had sold to the Republic, the sale being void.",
+          "fr": "Les lettres de Pétion à Marion sont imprimées en traduction espagnole dans les Documentos de Blanco et Azpurúa (t. V, p. 384-385) ; Ardouin en cite des passages en français (t. 8, p. 183-186), et les mots français ci-dessus sont les siens. Une partie des armes vient du stock de l'armateur Louis Brion : la lettre du 26 janvier parle de fusils qu'il a déposés à l'arsenal des Cayes, et celle du 25 février le laisse reprendre 1 500 fusils qu'il avait vendus à la République, la vente étant annulée.",
+          "ht": "Lèt Petyon ekri Marion yo enprime an tradiksyon espayòl nan Documentos Blanco ak Azpurúa (t. V, p. 384-385); Ardouin site kèk pasaj an franse (t. 8, p. 183-186), e mo franse ki anwo yo se pa l. Yon pati nan zam yo soti nan estòk amatè Louis Brion: lèt 26 janvye a pale de fizi li te depoze nan asenal Okay, e lèt 25 fevriye a kite l reprann 1 500 fizi li te vann Repiblik la, paske vant lan anile."
+        },
+        {
+          "en": "Marion's words survive in Spanish: “Gran número de haitianos, militares, marinos y otros se embarcaron”. No list of these volunteers is known to us, and no author we read gives their number.",
+          "fr": "Les mots de Marion subsistent en espagnol : « Gran número de haitianos, militares, marinos y otros se embarcaron ». Nous ne connaissons aucune liste de ces volontaires, et aucun auteur que nous avons lu ne donne leur nombre.",
+          "ht": "Mo Marion yo rete an espayòl: « Gran número de haitianos, militares, marinos y otros se embarcaron ». Nou pa konnen okenn lis volontè sa yo, e okenn otè nou li pa bay kantite yo."
+        }
+      ],
+      "hero": "marion",
+      "disputed": [
+        1
+      ],
+      "src": [
+        "ardouin8",
+        "blanco",
+        "ferrer"
+      ]
+    },
+    {
+      "art": "bol-05-letters",
+      "motif": "ledger",
+      "mood": "dusk",
+      "date": {
+        "en": "8 and 18 February 1816",
+        "fr": "8 et 18 février 1816",
+        "ht": "8 ak 18 fevriye 1816"
+      },
+      "place": {
+        "en": "Les Cayes and Port-au-Prince",
+        "fr": "Les Cayes et Port-au-Prince",
+        "ht": "Okay ak Pòtoprens"
+      },
+      "title": {
+        "en": "February 1816: “the author of our liberty” asks not to be named",
+        "fr": "Février 1816 : « l'auteur de notre liberté » demande à ne pas être nommé",
+        "ht": "Fevriye 1816: « l'auteur de notre liberté » mande pou yo pa nonmen l"
+      },
+      "lines": [
+        {
+          "en": "On 8 February 1816 Bolívar writes to Pétion from Les Cayes: “I am overwhelmed by the weight of your kindnesses.” He wants to leave to posterity “an irrevocable monument” of the president's philanthropy.",
+          "fr": "Le 8 février 1816, Bolívar écrit des Cayes à Pétion : « je suis accablé du poids de vos bienfaits ». Il veut « laisser à la postérité un monument irrévocable de votre philanthropie ».",
+          "ht": "8 fevriye 1816, Bolívar ekri Petyon depi Okay: « je suis accablé du poids de vos bienfaits ». Li vle « laisser à la postérité un monument irrévocable de votre philanthropie »."
+        },
+        {
+          "en": "He asks a question about the decrees he is to issue for the liberty of the slaves: “I do not know, I say, whether I should name you as the author of our liberty… I beg Your Excellency to tell me his will in this matter.”",
+          "fr": "Il pose une question sur les décrets qu'il doit rendre pour la liberté des esclaves : « Je ne sais, dis-je, si je devrai vous nommer comme l'auteur de notre liberté… Je prie Votre Excellence de m'exprimer sa volonté à cet égard… »",
+          "ht": "Li poze yon kesyon sou dekrè li dwe bay pou libète esklav yo: « Je ne sais, dis-je, si je devrai vous nommer comme l'auteur de notre liberté… Je prie Votre Excellence de m'exprimer sa volonté à cet égard… »"
+        },
+        {
+          "en": "Pétion answers on 18 February. He wishes to see “those who groan under the yoke of slavery” come out of it. But he asks Bolívar “to proclaim nothing within the Republic, nor to name my name in any of your acts”.",
+          "fr": "Pétion répond le 18 février. Il désire « voir sortir du joug de l'esclavage ceux qui y gémissent ». Mais il prie Bolívar « de ne rien proclamer dans l'étendue de la République, ni de nommer mon nom dans aucun de vos actes ».",
+          "ht": "Petyon reponn 18 fevriye. Li anvi « voir sortir du joug de l'esclavage ceux qui y gémissent ». Men li mande Bolívar « de ne rien proclamer dans l'étendue de la République, ni de nommer mon nom dans aucun de vos actes »."
+        },
+        {
+          "en": "His reason is the care he owes “a nation which has not yet declared itself against the Republic in an offensive manner”: Spain. So the decrees of 1816 do not name Haiti, by the will of the giver.",
+          "fr": "Sa raison : les ménagements qu'il doit à « une nation, qui ne s'est pas encore prononcée contre la République d'une manière offensive », l'Espagne. Les décrets de 1816 ne nomment donc pas Haïti, par la volonté de celui qui donne.",
+          "ht": "Rezon li: prekosyon li dwe pran ak « une nation, qui ne s'est pas encore prononcée contre la République d'une manière offensive », Espay. Kidonk dekrè 1816 yo pa nonmen Ayiti, paske se sa moun ki bay la vle."
+        }
+      ],
+      "more": [
+        {
+          "en": "We quote both letters from Ardouin's French (vol. 8, pp. 184–185); the ellipses are his, and the English is our translation. Blanco and Azpurúa print them in Spanish (vol. V): “Ignoro, repito, si debo mencionaros como el autor de nuestra libertad.” We could not reach the Archivo del Libertador, whose website was being rebuilt, to see the manuscripts or to learn in which language Bolívar wrote.",
+          "fr": "Nous citons les deux lettres d'après le français d'Ardouin (t. 8, p. 184-185) ; les points de suspension sont les siens. Blanco et Azpurúa les impriment en espagnol (t. V) : « Ignoro, repito, si debo mencionaros como el autor de nuestra libertad. » Nous n'avons pas pu atteindre l'Archivo del Libertador, dont le site était en reconstruction, pour voir les manuscrits ni savoir dans quelle langue Bolívar écrit.",
+          "ht": "Nou site de lèt yo dapre franse Ardouin an (t. 8, p. 184-185); twa ti pwen yo se pa l. Blanco ak Azpurúa enprime yo an espayòl (t. V): « Ignoro, repito, si debo mencionaros como el autor de nuestra libertad. » Nou pa t ka rive sou Archivo del Libertador, paske sit la t ap refèt, pou nou wè maniskri yo oswa pou nou konnen nan ki lang Bolívar ekri."
+        },
+        {
+          "en": "Pétion's neutrality was a written one. The same letters that send the muskets say they must seem to go to Haitian towns, and Ardouin states that the Republic kept neutral between Spain and her colonies.",
+          "fr": "La neutralité de Pétion est une neutralité écrite. Les lettres mêmes qui envoient les fusils disent qu'ils doivent paraître aller vers des villes haïtiennes, et Ardouin précise que la République reste neutre entre l'Espagne et ses colonies.",
+          "ht": "Netralite Petyon an se yon netralite sou papye. Menm lèt ki voye fizi yo di yo dwe sanble y ap ale nan vil ayisyen, e Ardouin presize Repiblik la rete net ant Espay ak koloni l yo."
+        }
+      ],
+      "hero": "bolivar",
+      "archive": [
+        "bolivar-engraving-ducoudray-1829"
+      ],
+      "src": [
+        "ardouin8",
+        "blanco"
+      ]
+    },
+    {
+      "art": "bol-06-sailing",
+      "motif": "fleet",
+      "mood": "dawn",
+      "date": {
+        "en": "February–April 1816",
+        "fr": "Février-avril 1816",
+        "ht": "Fevriye-avril 1816"
+      },
+      "place": {
+        "en": "Les Cayes",
+        "fr": "Les Cayes",
+        "ht": "Okay"
+      },
+      "title": {
+        "en": "Spring 1816: the expedition leaves Les Cayes",
+        "fr": "Printemps 1816 : l'expédition quitte les Cayes",
+        "ht": "Prentan 1816: ekspedisyon an kite Okay"
+      },
+      "lines": [
+        {
+          "en": "The exiled chiefs do not agree on a commander: General José Francisco Bermúdez and Commodore Aury oppose Bolívar. Pétion settles it from Port-au-Prince. His letter of 25 February recognises only Bolívar and the commissioner Marimón, and no ship that refuses to follow them may leave.",
+          "fr": "Les chefs exilés ne s'accordent pas sur un commandant : le général José Francisco Bermúdez et le commodore Aury s'opposent à Bolívar. Pétion tranche depuis Port-au-Prince. Sa lettre du 25 février ne reconnaît que Bolívar et le commissaire Marimón, et aucun navire qui refuse de les suivre ne peut partir.",
+          "ht": "Chèf egzile yo pa dakò sou yon kòmandan: jeneral José Francisco Bermúdez ak komodò Aury kanpe kont Bolívar. Petyon koupe sa depi Pòtoprens. Lèt 25 fevriye li a rekonèt sèlman Bolívar ak komisè Marimón, e okenn bato ki refize suiv yo pa ka pati."
+        },
+        {
+          "en": "Ardouin adds that the president reconciles Bolívar with Bermúdez and Aury and pays Aury 2,000 piastres. The squadron is given to Louis Brion, a merchant and shipowner born in Curaçao.",
+          "fr": "Ardouin ajoute que le président réconcilie Bolívar avec Bermúdez et Aury et paie à Aury 2 000 piastres. L'escadre est confiée à Louis Brion, négociant et armateur né à Curaçao.",
+          "ht": "Ardouin ajoute prezidan an rekonsilye Bolívar ak Bermúdez ak Aury epi li peye Aury 2 000 pyas. Yo bay Louis Brion eskad la, yon negosyan ak amatè ki fèt Kiraso."
+        },
+        {
+          "en": "O'Leary counts one brig and six schooners carrying about 250 men, “mainly officers”. The muskets are for an army that has yet to be raised on the other shore.",
+          "fr": "O'Leary compte un brick et six goélettes portant environ 250 hommes, « principalmente oficiales ». Les fusils sont pour une armée qui reste à lever sur l'autre rive.",
+          "ht": "O'Leary konte yon brik ak sis gwelèt ki pote anviwon 250 gason, « principalmente oficiales ». Fizi yo se pou yon lame ki poko leve sou lòt bò lanmè a."
+        },
+        {
+          "en": "O'Leary dates the sailing 31 March 1816; Senator Marion aîné, Ardouin and the officer Ducoudray Holstein say 10 April. On the eve, writes Marion, Bolívar gives General Marion his portrait set in a medallion.",
+          "fr": "O'Leary date le départ du 31 mars 1816 ; le sénateur Marion aîné, Ardouin et l'officier Ducoudray Holstein disent le 10 avril. La veille, écrit Marion, Bolívar donne au général Marion son portrait monté en médaillon.",
+          "ht": "O'Leary mete depa a 31 mas 1816; senatè Marion aîné, Ardouin ak ofisye Ducoudray Holstein di 10 avril. Lavèy, jan Marion ekri, Bolívar bay jeneral Marion pòtrè li nan yon medayon."
+        }
+      ],
+      "more": [
+        {
+          "en": "The letter of 25 February also forbids any “Mexican” authority or flag in the port: some of the exiles wanted to sail for Mexico instead. It ends, in the Spanish translation: “Espero que la expedición parta.”",
+          "fr": "La lettre du 25 février interdit aussi toute autorité et tout pavillon « mexicains » dans le port : une partie des exilés voulait faire voile vers le Mexique. Elle finit, dans la traduction espagnole : « Espero que la expedición parta. »",
+          "ht": "Lèt 25 fevriye a entèdi tou nenpòt otorite ak nenpòt paviyon « meksiken » nan pò a: yon pati nan egzile yo te vle pran lanmè pou Meksik pito. Li fini konsa, nan tradiksyon espayòl la: « Espero que la expedición parta. »"
+        },
+        {
+          "en": "Marion says the ships began to leave Les Cayes on 10 April and gathered at the island of Beata, off the southern point of the island. That may reconcile the two dates in part; see the disputed points.",
+          "fr": "Marion dit que les navires commencent à quitter les Cayes le 10 avril et se rassemblent à l'île Beata, au large de la pointe sud de l'île. Cela peut concilier en partie les deux dates ; voir les points disputés.",
+          "ht": "Marion di bato yo kòmanse kite Okay 10 avril epi yo rasanble nan zile Beata, anfas pwent sid zile a. Sa ka mete de dat yo dakò an pati; gade pwen ki an diskisyon yo."
+        }
+      ],
+      "hero": "bolivar",
+      "disputed": [
+        2
+      ],
+      "src": [
+        "ardouin8",
+        "blanco",
+        "oleary",
+        "ducoudray"
+      ]
+    },
+    {
+      "art": "bol-07-ocumare",
+      "motif": "march",
+      "mood": "day",
+      "date": {
+        "en": "May–July 1816",
+        "fr": "Mai-juillet 1816",
+        "ht": "Me-jiyè 1816"
+      },
+      "place": {
+        "en": "Margarita, Carúpano and Ocumare, Venezuela",
+        "fr": "Margarita, Carúpano et Ocumare, Venezuela",
+        "ht": "Margarita, Carúpano ak Ocumare, Venezyela"
+      },
+      "title": {
+        "en": "Carúpano and Ocumare: the decrees, then the defeat",
+        "fr": "Carúpano et Ocumare : les décrets, puis la défaite",
+        "ht": "Carúpano ak Ocumare: dekrè yo, apre sa defèt la"
+      },
+      "lines": [
+        {
+          "en": "The squadron reaches the island of Margarita on 3 May 1816. On 23 May Bolívar announces to the people of the mainland: “There will be no more slaves in Venezuela than those who wish to be so.” Those who prefer liberty to rest “will take up arms” and will be citizens.",
+          "fr": "L'escadre atteint l'île de Margarita le 3 mai 1816. Le 23 mai, Bolívar annonce aux habitants de la Terre-Ferme : « No habrá, pues, más esclavos en Venezuela que los que quieran serlo. » Ceux qui préfèrent la liberté au repos prendront les armes et seront citoyens.",
+          "ht": "Eskad la rive nan zile Margarita 3 me 1816. 23 me, Bolívar anonse moun Tè Fèm yo: « No habrá, pues, más esclavos en Venezuela que los que quieran serlo. » Moun ki pito libète pase repo ap pran zam e y ap sitwayen."
+        },
+        {
+          "en": "He takes Carúpano on 1 June and signs his decree there on the 2nd. On 27 June he writes to General Marion at Les Cayes that he has proclaimed “the absolute liberty of the slaves”, and that barely a hundred of them have come to him.",
+          "fr": "Il prend Carúpano le 1er juin et y signe son décret le 2. Le 27 juin, il écrit au général Marion, aux Cayes, qu'il a proclamé la liberté absolue des esclaves, et qu'à peine une centaine d'entre eux sont venus à lui.",
+          "ht": "Li pran Carúpano 1ye jen epi li siyen dekrè li a la 2 jen. 27 jen, li ekri jeneral Marion, Okay, li pwoklame libète total esklav yo, e se apèn yon santèn ladan yo ki vin jwenn li."
+        },
+        {
+          "en": "On 6 July 1816, at Ocumare, on the coast near Caracas, he proclaims: “Nature, justice and policy demand the emancipation of the slaves; from now on there will be in Venezuela only one class of men: all will be citizens.”",
+          "fr": "Le 6 juillet 1816, à Ocumare, sur la côte proche de Caracas, il proclame : « La Naturaleza, la justicia y la política piden la emancipación de los esclavos; de aquí en adelante sólo habrá en Venezuela una clase de hombres: todos serán ciudadanos. »",
+          "ht": "6 jiyè 1816, nan Ocumare, sou kòt ki toupre Karakas la, li pwoklame: « La Naturaleza, la justicia y la política piden la emancipación de los esclavos; de aquí en adelante sólo habrá en Venezuela una clase de hombres: todos serán ciudadanos. »"
+        },
+        {
+          "en": "Within days the royalist commander Francisco Tomás Morales beats his troops. Bolívar re-embarks. After weeks at sea and a storm, says O'Leary, he reaches Jacmel.",
+          "fr": "En quelques jours, le chef royaliste Francisco Tomás Morales bat ses troupes. Bolívar rembarque. Après des semaines en mer et une tempête, dit O'Leary, il atteint Jacmel.",
+          "ht": "Nan kèk jou, chèf wayalis Francisco Tomás Morales bat twoup li yo. Bolívar tounen abò. Apre plizyè semèn sou lanmè ak yon tanpèt, dapre O'Leary, li rive Jakmèl."
+        }
+      ],
+      "more": [
+        {
+          "en": "The proclamations of 23 May and 6 July are quoted from O'Leary's Memorias (vol. 1, pp. 427–429); the English is ours. We did not find the full text of the Carúpano decree of 2 June 1816 in a source we could open: we know it through Bolívar's letter of 27 June, printed in Spanish translation by Blanco and Azpurúa. O'Leary has the landing at Ocumare on the 5th, Ardouin on the 3rd.",
+          "fr": "Les proclamations du 23 mai et du 6 juillet sont citées d'après les Memorias d'O'Leary (t. 1, p. 427-429). Nous n'avons pas trouvé le texte complet du décret de Carúpano du 2 juin 1816 dans une source que nous pouvions ouvrir : nous le connaissons par la lettre de Bolívar du 27 juin, imprimée en traduction espagnole par Blanco et Azpurúa. O'Leary place le débarquement à Ocumare le 5, Ardouin le 3.",
+          "ht": "Pwoklamasyon 23 me ak 6 jiyè yo site dapre Memorias O'Leary (t. 1, p. 427-429). Nou pa jwenn tout tèks dekrè Carúpano 2 jen 1816 la nan yon sous nou te ka louvri: nou konnen l atravè lèt Bolívar 27 jen an, Blanco ak Azpurúa enprime an tradiksyon espayòl. O'Leary mete debakman Ocumare a 5 jiyè, Ardouin 3 jiyè."
+        },
+        {
+          "en": "The letter of 27 June is hard on the people it frees: Spanish tyranny, Bolívar writes, has left them so that they “have lost even the desire to be free”, and many have followed the Spaniards or boarded English ships. That is his reading. His decree offered freedom to men who would fight in a war led by their masters' class; it says nothing of what they were offered on the other side.",
+          "fr": "La lettre du 27 juin est dure pour ceux qu'elle libère : la tyrannie espagnole, écrit Bolívar, les a mis dans un tel état qu'ils ont perdu jusqu'au désir d'être libres, et beaucoup ont suivi les Espagnols ou sont montés à bord des navires anglais. C'est sa lecture. Son décret offrait la liberté à des hommes qui se battraient dans une guerre menée par la classe de leurs maîtres ; il ne dit rien de ce qu'on leur offrait de l'autre côté.",
+          "ht": "Lèt 27 jen an di pou moun li libere yo: tirani espayòl la, jan Bolívar ekri, mete yo nan yon eta kote yo pèdi menm anvi lib la, e anpil ladan yo suiv Espayòl yo oswa monte abò bato angle. Se lekti pa l. Dekrè li a te ofri libète bay gason ki ta goumen nan yon lagè klas mèt yo t ap dirije; li pa di anyen sou sa yo te ofri yo lòt bò a."
+        }
+      ],
+      "hero": "bolivar",
+      "disputed": [
+        3
+      ],
+      "src": [
+        "oleary",
+        "blanco",
+        "ardouin8"
+      ]
+    },
+    {
+      "art": "bol-08-jacmel-return",
+      "motif": "fleet",
+      "mood": "storm",
+      "date": {
+        "en": "September–December 1816",
+        "fr": "Septembre-décembre 1816",
+        "ht": "Septanm-desanm 1816"
+      },
+      "place": {
+        "en": "Port-au-Prince and Jacmel",
+        "fr": "Port-au-Prince et Jacmel",
+        "ht": "Pòtoprens ak Jakmèl"
+      },
+      "title": {
+        "en": "Autumn 1816: Pétion arms him a second time",
+        "fr": "Automne 1816 : Pétion l'arme une seconde fois",
+        "ht": "Otòn 1816: Petyon ba l zam yon dezyèm fwa"
+      },
+      "lines": [
+        {
+          "en": "In September 1816 Bolívar is at Port-au-Prince again, “once more a fugitive”, writes Ardouin. Ducoudray Holstein, an officer of the expedition who became his enemy, says that Pétion “received him very coolly”. Ardouin denies it.",
+          "fr": "En septembre 1816, Bolívar est de nouveau à Port-au-Prince, « encore en fugitif », écrit Ardouin. Ducoudray Holstein, officier de l'expédition devenu son ennemi, dit que Pétion le reçoit très froidement. Ardouin le conteste.",
+          "ht": "An septanm 1816, Bolívar Pòtoprens ankò, « encore en fugitif », jan Ardouin ekri. Ducoudray Holstein, yon ofisye ekspedisyon an ki tounen lènmi l, di Petyon resevwa l byen frèt. Ardouin di se pa vre."
+        },
+        {
+          "en": "On 9 October Bolívar writes to Pétion, whom a new constitution has just made president for life: “Only the President of Haiti governs for the people.”",
+          "fr": "Le 9 octobre, Bolívar écrit à Pétion, qu'une nouvelle constitution vient de faire président à vie : « Il n'y a que le Président d'Haïti qui gouverne pour le peuple. »",
+          "ht": "9 oktòb, Bolívar ekri Petyon, yon nouvo konstitisyon fèk fè prezidan avi: « Il n'y a que le Président d'Haïti qui gouverne pour le peuple. »"
+        },
+        {
+          "en": "Pétion gives new help at Port-au-Prince and at Jacmel. On 4 December Bolívar writes to General Marion that he and his compatriots will always love the Haitian people.",
+          "fr": "Pétion accorde de nouveaux secours à Port-au-Prince et à Jacmel. Le 4 décembre, Bolívar écrit au général Marion que lui et ses compatriotes aimeront toujours le peuple haïtien.",
+          "ht": "Petyon bay nouvo sekou Pòtoprens ak Jakmèl. 4 desanm, Bolívar ekri jeneral Marion li menm ak konpatriyòt li yo ap toujou renmen pèp ayisyen an."
+        },
+        {
+          "en": "He sails from Jacmel in the last days of December 1816 on the privateer Diana, and does not come back. Pétion dies on 29 March 1818. Bolívar wins New Granada in 1819 and Venezuela in 1821.",
+          "fr": "Il part de Jacmel dans les derniers jours de décembre 1816 sur le corsaire la Diane, et ne revient pas. Pétion meurt le 29 mars 1818. Bolívar gagne la Nouvelle-Grenade en 1819 et le Venezuela en 1821.",
+          "ht": "Li kite Jakmèl nan dènye jou desanm 1816 sou kòsè Diane, e li pa janm tounen. Petyon mouri 29 mas 1818. Bolívar genyen Nouvèl Grenad an 1819 ak Venezyela an 1821."
+        }
+      ],
+      "more": [
+        {
+          "en": "Ardouin (vol. 8, pp. 236–238) has Bolívar embark on the Diane on 26 December; Ducoudray Holstein says the 25th; O'Leary has him at Margarita on the 28th, which fits neither well. The letter of 9 October is quoted from Ardouin's French; that of 4 December is known to us in the Spanish of Blanco and Azpurúa: “yo y mis compatriotas amaremos siempre al Pueblo Haitiano”.",
+          "fr": "Ardouin (t. 8, p. 236-238) fait embarquer Bolívar sur la Diane le 26 décembre ; Ducoudray Holstein dit le 25 ; O'Leary le place à Margarita le 28, ce qui s'accorde mal avec l'un et l'autre. La lettre du 9 octobre est citée d'après le français d'Ardouin ; celle du 4 décembre nous est connue dans l'espagnol de Blanco et Azpurúa : « yo y mis compatriotas amaremos siempre al Pueblo Haitiano ».",
+          "ht": "Ardouin (t. 8, p. 236-238) fè Bolívar anbake sou Diane 26 desanm; Ducoudray Holstein di 25; O'Leary mete l Margarita 28, sa ki pa mache byen ni ak youn ni ak lòt. Lèt 9 oktòb la site dapre franse Ardouin an; lèt 4 desanm nan, nou konnen l nan espayòl Blanco ak Azpurúa: « yo y mis compatriotas amaremos siempre al Pueblo Haitiano »."
+        },
+        {
+          "en": "What the second aid consisted of, no source we read counts. Ardouin also notes the death at Port-au-Prince, early in 1819, of the merchant Robert Sutherland, “much afflicted by the death of Pétion”.",
+          "fr": "Aucune source que nous avons lue ne chiffre ce second secours. Ardouin note aussi la mort à Port-au-Prince, au début de 1819, du négociant Robert Sutherland, « très-affligé de la mort de Pétion ».",
+          "ht": "Okenn sous nou li pa bay chif dezyèm sekou sa a. Ardouin note tou lanmò negosyan Robert Sutherland Pòtoprens, nan kòmansman 1819, « très-affligé de la mort de Pétion »."
+        }
+      ],
+      "hero": "petion",
+      "src": [
+        "ardouin8",
+        "ducoudray",
+        "blanco",
+        "oleary"
+      ]
+    },
+    {
+      "art": "bol-09-promise",
+      "motif": "dawn",
+      "mood": "dusk",
+      "date": {
+        "en": "1816–1854",
+        "fr": "1816-1854",
+        "ht": "1816-1854"
+      },
+      "place": {
+        "en": "Venezuela and New Granada",
+        "fr": "Venezuela et Nouvelle-Grenade",
+        "ht": "Venezyela ak Nouvèl Grenad"
+      },
+      "title": {
+        "en": "The promise: freedom by degrees, until 1854",
+        "fr": "La promesse : la liberté par degrés, jusqu'en 1854",
+        "ht": "Pwomès la: libète ti pa ti pa, jiska 1854"
+      },
+      "lines": [
+        {
+          "en": "Bolívar issues the decrees he promised. Even Ducoudray Holstein, who spares him nothing, grants that he “kept his promise to president Petion”. But the decrees of 1816 tie freedom to military service, and they reach only the ground his army holds.",
+          "fr": "Bolívar rend les décrets promis. Même Ducoudray Holstein, qui ne lui passe rien, lui accorde d'avoir tenu sa promesse au président Pétion. Mais les décrets de 1816 lient la liberté au service des armes, et ils ne valent que là où son armée tient le terrain.",
+          "ht": "Bolívar bay dekrè li te pwomèt yo. Menm Ducoudray Holstein, ki pa padone l anyen, rekonèt li kenbe pwomès li te fè prezidan Petyon. Men dekrè 1816 yo mare libète ak sèvis nan lame, e yo valab sèlman kote lame li kenbe tèren an."
+        },
+        {
+          "en": "In 1819 he asks the Congress of Angostura to confirm the freedom of the enslaved. In 1821 the Congress of Cúcuta votes instead a law of the “free womb”: children born to enslaved mothers are free, but serve the mother's master until the age of eighteen.",
+          "fr": "En 1819, il demande au congrès d'Angostura de confirmer la liberté des esclaves. En 1821, le congrès de Cúcuta vote à la place une loi du « ventre libre » : les enfants nés de mères esclaves sont libres, mais servent le maître de la mère jusqu'à dix-huit ans.",
+          "ht": "An 1819, li mande kongrè Angostura konfime libète esklav yo. An 1821, kongrè Cúcuta vote pito yon lwa « vant lib »: timoun ki fèt nan vant manman esklav lib, men yo sèvi mèt manman an jiska laj dizuit an."
+        },
+        {
+          "en": "The slave-owners among the patriots resist, Ardouin already notes. Slavery is abolished in law in Venezuela only in 1854, under President José Gregorio Monagas: thirty-eight years after Les Cayes, twenty-four after Bolívar's death.",
+          "fr": "Les propriétaires d'esclaves parmi les patriotes résistent, note déjà Ardouin. L'esclavage n'est aboli en droit au Venezuela qu'en 1854, sous le président José Gregorio Monagas : trente-huit ans après les Cayes, vingt-quatre après la mort de Bolívar.",
+          "ht": "Mèt esklav ki pami patriyòt yo reziste, Ardouin deja note sa. Se sèlman an 1854 lalwa aboli esklavaj nan Venezyela, anba prezidan José Gregorio Monagas: trantuit an apre Okay, vennkat an apre lanmò Bolívar."
+        },
+        {
+          "en": "Haiti meanwhile frees by its own soil. Article 44 of its constitution of 1816 makes Haitians of the Africans, the Indians and their descendants who come to live there. In January 1817 Pétion refuses to hand back to a Jamaican owner people who have escaped to Haiti by sea.",
+          "fr": "Haïti, pendant ce temps, libère par son sol. L'article 44 de sa constitution de 1816 fait Haïtiens les Africains, les Indiens et leurs descendants qui viennent y résider. En janvier 1817, Pétion refuse de rendre à un propriétaire jamaïcain des gens qui se sont échappés par mer jusqu'en Haïti.",
+          "ht": "Pandan tan sa a, Ayiti libere moun ak pwòp tè li. Atik 44 konstitisyon 1816 la fè Afriken, Endyen ak pitit pitit yo ki vin rete nan peyi a tounen Ayisyen. An janvye 1817, Petyon refize remèt yon mèt jamayiken moun ki te sove sou lanmè rive ann Ayiti."
+        }
+      ],
+      "more": [
+        {
+          "en": "The laws of Angostura and Cúcuta are summarised here from the JSTOR Daily article “Bolívar in Haiti”, which rests on the scholarship; the date of 1854 is also in Ada Ferrer and, with President Monagas's name, in a note of Ardouin (vol. 8, p. 182). Ferrer quotes Pétion's letter of 30 January 1817 to the owner, a man named McKowen: “Hayti is not the only one where Slavery is abolished.”",
+          "fr": "Les lois d'Angostura et de Cúcuta sont résumées ici d'après l'article de JSTOR Daily « Bolívar in Haiti », qui s'appuie sur les travaux des historiens ; la date de 1854 est aussi chez Ada Ferrer et, avec le nom du président Monagas, dans une note d'Ardouin (t. 8, p. 182). Ferrer cite, en anglais, la lettre de Pétion du 30 janvier 1817 au propriétaire, un nommé McKowen : “Hayti is not the only one where Slavery is abolished.”",
+          "ht": "Lwa Angostura ak Cúcuta yo rezime isit la dapre atik JSTOR Daily « Bolívar in Haiti », ki apiye sou travay istoryen yo; dat 1854 la nan Ada Ferrer tou e, ak non prezidan Monagas, nan yon nòt Ardouin (t. 8, p. 182). Ferrer site, an angle, lèt Petyon 30 janvye 1817 bay mèt la, yon msye ki rele McKowen: “Hayti is not the only one where Slavery is abolished.”"
+        },
+        {
+          "en": "Sibylle Fischer's study of Bolívar in Haiti, which Ferrer follows, was not open to us.",
+          "fr": "L'étude de Sibylle Fischer sur Bolívar en Haïti, que suit Ferrer, ne nous était pas accessible.",
+          "ht": "Etid Sibylle Fischer sou Bolívar ann Ayiti, Ferrer suiv la, nou pa t ka jwenn li."
+        }
+      ],
+      "hero": "bolivar",
+      "disputed": [
+        3
+      ],
+      "src": [
+        "jstor",
+        "ferrer",
+        "ardouin8",
+        "ducoudray"
+      ]
+    },
+    {
+      "art": "bol-10-bogota",
+      "motif": "ledger",
+      "mood": "dusk",
+      "date": {
+        "en": "1824–1826",
+        "fr": "1824-1826",
+        "ht": "1824-1826"
+      },
+      "place": {
+        "en": "Bogotá and Panama",
+        "fr": "Bogota et Panama",
+        "ht": "Bogota ak Panama"
+      },
+      "title": {
+        "en": "1824–1826: Colombia declines the alliance, and Panama meets without Haiti",
+        "fr": "1824-1826 : la Colombie décline l'alliance, et Panama se réunit sans Haïti",
+        "ht": "1824-1826: Kolonbi refize alyans lan, e Panama reyini san Ayiti"
+      },
+      "lines": [
+        {
+          "en": "In 1824 France still threatens Haiti. President Jean-Pierre Boyer sends Jean Desrivières Chanlatte, director of the state printing office and once Pétion's secretary, to Bogotá, capital of the Colombia that Bolívar has founded. He proposes an alliance and a treaty of commerce.",
+          "fr": "En 1824, la France menace toujours Haïti. Le président Jean-Pierre Boyer envoie Jean Desrivières Chanlatte, directeur de l'imprimerie de l'État et ancien secrétaire de Pétion, à Bogota, capitale de la Colombie que Bolívar a fondée. Il propose une alliance et un traité de commerce.",
+          "ht": "An 1824, Lafrans toujou ap menase Ayiti. Prezidan Jan-Pyè Bwaye voye Jean Desrivières Chanlatte, direktè enprimri Leta a e ansyen sekretè Petyon, Bogota, kapital Kolonbi Bolívar fonde a. Li pwopoze yon alyans ak yon trete komès."
+        },
+        {
+          "en": "Bolívar is in Peru. On 8 July 1824 the Council of Government, under Vice-President Francisco de Paula Santander, judges the matter “delicate in the extreme” and fears “the hatred and ill will of France”.",
+          "fr": "Bolívar est au Pérou. Le 8 juillet 1824, le Conseil de gouvernement, sous le vice-président Francisco de Paula Santander, juge l'affaire « en extremo delicada » et craint « el odio y la mala voluntad de Francia ».",
+          "ht": "Bolívar nan Pewou. 8 jiyè 1824, Konsèy gouvènman an, anba vis-prezidan Francisco de Paula Santander, jije zafè a « en extremo delicada » e li pè « el odio y la mala voluntad de Francia »."
+        },
+        {
+          "en": "On 15 July the minister Pedro Gual answers that Colombia cannot ally itself without the consent of its allies, and that Haiti may repeat its request at the congress to be held on the Isthmus of Panama. Haiti is not invited to Panama in 1826.",
+          "fr": "Le 15 juillet, le ministre Pedro Gual répond que la Colombie ne peut s'allier sans le consentement de ses alliés, et qu'Haïti pourra renouveler sa demande au congrès qui se tiendra sur l'isthme de Panama. Haïti n'est pas invitée à Panama en 1826.",
+          "ht": "15 jiyè, minis Pedro Gual reponn Kolonbi pa ka fè alyans san alye l yo pa dakò, e Ayiti ka repete demann li nan kongrè ki pral fèt sou Is Panama a. Yo pa envite Ayiti Panama an 1826."
+        },
+        {
+          "en": "Colombia does not recognise Haiti; its first consul reaches Port-au-Prince in 1868. Ardouin asks whether Bolívar had not shown “the influence of the prejudices of colour” in leaving Haiti out of his congress. In 1825 Haiti faces the French fleet alone.",
+          "fr": "La Colombie ne reconnaît pas Haïti ; son premier consul arrive à Port-au-Prince en 1868. Ardouin demande si Bolívar n'a pas montré envers Haïti « l'influence des préjugés de couleur, en ne la convoquant pas à son congrès de Panama ». En 1825, Haïti fait face seule à la flotte française.",
+          "ht": "Kolonbi pa rekonèt Ayiti; premye konsil li rive Pòtoprens an 1868. Ardouin mande si Bolívar pa montre anvè Ayiti « l'influence des préjugés de couleur, en ne la convoquant pas à son congrès de Panama ». An 1825, Ayiti kanpe pou kont li devan flòt franse a."
+        }
+      ],
+      "more": [
+        {
+          "en": "The council's minutes and Gual's reply are studied by Daniel Gutiérrez Ardila (2011, pp. 82–89). He explains the exclusion from Panama by the fear that the United States would stay away, and by the fear, among the Colombian leaders, of a revolution of the free people of colour at home. In 1829 Bolívar blames Santander's administration and proposes no more than a consul general. Ardouin calls the proposed alliance “purely defensive”; the Colombian minutes say offensive and defensive.",
+          "fr": "Les procès-verbaux du Conseil et la réponse de Gual sont étudiés par Daniel Gutiérrez Ardila (2011, p. 82-89). Il explique l'exclusion de Panama par la crainte de voir les États-Unis s'abstenir, et par la peur, chez les dirigeants colombiens, d'une révolution des libres de couleur chez eux. En 1829, Bolívar rejette la faute sur l'administration de Santander et ne propose qu'un consul général. Ardouin dit l'alliance proposée « purement défensive » ; les procès-verbaux colombiens la disent offensive et défensive.",
+          "ht": "Daniel Gutiérrez Ardila (2011, p. 82-89) etidye pwosè vèbal Konsèy la ak repons Gual la. Li esplike poukisa yo ekate Ayiti nan Panama: yo te pè Etazini pa vini, e dirijan kolonbyen yo te pè yon revolisyon moun lib koulè lakay yo. An 1829, Bolívar lage fòt la sou administrasyon Santander e li pwopoze sèlman yon konsil jeneral. Ardouin di alyans yo pwopoze a te « purement défensive »; pwosè vèbal kolonbyen yo di ofansif ak defansif."
+        },
+        {
+          "en": "Senator Marion aîné, writing in 1842, says a column to Pétion ought to stand in Bogotá, and complains of ingratitude. What France demands of Haiti in 1825 is told in chapter VI and in the capsule “The Debt of Independence”; we do not repeat it here.",
+          "fr": "Le sénateur Marion aîné, qui écrit en 1842, dit qu'une colonne à Pétion devrait s'élever à Bogota, et se plaint de l'ingratitude. Ce que la France exige d'Haïti en 1825 est raconté dans le chapitre VI et dans la capsule « La dette de l'indépendance » ; nous ne le répétons pas ici.",
+          "ht": "Senatè Marion aîné, ki ekri an 1842, di ta dwe gen yon kolòn pou Petyon nan Bogota, e li plenyen pou engratitid la. Sa Lafrans egzije Ayiti an 1825, chapit VI ak kapsil « Dèt endepandans lan » rakonte l; nou pa repete l isit la."
+        }
+      ],
+      "hero": "boyer",
+      "archive": [
+        "boyer-port-au-prince-1825"
+      ],
+      "disputed": [
+        4
+      ],
+      "src": [
+        "ardouin9",
+        "gutierrez",
+        "blanco"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "claim": {
+        "en": "Was Miranda's flag made in Haiti, and who helped him?",
+        "fr": "Le drapeau de Miranda a-t-il été fait en Haïti, et qui l'a aidé ?",
+        "ht": "Èske drapo Miranda a te fèt ann Ayiti, e kiyès ki te ede l?"
+      },
+      "note": {
+        "en": "James Biggs, who was on board, says only that the colours were first displayed on the Leander on 12 March 1806, in the roads of Jacmel. He does not say where the flag was sewn. Madiou credits Dessalines with the order to arm Miranda and to let him recruit. A Haitian tradition defended by François Dalencour credits Pétion, on probabilities. No document we read shows Pétion and Miranda together.",
+        "fr": "James Biggs, qui est à bord, dit seulement que les couleurs sont déployées pour la première fois sur le Leander le 12 mars 1806, en rade de Jacmel. Il ne dit pas où le drapeau a été cousu. Madiou attribue à Dessalines l'ordre d'armer Miranda et de le laisser recruter. Une tradition haïtienne défendue par François Dalencour en fait honneur à Pétion, sur des probabilités. Aucun document que nous avons lu ne montre Pétion et Miranda ensemble.",
+        "ht": "James Biggs, ki te abò, di sèlman yo deplwaye koulè yo pou premye fwa sou Leander 12 mas 1806, nan rad Jakmèl. Li pa di ki kote yo te koud drapo a. Madiou di se Desalin ki bay lòd pou yo bay Miranda zam e pou yo kite l rekrite. Yon tradisyon ayisyen François Dalencour defann bay Petyon onè sa a, sou pwobabilite. Okenn dokiman nou li pa montre Petyon ak Miranda ansanm."
+      }
+    },
+    {
+      "claim": {
+        "en": "How many muskets did Pétion give in 1816?",
+        "fr": "Combien de fusils Pétion a-t-il donnés en 1816 ?",
+        "ht": "Konbyen fizi Petyon te bay an 1816?"
+      },
+      "note": {
+        "en": "Pétion's own letter of 26 January 1816 orders 2,000. Senator Marion aîné (1842) and Ardouin total 4,000, with 15,000 pounds of powder and as much lead. Ada Ferrer, following Paul Verna, writes 6,000; the JSTOR Daily article says “at least 1,000”. Part of the arms belonged to the shipowner Brion and lay in the Republic's arsenal. The second aid, at the end of 1816, is counted by no one we read.",
+        "fr": "La lettre de Pétion du 26 janvier 1816 en ordonne 2 000. Le sénateur Marion aîné (1842) et Ardouin arrivent à 4 000, avec 15 000 livres de poudre et autant de plomb. Ada Ferrer, d'après Paul Verna, écrit 6 000 ; l'article de JSTOR Daily dit « au moins 1 000 ». Une partie des armes appartenait à l'armateur Brion et se trouvait dans l'arsenal de la République. Le second secours, fin 1816, n'est chiffré par aucun auteur que nous avons lu.",
+        "ht": "Lèt Petyon 26 janvye 1816 la bay lòd pou 2 000. Senatè Marion aîné (1842) ak Ardouin rive sou 4 000, ak 15 000 liv poud ak menm kantite plon. Ada Ferrer, dapre Paul Verna, ekri 6 000; atik JSTOR Daily a di « omwen 1 000 ». Yon pati nan zam yo te pou amatè Brion e yo te nan asenal Repiblik la. Dezyèm sekou a, nan fen 1816, okenn otè nou li pa bay chif li."
+      }
+    },
+    {
+      "claim": {
+        "en": "Did the expedition sail on 31 March or on 10 April 1816?",
+        "fr": "L'expédition est-elle partie le 31 mars ou le 10 avril 1816 ?",
+        "ht": "Èske ekspedisyon an te pati 31 mas oswa 10 avril 1816?"
+      },
+      "note": {
+        "en": "O'Leary, who joined Bolívar two years later and wrote from his papers, gives 31 March, and that date is the one kept in Venezuela. Marion aîné, of Les Cayes, Ducoudray Holstein, who sailed with the squadron, and Ardouin give 10 April. Marion says the ships left one after another from the 10th and met at the island of Beata. Pétion's letter of 7 March still speaks of powder to be delivered.",
+        "fr": "O'Leary, qui rejoint Bolívar deux ans plus tard et écrit d'après ses papiers, donne le 31 mars, et c'est la date retenue au Venezuela. Marion aîné, des Cayes, Ducoudray Holstein, qui part avec l'escadre, et Ardouin donnent le 10 avril. Marion dit que les navires partent l'un après l'autre à partir du 10 et se retrouvent à l'île Beata. La lettre de Pétion du 7 mars parle encore de poudre à livrer.",
+        "ht": "O'Leary, ki vin jwenn Bolívar dezan pita e ki ekri dapre papye l yo, bay 31 mas, e se dat sa a yo kenbe nan Venezyela. Marion aîné, moun Okay, Ducoudray Holstein, ki pati ak eskad la, ak Ardouin bay 10 avril. Marion di bato yo pati youn apre lòt apati 10 avril e yo rankontre nan zile Beata. Lèt Petyon 7 mas la toujou ap pale de poud pou yo delivre."
+      }
+    },
+    {
+      "claim": {
+        "en": "Did Bolívar keep his word to Pétion?",
+        "fr": "Bolívar a-t-il tenu parole à Pétion ?",
+        "ht": "Èske Bolívar te kenbe pawòl li ak Petyon?"
+      },
+      "note": {
+        "en": "He issued the decrees, at Carúpano and at Ocumare, within weeks of landing: Ardouin and even the hostile Ducoudray Holstein say he kept his promise. But the decrees freed those who took up arms, the congresses of his republics chose gradual laws, and slavery lasted in Venezuela until 1854. Pétion had asked for “the general liberty of all the slaves”. Both things are true: the word was kept by the man and not by the states he founded.",
+        "fr": "Il rend les décrets, à Carúpano et à Ocumare, quelques semaines après le débarquement : Ardouin et même l'hostile Ducoudray Holstein disent qu'il a tenu sa promesse. Mais les décrets libèrent ceux qui prennent les armes, les congrès de ses républiques choisissent des lois graduelles, et l'esclavage dure au Venezuela jusqu'en 1854. Pétion avait demandé « la liberté générale de tous les esclaves ». Les deux choses sont vraies : la parole est tenue par l'homme, non par les États qu'il fonde.",
+        "ht": "Li bay dekrè yo, Carúpano ak Ocumare, kèk semèn apre debakman an: Ardouin e menm Ducoudray Holstein, ki pa renmen l, di li kenbe pwomès li. Men dekrè yo libere moun ki pran zam, kongrè repiblik li yo chwazi lwa ki mache ti pa ti pa, e esklavaj dire nan Venezyela jiska 1854. Petyon te mande « la liberté générale de tous les esclaves ». Toude bagay yo vre: se nonm nan ki kenbe pawòl la, pa Leta li fonde yo."
+      }
+    },
+    {
+      "claim": {
+        "en": "Did Colombia repay the aid of 1816?",
+        "fr": "La Colombie a-t-elle remboursé le secours de 1816 ?",
+        "ht": "Èske Kolonbi te remèt sekou 1816 la?"
+      },
+      "note": {
+        "en": "Ardouin alone says so. After the refusal of 1824, he writes, Chanlatte claimed the value of the arms and was paid in drafts on a London banker: “I believe that the sum claimed and paid came to about 70,000 piastres.” Gutiérrez Ardila, who read the minutes of the Colombian council, mentions no such payment. Senator Marion aîné, in 1842, writes as if nothing had been returned.",
+        "fr": "Ardouin seul le dit. Après le refus de 1824, écrit-il, Chanlatte réclame la valeur des armes et est payé en traites sur un banquier de Londres : « Je crois que la somme réclamée et payée s'élevait à environ 70,000 piastres. » Gutiérrez Ardila, qui a lu les procès-verbaux du Conseil colombien, ne mentionne aucun paiement de ce genre. Le sénateur Marion aîné, en 1842, écrit comme si rien n'avait été rendu.",
+        "ht": "Se Ardouin sèl ki di sa. Apre refi 1824 la, jan li ekri, Chanlatte reklame valè zam yo e yo peye l ak trèt sou yon bankye Lonn: « Je crois que la somme réclamée et payée s'élevait à environ 70,000 piastres. » Gutiérrez Ardila, ki li pwosè vèbal Konsèy kolonbyen an, pa pale de okenn peman konsa. Senatè Marion aîné, an 1842, ekri tankou yo pa t remèt anyen."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ardouin8",
+      "short": "Ardouin, Études, vol. 8",
+      "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 8 (Paris, 1853–1860), pp. 180–187 (Bolívar and the refugees at Les Cayes, Pétion's condition, the letters to Marion, the letters of 8 and 18 February 1816, the totals, Borgella) and pp. 236–238 (the return, the letter of 9 October 1816, the sailing from Jacmel); note p. 182 on abolition in Venezuela",
+      "url": "https://archive.org/details/tudessurlhisto08ardo"
+    },
+    {
+      "id": "ardouin9",
+      "short": "Ardouin, Études, vol. 9",
+      "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 9 (Paris, 1853–1860), pp. 248–250 (Desrivières Chanlatte's mission to Bogotá in 1824, the claim for the arms of 1816) and pp. 74–75, 97–98 (the Congress of Panama)",
+      "url": "https://archive.org/details/etudessurlhistoi09ardo"
+    },
+    {
+      "id": "blanco",
+      "short": "Blanco & Azpurúa, Documentos, vol. V",
+      "label": "José Félix Blanco and Ramón Azpurúa, Documentos para la historia de la vida pública del Libertador, vol. V (Caracas, 1876; reprint 1978): pp. 384–385 (Pétion's letters to General Marion of 26 January, 25 February and 7 March 1816, in Spanish translation) and document 1095, pp. 398–411 (Senator Marion aîné, “Expédition de Bolivar”, written in 1842, in Spanish translation, with Bolívar's letters to Marion of 27 June and 4 December 1816 and the letters exchanged with Pétion)",
+      "url": "https://archive.org/details/documentos-para-la-historia-de-la-vida-publica-del-libertador-vol-V"
+    },
+    {
+      "id": "oleary",
+      "short": "O'Leary, Memorias, vol. 1",
+      "label": "Daniel Florencio O'Leary, Bolívar y la emancipación de Sur-América: Memorias del general O'Leary, vol. 1 (Madrid, 1915), pp. 396–398 (Les Cayes, Sutherland, the refugees) and pp. 423–429 (the sailing, Margarita, the proclamations of 23 May and 6 July 1816, the return to Jacmel)",
+      "url": "https://archive.org/details/bolvarylaemanc01olea"
+    },
+    {
+      "id": "ducoudray",
+      "short": "Ducoudray Holstein, Memoirs (1829)",
+      "label": "H. L. V. Ducoudray Holstein, Memoirs of Simon Bolivar, President Liberator of the Republic of Colombia (Boston, 1829): a hostile eyewitness, read for the dates of the two sailings, the “cool” reception and the kept promise",
+      "url": "https://archive.org/details/memoirsofsimonbo00duco"
+    },
+    {
+      "id": "biggs",
+      "short": "Biggs, Miranda's Attempt (1808)",
+      "label": "James Biggs, The History of Don Francisco de Miranda's Attempt to Effect a Revolution in South America, in a Series of Letters (Boston, 1808), Letter V, dated 12 March 1806 (the colours displayed on the Leander)",
+      "url": "https://archive.org/details/historydonfranc03bigggoog"
+    },
+    {
+      "id": "mendez",
+      "short": "Méndez Salcedo, 2007",
+      "label": "Ildefonso Méndez Salcedo, “La expedición de Miranda a Venezuela vista por seis voluntarios norteamericanos”, Boletín de la Academia Nacional de la Historia (Caracas), no. 359 (2007), pp. 31–41",
+      "url": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2007/vol90/no359/3.pdf"
+    },
+    {
+      "id": "madiou3",
+      "short": "Madiou, Histoire d'Haïti, vol. 3",
+      "label": "Thomas Madiou, Histoire d'Haïti, vol. 3 (Port-au-Prince, 1848), pp. 269–270 (Dessalines, Magloire Ambroise and Miranda at Jacmel). Madiou's volume 5, which covers 1816, is not online and was not read",
+      "url": "https://archive.org/details/histoiredhaiti03madi"
+    },
+    {
+      "id": "dalencour",
+      "short": "Dalencour, “Petión y Miranda”",
+      "label": "François Dalencour, “Petión y Miranda”, Atenea (Universidad de Concepción, Chile): the Haitian tradition of Pétion's part in 1806",
+      "url": "https://revistas.udec.cl/index.php/atenea/article/download/11450/10334/28367"
+    },
+    {
+      "id": "gutierrez",
+      "short": "Gutiérrez Ardila, 2011",
+      "label": "Daniel Gutiérrez Ardila, “Colombia y Haití: historia de un desencuentro (1819-1831)”, Secuencia, no. 81 (2011), pp. 67–93, read at pp. 82–89 (the council of 8 July 1824, Gual's reply of 15 July, Panama, Bolívar in 1829, the consul of 1868). Cites Paul Verna, Petión y Bolívar, which we did not open",
+      "url": "https://www.redalyc.org/pdf/3191/319127440004.pdf"
+    },
+    {
+      "id": "ferrer",
+      "short": "Ferrer, AHR, 2012",
+      "label": "Ada Ferrer, “Haiti, Free Soil, and Antislavery in the Revolutionary Atlantic”, American Historical Review 117:1 (2012), pp. 40–66, read at pp. 60–61 (the refugees, the aid, the two promises, Article 44, Pétion's letter of 30 January 1817). Follows Paul Verna and Sibylle Fischer, neither of which we opened",
+      "url": "https://blogs.ubc.ca/history456/files/2017/01/The-American-Historical-Review-2012-Ferrer-40-66.pdf"
+    },
+    {
+      "id": "jstor",
+      "short": "JSTOR Daily, “Bolívar in Haiti”",
+      "label": "“Bolívar in Haiti”, JSTOR Daily: a summary of the scholarship, read for the Congress of Angostura (1819) and the free-womb law of Cúcuta (1821)",
+      "url": "https://daily.jstor.org/bolivar-haiti/"
+    },
+    {
+      "id": "wikies",
+      "short": "Wikipedia (es), Expedición de Los Cayos",
+      "label": "Wikipedia in Spanish, “Expedición de Los Cayos”, for two dates only: Bolívar's landing at Les Cayes (24 December 1815) and his first interview with Pétion (2 January 1816)",
+      "url": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_de_Los_Cayos"
+    }
+  ]
+}

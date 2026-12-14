@@ -1,0 +1,2629 @@
+[
+  {
+    "id": "dubois-avengers",
+    "kind": "book",
+    "title": "Avengers of the New World: The Story of the Haitian Revolution",
+    "author": "Laurent Dubois",
+    "year": "2004",
+    "publisher": "Belknap Press of Harvard University Press; in French, Les vengeurs du Nouveau Monde (Les Perséides, 2005)",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "The standard one-volume history of the revolution, from the plantation colony to independence. Clear, vivid, and the best place to begin.",
+      "fr": "L'histoire de référence de la Révolution haïtienne en un volume, de la colonie de plantation à l'indépendance. Claire, vivante : le meilleur point de départ.",
+      "ht": "Liv referans sou Revolisyon ayisyen an an yon sèl volim, depi koloni plantasyon an rive nan endepandans. Li klè, li vivan: se pi bon kote pou w kòmanse."
+    },
+    "url": "https://www.hup.harvard.edu/books/9780674018266",
+    "start": true
+  },
+  {
+    "id": "trouillot-tidife",
+    "kind": "book",
+    "title": "Ti difé boulé sou istoua Ayiti",
+    "author": "Michel-Rolph Trouillot",
+    "year": "1977",
+    "publisher": "Koleksion Lakansièl, Brooklyn; new edition Ti dife boule sou istwa Ayiti (Edisyon KIK, 2012); English translation Liverpool University Press, 2021",
+    "langs": [
+      "ht",
+      "en"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "The first full history of the revolution written in Haitian Creole, by one of Haiti's great historians. In English as Stirring the Pot of Haitian History (2021).",
+      "fr": "La première histoire de la révolution écrite en créole haïtien, par l'un des grands historiens d'Haïti. En anglais : Stirring the Pot of Haitian History (2021).",
+      "ht": "Premye gwo istwa revolisyon an ki ekri an kreyòl, pa youn nan pi gwo istoryen Ayiti. An anglè: Stirring the Pot of Haitian History (2021)."
+    },
+    "start": true
+  },
+  {
+    "id": "trouillot-silencing",
+    "kind": "book",
+    "title": "Silencing the Past: Power and the Production of History",
+    "author": "Michel-Rolph Trouillot",
+    "year": "1995",
+    "publisher": "Beacon Press; in French, Faire taire le passé (2025)",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "Why the Haitian Revolution was \"unthinkable\" to the world that watched it, and how it was then written out of history. A short book that changes how you read every other.",
+      "fr": "Pourquoi la Révolution haïtienne était « impensable » pour le monde qui la voyait, et comment elle fut ensuite effacée de l'histoire. Un livre court qui change la lecture de tous les autres.",
+      "ht": "Poukisa Revolisyon ayisyen an te « enposib pou panse » pou moun ki t ap gade l, ak kijan yo te efase l nan listwa apre. Yon ti liv ki chanje jan w li tout lòt yo."
+    },
+    "url": "https://www.beacon.org/Silencing-the-Past-P1109.aspx",
+    "start": true
+  },
+  {
+    "id": "james-jacobins",
+    "kind": "book",
+    "title": "The Black Jacobins: Toussaint L'Ouverture and the San Domingo Revolution",
+    "author": "C. L. R. James",
+    "year": "1938",
+    "publisher": "Secker & Warburg, London; in French, Les Jacobins noirs (Gallimard, 1949; Éditions Amsterdam, 2008)",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "The classic. A Trinidadian historian's account of Toussaint and the revolution, which set the terms of the debate for decades.",
+      "fr": "Le classique. Le récit d'un historien trinidadien sur Toussaint et la révolution, qui a fixé les termes du débat pour des décennies.",
+      "ht": "Liv klasik la. Istwa yon istoryen trinidadyen sou Tousen ak revolisyon an, ki te fikse tèm deba a pandan plizyè dizèn ane."
+    }
+  },
+  {
+    "id": "fick-making",
+    "kind": "book",
+    "title": "The Making of Haiti: The Saint Domingue Revolution from Below",
+    "author": "Carolyn E. Fick",
+    "year": "1990",
+    "publisher": "University of Tennessee Press; in French, Haïti, naissance d'une nation (Les Perséides)",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "The revolution seen from the enslaved and the maroons rather than from the generals.",
+      "fr": "La révolution vue depuis les esclaves et les marrons plutôt que depuis les généraux.",
+      "ht": "Revolisyon an jan esklav yo ak mawon yo te viv li, pa sèlman jan jeneral yo te wè l."
+    }
+  },
+  {
+    "id": "fouchard-marrons",
+    "kind": "book",
+    "title": "Les Marrons de la liberté",
+    "author": "Jean Fouchard",
+    "year": "1972",
+    "publisher": "Éditions de l'École, Paris; in English, The Haitian Maroons: Liberty or Death (1981)",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "2"
+    ],
+    "note": {
+      "en": "The founding Haitian study of marronage: those who escaped the plantations, long before 1791.",
+      "fr": "L'étude haïtienne fondatrice sur le marronnage : celles et ceux qui fuyaient les habitations, bien avant 1791.",
+      "ht": "Premye gwo etid ayisyen sou mawonaj: moun ki te sove kite bitasyon yo, lontan anvan 1791."
+    }
+  },
+  {
+    "id": "eddins-rituals",
+    "kind": "book",
+    "title": "Rituals, Runaways, and the Haitian Revolution: Collective Action in the African Diaspora",
+    "author": "Crystal Nicole Eddins",
+    "year": "2022",
+    "publisher": "Cambridge University Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "2",
+      "3"
+    ],
+    "free": true,
+    "note": {
+      "en": "Marronnage counted and mapped from 12,857 runaway notices: who left, with whom, and where to. Open access.",
+      "fr": "Le marronnage compté et cartographié à partir de 12 857 avis de recherche : qui partait, avec qui, et vers où. En accès libre.",
+      "ht": "Mawonaj konte e trase sou kat apati 12 857 avi rechèch: kiyès ki te pati, ak kiyès, e ki kote. Aksè lib."
+    },
+    "url": "https://www.cambridge.org/core/books/rituals-runaways-and-the-haitian-revolution/2FCBF92A767FD8DE3615602F589C326E",
+    "also": [
+      {
+        "label": "The data set (Harvard Dataverse)",
+        "url": "https://doi.org/10.7910/DVN/R7YSRB"
+      }
+    ]
+  },
+  {
+    "id": "garrigus-secret",
+    "kind": "book",
+    "title": "A Secret among the Blacks: Slave Resistance before the Haitian Revolution",
+    "author": "John D. Garrigus",
+    "year": "2023",
+    "publisher": "Harvard University Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "2"
+    ],
+    "note": {
+      "en": "Makandal re-examined: a healer, a wave of deaths that was probably disease, and the networks the enslaved built in the North before 1791.",
+      "fr": "Makandal réexaminé : un guérisseur, une vague de morts qui était sans doute une maladie, et les réseaux bâtis par les esclaves dans le Nord avant 1791.",
+      "ht": "Makandal egzamine ankò: yon gerisè, yon vag lanmò ki te petèt yon maladi, ak rezo esklav yo te bati nan Nò anvan 1791."
+    },
+    "url": "https://www.hup.harvard.edu/books/9780674272828"
+  },
+  {
+    "id": "burnard-garrigus-machine",
+    "kind": "book",
+    "title": "The Plantation Machine: Atlantic Capitalism in French Saint-Domingue and British Jamaica",
+    "author": "Trevor Burnard & John Garrigus",
+    "year": "2016",
+    "publisher": "University of Pennsylvania Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "2"
+    ],
+    "note": {
+      "en": "How the sugar colonies worked as a system, Saint-Domingue and Jamaica side by side, from 1740 to 1788.",
+      "fr": "Comment les colonies sucrières fonctionnaient comme un système, Saint-Domingue et la Jamaïque côte à côte, de 1740 à 1788.",
+      "ht": "Kijan koloni sik yo te mache tankou yon sistèm, Sendomeng ak Jamayik kòt a kòt, soti 1740 rive 1788."
+    },
+    "url": "https://muse.jhu.edu/book/127649"
+  },
+  {
+    "id": "geggus-kongomania",
+    "kind": "web",
+    "title": "Kongomania and the Haitian Revolution",
+    "author": "David Geggus",
+    "year": "2024",
+    "publisher": "The Americas 81:2",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "2",
+      "3"
+    ],
+    "free": true,
+    "note": {
+      "en": "The latest figures on who the enslaved of 1789 were and where in Africa they came from, with the replies of the historians who disagree. Open access.",
+      "fr": "Les chiffres les plus récents sur qui étaient les esclaves de 1789 et d'où ils venaient en Afrique, avec les réponses des historiens qui ne sont pas d'accord. En accès libre.",
+      "ht": "Dènye chif sou kiyès esklav 1789 yo te ye ak ki kote ann Afrik yo te soti, ak repons istoryen ki pa dakò yo. Aksè lib."
+    },
+    "url": "https://doi.org/10.1017/tam.2023.85"
+  },
+  {
+    "id": "edwards-survey",
+    "kind": "primary",
+    "title": "An Historical Survey of the French Colony in the Island of St. Domingo",
+    "author": "Bryan Edwards",
+    "year": "1797",
+    "publisher": "London, John Stockdale",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "2",
+      "3"
+    ],
+    "free": true,
+    "note": {
+      "en": "A Jamaican planter's account, with the census and export tables of 1787–1789 taken from the intendant's reports.",
+      "fr": "Le récit d'un planteur de la Jamaïque, avec le recensement et les tableaux d'exportation de 1787–1789 tirés des rapports de l'intendant.",
+      "ht": "Istwa yon plantè Jamayik ekri, ak resansman ak tablo ekspòtasyon 1787–1789 li pran nan rapò entandan an."
+    },
+    "url": "https://archive.org/details/historicalsurvey00edwa"
+  },
+  {
+    "id": "code-noir-1685",
+    "kind": "primary",
+    "title": "Le Code noir (édit de mars 1685)",
+    "author": "Louis XIV",
+    "year": "1685",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "1",
+      "2"
+    ],
+    "free": true,
+    "note": {
+      "en": "The sixty articles that were the law of slavery in the French colonies, to read in full.",
+      "fr": "Les soixante articles qui firent la loi de l'esclavage dans les colonies françaises, à lire en entier.",
+      "ht": "Swasant atik ki te lwa esklavaj nan koloni fransè yo, pou li nèt."
+    },
+    "url": "https://fr.wikisource.org/wiki/Code_noir/1685"
+  },
+  {
+    "id": "toflit18",
+    "kind": "web",
+    "title": "TOFLIT18: French trade statistics, 1716–1821",
+    "author": "Guillaume Daudin, Loïc Charles, Pierre Gervais, Paul Girard, Guillaume Plique",
+    "year": "2022",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "2"
+    ],
+    "free": true,
+    "note": {
+      "en": "The registers of the French customs transcribed line by line: what France bought from Saint-Domingue, and what it sold on.",
+      "fr": "Les registres des douanes françaises transcrits ligne à ligne : ce que la France achetait à Saint-Domingue, et ce qu'elle revendait.",
+      "ht": "Rejis ladwann fransè yo transkri liy pa liy: sa Lafrans te achte Sendomeng, ak sa li te revann."
+    },
+    "url": "https://toflit18.medialab.sciences-po.fr/"
+  },
+  {
+    "id": "memorial-nantes",
+    "kind": "web",
+    "title": "Mémorial de l'abolition de l'esclavage, Nantes",
+    "author": "Ville de Nantes",
+    "year": "2012",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "2"
+    ],
+    "free": true,
+    "note": {
+      "en": "The memorial on the quay the ships left from, with the history of France's first slaving port.",
+      "fr": "Le mémorial sur le quai d'où partaient les navires, avec l'histoire du premier port négrier de France.",
+      "ht": "Memoryal ki sou waf kote bato yo te konn pati a, ak istwa premye pò negriye Lafrans."
+    },
+    "url": "https://memorial.nantes.fr/"
+  },
+  {
+    "id": "casimir-haitians",
+    "kind": "book",
+    "title": "The Haitians: A Decolonial History",
+    "author": "Jean Casimir",
+    "year": "2018",
+    "publisher": "French original: Une lecture décoloniale de l'histoire des Haïtiens (Port-au-Prince, 2018); English, UNC Press, 2020",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "2",
+      "6",
+      "7"
+    ],
+    "note": {
+      "en": "A Haitian sociologist's history of the nation the peasants built for themselves, against the plantation, from 1697 to 1915.",
+      "fr": "L'histoire, par un sociologue haïtien, de la nation que les paysans se sont bâtie contre la plantation, de 1697 à 1915.",
+      "ht": "Istwa, pa yon sosyològ ayisyen, nasyon peyizan yo te bati pou tèt yo kont plantasyon an, soti 1697 rive 1915."
+    },
+    "url": "https://uncpress.org/book/9781469660486/the-haitians"
+  },
+  {
+    "id": "hazareesingh-spartacus",
+    "kind": "book",
+    "title": "Black Spartacus: The Epic Life of Toussaint Louverture",
+    "author": "Sudhir Hazareesingh",
+    "year": "2020",
+    "publisher": "Allen Lane; in French, Toussaint Louverture (Flammarion, 2020)",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "The most recent full life of Toussaint Louverture, attentive to his ideas as much as his battles.",
+      "fr": "La plus récente biographie complète de Toussaint Louverture, attentive à ses idées autant qu'à ses batailles.",
+      "ht": "Dènye gwo biyografi Tousen Louvèti a, ki gade lide l yo otan ke batay li yo."
+    },
+    "url": "https://www.penguin.co.uk/books/303774/black-spartacus/9780241293829.html"
+  },
+  {
+    "id": "girard-slaves",
+    "kind": "book",
+    "title": "The Slaves Who Defeated Napoleon: Toussaint Louverture and the Haitian War of Independence, 1801–1804",
+    "author": "Philippe Girard",
+    "year": "2011",
+    "publisher": "University of Alabama Press; in French, Ces esclaves qui ont vaincu Napoléon (Les Perséides, 2013)",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "5"
+    ],
+    "note": {
+      "en": "A detailed history of Leclerc's expedition and the war of independence, chapter V of Age of Freedom.",
+      "fr": "Une histoire détaillée de l'expédition Leclerc et de la guerre d'indépendance, le chapitre V d'Age of Freedom.",
+      "ht": "Yon istwa an detay sou ekspedisyon Leklè a ak lagè endepandans lan, chapit V Age of Freedom."
+    }
+  },
+  {
+    "id": "leglaunec-armee",
+    "kind": "book",
+    "title": "L'armée indigène : la défaite de Napoléon en Haïti",
+    "author": "Jean-Pierre Le Glaunec",
+    "year": "2014",
+    "publisher": "Lux Éditeur, Montréal; in English, The Cry of Vertières (McGill-Queen's University Press, 2020)",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "5"
+    ],
+    "note": {
+      "en": "The first book on the battle of Vertières and how it has been remembered.",
+      "fr": "Le premier livre consacré à la bataille de Vertières et à sa mémoire.",
+      "ht": "Premye liv ki konsakre a batay Vètyè ak jan yo sonje l."
+    }
+  },
+  {
+    "id": "gauthier-aristocratie",
+    "kind": "book",
+    "title": "L'aristocratie de l'épiderme : le combat de la Société des citoyens de couleur, 1789–1791",
+    "author": "Florence Gauthier",
+    "year": "2007",
+    "publisher": "CNRS Éditions",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4"
+    ],
+    "note": {
+      "en": "How free men of colour fought in Paris for equal rights from 1789: the French Revolution seen from Saint-Domingue.",
+      "fr": "Comment les libres de couleur se sont battus à Paris pour l'égalité dès 1789 : la Révolution française vue de Saint-Domingue.",
+      "ht": "Kijan moun lib koulè yo te goumen Pari pou egalite depi 1789: Revolisyon fransè a jan Sendomeng te wè l."
+    }
+  },
+  {
+    "id": "benot-revolution",
+    "kind": "book",
+    "title": "La Révolution française et la fin des colonies, 1789–1794",
+    "author": "Yves Bénot",
+    "year": "1988",
+    "publisher": "La Découverte, Paris",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4"
+    ],
+    "note": {
+      "en": "How the colonial question ran through the French Revolution, up to the abolition of 1794.",
+      "fr": "Comment la question coloniale a traversé la Révolution française, jusqu'à l'abolition de 1794.",
+      "ht": "Kijan kesyon koloni yo te travèse Revolisyon fransè a, jiska abolisyon 1794 la."
+    }
+  },
+  {
+    "id": "dubois-aftershocks",
+    "kind": "book",
+    "title": "Haiti: The Aftershocks of History",
+    "author": "Laurent Dubois",
+    "year": "2012",
+    "publisher": "Metropolitan Books",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6",
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "A readable history of Haiti after 1804: the kings and presidents, the peasantry, the debt and the occupation.",
+      "fr": "Une histoire accessible d'Haïti après 1804 : rois et présidents, paysannerie, dette et occupation.",
+      "ht": "Yon istwa fasil pou li sou Ayiti apre 1804: wa ak prezidan yo, peyizan yo, dèt la ak okipasyon an."
+    }
+  },
+  {
+    "id": "clammer-blackcrown",
+    "kind": "book",
+    "title": "Black Crown: Henry Christophe, the Haitian Revolution and the Caribbean's Forgotten Kingdom",
+    "author": "Paul Clammer",
+    "year": "2023",
+    "publisher": "Hurst, London (hardback 2023, paperback 2026)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "4",
+      "5",
+      "6"
+    ],
+    "note": {
+      "en": "A biography of Henry Christophe: born enslaved, a general of the revolution, then king of northern Haiti and builder of the Citadelle.",
+      "fr": "Une biographie d'Henry Christophe : né esclave, général de la révolution, puis roi du nord d'Haïti et bâtisseur de la Citadelle.",
+      "ht": "Yon biyografi Henry Christophe: li fèt esklav, li vin jeneral revolisyon an, apre sa wa nan nò Ayiti e moun ki bati Sitadèl la."
+    },
+    "url": "https://hurstpublishers.com/book/black-crown/"
+  },
+  {
+    "id": "blancpain-relations",
+    "kind": "book",
+    "title": "Un siècle de relations financières entre Haïti et la France (1825–1922)",
+    "author": "François Blancpain",
+    "year": "2001",
+    "publisher": "L'Harmattan, Paris",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The pioneering account of the 1825 indemnity and of the loans taken to pay it.",
+      "fr": "Le travail pionnier sur l'indemnité de 1825 et les emprunts contractés pour la payer.",
+      "ht": "Premye gwo travay sou dedomajman 1825 la ak prè yo te pran pou peye l."
+    }
+  },
+  {
+    "id": "renda-taking",
+    "kind": "book",
+    "title": "Taking Haiti: Military Occupation and the Culture of U.S. Imperialism, 1915–1940",
+    "author": "Mary A. Renda",
+    "year": "2001",
+    "publisher": "University of North Carolina Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The occupation from the American side: the Marines, paternalism, and what Haiti became in US culture.",
+      "fr": "L'occupation vue du côté américain : les Marines, le paternalisme, et ce qu'Haïti est devenue dans la culture des États-Unis.",
+      "ht": "Okipasyon an jan bò ameriken an te wè l: Marines yo, patènalis, ak sa Ayiti te vin ye nan kilti Etazini."
+    }
+  },
+  {
+    "id": "rouse-tainos",
+    "kind": "book",
+    "title": "The Tainos: Rise and Decline of the People Who Greeted Columbus",
+    "author": "Irving Rouse",
+    "year": "1992",
+    "publisher": "Yale University Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The archaeological reference on the Taíno, the people of Ayiti before 1492.",
+      "fr": "La référence archéologique sur les Taïnos, le peuple d'Ayiti avant 1492.",
+      "ht": "Referans akeyolojik sou Tayino yo, pèp Ayiti anvan 1492."
+    }
+  },
+  {
+    "id": "pricemars-oncle",
+    "kind": "book",
+    "title": "Ainsi parla l'Oncle",
+    "author": "Jean Price-Mars",
+    "year": "1928",
+    "publisher": "Compiègne, 1928; Mémoire d'encrier, 2009; in English, So Spoke the Uncle (1983)",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "Written under the occupation, the book that taught Haitians to take their peasant culture and Vodou seriously.",
+      "fr": "Écrit sous l'occupation, le livre qui a appris aux Haïtiens à prendre au sérieux leur culture paysanne et le vodou.",
+      "ht": "Liv ki te ekri anba okipasyon an, ki te aprann Ayisyen pran kilti peyizan yo ak vodou o serye."
+    }
+  },
+  {
+    "id": "dorsainvil-manuel",
+    "kind": "book",
+    "title": "Manuel d'histoire d'Haïti",
+    "author": "J.-C. Dorsainvil",
+    "year": "1925",
+    "publisher": "Procure des Frères de l'Instruction chrétienne, Port-au-Prince",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "The schoolbook generations of Haitians learned their history from. Useful to see how that history was told.",
+      "fr": "Le manuel dans lequel des générations d'Haïtiens ont appris leur histoire. Utile pour voir comment elle était racontée.",
+      "ht": "Liv lekòl plizyè jenerasyon Ayisyen te aprann istwa yo ladan l. Itil pou w wè kijan yo te rakonte l."
+    },
+    "url": "https://www.manioc.org/notice-download/2821",
+    "free": true
+  },
+  {
+    "id": "madiou-histoire",
+    "kind": "primary",
+    "title": "Histoire d'Haïti",
+    "author": "Thomas Madiou",
+    "year": "1847–1848",
+    "publisher": "Imprimerie J. Courtois, Port-au-Prince, 3 vols",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "note": {
+      "en": "The first great Haitian history, built in part on what veterans of the war told the author. Free on archive.org.",
+      "fr": "La première grande histoire haïtienne, bâtie en partie sur les récits des anciens combattants. Libre sur archive.org.",
+      "ht": "Premye gwo istwa Ayiti ekri, ki chita an pati sou sa ansyen konbatan yo te rakonte. Gratis sou archive.org."
+    },
+    "url": "https://archive.org/details/histoiredhaiti01madi",
+    "free": true,
+    "also": [
+      {
+        "label": "Vol. 2",
+        "url": "https://archive.org/details/histoiredhaiti02madi"
+      },
+      {
+        "label": "Vol. 3",
+        "url": "https://archive.org/details/histoiredhaiti03madi"
+      }
+    ]
+  },
+  {
+    "id": "ardouin-etudes",
+    "kind": "primary",
+    "title": "Études sur l'histoire d'Haïti",
+    "author": "Beaubrun Ardouin",
+    "year": "1853–1860",
+    "publisher": "Dézobry et E. Magdeleine, Paris, 11 vols",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "note": {
+      "en": "Eleven volumes, from 1789 to 1840, by a statesman of Boyer's time. Detailed, and partisan: read with Madiou.",
+      "fr": "Onze volumes, de 1789 à 1840, par un homme d'État du temps de Boyer. Détaillé, et partisan : à lire avec Madiou.",
+      "ht": "Onz volim, soti 1789 rive 1840, pa yon nonm leta nan tan Bwaye. An detay, men li pran pozisyon: li l ak Madiou."
+    },
+    "url": "https://archive.org/details/tudessurlhisto01ardo",
+    "free": true
+  },
+  {
+    "id": "moreau-description",
+    "kind": "primary",
+    "title": "Description topographique, physique, civile, politique et historique de la partie française de l'isle Saint-Domingue",
+    "author": "M. L. É. Moreau de Saint-Méry",
+    "year": "1797–1798",
+    "publisher": "Philadelphia, 2 vols",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "2"
+    ],
+    "note": {
+      "en": "The colony in 1789, parish by parish, by a colonist. An indispensable source, and a slaveholder's eye.",
+      "fr": "La colonie en 1789, paroisse par paroisse, par un colon. Une source indispensable, et le regard d'un esclavagiste.",
+      "ht": "Koloni an an 1789, pawas pa pawas, pa yon kolon. Yon sous ou pa ka pa genyen, men se je yon mèt esklav."
+    },
+    "url": "https://archive.org/details/descriptiontopog00more",
+    "free": true,
+    "also": [
+      {
+        "label": "Vol. 2",
+        "url": "https://archive.org/details/descriptiontopog01more"
+      }
+    ]
+  },
+  {
+    "id": "lascasas-brevisima",
+    "kind": "primary",
+    "title": "Brevísima relación de la destrucción de las Indias",
+    "author": "Bartolomé de las Casas",
+    "year": "1552",
+    "publisher": "Seville; English, A Brief Account of the Destruction of the Indies",
+    "langs": [
+      "es",
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "A Spanish friar's eyewitness denunciation of the conquest, beginning with Hispaniola.",
+      "fr": "La dénonciation de la conquête par un témoin, un frère espagnol, en commençant par Hispaniola.",
+      "ht": "Yon frè panyòl ki te wè konkèt la ak je l, k ap denonse l, kòmanse ak Ispanyola."
+    },
+    "url": "https://www.gutenberg.org/ebooks/20321",
+    "free": true,
+    "also": [
+      {
+        "label": "Texto original (Wikisource)",
+        "url": "https://es.wikisource.org/wiki/Brev%C3%ADsima_relaci%C3%B3n_de_la_destrucci%C3%B3n_de_las_Indias"
+      }
+    ]
+  },
+  {
+    "id": "duncan-revolutions",
+    "kind": "listen",
+    "title": "Revolutions, season 4: The Haitian Revolution",
+    "author": "Mike Duncan",
+    "year": "2015–2016",
+    "publisher": "Podcast",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "Nineteen episodes that tell the whole revolution as one long story, from Saint-Domingue to independence.",
+      "fr": "Dix-neuf épisodes qui racontent toute la révolution comme un long récit, de Saint-Domingue à l'indépendance.",
+      "ht": "Diznèf epizòd ki rakonte tout revolisyon an tankou yon sèl gwo istwa, depi Sendomeng rive nan endepandans."
+    },
+    "url": "https://revolutionspodcast.libsyn.com/webpage/2015/12",
+    "free": true,
+    "start": true,
+    "also": [
+      {
+        "label": "Apple Podcasts",
+        "url": "https://podcasts.apple.com/podcast/id703889772"
+      }
+    ]
+  },
+  {
+    "id": "bbc-inourtime",
+    "kind": "listen",
+    "title": "In Our Time: The Haitian Revolution",
+    "author": "BBC Radio 4, Melvyn Bragg",
+    "year": "2014",
+    "publisher": "BBC Radio 4",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "Three historians discuss the revolution in 45 minutes.",
+      "fr": "Trois historiens débattent de la révolution en 45 minutes.",
+      "ht": "Twa istoryen ap diskite sou revolisyon an nan 45 minit."
+    },
+    "url": "https://www.bbc.co.uk/programmes/b04lsqgs",
+    "free": true
+  },
+  {
+    "id": "gresham-hazareesingh",
+    "kind": "listen",
+    "title": "Toussaint Louverture and the Haitian Revolution",
+    "author": "Sudhir Hazareesingh, Gresham College",
+    "year": "2022",
+    "publisher": "Lecture (video)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "A one-hour lecture by the author of Black Spartacus, with a transcript.",
+      "fr": "Une conférence d'une heure par l'auteur de Black Spartacus, avec sa transcription.",
+      "ht": "Yon konferans inèdtan pa otè Black Spartacus la, ak tèks li."
+    },
+    "url": "https://www.gresham.ac.uk/watch-now/toussaint-louverture",
+    "free": true
+  },
+  {
+    "id": "radiohaiti",
+    "kind": "listen",
+    "title": "Radio Haïti archive",
+    "author": "Duke University Libraries",
+    "year": "1957–2003",
+    "publisher": "Audio archive",
+    "langs": [
+      "ht",
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5",
+      "8"
+    ],
+    "note": {
+      "en": "Over 5,000 broadcasts of Radio Haïti-Inter, among them Haitian historians speaking about the revolution in Creole.",
+      "fr": "Plus de 5 000 émissions de Radio Haïti-Inter, dont des historiens haïtiens parlant de la révolution en créole.",
+      "ht": "Plis pase 5 000 emisyon Radyo Ayiti-Entè, ladan yo istoryen ayisyen k ap pale sou revolisyon an an kreyòl."
+    },
+    "url": "https://repository.duke.edu/dc/radiohaiti",
+    "free": true
+  },
+  {
+    "id": "islandluminous",
+    "kind": "web",
+    "title": "Haiti: An Island Luminous",
+    "author": "Digital Library of the Caribbean & Florida International University",
+    "year": "",
+    "publisher": "Online exhibition",
+    "langs": [
+      "en",
+      "fr",
+      "ht"
+    ],
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "The whole history of Haiti in some 170 illustrated pages, in three languages, with rare documents and commentary by over a hundred scholars.",
+      "fr": "Toute l'histoire d'Haïti en quelque 170 pages illustrées, en trois langues, avec des documents rares et les commentaires de plus de cent chercheurs.",
+      "ht": "Tout istwa Ayiti nan anviwon 170 paj ak imaj, nan twa lang, ak dokiman ki ra ak kòmantè plis pase san chèchè."
+    },
+    "url": "https://dloc.com/exhibits/islandluminous",
+    "free": true,
+    "start": true
+  },
+  {
+    "id": "dloc",
+    "kind": "web",
+    "title": "Digital Library of the Caribbean (dLOC)",
+    "author": "University of Florida, FIU and partners",
+    "year": "",
+    "publisher": "Digital library",
+    "langs": [
+      "en",
+      "fr",
+      "ht",
+      "es"
+    ],
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "Free digitised Caribbean books, newspapers, maps and archives, including Haitian collections.",
+      "fr": "Livres, journaux, cartes et archives de la Caraïbe numérisés et gratuits, dont des fonds haïtiens.",
+      "ht": "Liv, jounal, kat ak achiv Karayib ki dijitalize, gratis, ak koleksyon ayisyen ladan yo."
+    },
+    "url": "https://dloc.com",
+    "free": true
+  },
+  {
+    "id": "duke-haitilab",
+    "kind": "web",
+    "title": "Haiti Digital Library",
+    "author": "Duke Haiti Lab",
+    "year": "",
+    "publisher": "Research guides",
+    "langs": [
+      "en",
+      "fr",
+      "ht"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "Trilingual guides, period by period, to the primary sources that are free online.",
+      "fr": "Des guides trilingues, période par période, vers les sources libres en ligne.",
+      "ht": "Gid nan twa lang, peryòd pa peryòd, pou jwenn sous ki gratis sou entènèt."
+    },
+    "url": "https://sites.duke.edu/haitilab/",
+    "free": true
+  },
+  {
+    "id": "jcb-other",
+    "kind": "web",
+    "title": "The Other Revolution: Haiti, 1789–1804",
+    "author": "John Carter Brown Library",
+    "year": "",
+    "publisher": "Online exhibition",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "A digital exhibition of pamphlets, maps and prints from the revolution, each fully digitised.",
+      "fr": "Une exposition numérique de brochures, cartes et estampes de la révolution, toutes numérisées.",
+      "ht": "Yon ekspozisyon dijital bwochi, kat ak imaj revolisyon an, tout dijitalize."
+    },
+    "url": "https://americana.jcblibrary.org/projects/the-other-revolution-haiti-1789-1804-digital-catalogue-167/",
+    "free": true
+  },
+  {
+    "id": "bnf-haiti",
+    "kind": "web",
+    "title": "France–Amériques : Haïti",
+    "author": "Bibliothèque nationale de France",
+    "year": "",
+    "publisher": "BnF",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "note": {
+      "en": "Short essays by leading historians, linked to the documents on Gallica.",
+      "fr": "De courts essais de grands historiens, reliés aux documents de Gallica.",
+      "ht": "Ti tèks pa gwo istoryen, ki mennen sou dokiman yo nan Gallica."
+    },
+    "url": "https://heritage.bnf.fr/france-ameriques/en/haiti",
+    "free": true,
+    "also": [
+      {
+        "label": "Gallica",
+        "url": "https://gallica.bnf.fr"
+      }
+    ]
+  },
+  {
+    "id": "anom",
+    "kind": "web",
+    "title": "Archives nationales d'outre-mer (ANOM)",
+    "author": "French National Archives",
+    "year": "",
+    "publisher": "Archives",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "note": {
+      "en": "Saint-Domingue's civil registers, colonial correspondence and the files of the 1825 indemnity.",
+      "fr": "Les registres d'état civil de Saint-Domingue, la correspondance coloniale et les dossiers de l'indemnité de 1825.",
+      "ht": "Rejis eta sivil Sendomeng, korespondans kolonyal ak dosye dedomajman 1825 la."
+    },
+    "url": "https://recherche-anom.culture.gouv.fr",
+    "free": true
+  },
+  {
+    "id": "manioc",
+    "kind": "web",
+    "title": "Manioc",
+    "author": "Université des Antilles",
+    "year": "",
+    "publisher": "Digital library",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "A digital library of the Caribbean with old printed books on Haiti, free to download.",
+      "fr": "Une bibliothèque numérique de la Caraïbe, avec d'anciens imprimés sur Haïti à télécharger.",
+      "ht": "Yon bibliyotèk dijital Karayib, ak ansyen liv sou Ayiti ou ka telechaje gratis."
+    },
+    "url": "https://www.manioc.org",
+    "free": true
+  },
+  {
+    "id": "slavevoyages",
+    "kind": "web",
+    "title": "SlaveVoyages",
+    "author": "Rice University and partners",
+    "year": "",
+    "publisher": "Database",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "1",
+      "2"
+    ],
+    "note": {
+      "en": "The database of some 36,000 slave-trade voyages, many of them to Saint-Domingue.",
+      "fr": "La base de quelque 36 000 voyages de traite, dont beaucoup vers Saint-Domingue.",
+      "ht": "Baz done anviwon 36 000 vwayaj trèt esklav, anpil ladan yo ale Sendomeng."
+    },
+    "url": "https://www.slavevoyages.org",
+    "free": true
+  },
+  {
+    "id": "marronnage",
+    "kind": "web",
+    "title": "Le marronnage dans le monde atlantique",
+    "author": "marronnage.info",
+    "year": "",
+    "publisher": "Database",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "2"
+    ],
+    "note": {
+      "en": "The notices of escaped slaves printed in the colonial newspapers of Saint-Domingue, searchable.",
+      "fr": "Les avis de marronnage publiés dans les journaux coloniaux de Saint-Domingue, consultables en ligne.",
+      "ht": "Avi sou esklav ki te mawone yo te pibliye nan jounal kolonyal Sendomeng, ou ka chèche ladan yo."
+    },
+    "url": "https://www.marronnage.info/fr/index.html",
+    "free": true
+  },
+  {
+    "id": "repairs",
+    "kind": "web",
+    "title": "Esclavage et indemnités (REPAIRS)",
+    "author": "CNRS / CIRESC",
+    "year": "",
+    "publisher": "Database",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "Search who received the 1825 indemnity paid by Haiti, award by award.",
+      "fr": "Chercher qui a reçu l'indemnité de 1825 payée par Haïti, ligne par ligne.",
+      "ht": "Chèche kiyès ki te resevwa dedomajman 1825 Ayiti te peye a, liy pa liy."
+    },
+    "url": "https://esclavage-indemnites.fr/public/",
+    "free": true
+  },
+  {
+    "id": "nyt-ransom",
+    "kind": "web",
+    "title": "The Ransom",
+    "author": "The New York Times",
+    "year": "2022",
+    "publisher": "Newspaper investigation",
+    "langs": [
+      "en",
+      "fr",
+      "ht"
+    ],
+    "chapters": [
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "The 2022 investigation into Haiti's \"double debt\" and the US takeover of its finances, published in three languages.",
+      "fr": "L'enquête de 2022 sur la « double dette » d'Haïti et la mainmise américaine sur ses finances, publiée en trois langues.",
+      "ht": "Ankèt 2022 sou « doub dèt » Ayiti ak jan Etazini te mete men sou finans li, pibliye nan twa lang."
+    },
+    "url": "https://www.nytimes.com/2022/05/20/world/americas/haiti-history-colonized-france.html"
+  },
+  {
+    "id": "davidrumsey",
+    "kind": "web",
+    "title": "David Rumsey Map Collection",
+    "author": "Stanford University",
+    "year": "",
+    "publisher": "Maps",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "note": {
+      "en": "High-resolution old maps of Hispaniola and Saint-Domingue, including the town plans in Age of Freedom's atlas.",
+      "fr": "Des cartes anciennes d'Hispaniola et de Saint-Domingue en haute résolution, dont les plans de villes de l'atlas d'Age of Freedom.",
+      "ht": "Ansyen kat Ispanyola ak Sendomeng an wo rezolisyon, tankou plan vil ki nan atlas Age of Freedom lan."
+    },
+    "url": "https://www.davidrumsey.com",
+    "free": true
+  },
+  {
+    "id": "fme",
+    "kind": "web",
+    "title": "Fondation pour la mémoire de l'esclavage",
+    "author": "FME",
+    "year": "",
+    "publisher": "Foundation",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "note": {
+      "en": "The history and memory of slavery in France, with explainers on Haiti and the 1825 debt.",
+      "fr": "L'histoire et la mémoire de l'esclavage en France, avec des notes sur Haïti et la dette de 1825.",
+      "ht": "Istwa ak memwa esklavaj an Frans, ak nòt sou Ayiti ak dèt 1825 la."
+    },
+    "url": "https://memoire-esclavage.org",
+    "free": true
+  },
+  {
+    "id": "louverture-project",
+    "kind": "web",
+    "title": "The Louverture Project",
+    "author": "Volunteer wiki",
+    "year": "",
+    "publisher": "Wiki",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "Biographies and documents of the revolution. No longer updated, but still useful.",
+      "fr": "Biographies et documents de la révolution. Plus mis à jour, mais toujours utile.",
+      "ht": "Biyografi ak dokiman revolisyon an. Yo pa mete l ajou ankò, men li toujou itil."
+    },
+    "url": "https://thelouvertureproject.org",
+    "free": true
+  },
+  {
+    "id": "lascasas-historia",
+    "kind": "primary",
+    "title": "Historia de las Indias",
+    "author": "Bartolomé de las Casas",
+    "year": "written 1527–1561",
+    "publisher": "First printed Madrid, 1875–1876, 5 vols. (Project Gutenberg)",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The fullest account of the island from 1492 to 1520, by a man who arrived in 1502 and changed sides. The source of most of what chapter I says about the Taíno, and of his own regret about African slavery.",
+      "fr": "Le récit le plus complet de l'île de 1492 à 1520, par un homme arrivé en 1502 et qui a changé de camp. La source de l'essentiel de ce que le chapitre I dit des Taïnos, et de son propre regret sur l'esclavage des Africains.",
+      "ht": "Istwa ki pi konplè sou zile a soti 1492 rive 1520, se yon nonm ki rive an 1502 e ki chanje kan ki ekri l. Se la pifò sa chapit I di sou Tayino yo soti, ansanm ak pwòp regrè pa l sou esklavaj Afriken yo."
+    },
+    "url": "https://www.gutenberg.org/ebooks/49298",
+    "free": true
+  },
+  {
+    "id": "oviedo-historia",
+    "kind": "primary",
+    "title": "Historia general y natural de las Indias",
+    "author": "Gonzalo Fernández de Oviedo",
+    "year": "1535–1548",
+    "publisher": "Ed. J. Amador de los Ríos, Madrid, 1851 (Internet Archive)",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The royal chronicler, a colonist of Santo Domingo: the other side of Las Casas, and the only narrative of the rising of Christmas 1521.",
+      "fr": "Le chroniqueur royal, colon de Santo Domingo : l'envers de Las Casas, et le seul récit du soulèvement de Noël 1521.",
+      "ht": "Kwonikè wa a, yon kolon Santo Domingo: lòt bò Las Casas, e sèl istwa soulèvman Nwèl 1521 an."
+    },
+    "url": "https://archive.org/details/generalynatural01fernrich",
+    "free": true
+  },
+  {
+    "id": "columbus-diario",
+    "kind": "primary",
+    "title": "Diario de a bordo del primer viaje",
+    "author": "Christopher Columbus, abridged by Bartolomé de las Casas",
+    "year": "1492–1493",
+    "publisher": "Wikisource (Spanish)",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The journal of the first voyage, as Las Casas summarised it; the original is lost.",
+      "fr": "Le journal du premier voyage, tel que Las Casas l'a résumé ; l'original est perdu.",
+      "ht": "Jounal premye vwayaj la, jan Las Casas rezime l; orijinal la pèdi."
+    },
+    "url": "https://es.wikisource.org/wiki/Diario_de_a_bordo_del_primer_viaje_de_Crist%C3%B3bal_Col%C3%B3n",
+    "free": true
+  },
+  {
+    "id": "martyr-orbe-novo",
+    "kind": "primary",
+    "title": "De Orbe Novo",
+    "author": "Peter Martyr d'Anghiera, tr. Francis A. MacNutt",
+    "year": "1912 (written 1493–1525)",
+    "publisher": "G. P. Putnam's Sons, New York (Project Gutenberg)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The first history of the New World, written in Spain from letters and travellers' reports. The only source for the name Quisqueya.",
+      "fr": "La première histoire du Nouveau Monde, écrite en Espagne d'après des lettres et des récits de voyageurs. La seule source du nom Quisqueya.",
+      "ht": "Premye istwa Nouvo Monn nan, ki ekri ann Espay dapre lèt ak sa vwayajè rakonte. Sèl sous non Kiskeya a."
+    },
+    "url": "https://www.gutenberg.org/ebooks/12425",
+    "free": true
+  },
+  {
+    "id": "charlevoix-histoire",
+    "kind": "primary",
+    "title": "Histoire de l'Isle Espagnole ou de S. Domingue",
+    "author": "Pierre-François-Xavier de Charlevoix",
+    "year": "1730–1731",
+    "publisher": "Paris, 2 vols. (Internet Archive)",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The first French history of the island, written by a Jesuit from the papers of the missionary Le Pers: the buccaneers, d'Ogeron, Padrejean. A colonist's book, hostile to the enslaved.",
+      "fr": "La première histoire française de l'île, écrite par un jésuite d'après les papiers du missionnaire Le Pers : les boucaniers, d'Ogeron, Padrejean. Un livre de colon, hostile aux esclaves.",
+      "ht": "Premye istwa fransè zile a, yon jezuit ekri l dapre papye misyonè Le Pers: boukanye yo, d'Ogeron, Padrejan. Yon liv kolon, ki kont esklav yo."
+    },
+    "url": "https://archive.org/details/histoiredelislee21731char",
+    "free": true
+  },
+  {
+    "id": "firstblacks",
+    "kind": "web",
+    "title": "First Blacks in the Americas: The African Presence in the Dominican Republic",
+    "author": "CUNY Dominican Studies Institute",
+    "year": "2015–",
+    "publisher": "The City College of New York",
+    "langs": [
+      "en",
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The archival documents on the first Africans of the island, 1492–1613, each with its manuscript, transcription, translation and commentary.",
+      "fr": "Les documents d'archives sur les premiers Africains de l'île, 1492–1613, chacun avec son manuscrit, sa transcription, sa traduction et un commentaire.",
+      "ht": "Dokiman achiv sou premye Afriken zile a, 1492–1613, chak ak maniskri l, transkripsyon l, tradiksyon l ak yon kòmantè."
+    },
+    "url": "https://firstblacks.org/en/",
+    "free": true
+  },
+  {
+    "id": "livi-bacci-2003",
+    "kind": "book",
+    "title": "Las múltiples causas de la catástrofe: consideraciones teóricas y empíricas",
+    "author": "Massimo Livi Bacci",
+    "year": "2003",
+    "publisher": "Revista de Indias 63:227, pp. 31–48 (open access)",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "A demographer weighs every estimate of the Taíno population and the causes of its collapse.",
+      "fr": "Un démographe pèse toutes les estimations de la population taïno et les causes de son effondrement.",
+      "ht": "Yon demograf peze tout estimasyon sou popilasyon tayino a ak sa ki lakòz li tonbe."
+    },
+    "url": "https://flore.unifi.it/retrieve/e398c37b-8e9c-179a-e053-3705fe0a4cff/550-1035-1-PB.pdf",
+    "free": true
+  },
+  {
+    "id": "benzoni-1565",
+    "kind": "primary",
+    "title": "History of the New World",
+    "author": "Girolamo Benzoni, tr. W. H. Smyth",
+    "year": "1857 (first published Venice, 1565)",
+    "publisher": "Hakluyt Society, London (Internet Archive)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "An Italian traveller on the island in the 1540s, when the Spaniards feared the maroons would take it.",
+      "fr": "Un voyageur italien dans l'île dans les années 1540, quand les Espagnols craignent que les marrons ne la prennent.",
+      "ht": "Yon vwayajè italyen sou zile a nan ane 1540 yo, lè Espayòl yo te pè pou mawon yo pa pran l."
+    },
+    "url": "https://archive.org/details/historynewworld00smytgoog",
+    "free": true
+  },
+  {
+    "id": "exquemelin-avanturiers",
+    "kind": "primary",
+    "title": "Histoire des avanturiers qui se sont signalez dans les Indes",
+    "author": "Alexandre-Olivier Exquemelin",
+    "year": "1686",
+    "publisher": "Paris",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The freebooters' own chronicler, a servant sold on Tortuga in 1666. Good for customs, contracts and prices; unreliable for what he only heard. The French text was reworked from the Dutch original of 1678.",
+      "fr": "Le chroniqueur des flibustiers eux-mêmes, un engagé vendu à la Tortue en 1666. Bon pour les coutumes, les contrats et les prix ; peu fiable pour ce qu'il n'a fait qu'entendre. Le texte français est remanié d'après l'original néerlandais de 1678.",
+      "ht": "Moun ki ekri istwa flibistye yo, yon angaje yo te vann Latòti an 1666. Li bon pou koutim, kontra ak pri; li pa fyab pou sa l te tande sèlman. Tèks franse a retravay apati orijinal olandè 1678 la."
+    },
+    "url": "https://fr.wikisource.org/wiki/Livre:Exquemelin_-_Histoire_des_avanturiers_qui_se_sont_signalez_dans_les_Indes,_tome_1.pdf",
+    "free": true
+  },
+  {
+    "id": "newton-puritans",
+    "kind": "book",
+    "title": "The Colonising Activities of the English Puritans",
+    "author": "Arthur Percival Newton",
+    "year": "1914",
+    "publisher": "Yale University Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The Providence Island Company from its own letter books. The chapters on “Association” are the only documented account of Tortuga's English years, 1631–1640.",
+      "fr": "La Providence Island Company d'après ses propres registres de lettres. Les chapitres sur « Association » sont le seul récit documenté des années anglaises de la Tortue, 1631–1640.",
+      "ht": "Providence Island Company dapre pwòp rejis lèt li. Chapit sou « Association » yo se sèl istwa ki gen dokiman sou ane angle Latòti yo, 1631–1640."
+    },
+    "url": "https://archive.org/details/colonisingactiv00newtgoog",
+    "free": true
+  },
+  {
+    "id": "reichert-devastaciones",
+    "kind": "book",
+    "title": "Las Devastaciones de Osorio y los situados novohispanos para la defensa de La Española",
+    "author": "Rafal Reichert",
+    "year": "2016",
+    "publisher": "Iberoamericana XVI, 63",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "A short open-access article on how Spain emptied the north and west of the island in 1605–1606, and what it cost to defend what was left.",
+      "fr": "Un court article en libre accès sur la façon dont l'Espagne a vidé le nord et l'ouest de l'île en 1605–1606, et sur ce qu'a coûté la défense du reste.",
+      "ht": "Yon ti atik gratis sou jan Espay vide nò ak lwès zile a an 1605–1606, ak sa l te koute pou defann rès la."
+    },
+    "url": "https://doi.org/10.18441/ibam.16.2016.63.131-147",
+    "free": true
+  },
+  {
+    "id": "balcacer-enriquillo",
+    "kind": "book",
+    "title": "Enriquillo. Historia y leyenda",
+    "author": "Juan Daniel Balcácer",
+    "year": "2022",
+    "publisher": "Academia Dominicana de la Historia",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "A short, free book that separates the documents from the legend, with Enriquillo's own letter of 1534 and the letters of 1547 in appendix.",
+      "fr": "Un livre court et gratuit qui sépare les documents de la légende, avec en appendice la propre lettre d'Enriquillo de 1534 et les lettres de 1547.",
+      "ht": "Yon ti liv gratis ki separe dokiman yo ak lejand lan, ak pwòp lèt Enriquillo 1534 la epi lèt 1547 yo nan apendis."
+    },
+    "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/libros/BalcacerJuanDaniel-EnriquilloHistoriayLeyenda.pdf",
+    "free": true
+  },
+  {
+    "id": "altman-enriquillo",
+    "kind": "book",
+    "title": "The Revolt of Enriquillo and the Historiography of Early Spanish America",
+    "author": "Ida Altman",
+    "year": "2007",
+    "publisher": "The Americas 63:4",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The standard scholarly article in English. Behind a paywall; we read the abstract only.",
+      "fr": "L'article savant de référence en anglais. Accès payant ; nous n'avons lu que le résumé.",
+      "ht": "Atik savan referans an angle. Fòk ou peye pou li; nou li rezime a sèlman."
+    },
+    "url": "https://doi.org/10.1353/tam.2007.0052",
+    "free": false
+  },
+  {
+    "id": "galvan-enriquillo",
+    "kind": "book",
+    "title": "Enriquillo, leyenda histórica dominicana (1503–1533)",
+    "author": "Manuel de Jesús Galván",
+    "year": "1882",
+    "publisher": "Imprenta de García Hermanos, Santo Domingo",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "1"
+    ],
+    "note": {
+      "en": "The novel that made the legend. Read it as a novel.",
+      "fr": "Le roman qui a fait la légende. À lire comme un roman.",
+      "ht": "Woman ki fè lejand lan. Li l tankou yon woman."
+    },
+    "url": "https://archive.org/details/enriquilloleyen00galvgoog",
+    "free": true
+  },
+  {
+    "id": "schmidt-occupation",
+    "kind": "book",
+    "title": "The United States Occupation of Haiti, 1915–1934",
+    "author": "Hans Schmidt",
+    "year": "1971",
+    "publisher": "Rutgers University Press (new edition 1995)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The standard history of the occupation, written from the American archives: the landing, the treaty, the Caco wars, Russell and Borno, the strike of 1929.",
+      "fr": "L'histoire de référence de l'occupation, écrite à partir des archives américaines : le débarquement, le traité, les guerres des Cacos, Russell et Borno, la grève de 1929.",
+      "ht": "Liv referans sou okipasyon an, ki ekri ak achiv ameriken yo: debakman an, trete a, lagè Kako yo, Russell ak Bòno, grèv 1929 la."
+    },
+    "url": "https://www.rutgersuniversitypress.org/the-united-states-occupation-of-haiti-1915-1934/9780813522036/"
+  },
+  {
+    "id": "gaillard-blancs",
+    "kind": "book",
+    "title": "Les Blancs débarquent",
+    "author": "Roger Gaillard",
+    "year": "1973–1983",
+    "publisher": "Port-au-Prince, 7 volumes",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "Seven volumes by a Haitian historian who went to the villages and asked: the fullest account of the Caco wars, Péralte and Batraville, from the Haitian side.",
+      "fr": "Sept volumes d'un historien haïtien qui est allé dans les villages poser des questions : le récit le plus complet des guerres des Cacos, de Péralte et de Batraville, vu du côté haïtien.",
+      "ht": "Sèt volim yon istoryen ayisyen ki te al nan bouk yo poze kesyon: se istwa ki pi konplè sou lagè Kako yo, Peral ak Batravil, jan bò ayisyen an te viv li."
+    }
+  },
+  {
+    "id": "castor-occupation",
+    "kind": "book",
+    "title": "L'occupation américaine d'Haïti",
+    "author": "Suzy Castor",
+    "year": "1988",
+    "publisher": "Port-au-Prince, Henri Deschamps (first published in Spanish, Mexico, 1971)",
+    "langs": [
+      "fr",
+      "es"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The occupation as an economic system: the land, the companies, the peasants pushed towards Cuba and the Dominican Republic.",
+      "fr": "L'occupation comme système économique : la terre, les compagnies, les paysans poussés vers Cuba et la République dominicaine.",
+      "ht": "Okipasyon an kòm yon sistèm ekonomik: tè a, konpayi yo, peyizan yo pouse al Kiba ak Repiblik Dominikèn."
+    }
+  },
+  {
+    "id": "senate-inquiry-1922",
+    "kind": "primary",
+    "title": "Inquiry into Occupation and Administration of Haiti and Santo Domingo: Hearings",
+    "author": "United States Senate, Select Committee on Haiti and Santo Domingo",
+    "year": "1922",
+    "publisher": "Washington, Government Printing Office, 2 volumes",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The occupation in its own words: the admirals, generals and bankers under oath, the cables of 1915, and the memoir of the Union Patriotique. Long, searchable, and free.",
+      "fr": "L'occupation dans ses propres mots : amiraux, généraux et banquiers sous serment, les câbles de 1915 et le mémoire de l'Union patriotique. Long, interrogeable, et gratuit.",
+      "ht": "Okipasyon an ak pwòp pawòl li: amiral, jeneral ak bankye anba sèman, kab 1915 yo, ak memwa Inyon Patriyotik la. Li long, ou ka chèche ladan l, e li gratis."
+    },
+    "url": "https://archive.org/details/inquiryintooccu00conggoog",
+    "free": true
+  },
+  {
+    "id": "johnson-selfdetermining",
+    "kind": "primary",
+    "title": "Self-Determining Haiti",
+    "author": "James Weldon Johnson",
+    "year": "1920",
+    "publisher": "New York, The Nation (four articles and documents)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The four articles that brought the occupation before American opinion in the election year of 1920, by the field secretary of the NAACP.",
+      "fr": "Les quatre articles qui portent l'occupation devant l'opinion américaine en 1920, année d'élection, par le secrétaire de terrain de la NAACP.",
+      "ht": "Kat atik ki mete okipasyon an devan opinyon ameriken an 1920, yon ane eleksyon; se sekretè teren NAACP ki ekri yo."
+    },
+    "url": "https://www.gutenberg.org/ebooks/35025",
+    "free": true,
+    "start": true
+  },
+  {
+    "id": "forbes-report-1930",
+    "kind": "primary",
+    "title": "Report of the President's Commission for the Study and Review of Conditions in the Republic of Haiti",
+    "author": "W. Cameron Forbes and others",
+    "year": "1930",
+    "publisher": "Washington; reprinted in Foreign Relations of the United States, 1930, vol. III",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "Fifteen years judged by the occupier's own commission: what was built, who was left out, and why it had to end.",
+      "fr": "Quinze ans jugés par la commission de l'occupant lui-même : ce qui a été construit, qui a été laissé de côté, et pourquoi il fallait en finir.",
+      "ht": "Kenz an anba jijman pwòp komisyon moun ki t ap okipe a: sa yo bati, ki moun yo kite sou kote, e poukisa sa te dwe fini."
+    },
+    "url": "https://history.state.gov/historicaldocuments/frus1930v03/d185",
+    "free": true
+  },
+  {
+    "id": "balch-occupied",
+    "kind": "primary",
+    "title": "Occupied Haiti",
+    "author": "Emily Greene Balch (ed.)",
+    "year": "1927",
+    "publisher": "New York, The Writers Publishing Company",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The report of six Americans, among them two Black women, who went to see in 1926 and asked for the occupation to end.",
+      "fr": "Le rapport de six Américains, dont deux femmes noires, venus voir en 1926 et qui demandent la fin de l'occupation.",
+      "ht": "Rapò sis Ameriken, de fanm nwa ladan yo, ki te vin wè an 1926 e ki mande pou okipasyon an fini."
+    },
+    "url": "https://archive.org/details/occupiedhaitibei0000balc",
+    "free": true
+  },
+  {
+    "id": "casey-guestworkers",
+    "kind": "book",
+    "title": "Empire's Guestworkers: Haitian Migrants in Cuba during the Age of US Occupation",
+    "author": "Matthew Casey",
+    "year": "2017",
+    "publisher": "Cambridge University Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The Haitians who cut Cuba's cane between 1913 and 1931: why they left, how they lived, and how they were sent back.",
+      "fr": "Les Haïtiens qui coupent la canne de Cuba entre 1913 et 1931 : pourquoi ils partent, comment ils vivent, comment on les renvoie.",
+      "ht": "Ayisyen ki t ap koupe kann Kiba ant 1913 ak 1931: poukisa yo pati, kijan yo t ap viv, kijan yo voye yo tounen."
+    },
+    "url": "https://www.cambridge.org/core/books/empires-guestworkers/0F2AE7339EB095A1D0E8157DAF275F00"
+  },
+  {
+    "id": "belleau-massacres",
+    "kind": "web",
+    "title": "Massacres perpetrated in the 20th Century in Haiti",
+    "author": "Jean-Philippe Belleau",
+    "year": "2008",
+    "publisher": "Mass Violence and Resistance, Sciences Po, Paris",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "A sober chronology of mass killings from 1902 to 2004, each with its sources and a rating of how well it is documented.",
+      "fr": "Une chronologie sobre des tueries de masse de 1902 à 2004, chacune avec ses sources et une évaluation de la solidité de sa documentation.",
+      "ht": "Yon kwonoloji serye sou masak soti 1902 rive 2004, chak ak sous li ak yon nòt sou konbyen dokiman ki genyen sou li."
+    },
+    "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/massacres-perpetrated-20th-century-haiti.html",
+    "free": true
+  },
+  {
+    "id": "johnson-self-determining",
+    "kind": "document",
+    "title": "Self-Determining Haiti",
+    "author": "James Weldon Johnson",
+    "year": "1920",
+    "publisher": "The Nation, New York",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "Four articles written for the NAACP after a journey to Haiti: the corvée, the bank, the censorship, the death of Péralte. Forty-eight pages that changed the American debate.",
+      "fr": "Quatre articles écrits pour la NAACP après un voyage en Haïti : la corvée, la banque, la censure, la mort de Péralte. Quarante-huit pages qui changent le débat américain.",
+      "ht": "Kat atik li ekri pou NAACP apre yon vwayaj ann Ayiti: kòve a, bank lan, sansi a, lanmò Peral. Karantuit paj ki chanje deba ameriken an."
+    },
+    "url": "https://archive.org/details/selfdetermhaiti00johnrich"
+  },
+  {
+    "id": "sylvain-dix-annees",
+    "kind": "book",
+    "title": "Dix années de lutte pour la liberté, 1915–1925",
+    "author": "Georges Sylvain",
+    "year": "1925 (published posthumously)",
+    "publisher": "Éditions Henri Deschamps, Port-au-Prince, 2 vols.",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The papers of the founder of the Union Patriotique: minutes, articles of La Patrie, letters, speeches, and the press accounts of his funeral. The occupation as its legal opposition wrote it, day by day.",
+      "fr": "Les papiers du fondateur de l'Union Patriotique : procès-verbaux, articles de La Patrie, lettres, discours, et les récits de presse de ses funérailles. L'occupation telle que son opposition légale l'a écrite, jour après jour.",
+      "ht": "Papye fondatè Union Patriotique la: pwosè-vèbal, atik La Patrie, lèt, diskou, ak sa jounal yo rakonte sou fineray li. Okipasyon an jan opozisyon legal li a te ekri l, jou apre jou."
+    },
+    "url": "https://archive.org/details/dixanneesdelutte01sylv"
+  },
+  {
+    "id": "alexis-haiti-fights-back",
+    "kind": "book",
+    "title": "Haiti Fights Back: The Life and Legacy of Charlemagne Péralte",
+    "author": "Yveline Alexis",
+    "year": "2021",
+    "publisher": "Rutgers University Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The first scholarly biography of Péralte in English, built on Haitian and American archives and on the memory of him in Haiti. We read the author's summary in An Island Luminous, not the book itself.",
+      "fr": "La première biographie savante de Péralte en anglais, fondée sur les archives haïtiennes et américaines et sur sa mémoire en Haïti. Nous avons lu le résumé de l'auteure dans An Island Luminous, non le livre lui-même.",
+      "ht": "Premye biyografi savan sou Peral ann angle, ki chita sou achiv ayisyen ak ameriken e sou memwa l ann Ayiti. Nou li rezime otè a nan An Island Luminous, pa liv la li menm."
+    },
+    "url": "https://www.rutgersuniversitypress.org/haiti-fights-back/9781978815407/"
+  },
+  {
+    "id": "peralte-letter-1919",
+    "kind": "document",
+    "title": "Letter to the French minister at Port-au-Prince (“Bandits or Patriots? Documents from Charlemagne Péralte”)",
+    "author": "Charlemagne Masséna Péralte",
+    "year": "1919",
+    "publisher": "US National Archives; published online by the American Social History Project",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "Péralte in his own words: the “supreme chief of the revolution” asks France to recognise the Cacos as belligerents. French text with an English translation.",
+      "fr": "Péralte dans ses propres mots : le « chef suprême de la révolution » demande à la France de reconnaître aux Cacos la qualité de belligérants. Texte français avec traduction anglaise.",
+      "ht": "Peral nan pwòp pawòl li: « chèf siprèm revolisyon an » mande Lafrans rekonèt Kako yo kòm bèlijeran. Tèks fransè ak tradiksyon angle."
+    },
+    "url": "https://whobuiltamerica.org/item/charlemagne-peralte-letter"
+  },
+  {
+    "id": "balch-occupied-haiti",
+    "kind": "book",
+    "title": "Occupied Haiti",
+    "author": "Emily Greene Balch (ed.)",
+    "year": "1927",
+    "publisher": "The Writers Publishing Company, New York",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "8"
+    ],
+    "note": {
+      "en": "The report of six Americans who studied Haiti in 1926 for the Women's International League for Peace and Freedom and asked for the restoration of its independence. To borrow on the Internet Archive.",
+      "fr": "Le rapport de six Américains qui étudient Haïti en 1926 pour la Ligue internationale des femmes pour la paix et la liberté et demandent le rétablissement de son indépendance. À emprunter sur Internet Archive.",
+      "ht": "Rapò sis Ameriken ki etidye Ayiti an 1926 pou Lig entènasyonal fanm pou lapè ak libète e ki mande pou yo retabli endepandans li. Ou ka prete l sou Internet Archive."
+    },
+    "url": "https://archive.org/details/occupiedhaitibei0000balc"
+  },
+  {
+    "id": "lacroix-memoires",
+    "kind": "primary",
+    "title": "Mémoires pour servir à l'histoire de la révolution de Saint-Domingue",
+    "author": "Pamphile de Lacroix",
+    "year": "1819",
+    "publisher": "Paris, Pillet aîné, 2 vols.",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "A French general of Leclerc's army writes the history of the revolution from the papers he saw and the men he fought. Hostile to Toussaint, admiring in spite of himself, and the source of many sayings that nobody else heard.",
+      "fr": "Un général français de l'armée de Leclerc écrit l'histoire de la révolution d'après les papiers qu'il a vus et les hommes qu'il a combattus. Hostile à Toussaint, admiratif malgré lui, et source de bien des mots que personne d'autre n'a entendus.",
+      "ht": "Yon jeneral fransè nan lame Leclerc ekri istwa revolisyon an dapre papye li te wè ak moun li te goumen kont yo. Li kont Tousen, li admire l malgre li, e se li ki sous anpil pawòl okenn lòt moun pa t tande."
+    },
+    "url": "https://archive.org/details/mmoirespourser01lacr"
+  },
+  {
+    "id": "geggus-occupation",
+    "kind": "book",
+    "title": "The British Occupation of Saint Domingue, 1793–98",
+    "author": "David Patrick Geggus",
+    "year": "1978",
+    "publisher": "DPhil thesis, University of York (open access); published as Slavery, War and Revolution (Oxford University Press, 1982)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "4"
+    ],
+    "note": {
+      "en": "The study that went back to the regimental returns: how many British soldiers came, how many died and of what, and what Toussaint's change of sides did to the war.",
+      "fr": "L'étude qui est retournée aux états des régiments : combien de soldats britanniques sont venus, combien sont morts et de quoi, et ce que le changement de camp de Toussaint a fait à la guerre.",
+      "ht": "Etid ki tounen nan rejis rejiman yo: konbyen sòlda britanik ki vini, konbyen ki mouri e anba kisa, ak sa chanjman kan Tousen an fè lagè a."
+    },
+    "url": "https://etheses.whiterose.ac.uk/14096/"
+  },
+  {
+    "id": "stevens-letters",
+    "kind": "primary",
+    "title": "Letters of Toussaint Louverture and of Edward Stevens, 1798–1800",
+    "author": "American Historical Review 16:1",
+    "year": "1910",
+    "publisher": "American Historical Review",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "4"
+    ],
+    "note": {
+      "en": "Toussaint's letters to President Adams and the dispatches of the American consul at Le Cap: the trade agreement, the War of the South and the question of independence, as an ally saw them week by week.",
+      "fr": "Les lettres de Toussaint au président Adams et les dépêches du consul américain au Cap : l'accord de commerce, la guerre du Sud et la question de l'indépendance, vues semaine après semaine par un allié.",
+      "ht": "Lèt Tousen pou prezidan Adams ak depèch konsil ameriken Okap la: akò komès la, lagè Sid la ak kesyon endepandans lan, jan yon alye te wè yo semèn apre semèn."
+    },
+    "url": "https://archive.org/details/jstor-1834309"
+  },
+  {
+    "id": "napoleon-correspondance-7",
+    "kind": "primary",
+    "title": "Correspondance de Napoléon Ier, tome 7",
+    "author": "Napoléon Bonaparte",
+    "year": "1861",
+    "publisher": "Paris, Imprimerie impériale",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "Bonaparte in his own words in 1801: the letter making Toussaint captain-general, the decision “to annihilate the government of the Blacks”, and the letter of 18 November that sailed with the fleet.",
+      "fr": "Bonaparte dans ses propres mots en 1801 : la lettre qui fait de Toussaint un capitaine général, le parti pris « d'anéantir le gouvernement des noirs », et la lettre du 18 novembre partie avec la flotte.",
+      "ht": "Bonapat ak pwòp mo pa l an 1801: lèt ki fè Tousen kapitèn jeneral la, desizyon « pou detwi gouvènman nwa yo », ak lèt 18 novanm ki pati ak flòt la."
+    },
+    "url": "https://archive.org/details/correspondancede07napouoft"
+  },
+  {
+    "id": "donnadieu-girard-nouveaux-documents",
+    "kind": "book",
+    "title": "Nouveaux documents sur la vie de Toussaint Louverture",
+    "author": "Jean-Louis Donnadieu and Philippe Girard",
+    "year": "2014",
+    "publisher": "Bulletin de la Société d'Histoire de la Guadeloupe 166–167",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "3",
+      "4"
+    ],
+    "note": {
+      "en": "What the archives now say of Toussaint before 1791: the Bréda list of 1785, his first family, his freedom, the thirteen people he rented. Short, open access, and candid about what is still unknown.",
+      "fr": "Ce que les archives disent désormais de Toussaint avant 1791 : la liste Bréda de 1785, sa première famille, sa liberté, les treize personnes qu'il a louées. Court, en accès libre, et franc sur ce qu'on ignore encore.",
+      "ht": "Sa achiv yo di kounye a sou Tousen anvan 1791: lis Bréda 1785 la, premye fanmi l, libète l, trèz moun li te lwe yo. Li kout, li gratis, e li di kareman sa yo poko konnen."
+    },
+    "url": "https://erudit.org/en/revue/bshg/2014/v/n166-167/1023735ar.pdf"
+  },
+  {
+    "id": "fortescue-british-army-4",
+    "kind": "book",
+    "title": "A History of the British Army, vol. IV",
+    "author": "J. W. Fortescue",
+    "year": "1906",
+    "publisher": "London, Macmillan",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "4"
+    ],
+    "note": {
+      "en": "The British army's own historian on its worst campaign: the conventions with Toussaint, the evacuation, and a verdict on the cost that later historians have revised downwards.",
+      "fr": "L'historien de l'armée britannique sur sa pire campagne : les conventions avec Toussaint, l'évacuation, et un verdict sur le coût que les historiens ont depuis revu à la baisse.",
+      "ht": "Istoryen lame britanik la sou pi move kanpay li: konvansyon ak Tousen yo, evakyasyon an, ak yon vèdik sou pri a istoryen ki vin apre yo bese."
+    },
+    "url": "https://archive.org/details/historyofbritish04fortuoft"
+  },
+  {
+    "id": "geggus-slavery-war",
+    "kind": "book",
+    "title": "Slavery, War and Revolution: The British Occupation of Saint Domingue, 1793–1798",
+    "author": "David Patrick Geggus",
+    "year": "1982",
+    "publisher": "Clarendon Press, Oxford",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "4"
+    ],
+    "note": {
+      "en": "The reference study of the British occupation. The doctoral thesis it grew from (York, 1978) is free online.",
+      "fr": "L'étude de référence sur l'occupation britannique. La thèse dont elle est issue (York, 1978) est en libre accès.",
+      "ht": "Etid referans sou okipasyon anglè a. Tèz li soti ladan an (York, 1978) gratis sou entènèt."
+    },
+    "url": "https://etheses.whiterose.ac.uk/14096/"
+  },
+  {
+    "id": "geggus-yellow-fever",
+    "kind": "book",
+    "title": "Yellow fever in the 1790s: the British army in occupied Saint Domingue",
+    "author": "David Geggus",
+    "year": "1979",
+    "publisher": "Medical History, vol. 23, pp. 38–58",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "4"
+    ],
+    "note": {
+      "en": "How many soldiers died, of what, and why the older figures are wrong. Free to read.",
+      "fr": "Combien de soldats sont morts, de quoi, et pourquoi les anciens chiffres sont faux. En libre accès.",
+      "ht": "Konbyen sòlda ki mouri, anba kisa, e poukisa ansyen chif yo pa bon. Gratis."
+    },
+    "url": "https://www.cambridge.org/core/journals/medical-history/article/yellow-fever-in-the-1790s-the-british-army-in-occupied-saint-domingue/89199FC7FE981F69B1C7D132CE170DBB",
+    "free": true
+  },
+  {
+    "id": "rainsford-black-empire",
+    "kind": "primary",
+    "title": "An Historical Account of the Black Empire of Hayti",
+    "author": "Marcus Rainsford",
+    "year": "1805",
+    "publisher": "James Cundee, London",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "A British officer who met Toussaint in 1799. The first book in English to take the new state seriously; its figures are loose.",
+      "fr": "Un officier britannique qui a rencontré Toussaint en 1799. Le premier livre en anglais à prendre le nouvel État au sérieux ; ses chiffres sont approximatifs.",
+      "ht": "Yon ofisye anglè ki te rankontre Tousen an 1799. Premye liv ann angle ki pran nouvo Leta a oserye; chif li yo pa egzak."
+    },
+    "url": "https://archive.org/details/historicalaccoun00rain",
+    "free": true
+  },
+  {
+    "id": "nemours-relations",
+    "kind": "book",
+    "title": "Histoire des relations internationales de Toussaint Louverture",
+    "author": "Alfred Nemours",
+    "year": "1945",
+    "publisher": "Imprimerie du Collège Vertières, Port-au-Prince",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "4"
+    ],
+    "note": {
+      "en": "A Haitian general and diplomat on Toussaint's dealings with Britain and the United States, with the conventions of 1798 and 1799 in French.",
+      "fr": "Un général et diplomate haïtien sur les rapports de Toussaint avec la Grande-Bretagne et les États-Unis, avec les conventions de 1798 et 1799 en français.",
+      "ht": "Yon jeneral ak diplomat ayisyen sou rapò Tousen ak Angletè ak Etazini, ak konvansyon 1798 ak 1799 yo an fransè."
+    },
+    "url": "https://archive.org/details/BSG_DELTA86843",
+    "free": true
+  },
+  {
+    "id": "stephen-crisis",
+    "kind": "primary",
+    "title": "The Crisis of the Sugar Colonies",
+    "author": "James Stephen",
+    "year": "1802",
+    "publisher": "J. Hatchard, London",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "4",
+      "5"
+    ],
+    "note": {
+      "en": "A British abolitionist lawyer reads Bonaparte's expedition as it sails, and draws the lesson of the lost war for the slave trade.",
+      "fr": "Un juriste abolitionniste britannique lit l'expédition de Bonaparte au moment où elle part, et tire de la guerre perdue une leçon pour la traite.",
+      "ht": "Yon avoka abolisyonis anglè li ekspedisyon Bonaparte la pandan l ap pati, e li tire nan lagè pèdi a yon leson pou lavant moun."
+    },
+    "url": "https://archive.org/details/crisissugarcolo00stepgoog",
+    "free": true
+  },
+  {
+    "id": "mackenzie-notes",
+    "kind": "primary",
+    "title": "Notes on Haiti, made during a residence in that republic",
+    "author": "Charles Mackenzie",
+    "year": "1830",
+    "publisher": "Henry Colburn and Richard Bentley, London, 2 vols",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "The British consul of 1826–1827: population returns, export tables from 1789 to 1826, and Haitians' own accounts of the king's rule. Cool towards the Republic, careful with numbers. Free on archive.org.",
+      "fr": "Le consul britannique de 1826-1827 : états de population, tableaux d'exportation de 1789 à 1826, et récits d'Haïtiens sur le règne du roi. Froid envers la République, prudent avec les chiffres. Libre sur archive.org.",
+      "ht": "Konsil britanik 1826-1827 la: kont popilasyon, tablo ekspòtasyon depi 1789 rive 1826, ak temwayaj Ayisyen sou rèy wa a. Li frèt ak Repiblik la, li pridan ak chif. Gratis sou archive.org."
+    },
+    "url": "https://archive.org/details/notesonhaitimade02mack",
+    "free": true
+  },
+  {
+    "id": "franklin-present-state",
+    "kind": "primary",
+    "title": "The Present State of Hayti (Saint Domingo)",
+    "author": "James Franklin",
+    "year": "1828",
+    "publisher": "John Murray, London",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "A British merchant's hostile account, written to prove that free labour had failed. To be read against the grain: he admires Christophe's order, despises Pétion's mildness, and preserves figures found nowhere else.",
+      "fr": "Le récit hostile d'un négociant britannique, écrit pour prouver l'échec du travail libre. À lire à rebours : il admire l'ordre de Christophe, méprise la douceur de Pétion, et conserve des chiffres introuvables ailleurs.",
+      "ht": "Temwayaj yon negosyan britanik ki pa renmen Ayiti, li ekri pou pwouve travay lib echwe. Fòk ou li l nan sans kontrè: li admire lòd Kristòf la, li meprize dousè Petyon an, e li konsève chif ou pa jwenn lòt kote."
+    },
+    "url": "https://archive.org/details/presentstateofha00fran",
+    "free": true
+  },
+  {
+    "id": "harvey-sketches",
+    "kind": "primary",
+    "title": "Sketches of Hayti; from the Expulsion of the French to the Death of Christophe",
+    "author": "W. W. Harvey",
+    "year": "1827",
+    "publisher": "L. B. Seeley and Son, London",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "An Englishman who lived at Cap-Henry in the last years of the kingdom: the court, the schools, the cultivators' quarter, the king's fall. Free on archive.org.",
+      "fr": "Un Anglais qui a vécu au Cap-Henry dans les dernières années du royaume : la cour, les écoles, le quart des cultivateurs, la chute du roi. Libre sur archive.org.",
+      "ht": "Yon Anglè ki te viv Okap Anri nan dènye ane wayòm nan: lakou a, lekòl yo, ka kiltivatè yo, jan wa a tonbe. Gratis sou archive.org."
+    },
+    "url": "https://archive.org/details/india.history.resource.36141",
+    "free": true
+  },
+  {
+    "id": "haytian-papers",
+    "kind": "primary",
+    "title": "Haytian Papers",
+    "author": "Prince Sanders (ed.)",
+    "year": "1816",
+    "publisher": "W. Reed, London",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "The kingdom in its own words, translated for British readers by an African American teacher in the king's service: proclamations, the manifesto of 1814, and the rural law of the Code Henry. Free on archive.org.",
+      "fr": "Le royaume par lui-même, traduit pour le public britannique par un enseignant afro-américain au service du roi : proclamations, manifeste de 1814, et loi rurale du Code Henry. Libre sur archive.org.",
+      "ht": "Wayòm nan ak pwòp pawòl li, yon pwofesè afriken-ameriken ki t ap travay pou wa a tradui pou lektè britanik: pwoklamasyon, manifès 1814 la, ak lwa riral Kòd Anri a. Gratis sou archive.org."
+    },
+    "url": "https://archive.org/details/haytianpaperscol00henr",
+    "free": true
+  },
+  {
+    "id": "mjp-constitutions",
+    "kind": "web",
+    "title": "Haïti : constitutions de 1801 à nos jours",
+    "author": "Digithèque MJP, Université de Perpignan (Jean-Pierre Maury)",
+    "year": "",
+    "publisher": "Website",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "The full French text of every Haitian constitution, with short notices: 1804, 1805, 1806, 1807, 1811 and 1816 for this chapter. The quickest way to read what the founders actually wrote.",
+      "fr": "Le texte français complet de toutes les constitutions haïtiennes, avec de courtes notices : 1804, 1805, 1806, 1807, 1811 et 1816 pour ce chapitre. Le plus court chemin vers ce que les fondateurs ont réellement écrit.",
+      "ht": "Tèks franse konplè tout konstitisyon Ayiti yo, ak ti nòt kout: 1804, 1805, 1806, 1807, 1811 ak 1816 pou chapit sa a. Chemen ki pi kout pou li sa fondatè yo te ekri tout bon."
+    },
+    "url": "https://mjp.univ-perp.fr/constit/ht1805.htm",
+    "free": true
+  },
+  {
+    "id": "gaffield-haitidoi",
+    "kind": "web",
+    "title": "Haiti and the Atlantic World",
+    "author": "Julia Gaffield",
+    "year": "",
+    "publisher": "Website",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "The site of the historian who identified the printed Declaration of Independence in London in 2010: the founding documents, the early constitutions, and Dessalines's proclamations and letters.",
+      "fr": "Le site de l'historienne qui a identifié à Londres, en 2010, l'imprimé de la déclaration d'indépendance : les textes fondateurs, les premières constitutions, les proclamations et les lettres de Dessalines.",
+      "ht": "Sit istoryèn ki te idantifye Lonn, an 2010, deklarasyon endepandans enprime a: tèks fondasyon yo, premye konstitisyon yo, pwoklamasyon ak lèt Desalin."
+    },
+    "url": "https://haitidoi.com/",
+    "free": true
+  },
+  {
+    "id": "wilberforce-life-4",
+    "kind": "primary",
+    "title": "The Life of William Wilberforce, vol. 4",
+    "author": "Robert Isaac Wilberforce and Samuel Wilberforce",
+    "year": "1838",
+    "publisher": "John Murray, London",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "Pages 352–361 print Wilberforce's letters on King Henry: the schoolmasters and professors he recruited, and what the abolitionists hoped from the kingdom. Free on archive.org.",
+      "fr": "Les pages 352-361 donnent les lettres de Wilberforce sur le roi Henry : les maîtres d'école et les professeurs qu'il a recrutés, et ce que les abolitionnistes espéraient du royaume. Libre sur archive.org.",
+      "ht": "Paj 352-361 bay lèt Wilberforce sou wa Anri: mèt lekòl ak pwofesè li te rekrite, ak sa abolisyonis yo te espere nan wayòm nan. Gratis sou archive.org."
+    },
+    "url": "https://archive.org/details/lifewilliamwilb09wilbgoog",
+    "free": true
+  },
+  {
+    "id": "goman-memory-project",
+    "kind": "web",
+    "title": "Goman Memory Project",
+    "author": "University of North Carolina at Charlotte",
+    "year": "",
+    "publisher": "Website",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "An online exhibit on Goman and the peasant rising of the Grande-Anse, with a bibliography of the few studies that exist.",
+      "fr": "Une exposition en ligne sur Goman et le soulèvement paysan de la Grande-Anse, avec la bibliographie des rares études existantes.",
+      "ht": "Yon ekspozisyon sou entènèt sou Goman ak soulèvman peyizan Grandans lan, ak bibliyografi kèk etid ki egziste."
+    },
+    "url": "https://exhibits.charlotte.edu/s/gomanmemoryproject/page/bibliography",
+    "free": true
+  },
+  {
+    "id": "vastey-systeme",
+    "kind": "primary",
+    "title": "Le Système colonial dévoilé",
+    "author": "Baron de Vastey",
+    "year": "1814",
+    "publisher": "Cap-Henry, P. Roux, imprimeur du Roi; in English, The Colonial System Unveiled, translated by Chris Bongie (Liverpool University Press, 2014)",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "url": "https://archive.org/details/lesystemecolonia00vast",
+    "free": true,
+    "note": {
+      "en": "The indictment of colonial slavery printed in Christophe's kingdom, naming the colonists. Ninety-six pages, free online in the 1814 edition.",
+      "fr": "Le réquisitoire contre l'esclavage colonial imprimé dans le royaume de Christophe, qui nomme les colons. Quatre-vingt-seize pages, en accès libre dans l'édition de 1814.",
+      "ht": "Akizasyon kont esklavaj kolonyal la ki enprime nan wayòm Kristòf la, e ki nonmen kolon yo. Katrevensèz paj, gratis sou entènèt nan edisyon 1814 la."
+    }
+  },
+  {
+    "id": "vastey-essai",
+    "kind": "primary",
+    "title": "Essai sur les causes de la révolution et des guerres civiles d'Hayti",
+    "author": "Baron de Vastey",
+    "year": "1819",
+    "publisher": "Sans-Souci, Imprimerie royale; in English, An Essay on the Causes of the Revolution and Civil Wars of Hayti (Exeter, 1823)",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "url": "https://archive.org/details/bub_gb_8mRKAAAAcAAJ",
+    "free": true,
+    "also": [
+      {
+        "label": "English translation (Exeter, 1823)",
+        "url": "https://archive.org/details/essayoncausesofr00vast"
+      }
+    ],
+    "note": {
+      "en": "A history of Haiti from the revolution to 1819, written from the side of the northern kingdom, with its schools and its presses. Both the French and the English of 1823 are free online.",
+      "fr": "Une histoire d'Haïti de la révolution à 1819, écrite du point de vue du royaume du Nord, avec ses écoles et ses presses. Le français et l'anglais de 1823 sont en accès libre.",
+      "ht": "Yon istwa Ayiti depi revolisyon an rive 1819, jan wayòm Nò a wè l, ak lekòl li yo ak près li yo. Ni franse a ni angle 1823 a gratis sou entènèt."
+    }
+  },
+  {
+    "id": "daut-vastey",
+    "kind": "book",
+    "title": "Baron de Vastey and the Origins of Black Atlantic Humanism",
+    "author": "Marlene L. Daut",
+    "year": "2017",
+    "publisher": "Palgrave Macmillan, New York",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "The study that set Vastey's name, family and reputation right, and followed his books through the Atlantic world.",
+      "fr": "L'étude qui a rétabli le nom, la famille et la réputation de Vastey, et suivi ses livres à travers le monde atlantique.",
+      "ht": "Etid ki remete non Vastey, fanmi l ak repitasyon l an plas, e ki suiv liv li yo atravè mond atlantik la."
+    }
+  },
+  {
+    "id": "gazette-royale",
+    "kind": "web",
+    "title": "La Gazette Royale d'Hayti",
+    "author": "Marlene L. Daut (ed.)",
+    "year": "online",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "url": "https://lagazetteroyale.com/about/",
+    "free": true,
+    "note": {
+      "en": "The newspaper and the almanacs of Christophe's kingdom, 1813–1820, gathered from archives in seven countries and put online with commentary.",
+      "fr": "Le journal et les almanachs du royaume de Christophe, 1813-1820, rassemblés dans les archives de sept pays et mis en ligne avec des commentaires.",
+      "ht": "Jounal ak almanak wayòm Kristòf la, 1813-1820, yo rasanble nan achiv sèt peyi e yo mete sou entènèt ak kòmantè."
+    }
+  },
+  {
+    "id": "verna-petion-bolivar",
+    "kind": "book",
+    "title": "Pétion y Bolívar",
+    "author": "Paul Verna",
+    "year": "1969",
+    "publisher": "Caracas",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "note": {
+      "en": "The reference on Haiti's aid to Bolívar. We could not open it and cite it only through others.",
+      "fr": "La référence sur l'aide d'Haïti à Bolívar. Nous n'avons pas pu l'ouvrir et ne la citons qu'à travers d'autres.",
+      "ht": "Liv referans sou èd Ayiti bay Bolívar. Nou pa t ka louvri l e nou site l sèlman atravè lòt otè."
+    }
+  },
+  {
+    "id": "gutierrez-colombia-haiti",
+    "kind": "web",
+    "title": "Colombia y Haití: historia de un desencuentro (1819-1831)",
+    "author": "Daniel Gutiérrez Ardila",
+    "year": "2011",
+    "publisher": "Secuencia, no. 81",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "url": "https://www.redalyc.org/pdf/3191/319127440004.pdf",
+    "free": true,
+    "note": {
+      "en": "Why the Colombia of Bolívar and Santander declined Haiti's alliance in 1824 and kept it out of Panama, from the Colombian archives.",
+      "fr": "Pourquoi la Colombie de Bolívar et de Santander décline l'alliance d'Haïti en 1824 et la tient à l'écart de Panama, d'après les archives colombiennes.",
+      "ht": "Poukisa Kolonbi Bolívar ak Santander a refize alyans Ayiti an 1824 e kenbe l deyò Panama, dapre achiv kolonbyen yo."
+    }
+  },
+  {
+    "id": "ferrer-free-soil",
+    "kind": "web",
+    "title": "Haiti, Free Soil, and Antislavery in the Revolutionary Atlantic",
+    "author": "Ada Ferrer",
+    "year": "2012",
+    "publisher": "American Historical Review 117:1",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "6"
+    ],
+    "url": "https://blogs.ubc.ca/history456/files/2017/01/The-American-Historical-Review-2012-Ferrer-40-66.pdf",
+    "free": true,
+    "note": {
+      "en": "How Pétion's republic made its soil free for those who reached it, and what it asked of Bolívar.",
+      "fr": "Comment la république de Pétion fait de son sol une terre libre pour ceux qui l'atteignent, et ce qu'elle demande à Bolívar.",
+      "ht": "Kijan repiblik Petyon an fè tè li tounen tè lib pou moun ki rive sou li, ak sa li mande Bolívar."
+    }
+  },
+  {
+    "id": "trouillot-state",
+    "kind": "book",
+    "title": "Haiti: State against Nation. The Origins and Legacy of Duvalierism",
+    "author": "Michel-Rolph Trouillot",
+    "year": "1990",
+    "publisher": "Monthly Review Press; first written in French as Les racines historiques de l'État duvaliérien (Deschamps, 1986)",
+    "langs": [
+      "en",
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The clearest account of how the nineteenth-century state lived off the peasants' coffee through the customs houses, and of what the labels of colour concealed. Chapters 2 and 3 cover this period.",
+      "fr": "L'exposé le plus clair de la façon dont l'État du XIXe siècle vit du café des paysans par les douanes, et de ce que cachaient les étiquettes de couleur. Les chapitres 2 et 3 couvrent cette période.",
+      "ht": "Liv ki pi byen esplike kijan Leta 19yèm syèk la t ap viv sou kafe peyizan yo atravè ladwann, ak sa etikèt koulè yo te kache. Chapit 2 ak 3 kouvri peryòd sa a."
+    },
+    "url": "https://archive.org/details/stateagainstnation"
+  },
+  {
+    "id": "leger-detracteurs",
+    "kind": "book",
+    "title": "Haïti, son histoire et ses détracteurs / Haiti, Her History and Her Detractors",
+    "author": "J. N. Léger",
+    "year": "1907",
+    "publisher": "Neale (New York and Washington), in French and in English",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "A Haitian minister in Washington answers the foreign books of his time, reign by reign, with dates and documents. A plea, and read as one; but precise, and the main Haitian narrative of 1843–1906 available online.",
+      "fr": "Un ministre d'Haïti à Washington répond aux livres étrangers de son temps, règne par règne, dates et documents à l'appui. Un plaidoyer, à lire comme tel ; mais précis, et le principal récit haïtien de 1843-1906 disponible en ligne.",
+      "ht": "Yon minis Ayiti nan Wachintonn reponn liv etranje epòk li a, gouvènman apre gouvènman, ak dat ak dokiman. Se yon pledwaye, e se konsa pou li l; men li presi, e se prensipal rakont ayisyen sou 1843-1906 ki sou entènèt."
+    },
+    "url": "https://archive.org/details/haitiherhistoryh00lguoft",
+    "free": true
+  },
+  {
+    "id": "stjohn-blackrepublic",
+    "kind": "primary",
+    "title": "Hayti, or the Black Republic",
+    "author": "Sir Spenser St John",
+    "year": "1884",
+    "publisher": "Smith, Elder (London)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The British minister of the 1860s and 1870s: an eyewitness of Geffrard and Salnave, with trade tables found nowhere else, and a racist who set out to prove that Haitians could not govern themselves. To be read with Léger and Firmin beside it.",
+      "fr": "Le ministre britannique des années 1860 et 1870 : un témoin de Geffrard et de Salnave, avec des tableaux de commerce introuvables ailleurs, et un raciste décidé à prouver que les Haïtiens ne peuvent pas se gouverner. À lire avec Léger et Firmin à côté.",
+      "ht": "Minis britanik ane 1860 ak 1870 yo: yon temwen sou Jefra ak Salnav, ak tablo komès ou pa jwenn lòt kote, e yon rasis ki te deside pwouve Ayisyen pa ka gouvène tèt yo. Pou li ak Léger ak Firmin bò kote l."
+    },
+    "url": "https://archive.org/details/haytiorblackrepu00stjo",
+    "free": true
+  },
+  {
+    "id": "alaux-soulouque",
+    "kind": "primary",
+    "title": "L'Empereur Soulouque et son empire",
+    "author": "Gustave d'Alaux (Maxime Raybaud)",
+    "year": "1856",
+    "publisher": "Michel Lévy frères (Paris); first in the Revue des Deux Mondes, 1850–1851",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The French consul's mocking portrait of Soulouque and of Acaau, which fixed their image in Europe. Hostile throughout; the only detailed witness of April 1848.",
+      "fr": "Le portrait moqueur de Soulouque et d'Acaau par le consul de France, qui a fixé leur image en Europe. Hostile d'un bout à l'autre ; le seul témoin détaillé d'avril 1848.",
+      "ht": "Pòtre konsil Lafrans fè pou l moke Soulouk ak Akao, ki rete nan tèt Ewòp. Li kont yo depi nan kòmansman rive nan fen; se sèl temwen ki bay detay sou avril 1848."
+    },
+    "url": "https://fr.wikisource.org/wiki/L%E2%80%99Empereur_Soulouque_et_son_empire",
+    "free": true
+  },
+  {
+    "id": "code-rural-1826",
+    "kind": "primary",
+    "title": "Code rural d'Haïti",
+    "author": "Republic of Haiti",
+    "year": "1826",
+    "publisher": "Imprimerie du Gouvernement (Port-au-Prince); English translation, London, 1827",
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The six laws by which Boyer tried to send the cultivators back to the estates. Short, and worth reading whole.",
+      "fr": "Les six lois par lesquelles Boyer a voulu renvoyer les cultivateurs sur les habitations. Bref, et à lire en entier.",
+      "ht": "Sis lwa Bwaye te pran pou l voye kiltivatè yo tounen sou bitasyon. Li kout, e li merite li nèt."
+    },
+    "url": "https://archive.org/details/coderuraldhati05787hait",
+    "free": true
+  },
+  {
+    "id": "douglass-mole-1891",
+    "kind": "primary",
+    "title": "Haïti and the United States: Inside History of the Negotiations for the Môle St. Nicolas",
+    "author": "Frederick Douglass",
+    "year": "1891",
+    "publisher": "North American Review, vol. 153 (September and October 1891)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The American minister's own account of how an admiral and a squadron failed to obtain the Môle, and why he thought Haiti right to refuse.",
+      "fr": "Le récit du ministre des États-Unis lui-même : comment un amiral et une escadre n'ont pas obtenu le Môle, et pourquoi il donne raison à Haïti d'avoir refusé.",
+      "ht": "Rakont minis Etazini an menm: kijan yon amiral ak yon eskad pa rive jwenn Mòl la, e poukisa l bay Ayiti rezon dèske l refize."
+    },
+    "url": "https://teachingtransatlanticism.tcu.edu/wp-content/uploads/2021/09/Frederick-Douglass-Haiti.pdf",
+    "free": true
+  },
+  {
+    "id": "plummer-greatpowers",
+    "kind": "book",
+    "title": "Haiti and the Great Powers, 1902–1915",
+    "author": "Brenda Gayle Plummer",
+    "year": "1988",
+    "publisher": "Louisiana State University Press",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The merchants, bankers and consuls of the last years before the occupation. Her article “The Metropolitan Connection” (Latin American Research Review, 1984), which we used, gives the core of it.",
+      "fr": "Les négociants, les banquiers et les consuls des dernières années avant l'occupation. Son article « The Metropolitan Connection » (Latin American Research Review, 1984), que nous avons utilisé, en donne l'essentiel.",
+      "ht": "Komèsan, bankye ak konsil dènye ane anvan okipasyon an. Atik li « The Metropolitan Connection » (Latin American Research Review, 1984), nou sèvi avè l la, bay sa ki pi enpòtan ladan l."
+    }
+  },
+  {
+    "id": "nicholls-dessalines",
+    "kind": "book",
+    "title": "From Dessalines to Duvalier: Race, Colour and National Independence in Haiti",
+    "author": "David Nicholls",
+    "year": "1979",
+    "publisher": "Cambridge University Press; revised edition, Rutgers University Press, 1996",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The classic history of Haitian politics read through the line of colour, strongest on the ideas of the nineteenth century. Trouillot's book is in part an answer to it.",
+      "fr": "L'histoire classique de la politique haïtienne lue à travers la ligne de couleur, surtout forte sur les idées du XIXe siècle. Le livre de Trouillot lui répond en partie.",
+      "ht": "Istwa klasik politik ayisyen an, li atravè liy koulè a, ki pi fò sou lide 19yèm syèk la. Liv Trouillot a se an pati yon repons pou li."
+    }
+  },
+  {
+    "id": "sheller-sufferers",
+    "kind": "book",
+    "title": "The Army of Sufferers: Peasant Democracy in the Early Republic of Haiti",
+    "author": "Mimi Sheller",
+    "year": "2000",
+    "publisher": "New West Indian Guide 74, nos. 1–2, pp. 33–56; see also her Democracy after Slavery (University Press of Florida, 2000)",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The study that took Acaau and the piquets of 1844 seriously as a democratic movement of smallholders.",
+      "fr": "L'étude qui a pris au sérieux Acaau et les piquets de 1844 comme mouvement démocratique de petits cultivateurs.",
+      "ht": "Etid ki pran Akao ak pikè 1844 yo oserye, kòm yon mouvman demokratik ti kiltivatè."
+    }
+  },
+  {
+    "id": "firmin-egalite",
+    "kind": "book",
+    "title": "De l'égalité des races humaines (anthropologie positive)",
+    "author": "Anténor Firmin",
+    "year": "1885",
+    "publisher": "Librairie Cotillon, F. Pichon, Paris",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The 662 pages with which a Haitian lawyer answered the racial science of his time, Haiti as his proof. Free to read on the Internet Archive; in English as The Equality of the Human Races, translated by Asselin Charles (2000).",
+      "fr": "Les 662 pages par lesquelles un avocat haïtien répond à la science raciale de son temps, Haïti pour preuve. En libre accès sur Internet Archive ; en anglais sous le titre The Equality of the Human Races, traduit par Asselin Charles (2000).",
+      "ht": "662 paj yon avoka ayisyen ekri pou reponn syans rasyal epòk li a, ak Ayiti kòm prèv. Ou ka li l gratis sou Internet Archive; ann angle li rele The Equality of the Human Races, Asselin Charles tradui l (2000)."
+    },
+    "url": "https://archive.org/details/Antnor1885Bnf30437548r"
+  },
+  {
+    "id": "firmin-roosevelt",
+    "kind": "book",
+    "title": "M. Roosevelt, président des États-Unis, et la République d'Haïti",
+    "author": "Anténor Firmin",
+    "year": "1905",
+    "publisher": "Hamilton Bank Note, New York; F. Pichon et Durand-Auzias, Paris",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "Written in exile at Saint-Thomas: a history of the United States for Haitians, a history of Haiti, and in the appendix the letters of April 1891 on the Môle Saint-Nicolas. Free to read on the Internet Archive.",
+      "fr": "Écrit en exil à Saint-Thomas : une histoire des États-Unis pour les Haïtiens, une histoire d'Haïti et, en appendice, les lettres d'avril 1891 sur le Môle Saint-Nicolas. En libre accès sur Internet Archive.",
+      "ht": "Li ekri ann egzil Sen Toma: yon istwa Etazini pou Ayisyen, yon istwa Ayiti e, nan apendis la, lèt avril 1891 yo sou Mòl Sen Nikola. Ou ka li l gratis sou Internet Archive."
+    },
+    "url": "https://archive.org/details/mrooseveltprsi00firm"
+  },
+  {
+    "id": "firmin-lettres",
+    "kind": "book",
+    "title": "Lettres de Saint-Thomas: études sociologiques, historiques et littéraires",
+    "author": "Anténor Firmin",
+    "year": "1910",
+    "publisher": "V. Giard et E. Brière, Paris",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "Firmin's last studies, with the essay on Haiti and the Antillean confederation and his memories of Betances and José Martí. Digitised by Manioc.",
+      "fr": "Les dernières études de Firmin, avec l'essai sur Haïti et la Confédération antillienne et ses souvenirs de Betances et de José Martí. Numérisé par Manioc.",
+      "ht": "Dènye etid Firmin yo, ak esè sou Ayiti ak Konfederasyon antiyèz la e souvni li sou Betances ak José Martí. Manioc nimerize l."
+    },
+    "url": "https://www.manioc.org/patrimon/PAP11089"
+  },
+  {
+    "id": "janvier-visiteurs",
+    "kind": "book",
+    "title": "La République d'Haïti et ses visiteurs (1840–1882)",
+    "author": "Louis-Joseph Janvier",
+    "year": "1883",
+    "publisher": "Marpon et Flammarion, Paris",
+    "langs": [
+      "fr"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "Subtitled “a black people before the white peoples”: more than six hundred pages answering, book by book, the travellers who had written against Haiti. Free to read on the Internet Archive.",
+      "fr": "Sous-titré « Un peuple noir devant les peuples blancs » : plus de six cents pages qui répondent, livre par livre, aux voyageurs qui ont écrit contre Haïti. En libre accès sur Internet Archive.",
+      "ht": "Soutit li se « Un peuple noir devant les peuples blancs »: plis pase sis san paj ki reponn, liv pa liv, vwayajè ki te ekri kont Ayiti. Ou ka li l gratis sou Internet Archive."
+    },
+    "url": "https://archive.org/details/larpubliquedhat00janvgoog"
+  },
+  {
+    "id": "douglass-lecture-haiti",
+    "kind": "primary",
+    "title": "Lecture on Haiti",
+    "author": "Frederick Douglass",
+    "year": "1893",
+    "publisher": "Chicago",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The speech of 2 January 1893 at Quinn Chapel, Chicago, by the former United States minister to Haiti: “Haiti is black, and we have not yet forgiven Haiti for being black.” Text published by the Louverture Project.",
+      "fr": "Le discours du 2 janvier 1893 à Quinn Chapel, à Chicago, par l'ancien ministre des États-Unis en Haïti : « Haïti est noire, et nous n'avons pas encore pardonné à Haïti d'être noire. » Texte publié par le Louverture Project.",
+      "ht": "Diskou 2 janvye 1893 nan Quinn Chapel, Chicago, ansyen minis Etazini ann Ayiti a te bay: « Ayiti nwa, e nou poko padone Ayiti paske l nwa. » Louverture Project pibliye tèks la."
+    },
+    "url": "https://thelouvertureproject.org/index.php?title=Frederick_Douglass_lecture_on_Haiti_(1893)"
+  },
+  {
+    "id": "garcia-compendio",
+    "kind": "book",
+    "title": "Compendio de la historia de Santo Domingo, vol. 2",
+    "author": "José Gabriel García",
+    "year": "1894",
+    "publisher": "Imprenta de García Hermanos, Santo Domingo",
+    "langs": [
+      "es"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The founding work of Dominican national history. Its second volume tells 1822–1844 as “la dominación haitiana”, law by law, from the eastern side. Free to read on the Internet Archive.",
+      "fr": "L'ouvrage fondateur de l'histoire nationale dominicaine. Son deuxième tome raconte 1822-1844 comme « la dominación haitiana », loi par loi, vu de l'est. En libre accès sur Internet Archive.",
+      "ht": "Liv ki fonde istwa nasyonal dominiken an. Dezyèm tòm li rakonte 1822-1844 tankou « la dominación haitiana », lwa pa lwa, jan yo wè l depi lès. Ou ka li l gratis sou Internet Archive."
+    },
+    "url": "https://archive.org/details/compendiodelahi02garcgoog"
+  },
+  {
+    "id": "eller-we-dream-together",
+    "kind": "book",
+    "title": "We Dream Together: Dominican Independence, Haiti, and the Fight for Caribbean Freedom",
+    "author": "Anne Eller",
+    "year": "2016",
+    "publisher": "Duke University Press, Durham",
+    "langs": [
+      "en"
+    ],
+    "chapters": [
+      "7"
+    ],
+    "note": {
+      "en": "The Dominican nineteenth century told with Haiti inside it, from the Unification of 1822 to the war against Spain in 1863–1865. The introduction can be read on the publisher's site.",
+      "fr": "Le XIXe siècle dominicain raconté avec Haïti dedans, de l'Unification de 1822 à la guerre contre l'Espagne en 1863-1865. L'introduction se lit sur le site de l'éditeur.",
+      "ht": "Diznevyèm syèk dominiken an rakonte ak Ayiti anndan l, depi Inifikasyon 1822 a rive nan lagè kont Espay an 1863-1865. Ou ka li entwodiksyon an sou sit editè a."
+    },
+    "url": "https://www.dukeupress.edu/we-dream-together"
+  }
+]

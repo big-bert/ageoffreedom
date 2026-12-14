@@ -1,0 +1,1788 @@
+{
+ "id": "3",
+ "heroes": [
+  "boukman",
+  "fatiman",
+  "sonthonax",
+  "toussaint",
+  "belley"
+ ],
+ "sources": [
+  {
+   "id": "garran2",
+   "short": "Garran-Coulon, 1797, II",
+   "label": "Jean-Philippe Garran-Coulon, Rapport sur les troubles de Saint-Domingue, fait au nom de la Commission des colonies (Paris, an VI [1797–1798]), vol. II, pp. 211–218, 256–261, 307–317",
+   "url": "https://archive.org/details/rapportsurlestro01fran"
+  },
+  {
+   "id": "garran3",
+   "short": "Garran-Coulon, III",
+   "label": "Garran-Coulon, Rapport sur les troubles de Saint-Domingue, vol. III, pp. 65–69 (the “Suisses”), 132–153 (the second commission), 440–450 (June 1793)",
+   "url": "https://archive.org/details/rapportsurlestro02fran"
+  },
+  {
+   "id": "garran4",
+   "short": "Garran-Coulon, IV",
+   "label": "Garran-Coulon, Rapport sur les troubles de Saint-Domingue, vol. IV, pp. 82–83 (Polverel on the proclamation of 29 August)",
+   "url": "https://archive.org/details/rapportsurlestro03fran"
+  },
+  {
+   "id": "dalmas",
+   "short": "Dalmas, 1814",
+   "label": "Antoine Dalmas, Histoire de la révolution de Saint-Domingue (Paris, 1814), vol. I, pp. 116–118: the first printed account of the ceremony at “le Caïman”; pp. 219–223 (the death of Boukman, the arrival of the first commissioners)",
+   "url": "https://archive.org/details/histoiredelarv00dalm"
+  },
+  {
+   "id": "dumesle",
+   "short": "Dumesle, 1824",
+   "label": "Hérard Dumesle, Voyage dans le Nord d'Hayti (Les Cayes, 1824), p. 88: the poem and its Creole prayer (University of Southern California scan; read here in a transcription)",
+   "url": "https://digitallibrary.usc.edu/asset-management/2A3BF1QDW4JYD"
+  },
+  {
+   "id": "ardouin1",
+   "short": "Ardouin, 1853, I",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti (Paris, 1853), vol. 1, pp. 203–215, 228–230, 257–265, 310–311, 325, 352–354",
+   "url": "https://archive.org/details/etudessurlhistoi01ardo"
+  },
+  {
+   "id": "ardouin2",
+   "short": "Ardouin, 1853, II",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti (Paris, 1853), vol. 2, pp. 9–10, 166–179, 207–214, 239–241, 253–269",
+   "url": "https://archive.org/details/etudessurlhistoi02ardo"
+  },
+  {
+   "id": "gros",
+   "short": "Gros, 1793",
+   "label": "Gros, Isle de St.-Domingue, province du Nord. Précis historique (Paris, 1793): the narrative of a prisoner in the insurgents' camps, October–December 1791",
+   "url": "https://archive.org/details/isledestdomingue00gros"
+  },
+  {
+   "id": "lacroix",
+   "short": "Lacroix, 1819",
+   "label": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue (Paris, 1819), vol. I, pp. 112–114, 252–253",
+   "url": "https://archive.org/details/mmoirespourser01lacr"
+  },
+  {
+   "id": "edwards",
+   "short": "Edwards, 1797",
+   "label": "Bryan Edwards, An Historical Survey of the French Colony in the Island of St. Domingo (London, 1797), preface, ch. VI and its notes, ch. X, pp. 146–148",
+   "url": "https://archive.org/details/historicalsurvey00edwa"
+  },
+  {
+   "id": "particular",
+   "short": "Particular Account, 1792",
+   "label": "A Particular Account of the Commencement and Progress of the Insurrection of the Negroes in St. Domingo (London, 1792): the speech of the colonial deputies to the National Assembly, pp. 13–14",
+   "url": "https://archive.org/details/particularaccoun00sain"
+  },
+  {
+   "id": "eddins",
+   "short": "Eddins, 2022",
+   "label": "Crystal Nicole Eddins, Rituals, Runaways, and the Haitian Revolution: Collective Action in the African Diaspora (Cambridge University Press, 2022; open access)",
+   "url": "https://www.cambridge.org/core/books/rituals-runaways-and-the-haitian-revolution/2FCBF92A767FD8DE3615602F589C326E"
+  },
+  {
+   "id": "geggus-kongo",
+   "short": "Geggus, 2024",
+   "label": "David Geggus, “Kongomania and the Haitian Revolution”, The Americas 81:2 (2024), pp. 219–247 (open access, CC BY 4.0)",
+   "url": "https://doi.org/10.1017/tam.2023.85"
+  },
+  {
+   "id": "geggus-hrs",
+   "short": "Geggus, 2002",
+   "label": "David Geggus, “The Bois Caïman Ceremony”, in Haitian Revolutionary Studies (Indiana University Press, 2002), ch. 6, pp. 81–92 (cited here from later scholarship)",
+   "url": "https://iupress.org/9780253109262/haitian-revolutionary-studies/"
+  },
+  {
+   "id": "thornton",
+   "short": "Thornton, 1993",
+   "label": "John K. Thornton, “‘I Am the Subject of the King of Congo’: African Political Ideology and the Haitian Revolution”, Journal of World History 4:2 (1993), pp. 181–214",
+   "url": "https://www.jstor.org/stable/20078560"
+  },
+  {
+   "id": "dubois",
+   "short": "Dubois, 2004",
+   "label": "Laurent Dubois, Avengers of the New World: The Story of the Haitian Revolution (Harvard University Press, 2004), chs. 4–7",
+   "url": "https://www.hup.harvard.edu/books/9780674018266"
+  },
+  {
+   "id": "popkin-free",
+   "short": "Popkin, 2010",
+   "label": "Jeremy D. Popkin, You Are All Free: The Haitian Revolution and the Abolition of Slavery (Cambridge University Press, 2010), introduction, pp. 1–10",
+   "url": "https://assets.cambridge.org/97805215/17225/excerpt/9780521517225_excerpt.pdf"
+  },
+  {
+   "id": "benot",
+   "short": "Benot, 2005",
+   "label": "Yves Benot, “Documents sur l'insurrection des esclaves de Saint-Domingue : lettres de Biassou, Fayette”, Annales historiques de la Révolution française 339 (2005), pp. 137–150",
+   "url": "https://journals.openedition.org/ahrf/2175"
+  },
+  {
+   "id": "dun",
+   "short": "Dun, 2017",
+   "label": "James Alexander Dun, “Le Cap to Carlisle: News of the Early Haitian Revolution in the United States”, Age of Revolutions, 20 September 2017",
+   "url": "https://ageofrevolutions.com/2017/09/20/le-cap-to-carlisle-news-of-the-early-haitian-revolution-in-the-united-states/"
+  },
+  {
+   "id": "victoria",
+   "short": "Victoria Ojeda, 2010",
+   "label": "Jorge Victoria Ojeda, “De la revolución haitiana a la guerra franco-hispana (1793–1795). Papel de las tropas auxiliares”, Boletín Americanista 60 (2010), pp. 263–283",
+   "url": "https://revistes.ub.edu/index.php/BoletinAmericanista/article/view/13170"
+  },
+  {
+   "id": "procl-1792",
+   "short": "Proclamation, 24 Sept. 1792",
+   "label": "Polverel, Sonthonax and Ailhaud, Proclamation. Au nom de la nation. Aux hommes libres de Saint-Domingue (Cap-Français, 24 September 1792), John Carter Brown Library copy",
+   "url": "https://archive.org/details/proclamationauno4158sain"
+  },
+  {
+   "id": "procl-21juin",
+   "short": "Proclamation, 21 June 1793",
+   "label": "Polverel and Sonthonax, Proclamation (Haut-du-Cap, 21 June 1793): freedom for “all the Negro warriors who will fight for the Republic”, John Carter Brown Library copy",
+   "url": "https://archive.org/details/proclamation04sain"
+  },
+  {
+   "id": "procl-kreyol",
+   "short": "Proclamation in Creole, 11 July 1793",
+   "label": "Polverel and Sonthonax, Proclamation (Cap-Français, 11 July 1793), the printing in Creole, John Carter Brown Library copy; the French text is at archive.org/details/aunomdelarpubl00sain",
+   "url": "https://archive.org/details/proclamation08sain"
+  },
+  {
+   "id": "procl-29aout",
+   "short": "Proclamation, 29 Aug. 1793",
+   "label": "Léger-Félicité Sonthonax, Proclamation. Au nom de la République (Cap-Français, P. Catineau, 29 August 1793), 38 articles, John Carter Brown Library copy",
+   "url": "https://archive.org/details/proclamationauno00sont"
+  },
+  {
+   "id": "norfolk",
+   "short": "Norfolk gazette, July 1793",
+   "label": "Relación circunstanciada de los deplorables sucesos acaecidos en el Cabo Francés, extracted from the Norfolk gazette of 10 July 1793 (Spanish translation of the time), John Carter Brown Library copy",
+   "url": "https://archive.org/details/relacioncircunst00conl"
+  },
+  {
+   "id": "fme-turel",
+   "short": "Camp Turel, 1793",
+   "label": "Toussaint Louverture, appeal from Camp Turel, 29 August 1793, as reproduced by the Fondation pour la mémoire de l'esclavage (2023); first printed by Victor Schoelcher, Vie de Toussaint Louverture (1889), pp. 94–95",
+   "url": "https://memoire-esclavage.org/sites/default/files/2023-04/DP%20%20FME%20Hommage%20%C3%A0%20Toussaint%20Louverture%207%20avril%202023%20Panth%C3%A9on%20_1.pdf"
+  },
+  {
+   "id": "donnadieu",
+   "short": "Donnadieu & Girard, 2014",
+   "label": "Jean-Louis Donnadieu and Philippe Girard, “Nouveaux documents sur la vie de Toussaint Louverture”, Bulletin de la Société d'Histoire de la Guadeloupe 166–167 (2013–2014), after Gabriel Debien, Jean Fouchard and Marie-Antoinette Menier, “Toussaint Louverture avant 1789” (1977)",
+   "url": "https://erudit.org/en/revue/bshg/2014/v/n166-167/1023735ar.pdf"
+  },
+  {
+   "id": "piquionne",
+   "short": "Piquionne, 1998",
+   "label": "Nathalie Piquionne, “Lettre de Jean-François, Biassou et Belair, juillet 1792”, Annales historiques de la Révolution française 311 (1998), pp. 132–139",
+   "url": "https://www.persee.fr/doc/ahrf_0003-4436_1998_num_311_1_2095"
+  },
+  {
+   "id": "pluviose",
+   "short": "Decree of 16 pluviôse, year II",
+   "label": "Décret de la Convention nationale no. 2262, 16 pluviôse an II (4 February 1794), which abolishes slavery in all the colonies; reproduced in La Révolution française et l'abolition de l'esclavage, vol. 12 (Wikisource). Danton's words: Discours de Danton (1893), p. 19",
+   "url": "https://fr.wikisource.org/wiki/Page:La_R%C3%A9volution_fran%C3%A7aise_et_l%27abolition_de_l%27esclavage,_t12.djvu/55"
+  }
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "Did the Bois Caïman ceremony take place, and when?",
+    "fr": "La cérémonie du Bois Caïman a-t-elle eu lieu, et quand ?",
+    "ht": "Èske seremoni Bwa Kayiman an te fèt, e ki lè?"
+   },
+   "note": {
+    "en": "Léon-François Hoffmann (1990) called it a myth, born of a hostile colonist's page and embroidered for a century. David Geggus replied that a ceremony probably did take place, on the night of Sunday 21 August, on the Choiseul estate, separate from the political meeting of 14 August at Lenormand de Mézy. Haitian tradition, following the Ardouin brothers, holds one event on 14 August. Crystal Eddins (2022) reports a consensus that it happened; the date and the place stay open.",
+    "fr": "Léon-François Hoffmann (1990) y a vu un mythe, né de la page d'un colon hostile et brodé pendant un siècle. David Geggus a répondu qu'une cérémonie a probablement eu lieu, dans la nuit du dimanche 21 août, sur l'habitation Choiseul, distincte de la réunion politique du 14 août chez Lenormand de Mézy. La tradition haïtienne, à la suite des frères Ardouin, retient un seul événement le 14 août. Crystal Eddins (2022) fait état d'un consensus sur sa réalité ; la date et le lieu restent ouverts.",
+    "ht": "Léon-François Hoffmann (1990) te wè l kòm yon mit, ki soti nan paj yon kolon ki pa t renmen ensije yo e moun bwode pandan yon syèk. David Geggus reponn yon seremoni pwobableman te fèt, nan nuit dimanch 21 out, sou bitasyon Choiseul, apa de reyinyon politik 14 out la kay Lenormand de Mézy. Tradisyon ayisyen an, dèyè frè Ardouin yo, kenbe yon sèl evènman 14 out. Crystal Eddins (2022) di gen yon konsansis li te fèt; dat la ak kote a rete louvri."
+   }
+  },
+  {
+   "claim": {
+    "en": "Boukman's prayer, Cécile Fatiman: what do we know?",
+    "fr": "La prière de Boukman, Cécile Fatiman : que sait-on ?",
+    "ht": "Lapriyè Boukman, Cécile Fatiman: kisa nou konnen?"
+   },
+   "note": {
+    "en": "The prayer is first printed in 1824, in Hérard Dumesle's poem, and given to Boukman by Schoelcher in 1843. A priestess first appears in Céligny Ardouin's account, printed in 1853. Her name, Cécile Fatiman, wife of the future president Pierrot, is given by Étienne Charlier in 1954 on the word of her grandson. None of this is in the accounts of the 1790s. That does not make it false: it makes it memory, handed down in families and in Vodou, and not a document.",
+    "fr": "La prière est imprimée pour la première fois en 1824, dans le poème d'Hérard Dumesle, et attribuée à Boukman par Schoelcher en 1843. Une prêtresse apparaît d'abord dans le récit de Céligny Ardouin, imprimé en 1853. Son nom, Cécile Fatiman, épouse du futur président Pierrot, est donné par Étienne Charlier en 1954 sur la parole de son petit-fils. Rien de cela ne figure dans les récits des années 1790. Cela ne le rend pas faux : c'est une mémoire, transmise dans les familles et dans le vodou, et non un document.",
+    "ht": "Lapriyè a enprime premye fwa an 1824, nan powèm Hérard Dumesle la, e se Schoelcher ki bay Boukman li an 1843. Yon manbo parèt dabò nan istwa Céligny Ardouin an, ki enprime an 1853. Non li, Cécile Fatiman, madanm prezidan Pierrot ki t ap vini an, se Étienne Charlier ki bay li an 1954 sou pawòl pitit pitit li. Anyen nan sa pa nan istwa ane 1790 yo. Sa pa fè l fo: sa fè l yon memwa, ki pase nan fanmi ak nan vodou, e non yon dokiman."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many insurgents, how many estates, how many dead?",
+    "fr": "Combien d'insurgés, combien d'habitations, combien de morts ?",
+    "ht": "Konbyen ensije, konbyen bitasyon, konbyen mò?"
+   },
+   "note": {
+    "en": "Sugar estates burned: 180 to 222. Coffee estates: 600 to 1,200. Insurgents: 2,000 on the first day, and from 12,000 to 100,000 in the following weeks, according to the witness. Whites killed: more than 1,000 or more than 2,000. All these figures are the colonists'. The insurgents' dead were not counted by anyone.",
+    "fr": "Sucreries incendiées : 180 à 222. Caféières : 600 à 1 200. Insurgés : 2 000 le premier jour, et de 12 000 à 100 000 dans les semaines suivantes, selon le témoin. Blancs tués : plus de 1 000 ou plus de 2 000. Tous ces chiffres sont ceux des colons. Les morts des insurgés n'ont été comptés par personne.",
+    "ht": "Sikreri ki boule: 180 a 222. Bitasyon kafe: 600 a 1 200. Ensije: 2 000 premye jou a, e soti 12 000 rive 100 000 nan semèn ki vin apre yo, dapre temwen an. Blan ki mouri: plis pase 1 000 oswa plis pase 2 000. Tout chif sa yo se pa kolon yo. Pèsonn pa t konte mò ensije yo."
+   }
+  },
+  {
+   "claim": {
+    "en": "Why did they fight in the name of the king?",
+    "fr": "Pourquoi se battaient-ils au nom du roi ?",
+    "ht": "Poukisa yo t ap goumen nan non wa a?"
+   },
+   "note": {
+    "en": "Colonists of 1791 saw a royalist plot directed by whites; Céligny Ardouin still told it so. Garran-Coulon's inquiry found that the insurgents “had no other chiefs than Black slaves”. John Thornton reads their royalism as African: many came from the kingdom of Kongo, where a king was the guarantor of justice. David Geggus accepts the Kongo presence but doubts that the share of former soldiers can be measured. And the king, unlike the colonial assembly, was far away and was said to have granted three days.",
+    "fr": "Des colons de 1791 y voyaient un complot royaliste dirigé par des Blancs ; Céligny Ardouin le racontait encore ainsi. L'enquête de Garran-Coulon conclut que les insurgés « n'avoient point d'autres chefs que des nègres esclaves ». John Thornton lit leur royalisme comme africain : beaucoup venaient du royaume de Kongo, où le roi était le garant de la justice. David Geggus admet la présence kongo mais doute que la part d'anciens soldats puisse se mesurer. Et le roi, contrairement à l'assemblée coloniale, était loin et passait pour avoir accordé trois jours.",
+    "ht": "Kolon 1791 yo te wè yon konplo wayalis Blan t ap dirije; Céligny Ardouin te rakonte l konsa toujou. Ankèt Garran-Coulon an jwenn ensije yo « pa t gen lòt chèf pase nèg esklav ». John Thornton li wayalis yo a kòm yon bagay afriken: anpil te soti nan wayòm Kongo, kote wa a te garanti jistis. David Geggus dakò moun Kongo yo te la, men li doute yo ka mezire ki kantite ansyen sòlda ki te genyen. E wa a, kontrèman ak asanble kolonyal la, te lwen e yo te di li bay twa jou."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did the insurgents of 1791 want to abolish slavery?",
+    "fr": "Les insurgés de 1791 voulaient-ils abolir l'esclavage ?",
+    "ht": "Èske ensije 1791 yo te vle aboli esklavaj?"
+   },
+   "note": {
+    "en": "The demands written down in 1791 are limited: three free days a week, an end to the whip, freedom for the chiefs (fifty, in December). Some historians see in this the chiefs' bargain and not the wish of the mass, who had burned the plantations themselves. A letter of July 1792 signed by Jean-François, Biassou and Belair speaks of universal liberty; Nathalie Piquionne published it in 1998, the commissioner Roume thought a priest had written it, and Jeremy Popkin (2022) argues for its authenticity.",
+    "fr": "Les demandes mises par écrit en 1791 sont limitées : trois jours libres par semaine, la fin du fouet, la liberté des chefs (cinquante, en décembre). Certains historiens y voient le marché des chefs et non le vœu de la masse, qui avait brûlé les habitations elles-mêmes. Une lettre de juillet 1792 signée Jean-François, Biassou et Belair parle de liberté universelle ; Nathalie Piquionne l'a publiée en 1998, le commissaire Roume la croyait écrite par un prêtre, et Jeremy Popkin (2022) plaide pour son authenticité.",
+    "ht": "Demann yo mete sou papye an 1791 yo limite: twa jou lib pa semèn, lafen fwèt la, libète pou chèf yo (senkant, an desanm). Gen istoryen ki wè nan sa mache chèf yo e non volonte mas la, ki te boule bitasyon yo menm. Yon lèt jiyè 1792 ki siyen Jean-François, Biassou ak Belair pale de libète pou tout moun; Nathalie Piquionne pibliye l an 1998, komisè Roume te kwè se yon pè ki te ekri l, e Jeremy Popkin (2022) defann li otantik."
+   }
+  },
+  {
+   "claim": {
+    "en": "The “Swiss”: how many, and who betrayed them?",
+    "fr": "Les « Suisses » : combien, et qui les a trahis ?",
+    "ht": "« Suis » yo: konbyen, e kiyès ki trayi yo?"
+   },
+   "note": {
+    "en": "The counts of the time give 213, 220, about 230 and about 300 men embarked. About sixty were beheaded at Môle Saint-Nicolas; most of the others died of neglect; eighteen survived. The commissioners blamed the white “Saliniers” of the Artibonite; their accusers blamed soldiers. The leaders of colour who agreed to the deportation (Beauvais, Lambert, apparently Pinchinat) and those who protested (Rigaud, Pétion) are named by Beaubrun Ardouin, himself the heir of that class: the episode has weighed on Haitian memory ever since.",
+    "fr": "Les comptes de l'époque donnent 213, 220, environ 230 et environ 300 hommes embarqués. Une soixantaine furent décapités au Môle Saint-Nicolas ; la plupart des autres moururent d'abandon ; dix-huit survécurent. Les commissaires accusèrent les « Saliniers » blancs de l'Artibonite ; leurs accusateurs, des soldats. Les chefs de couleur qui acceptèrent la déportation (Beauvais, Lambert, apparemment Pinchinat) et ceux qui protestèrent (Rigaud, Pétion) sont nommés par Beaubrun Ardouin, lui-même héritier de cette classe : l'épisode pèse depuis sur la mémoire haïtienne.",
+    "ht": "Kont epòk la bay 213, 220, anviwon 230 ak anviwon 300 gason ki te anbake. Yo koupe tèt anviwon swasant nan Mòl Sen Nikola; pifò lòt yo mouri nan abandon; dizwit chape. Komisè yo akize « Salinye » blan Latibonit yo; moun ki t ap akize komisè yo di se sòlda. Chèf koulè ki te dakò ak depòtasyon an (Beauvais, Lambert, sanble Pinchinat tou) ak sa ki te pwoteste yo (Rigaud, Pétion), se Beaubrun Ardouin ki nonmen yo, li menm ki eritye klas sa a: epizòd la peze sou memwa ayisyen an depi lè sa a."
+   }
+  },
+  {
+   "claim": {
+    "en": "Generals of the king of Spain?",
+    "fr": "Généraux du roi d'Espagne ?",
+    "ht": "Jeneral wa Espay?"
+   },
+   "note": {
+    "en": "Jean-François signed “Grand Admiral” and Biassou “Generalissimo”. Jorge Victoria Ojeda, from the Spanish archives, shows that these titles were taken by the chiefs themselves and only tolerated by Spain, whose officers complained of it. Macaya's “three kings” is a reply reported in French by General Pamphile de Lacroix in 1819; Lacroix reached the colony in 1802.",
+    "fr": "Jean-François signait « Grand Amiral » et Biassou « Généralissime ». Jorge Victoria Ojeda, d'après les archives espagnoles, montre que ces titres furent pris par les chefs eux-mêmes et seulement tolérés par l'Espagne, dont les officiers s'en plaignaient. Les « trois rois » de Macaya sont une réponse rapportée en français par le général Pamphile de Lacroix en 1819 ; Lacroix n'est arrivé dans la colonie qu'en 1802.",
+    "ht": "Jean-François te siyen « Gran Amiral » e Biassou « Jeneralisim ». Jorge Victoria Ojeda, dapre achiv panyòl yo, montre se chèf yo menm ki te pran tit sa yo e Espay te sèlman tolere yo; ofisye li yo te plenyen pou sa. « Twa wa » Macaya a se yon repons jeneral Pamphile de Lacroix rapòte an fransè an 1819; Lacroix rive nan koloni an an 1802 sèlman."
+   }
+  },
+  {
+   "claim": {
+    "en": "Who burned Le Cap, and how many died?",
+    "fr": "Qui a brûlé le Cap, et combien de morts ?",
+    "ht": "Kiyès ki boule Okap, e konbyen moun ki mouri?"
+   },
+   "note": {
+    "en": "The colonists accused the commissioners of loosing the insurgents on the town; the commissioners accused Galbaud's sailors. Garran-Coulon's inquiry would not decide. Jeremy Popkin stresses that the fight began between whites, and that the Black fighters entered on the second day, on the Republic's side. Deaths: 3,000 to 4,000 in the first printed account, up to 10,000 as an upper bound.",
+    "fr": "Les colons accusèrent les commissaires d'avoir lâché les insurgés sur la ville ; les commissaires accusèrent les marins de Galbaud. L'enquête de Garran-Coulon n'a pas voulu trancher. Jeremy Popkin souligne que le combat a commencé entre Blancs, et que les combattants noirs sont entrés le deuxième jour, du côté de la République. Morts : 3 000 à 4 000 dans le premier récit imprimé, jusqu'à 10 000 comme borne haute.",
+    "ht": "Kolon yo akize komisè yo kòmkwa yo lage ensije yo sou vil la; komisè yo akize maren Galbaud yo. Ankèt Garran-Coulon an pa t vle deside. Jeremy Popkin ensiste batay la kòmanse ant Blan, e konbatan nwa yo antre dezyèm jou a, bò kote Repiblik la. Mò: 3 000 a 4 000 nan premye istwa ki enprime a, jiska 10 000 kòm limit anwo."
+   }
+  },
+  {
+   "claim": {
+    "en": "Who abolished slavery?",
+    "fr": "Qui a aboli l'esclavage ?",
+    "ht": "Kiyès ki aboli esklavaj?"
+   },
+   "note": {
+    "en": "Sonthonax signed, without orders and beyond his powers; the Convention confirmed it five months later. But he signed with no army, in a burned town, facing an insurrection that two years of war had not beaten, and after the people of Le Cap had come to demand it. Many historians now write that the enslaved freed themselves and that the commissioner gave it the form of law. That law kept them on the plantations: the struggle over what freedom meant begins the same day.",
+    "fr": "Sonthonax a signé, sans ordres et au-delà de ses pouvoirs ; la Convention a confirmé cinq mois plus tard. Mais il a signé sans armée, dans une ville brûlée, face à une insurrection que deux ans de guerre n'avaient pas vaincue, et après que la population du Cap fut venue l'exiger. Beaucoup d'historiens écrivent aujourd'hui que les esclaves se sont libérés eux-mêmes et que le commissaire y a mis la forme de la loi. Cette loi les maintenait sur les habitations : la lutte sur le sens de la liberté commence le même jour.",
+    "ht": "Se Sonthonax ki siyen, san lòd e pi lwen pase pouvwa li; Konvansyon an konfime senk mwa apre. Men li siyen san lame, nan yon vil ki boule, devan yon ensireksyon dezan lagè pa t bat, e apre popilasyon Okap te vin egzije l. Jodi a anpil istoryen ekri esklav yo libere tèt yo e komisè a ba li fòm lalwa. Lwa sa a te kenbe yo sou bitasyon yo: lit sou sa libète vle di kòmanse menm jou a."
+   }
+  }
+ ],
+ "intro": [
+  {
+   "art": "ch3-01-rumour",
+   "motif": "dawn",
+   "mood": "dusk",
+   "date": {
+    "en": "Summer 1791",
+    "fr": "Été 1791",
+    "ht": "Ete 1791"
+   },
+   "place": {
+    "en": "Northern Plain",
+    "fr": "Plaine du Nord",
+    "ht": "Plèn dinò"
+   },
+   "title": {
+    "en": "The rumour of the three days",
+    "fr": "La rumeur des trois jours",
+    "ht": "Rimè twa jou yo"
+   },
+   "lines": [
+    {
+     "en": "In the summer of 1791 a rumour runs through the cabins of the Northern Plain: the king has granted three free days a week and an end to the whip, and the masters are hiding the paper.",
+     "fr": "À l'été 1791, une rumeur court dans les cases de la plaine du Nord : le roi a accordé trois jours libres par semaine et la fin du fouet, et les maîtres cachent le papier.",
+     "ht": "Nan ete 1791, yon rimè ap kouri nan kay plèn dinò a: wa a bay twa jou lib pa semèn ak lafen fwèt la, e mèt yo ap kache papye a."
+    },
+    {
+     "en": "No such decree exists. But the French Revolution is two years old and its words have crossed the sea. In the colony whites fight whites over it, and in February Vincent Ogé was broken on the wheel at Le Cap for claiming the rights of the free men of colour.",
+     "fr": "Aucun décret de ce genre n'existe. Mais la Révolution française a deux ans, et ses mots ont traversé la mer. Dans la colonie, des Blancs se battent contre des Blancs à son sujet, et en février Vincent Ogé a été roué au Cap pour avoir réclamé les droits des libres de couleur.",
+     "ht": "Pa gen okenn dekrè konsa. Men Revolisyon fransè a gen dezan, e pawòl li yo travèse lanmè. Nan koloni an, Blan ap goumen ak Blan sou li, e an fevriye yo kraze Vincent Ogé sou wou Okap paske li te reklame dwa moun koulè lib yo."
+    },
+    {
+     "en": "The North is the richest province of the richest colony: 288 sugar estates, more than 2,000 coffee estates, and at least 160,000 people held in slavery. Nobody is watching them.",
+     "fr": "Le Nord est la plus riche province de la plus riche colonie : 288 sucreries, plus de 2 000 caféières, et au moins 160 000 personnes tenues en esclavage. Personne ne les surveille.",
+     "ht": "Nò a se pwovens ki pi rich nan koloni ki pi rich la: 288 sikreri, plis pase 2 000 bitasyon kafe, ak omwen 160 000 moun yo kenbe nan esklavaj. Pèsonn pa veye yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The rumour is in the sources on both sides. The report made for the French Convention (Garran-Coulon, 1797) says it was read out at the meeting of 14 August; Gros, a notary held prisoner in the insurgents' camps, heard them speak of “the promises of the king, who granted them three days a week”. The figures for the North are Laurent Dubois's.",
+     "fr": "La rumeur figure dans les sources des deux camps. Le rapport fait pour la Convention (Garran-Coulon, 1797) dit qu'elle fut lue à la réunion du 14 août ; Gros, un procureur retenu prisonnier dans les camps des insurgés, les entendit parler des « promesses du roi, qui leur accordoit trois jours par semaine ». Les chiffres du Nord sont ceux de Laurent Dubois.",
+     "ht": "Rimè a nan sous toulede kan yo. Rapò yo fè pou Konvansyon an (Garran-Coulon, 1797) di yo te li l nan reyinyon 14 out la; Gros, yon notè ensije yo te kenbe prizonye nan kan yo, te tande yo pale de « pwomès wa a, ki te ba yo twa jou pa semèn ». Chif Nò yo se pa Laurent Dubois."
+    }
+   ],
+   "src": [
+    "garran2",
+    "gros",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch3-02-lenormand",
+   "motif": "march",
+   "mood": "night",
+   "date": {
+    "en": "Sunday 14 August 1791",
+    "fr": "Dimanche 14 août 1791",
+    "ht": "Dimanch 14 out 1791"
+   },
+   "place": {
+    "en": "Lenormand de Mézy estate, Morne-Rouge",
+    "fr": "Habitation Lenormand de Mézy, Morne-Rouge",
+    "ht": "Bitasyon Lenormand de Mézy, Mòn Wouj"
+   },
+   "title": {
+    "en": "The delegates",
+    "fr": "Les délégués",
+    "ht": "Delege yo"
+   },
+   "lines": [
+    {
+     "en": "On Sunday 14 August a “very numerous assembly” gathers on the Lenormand de Mézy estate at Morne-Rouge: two delegates from every plantation of eight parishes.",
+     "fr": "Le dimanche 14 août, une « très-nombreuse assemblée » se tient sur l'habitation Lenormand de Mézy, au Morne-Rouge : deux délégués de chaque habitation de huit paroisses.",
+     "ht": "Dimanch 14 out, yon « gwo asanble » reyini sou bitasyon Lenormand de Mézy, nan Mòn Wouj: de delege pou chak bitasyon nan uit pawas."
+    },
+    {
+     "en": "Almost all are commandeurs, the drivers who run the work gangs, with coachmen and house servants beside them: the men the masters trust most, and the ones who can move from one estate to another on a Sunday.",
+     "fr": "Presque tous sont des commandeurs, ceux qui dirigent les ateliers, avec des cochers et des domestiques : les hommes en qui les maîtres ont le plus confiance, et ceux qui peuvent aller d'une habitation à l'autre un dimanche.",
+     "ht": "Prèske yo tout se kòmandè, moun ki dirije atelye travay yo, ansanm ak kochè ak domestik: moun mèt yo fè plis konfyans, e moun ki ka sot sou yon bitasyon al sou yon lòt yon jou dimanch."
+    },
+    {
+     "en": "A paper is read aloud: the king and the National Assembly have granted three days. Most want to wait for the troops from France. The men of Acul and Limbé want to begin at once.",
+     "fr": "On lit un papier à voix haute : le roi et l'Assemblée nationale ont accordé trois jours. La plupart veulent attendre les troupes de France. Ceux de l'Acul et du Limbé veulent commencer tout de suite.",
+     "ht": "Yo li yon papye byen fò: wa a ak Asanble nasyonal la bay twa jou. Pifò vle tann twoup ki soti Lafrans yo. Moun Akil ak Lenbe yo vle kòmanse touswit."
+    },
+    {
+     "en": "We know it from one man. A fire lit too early at Limbé leads to arrests; in the night of 20 August a man named François, enslaved on the Chapotin estate, tells the judges of the meeting. Two days later the plain rises.",
+     "fr": "Nous le savons par un seul homme. Un incendie allumé trop tôt au Limbé entraîne des arrestations ; dans la nuit du 20 août, un nommé François, esclave de l'habitation Chapotin, parle de la réunion aux juges. Deux jours plus tard, la plaine se soulève.",
+     "ht": "Se yon sèl moun ki fè nou konn sa. Yon dife ki limen twò bonè nan Lenbe lakòz yo arete moun; nan nuit 20 out la, yon nonm yo rele François, esklav sou bitasyon Chapotin, pale jij yo de reyinyon an. De jou apre, plèn nan leve."
+    }
+   ],
+   "more": [
+    {
+     "en": "Garran-Coulon's report quotes François's statement; “other memoirs”, he adds, speak of 200 delegates. The statement mentions no religious ceremony. The revolution was organised from inside the plantations, by those who held its keys.",
+     "fr": "Le rapport de Garran-Coulon cite la déclaration de François ; « d'autres mémoires », ajoute-t-il, parlent de 200 délégués. La déclaration ne mentionne aucune cérémonie religieuse. La révolution a été organisée de l'intérieur des habitations, par ceux qui en tenaient les clés.",
+     "ht": "Rapò Garran-Coulon an site deklarasyon François a; « lòt memwa », li ajoute, pale de 200 delege. Deklarasyon an pa pale de okenn seremoni relijye. Revolisyon an òganize anndan bitasyon yo menm, pa moun ki te kenbe kle yo."
+    }
+   ],
+   "src": [
+    "garran2",
+    "dalmas",
+    "eddins"
+   ]
+  },
+  {
+   "art": "ch3-03-bois-caiman",
+   "motif": "fire",
+   "mood": "storm",
+   "date": {
+    "en": "August 1791",
+    "fr": "Août 1791",
+    "ht": "Out 1791"
+   },
+   "place": {
+    "en": "Bois Caïman, Morne-Rouge",
+    "fr": "Bois Caïman, Morne-Rouge",
+    "ht": "Bwa Kayiman, Mòn Wouj"
+   },
+   "title": {
+    "en": "Bois Caïman",
+    "fr": "Bois Caïman",
+    "ht": "Bwa Kayiman"
+   },
+   "lines": [
+    {
+     "en": "Before they strike, a ceremony is held at night in a wood called Caïman. A black pig is sacrificed; those present drink its blood and keep its hair as protection.",
+     "fr": "Avant de frapper, une cérémonie se tient de nuit dans un bois appelé Caïman. Un cochon noir est sacrifié ; les assistants boivent son sang et gardent ses poils comme protection.",
+     "ht": "Anvan yo frape, yon seremoni fèt lannuit nan yon bwa yo rele Kayiman. Yo sakrifye yon kochon nwa; moun ki la yo bwè san li e yo kenbe pwal li kòm pwoteksyon."
+    },
+    {
+     "en": "So says the first account, written in 1793–1794 by the colonist Antoine Dalmas from what prisoners told the judges. He names no leader, no priestess, and reports no words.",
+     "fr": "Ainsi parle le premier récit, écrit en 1793–1794 par le colon Antoine Dalmas d'après ce que des prisonniers ont dit aux juges. Il ne nomme aucun chef, aucune prêtresse, et ne rapporte aucune parole.",
+     "ht": "Se sa premye istwa a di; se kolon Antoine Dalmas ki ekri l an 1793–1794, dapre sa prizonye te di jij yo. Li pa nonmen okenn chèf, okenn manbo, e li pa rapòte okenn pawòl."
+    },
+    {
+     "en": "Haitian memory adds what he leaves out: the storm, Boukman's oath, a priestess with a knife, named in 1954 as Cécile Fatiman. The prayer known as Boukman's, “Bondié qui fait soleil…”, is first printed in 1824.",
+     "fr": "La mémoire haïtienne ajoute ce qu'il tait : l'orage, le serment de Boukman, une prêtresse au couteau, nommée en 1954 Cécile Fatiman. La prière dite de Boukman, « Bondié qui fait soleil… », est imprimée pour la première fois en 1824.",
+     "ht": "Memwa ayisyen an ajoute sa li pa di: loraj la, sèman Boukman, yon manbo ak yon kouto, yo nonmen l Cécile Fatiman an 1954. Lapriyè yo di se pa Boukman an, « Bondié qui fait soleil… », enprime premye fwa an 1824."
+    },
+    {
+     "en": "Historians argue over the date, 14 or 21 August, and over every detail. Almost none now doubt that it took place: the rising was sworn as well as planned.",
+     "fr": "Les historiens discutent la date, 14 ou 21 août, et chaque détail. Presque aucun ne doute aujourd'hui qu'elle ait eu lieu : le soulèvement a été juré autant que préparé.",
+     "ht": "Istoryen yo diskite sou dat la, 14 oswa 21 out, ak sou chak detay. Jodi a prèske okenn pa doute seremoni an te fèt: soulèvman an te fèt ak sèman menm jan li te fèt ak plan."
+    }
+   ],
+   "more": [
+    {
+     "en": "The story has four layers, and it helps to know which is which. Antoine Dalmas (written in 1793–1794, printed in 1814): a sacrifice “in a wooded part of the Choiseul estate, called le Caïman”. Hérard Dumesle (1824): a poem, with a prayer in Creole in a footnote. Céligny Ardouin (printed in 1853): Boukman leads, and “a priestess plunged the knife into the entrails of a black pig”. Étienne Charlier (1954): she was Cécile Fatiman, by the testimony of her grandson.",
+     "fr": "Le récit a quatre couches, et il est utile de savoir laquelle est laquelle. Antoine Dalmas (écrit en 1793–1794, imprimé en 1814) : un sacrifice « dans une partie boisée de l'habitation Choiseul, appelée le Caïman ». Hérard Dumesle (1824) : un poème, avec une prière en créole en note. Céligny Ardouin (imprimé en 1853) : Boukman conduit, et « une prêtresse plongea le couteau dans les entrailles d'un cochon noir ». Étienne Charlier (1954) : c'était Cécile Fatiman, sur le témoignage de son petit-fils.",
+     "ht": "Istwa a gen kat kouch, e li itil pou konnen kilès ki kilès. Antoine Dalmas (ekri an 1793–1794, enprime an 1814): yon sakrifis « nan yon pati ki gen bwa sou bitasyon Choiseul, yo rele le Caïman ». Hérard Dumesle (1824): yon powèm, ak yon lapriyè an kreyòl nan yon nòt. Céligny Ardouin (enprime an 1853): se Boukman ki mennen, e « yon manbo plonje kouto a nan zantray yon kochon nwa ». Étienne Charlier (1954): se te Cécile Fatiman, dapre temwayaj pitit pitit li."
+    },
+    {
+     "en": "“Bondié qui fait soleil, qui clairé nous en haut… Couté la liberté, li palé cœurs nous toùs”: the prayer is first printed by Dumesle, thirty-three years later, inside his own poem. Victor Schoelcher was the first to put it in Boukman's mouth, in 1843. It may carry a memory; it is not a transcript.",
+     "fr": "« Bondié qui fait soleil, qui clairé nous en haut… Couté la liberté, li palé cœurs nous toùs » : la prière est imprimée pour la première fois par Dumesle, trente-trois ans plus tard, à l'intérieur de son propre poème. Victor Schoelcher est le premier à la mettre dans la bouche de Boukman, en 1843. Elle porte peut-être une mémoire ; ce n'est pas un procès-verbal.",
+     "ht": "« Bondié qui fait soleil, qui clairé nous en haut… Couté la liberté, li palé cœurs nous toùs »: se Dumesle ki enprime lapriyè a premye fwa, trannwa lane apre, anndan pwòp powèm li. Victor Schoelcher se premye moun ki mete l nan bouch Boukman, an 1843. Li ka pote yon memwa; se pa yon pwosèvèbal."
+    }
+   ],
+   "disputed": [
+    0,
+    1
+   ],
+   "src": [
+    "dalmas",
+    "dumesle",
+    "ardouin1",
+    "eddins",
+    "geggus-hrs"
+   ],
+   "archive": [
+    "dalmas-caiman-1814"
+   ],
+   "hero": "fatiman"
+  },
+  {
+   "art": "ch3-04-night",
+   "motif": "fire",
+   "mood": "night",
+   "date": {
+    "en": "Night of 22 to 23 August 1791",
+    "fr": "Nuit du 22 au 23 août 1791",
+    "ht": "Nuit 22 pou 23 out 1791"
+   },
+   "place": {
+    "en": "Acul",
+    "fr": "L'Acul",
+    "ht": "Akil"
+   },
+   "title": {
+    "en": "The night of fire",
+    "fr": "La nuit de feu",
+    "ht": "Nuit dife a"
+   },
+   "lines": [
+    {
+     "en": "About ten at night on 22 August, the enslaved of the Flaville-Turpin estate at Acul rise and go to fetch those of the Clément estate. The two work gangs, says the inquiry of the Convention, “chose as chiefs Boukman and Auguste”.",
+     "fr": "Vers dix heures du soir, le 22 août, les esclaves de l'habitation Flaville-Turpin, à l'Acul, se lèvent et vont chercher ceux de l'habitation Clément. Les deux ateliers, dit l'enquête de la Convention, « choisirent pour chefs Boukman et Auguste ».",
+     "ht": "Vè dizè diswa, 22 out, esklav bitasyon Flaville-Turpin, nan Akil, leve e y al chache moun bitasyon Clément. De atelye yo, dapre ankèt Konvansyon an, « chwazi Boukman ak Auguste pou chèf »."
+    },
+    {
+     "en": "Together they go on to the Tremés estate, then to Noé. At Noé, towards midnight, the first fire is lit.",
+     "fr": "Ensemble, ils gagnent l'habitation Tremés, puis Noé. À Noé, vers minuit, le premier incendie est allumé.",
+     "ht": "Ansanm, yo rive sou bitasyon Tremés, apre sa Noé. Nan Noé, vè minui, yo limen premye dife a."
+    },
+    {
+     "en": "By morning thirty-seven owners, managers and refiners are dead, Acul is burning from end to end and the town of Limbé is taken.",
+     "fr": "Au matin, trente-sept propriétaires, procureurs ou raffineurs sont morts, l'Acul brûle d'un bout à l'autre et le bourg du Limbé est pris.",
+     "ht": "Nan maten, trannsèt pwopriyetè, jeran oswa rafinè mouri, Akil ap boule de bout an bout e bouk Lenbe a pran."
+    },
+    {
+     "en": "At Noé the surgeon and his wife are spared. Throughout the rising, doctors, priests and masters remembered as humane are often led to safety by the people they had held.",
+     "fr": "À Noé, le chirurgien et sa femme sont épargnés. Tout au long du soulèvement, des médecins, des prêtres et des maîtres jugés humains sont souvent conduits en lieu sûr par ceux qu'ils avaient tenus.",
+     "ht": "Nan Noé, yo epaye chirijyen an ak madanm li. Pandan tout soulèvman an, doktè, pè ak mèt moun sonje kòm moun ki gen kè souvan jwenn menm moun yo te kenbe yo mennen yo an sekirite."
+    }
+   ],
+   "more": [
+    {
+     "en": "“It was on this last estate that the fire began, towards midnight” (Garran-Coulon). The report gives Boukman no trade and no birthplace. Later accounts make him a commandeur, then a coachman, brought from Jamaica; that his name means “book man” and that he was a Muslim cleric are guesses with no document behind them.",
+     "fr": "« C'est sur cette dernière habitation que l'incendie commença vers minuit » (Garran-Coulon). Le rapport ne donne à Boukman ni métier ni lieu de naissance. Des récits postérieurs en font un commandeur, puis un cocher, venu de la Jamaïque ; que son nom signifie « l'homme du livre » et qu'il ait été un lettré musulman sont des hypothèses sans document.",
+     "ht": "« Se sou dènye bitasyon sa a dife a kòmanse vè minui » (Garran-Coulon). Rapò a pa bay Boukman ni metye ni kote li fèt. Se istwa ki vin pita ki fè l tounen yon kòmandè, apre sa yon kochè, ki soti Jamayik; di non l vle di « nonm liv la » e li te yon save mizilman, se sipozisyon ki pa chita sou okenn dokiman."
+    }
+   ],
+   "hero": "boukman",
+   "src": [
+    "garran2",
+    "ardouin1",
+    "geggus-hrs"
+   ]
+  },
+  {
+   "art": "ch3-05-plain",
+   "motif": "fire",
+   "mood": "dawn",
+   "date": {
+    "en": "23 to 30 August 1791",
+    "fr": "23 au 30 août 1791",
+    "ht": "23 rive 30 out 1791"
+   },
+   "place": {
+    "en": "Northern Plain",
+    "fr": "Plaine du Nord",
+    "ht": "Plèn dinò"
+   },
+   "title": {
+    "en": "The plain burns",
+    "fr": "La plaine brûle",
+    "ht": "Plèn nan ap boule"
+   },
+   "lines": [
+    {
+     "en": "Two thousand on the first morning; nearly ten times as many two days later. In a few days eight parishes are in flames, from Port-Margot to Limonade.",
+     "fr": "Deux mille au premier matin ; près de dix fois plus deux jours après. En quelques jours, huit paroisses sont en flammes, de Port-Margot à Limonade.",
+     "ht": "De mil nan premye maten an; prèske dis fwa plis de jou apre. Nan kèk jou, uit pawas ap boule, soti Pòmago rive Limonad."
+    },
+    {
+     "en": "What burns is the cane, the mills and the boiling houses: the works of the colony's richest plain. “In four days,” wrote Céligny Ardouin, “a third of the Northern Plain was a heap of ashes.”",
+     "fr": "Ce qui brûle, ce sont les cannes, les moulins et les sucreries : l'outil de la plus riche plaine de la colonie. « En quatre jours, écrit Céligny Ardouin, le tiers de la plaine du Nord n'était qu'un monceau de cendres. »",
+     "ht": "Sa k ap boule, se kann yo, moulen yo ak sikreri yo: zouti plèn ki pi rich nan koloni an. « Nan kat jou, Céligny Ardouin ekri, yon tyè plèn dinò a te tounen yon pil sann. »"
+    },
+    {
+     "en": "Within two months, by the colonists' own counts, between 180 and 222 of the North's 288 sugar estates are destroyed, and between 600 and 1,200 coffee estates. They count more than 1,000 whites killed. Nobody counts the insurgents who die.",
+     "fr": "En deux mois, d'après les comptes des colons eux-mêmes, entre 180 et 222 des 288 sucreries du Nord sont détruites, et entre 600 et 1 200 caféières. Ils comptent plus de 1 000 Blancs tués. Personne ne compte les insurgés qui meurent.",
+     "ht": "Nan de mwa, dapre kont kolon yo menm, ant 180 ak 222 nan 288 sikreri Nò a detwi, ak ant 600 ak 1 200 bitasyon kafe. Yo konte plis pase 1 000 Blan ki mouri. Pèsonn pa konte ensije ki mouri yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The eight parishes named by Garran-Coulon are Acul, Limbé, Port-Margot, Petite-Anse, Quartier-Morin, Limonade, Plaisance and Plaine-du-Nord. Every number of these weeks comes from the colonists, who were asking France for troops and money. Further on, four pages set their counts side by side, witness by witness.",
+     "fr": "Les huit paroisses nommées par Garran-Coulon sont l'Acul, le Limbé, Port-Margot, la Petite-Anse, le Quartier-Morin, Limonade, Plaisance et la Plaine-du-Nord. Tous les chiffres de ces semaines viennent des colons, qui demandaient à la France des troupes et de l'argent. Plus loin, quatre pages mettent leurs comptes côte à côte, témoin par témoin.",
+     "ht": "Uit pawas Garran-Coulon nonmen yo se Akil, Lenbe, Pòmago, Ti Lans, Katye Moren, Limonad, Plezans ak Plèn dinò. Tout chif semèn sa yo soti nan men kolon yo, ki t ap mande Lafrans twoup ak lajan. Pi devan, kat paj mete kont yo kòt a kòt, temwen pa temwen."
+    }
+   ],
+   "disputed": [
+    2
+   ],
+   "src": [
+    "garran2",
+    "ardouin1",
+    "edwards",
+    "particular",
+    "dun"
+   ],
+   "archive": [
+    "incendie-plaine-chapuy-1791",
+    "plaine-du-cap-phelipeau-1786"
+   ]
+  },
+  {
+   "art": "ch3-06-cap",
+   "motif": "fort",
+   "mood": "night",
+   "date": {
+    "en": "Late August 1791",
+    "fr": "Fin août 1791",
+    "ht": "Fen out 1791"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Seen from Le Cap",
+    "fr": "Vu du Cap",
+    "ht": "Jan yo wè l depi Okap"
+   },
+   "lines": [
+    {
+     "en": "From Cap-Français the flames that devour the plain are seen “at midday as in the night itself”. The town shuts its only land approach, at Haut-du-Cap, behind palisades and cannon.",
+     "fr": "Du Cap-Français, les flammes qui dévorent la plaine se voient « au milieu du jour comme dans la nuit même ». La ville ferme son seul accès par terre, au Haut-du-Cap, derrière des palissades et des canons.",
+     "ht": "Depi Okap, moun wè flanm k ap devore plèn nan « nan mitan jounen tankou nan nuit la menm ». Vil la fèmen sèl antre li genyen sou tè, nan Odikap, dèyè palisad ak kanon."
+    },
+    {
+     "en": "Inside, whites turn on the free men of colour and kill some of them in the streets; the survivors shelter in the church of the Ursulines. Captured insurgents are broken on the wheel: on 28 September the Jamaican planter Bryan Edwards watches two men die that way under the window of his lodgings.",
+     "fr": "À l'intérieur, des Blancs s'en prennent aux libres de couleur et en tuent dans les rues ; les survivants se réfugient dans l'église des Ursulines. Les insurgés pris sont roués : le 28 septembre, le planteur jamaïcain Bryan Edwards voit deux hommes mourir ainsi sous la fenêtre de son logement.",
+     "ht": "Anndan, Blan vire sou moun koulè lib yo e yo touye kèk nan lari; sa ki chape yo pran refij nan legliz Irsilin yo. Ensije yo kenbe, yo kraze yo sou wou: 28 septanm, plantè jamayiken Bryan Edwards wè de gason mouri konsa anba fenèt kay kote li desann nan."
+    },
+    {
+     "en": "Ships carry the news: Charleston on 10 September, Jamaica within weeks, France at the end of October. Nearly sixty American ships were in the harbour when the rising began. The governor of Jamaica sends arms and three warships, but no soldiers.",
+     "fr": "Les navires portent la nouvelle : Charleston le 10 septembre, la Jamaïque en quelques semaines, la France à la fin d'octobre. Près de soixante navires américains étaient dans la rade au début du soulèvement. Le gouverneur de la Jamaïque envoie des armes et trois navires de guerre, mais pas de soldats.",
+     "ht": "Bato pote nouvèl la: Charleston 10 septanm, Jamayik nan kèk semèn, Lafrans nan fen oktòb. Prèske swasant bato ameriken te nan rad la lè soulèvman an kòmanse. Gouvènè Jamayik voye zam ak twa bato lagè, men li pa voye sòlda."
+    },
+    {
+     "en": "In Paris, many first read the news as a plot of the king's friends against the Revolution. Few can imagine that the enslaved have done this by themselves.",
+     "fr": "À Paris, beaucoup lisent d'abord la nouvelle comme un complot des amis du roi contre la Révolution. Peu imaginent que les esclaves aient fait cela seuls.",
+     "ht": "Nan Pari, anpil moun li nouvèl la dabò kòm yon konplo zanmi wa a kont Revolisyon an. Pa gen anpil ki ka imajine se esklav yo ki fè sa poukont yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The brig Three Brothers reached New London on 13 September with a delegate asking for help. Edwards, a member of Jamaica's assembly, came to Le Cap with the British ships in September 1791; his book of 1797 is one of the main sources for these weeks, and one of the most partial.",
+     "fr": "Le brick Three Brothers atteint New London le 13 septembre avec un délégué demandant de l'aide. Edwards, membre de l'assemblée de la Jamaïque, vient au Cap avec les navires britanniques en septembre 1791 ; son livre de 1797 est l'une des principales sources sur ces semaines, et l'une des plus partiales.",
+     "ht": "Brik Three Brothers rive New London 13 septanm ak yon delege ki t ap mande èd. Edwards, ki te manm asanble Jamayik, vin Okap ak bato britanik yo an septanm 1791; liv li ekri an 1797 la se youn nan pi gwo sous sou semèn sa yo, e youn nan sa ki pi pran pati."
+    }
+   ],
+   "src": [
+    "garran2",
+    "dun",
+    "edwards"
+   ]
+  },
+  {
+   "art": "ch3-07-leaders",
+   "motif": "march",
+   "mood": "dusk",
+   "date": {
+    "en": "Autumn 1791",
+    "fr": "Automne 1791",
+    "ht": "Otòn 1791"
+   },
+   "place": {
+    "en": "Grande-Rivière and Dondon",
+    "fr": "Grande-Rivière et Dondon",
+    "ht": "Grann Rivyè ak Dondon"
+   },
+   "title": {
+    "en": "Generals of the king",
+    "fr": "Généraux du roi",
+    "ht": "Jeneral wa a"
+   },
+   "lines": [
+    {
+     "en": "In November Boukman is killed in a fight near Acul, shot by a dragoon; a colonist who was his enemy calls him “the most intrepid of the chiefs of the revolt”. His head is shown on the parade ground of Le Cap. In the camps, a prisoner notes, “the chiefs went into mourning and ordered a solemn service.”",
+     "fr": "En novembre, Boukman est tué dans un combat près de l'Acul, abattu par un dragon ; un colon, son ennemi, l'appelle « le plus intrépide des chefs de la révolte ». Sa tête est exposée sur la place d'armes du Cap. Dans les camps, note un prisonnier, « les chefs prirent le deuil et ordonnèrent un service solennel ».",
+     "ht": "An novanm, yo touye Boukman nan yon batay bò Akil, se yon dragon ki tire l; yon kolon, lènmi l, rele l « chèf revòlt la ki te gen plis kran ». Yo ekspoze tèt li sou plas dam Okap. Nan kan yo, yon prizonye ekri, « chèf yo pran dèy e yo òdone yon sèvis solanèl »."
+    },
+    {
+     "en": "Command passes to Jean-François, “general in chief”, in a braided general's coat, and to Biassou, his “lieutenant general”. Neither can read or write. They call themselves generals of the armies of the king. About 1 November a third chief, Jeannot, is shot at Dondon on Jean-François's order for his cruelty to prisoners.",
+     "fr": "Le commandement passe à Jean-François, « général en chef », en habit galonné de général, et à Biassou, son « lieutenant général ». Ni l'un ni l'autre ne sait lire ni écrire. Ils se disent généraux des armées du roi. Vers le 1er novembre, un troisième chef, Jeannot, est fusillé au Dondon sur l'ordre de Jean-François pour sa cruauté envers les prisonniers.",
+     "ht": "Kòmandman an pase nan men Jean-François, « jeneral an chèf », ak yon abi jeneral ki gen galon, ak Biassou, « lyetnan jeneral » li. Ni youn ni lòt pa konn li ni ekri. Yo rele tèt yo jeneral lame wa a. Vè 1ye novanm, Jean-François fè fiziye yon twazyèm chèf, Jeannot, nan Dondon, pou mechanste li te fè prizonye yo."
+    },
+    {
+     "en": "The colonists look for white royalists behind them. The inquiry of the French Convention finds none: “They had no other chiefs than Black slaves, which seems to show that they acted, at least then, of their own accord.”",
+     "fr": "Les colons cherchent derrière eux des royalistes blancs. L'enquête de la Convention n'en trouve pas : « Ils n'avoient point d'autres chefs que des nègres esclaves ; ce qui semble annoncer qu'ils agissoient, du moins alors, spontanément. »",
+     "ht": "Kolon yo ap chèche wayalis blan dèyè yo. Ankèt Konvansyon an pa jwenn okenn: « Yo pa t gen lòt chèf pase nèg esklav; sa sanble montre yo t ap aji, omwen lè sa a, poukont yo. »"
+    },
+    {
+     "en": "Biassou's aide-de-camp is a man of nearly fifty from the Bréda estate at Haut-du-Cap, freed about 1776. No source names him in August; his first sure appearance is in December. His name is Toussaint.",
+     "fr": "L'aide de camp de Biassou est un homme de près de cinquante ans, de l'habitation Bréda, au Haut-du-Cap, affranchi vers 1776. Aucune source ne le nomme en août ; sa première apparition sûre date de décembre. Il s'appelle Toussaint.",
+     "ht": "Èdkan Biassou se yon nonm ki gen prèske senkant an, ki soti sou bitasyon Bréda, nan Odikap, e ki lib depi anviwon 1776. Pa gen okenn sous ki nonmen l an out; premye fwa li parèt pou sèten se an desanm. Li rele Tousen."
+    }
+   ],
+   "more": [
+    {
+     "en": "Why the king? The insurgents said they were restoring him. John Thornton has argued that many of them were soldiers taken in the civil wars of the kingdom of Kongo, who brought with them their way of fighting and their idea of a just king. David Geggus answers that the share of former soldiers among the captives cannot be known. And the king, unlike the colonial assembly, was far away and was said to have granted three days.",
+     "fr": "Pourquoi le roi ? Les insurgés disaient le rétablir. John Thornton a soutenu que beaucoup d'entre eux étaient des soldats pris dans les guerres civiles du royaume de Kongo, venus avec leur manière de combattre et leur idée d'un roi juste. David Geggus répond que la part d'anciens soldats parmi les captifs ne peut pas être connue. Et le roi, à la différence de l'assemblée coloniale, était loin, et passait pour avoir accordé trois jours.",
+     "ht": "Poukisa wa a? Ensije yo te di y ap remete l sou twòn li. John Thornton defann anpil ladan yo te sòlda yo te pran nan lagè sivil wayòm Kongo, ki te vini ak jan pa yo pou goumen ak lide pa yo sou sa yon wa jis ye. David Geggus reponn pèsonn pa ka konnen ki kantite ansyen sòlda ki te gen pami kaptif yo. Epi wa a, li menm, pa t tankou asanble kolonyal la: li te byen lwen, e yo te di se li ki bay twa jou yo."
+    },
+    {
+     "en": "Toussaint's freedom before the revolution was established only in 1977, by Gabriel Debien, Jean Fouchard and Marie-Antoinette Menier: he had been freed about 1776, and had himself owned and freed a slave. Nineteenth-century historians (Madiou, Ardouin) say he first took the title of “physician of the armies of the king”; the story that he saw his former manager's family to safety comes from family tradition, not from a document of 1791.",
+     "fr": "La liberté de Toussaint avant la révolution n'a été établie qu'en 1977, par Gabriel Debien, Jean Fouchard et Marie-Antoinette Menier : il avait été affranchi vers 1776, et avait lui-même possédé et affranchi un esclave. Les historiens du XIXe siècle (Madiou, Ardouin) disent qu'il prit d'abord le titre de « médecin des armées du roi » ; le récit selon lequel il mit à l'abri la famille de son ancien gérant vient de la tradition familiale, non d'un document de 1791.",
+     "ht": "Se an 1977 sèlman Gabriel Debien, Jean Fouchard ak Marie-Antoinette Menier montre Tousen te lib anvan revolisyon an: yo te ba l libète l vè 1776, e li menm te gen yon esklav li te libere. Istoryen 19yèm syèk yo (Madiou, Ardouin) di li te pran dabò tit « doktè lame wa a »; istwa ki di li te mete fanmi ansyen jeran l lan an sekirite soti nan tradisyon fanmi an, se pa nan yon dokiman 1791."
+    }
+   ],
+   "disputed": [
+    3
+   ],
+   "src": [
+    "gros",
+    "garran2",
+    "dalmas",
+    "lacroix",
+    "thornton",
+    "geggus-kongo",
+    "donnadieu",
+    "ardouin2"
+   ],
+   "hero": "toussaint"
+  },
+  {
+   "art": "ch3-08-december",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "December 1791",
+    "fr": "Décembre 1791",
+    "ht": "Desanm 1791"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Fifty freedoms",
+    "fr": "Cinquante libertés",
+    "ht": "Senkant libète"
+   },
+   "lines": [
+    {
+     "en": "On 28 November three commissioners arrive from France with an amnesty. In December the chiefs offer them peace. Their price: the amnesty, a better lot for the enslaved, and freedom for fifty leaders. Biassou had first asked for three hundred.",
+     "fr": "Le 28 novembre, trois commissaires arrivent de France avec une amnistie. En décembre, les chefs leur offrent la paix. Leur prix : l'amnistie, un sort meilleur pour les esclaves, et la liberté pour cinquante chefs. Biassou en avait d'abord demandé trois cents.",
+     "ht": "28 novanm, twa komisè rive soti Lafrans ak yon amnisti. An desanm, chèf yo ofri yo lapè. Pri yo: amnisti a, yon pi bon sò pou esklav yo, ak libète pou senkant chèf. Biassou te mande twa san dabò."
+    },
+    {
+     "en": "The figure comes from Gros, a prisoner the chiefs used as a secretary, who names the man who brought it down: “without the Negro Toussaint, of Bréda, the conference would have ended without success.”",
+     "fr": "Le chiffre vient de Gros, un prisonnier dont les chefs ont fait leur secrétaire, et qui nomme l'homme qui l'a fait baisser : « sans le nègre Toussaint, à Bréda, la conférence se seroit terminée sans succès. »",
+     "ht": "Chif la soti nan Gros, yon prizonye chèf yo te fè tounen sekretè yo, e ki nonmen moun ki fè l desann nan: « san nèg Toussaint, sou Bréda, konferans lan t ap fini san siksè. »"
+    },
+    {
+     "en": "Jean-François meets the commissioners on the Saint-Michel estate and gives back his white prisoners. The colonial assembly answers the chiefs' envoys: “The assembly cannot correspond with people armed against the law, against all laws. Withdraw.”",
+     "fr": "Jean-François rencontre les commissaires sur l'habitation Saint-Michel et rend ses prisonniers blancs. L'assemblée coloniale répond aux envoyés des chefs : « L'assemblée ne peut correspondre avec des gens armés contre la loi, contre toutes les lois. Retirez-vous. »",
+     "ht": "Jean-François rankontre komisè yo sou bitasyon Saint-Michel e li renmèt prizonye blan li yo. Asanble kolonyal la reponn anvwaye chèf yo: « Asanble a pa ka koresponn ak moun ki pran zam kont lalwa, kont tout lwa. Retire kò nou. »"
+    },
+    {
+     "en": "It has just refused the cheapest peace it will ever be offered. Whether the thousands who had burned the plantations would have gone back to them for fifty freedoms is another question.",
+     "fr": "Elle vient de refuser la paix la moins chère qu'on lui offrira jamais. Les milliers de gens qui avaient brûlé les habitations y seraient-ils retournés pour cinquante libertés ? C'est une autre question.",
+     "ht": "Li fèk refize lapè ki pi bon mache yo ap janm ofri l. Èske plizyè milye moun ki te boule bitasyon yo t ap tounen sou yo pou senkant libète? Sa se yon lòt kesyon."
+    }
+   ],
+   "more": [
+    {
+     "en": "The chiefs' letter of 12 December 1791 protests that “our peaceful dispositions are not in doubt; they never were.” The assembly held that no amnesty could cover slaves, and the talks died. The commissioners were Roume, Mirbeck and Saint-Léger; they had no troops and no power over the assembly. Gros also writes that when Biassou had the white prisoners lined up to be shot, “Toussaint, of Bréda, aide-de-camp to Biassou, braving every danger, tried to save us”.",
+     "fr": "La lettre des chefs du 12 décembre 1791 proteste que « nos dispositions pacifiques ne sont pas équivoques ; elles ne l'ont jamais été ». L'assemblée soutient qu'aucune amnistie ne peut couvrir des esclaves, et les pourparlers s'éteignent. Les commissaires étaient Roume, Mirbeck et Saint-Léger ; ils n'avaient ni troupes ni pouvoir sur l'assemblée. Gros écrit aussi que, lorsque Biassou fit aligner les prisonniers blancs pour les fusiller, « Toussaint, à Bréda, aide-de-camp à Biassou, bravant tous les dangers, essaya de nous sauver ».",
+     "ht": "Lèt chèf yo, dat 12 desanm 1791, pwoteste « dispozisyon lapè nou yo pa gen dout ladan yo; yo pa t janm genyen ». Asanble a kenbe okenn amnisti pa ka kouvri esklav, e pale a mouri. Komisè yo te Roume, Mirbeck ak Saint-Léger; yo pa t gen ni twoup ni pouvwa sou asanble a. Gros ekri tou, lè Biassou fè mete prizonye blan yo an ran pou fiziye yo, « Toussaint, sou Bréda, èdkan Biassou, brave tout danje, eseye sove nou »."
+    }
+   ],
+   "disputed": [
+    4
+   ],
+   "src": [
+    "garran2",
+    "gros",
+    "dalmas",
+    "benot"
+   ]
+  }
+ ],
+ "figures": {
+  "date": {
+   "en": "August–November 1791",
+   "fr": "Août–novembre 1791",
+   "ht": "Out–novanm 1791"
+  },
+  "credit": {
+   "en": "Figures as given by the witnesses of 1791–1797: Garran-Coulon's report to the Convention, the colonial deputies' speech to the National Assembly, Bryan Edwards, and the prisoner Gros.",
+   "fr": "Chiffres tels que les donnent les témoins de 1791–1797 : le rapport de Garran-Coulon à la Convention, le discours des députés des colons à l'Assemblée nationale, Bryan Edwards, et le prisonnier Gros.",
+   "ht": "Chif yo jan temwen 1791–1797 yo bay yo: rapò Garran-Coulon bay Konvansyon an, diskou depite kolon yo devan Asanble nasyonal la, Bryan Edwards, ak prizonye Gros."
+  },
+  "method": {
+   "en": "Nobody counted the rising of 1791 from the insurgents' side. Every figure here was written by colonists, their deputies or their allies, most of them to obtain troops, money or compensation; the one official inquiry, Garran-Coulon's, already calls several of them “great exaggerations”. We therefore show each witness on a line of their own and add nothing up. A hatched bar is a range given by the witness. The figures were read in the printed texts of the time; page references are in the sources.",
+   "fr": "Personne n'a compté le soulèvement de 1791 du côté des insurgés. Tous les chiffres donnés ici ont été écrits par des colons, leurs députés ou leurs alliés, la plupart pour obtenir des troupes, de l'argent ou une indemnité ; la seule enquête officielle, celle de Garran-Coulon, qualifie déjà plusieurs d'entre eux de « grandes exagérations ». Nous montrons donc chaque témoin sur sa propre ligne et nous n'additionnons rien. Une barre hachurée est une fourchette donnée par le témoin. Les chiffres ont été lus dans les imprimés de l'époque ; les pages sont dans les sources.",
+   "ht": "Pèsonn pa t konte soulèvman 1791 la bò kote ensije yo. Tout chif ki la yo se kolon, depite yo oswa alye yo ki ekri yo, pifò pou jwenn twoup, lajan oswa dedomajman; sèl ankèt ofisyèl la, pa Garran-Coulon an, deja rele plizyè ladan yo « gwo egzajerasyon ». Se poutèt sa nou montre chak temwen sou liy pa l e nou pa adisyone anyen. Yon ba raye se yon mwayèn ant de chif temwen an bay. Nou li chif yo nan tèks enprime epòk la; paj yo nan sous yo."
+  },
+  "panels": [
+   {
+    "id": "sugar",
+    "kind": "bars",
+    "src": [
+     "garran2",
+     "particular",
+     "edwards"
+    ],
+    "unit": {
+     "en": "sugar estates burned",
+     "fr": "sucreries incendiées",
+     "ht": "sikreri ki boule"
+    },
+    "tab": {
+     "en": "Sugar",
+     "fr": "Sucre",
+     "ht": "Sik"
+    },
+    "title": {
+     "en": "Sugar estates burned, by witness",
+     "fr": "Sucreries incendiées, selon les témoins",
+     "ht": "Sikreri ki boule, dapre temwen yo"
+    },
+    "lead": {
+     "en": "The North had 288 sugar estates. Five witnesses, five counts: between 180 and 222 destroyed in two months.",
+     "fr": "Le Nord comptait 288 sucreries. Cinq témoins, cinq comptes : entre 180 et 222 détruites en deux mois.",
+     "ht": "Nò a te gen 288 sikreri. Senk temwen, senk kont: ant 180 ak 222 detwi nan de mwa."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Baillio, end of September",
+       "fr": "Baillio, fin septembre",
+       "ht": "Baillio, fen septanm"
+      },
+      "value": 222,
+      "note": {
+       "en": "Quoted in a note of the English edition of the deputies' speech (1792), p. 14.",
+       "fr": "Cité en note de l'édition anglaise du discours des députés (1792), p. 14.",
+       "ht": "Yo site l nan yon nòt edisyon angle diskou depite yo (1792), p. 14."
+      },
+      "src": [
+       "particular"
+      ]
+     },
+     {
+      "label": {
+       "en": "Garran-Coulon, end of September",
+       "fr": "Garran-Coulon, fin septembre",
+       "ht": "Garran-Coulon, fen septanm"
+      },
+      "value": 220,
+      "note": {
+       "en": "“More than 220”: Rapport, vol. II, p. 218.",
+       "fr": "« Plus de 220 » : Rapport, t. II, p. 218.",
+       "ht": "« Plis pase 220 »: Rapport, t. II, p. 218."
+      },
+      "src": [
+       "garran2"
+      ]
+     },
+     {
+      "label": {
+       "en": "The colonial deputies in Paris",
+       "fr": "Les députés des colons à Paris",
+       "ht": "Depite kolon yo nan Pari"
+      },
+      "value": 200,
+      "tone": "ink",
+      "note": {
+       "en": "“More than 200”, in the speech asking the National Assembly for help.",
+       "fr": "« Plus de 200 », dans le discours demandant du secours à l'Assemblée nationale.",
+       "ht": "« Plis pase 200 », nan diskou ki t ap mande Asanble nasyonal la sekou."
+      },
+      "src": [
+       "particular"
+      ]
+     },
+     {
+      "label": {
+       "en": "A letter from Le Cap, 16 October",
+       "fr": "Une lettre du Cap, 16 octobre",
+       "ht": "Yon lèt ki soti Okap, 16 oktòb"
+      },
+      "value": 182,
+      "tone": "ink",
+      "note": {
+       "en": "Printed by Bryan Edwards in the notes to his chapter VI.",
+       "fr": "Imprimée par Bryan Edwards dans les notes de son chapitre VI.",
+       "ht": "Bryan Edwards enprime l nan nòt chapit VI li a."
+      },
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Bryan Edwards, “within two months”",
+       "fr": "Bryan Edwards, « en deux mois »",
+       "ht": "Bryan Edwards, « nan de mwa »"
+      },
+      "value": 180,
+      "tone": "ink",
+      "note": {
+       "en": "Edwards, a Jamaican planter, came to Le Cap with the British ships in September 1791.",
+       "fr": "Edwards, planteur jamaïcain, vint au Cap avec les navires britanniques en septembre 1791.",
+       "ht": "Edwards, yon plantè jamayiken, te vin Okap ak bato britanik yo an septanm 1791."
+      },
+      "src": [
+       "edwards"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "coffee",
+    "kind": "bars",
+    "src": [
+     "garran2",
+     "particular",
+     "edwards"
+    ],
+    "unit": {
+     "en": "coffee and other estates burned",
+     "fr": "caféières et autres habitations incendiées",
+     "ht": "bitasyon kafe ak lòt ki boule"
+    },
+    "tab": {
+     "en": "Coffee",
+     "fr": "Café",
+     "ht": "Kafe"
+    },
+    "title": {
+     "en": "Coffee estates burned, by witness",
+     "fr": "Caféières incendiées, selon les témoins",
+     "ht": "Bitasyon kafe ki boule, dapre temwen yo"
+    },
+    "lead": {
+     "en": "Here the witnesses differ by a factor of two. The hills were harder to count than the plain, and the larger numbers were spoken where money was being asked for.",
+     "fr": "Ici les témoins diffèrent du simple au double. Les mornes étaient plus difficiles à compter que la plaine, et les plus gros chiffres ont été prononcés là où l'on demandait de l'argent.",
+     "ht": "La a, temwen yo diferan soti nan senp rive nan doub. Mòn yo te pi difisil pou konte pase plèn nan, e pi gwo chif yo te di kote yo t ap mande lajan."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "The colonial deputies in Paris",
+       "fr": "Les députés des colons à Paris",
+       "ht": "Depite kolon yo nan Pari"
+      },
+      "value": 1200,
+      "tone": "gold",
+      "note": {
+       "en": "“1,200 coffee estates”, with damage put at more than 600 million livres.",
+       "fr": "« 1 200 caféières », avec des dégâts évalués à plus de 600 millions de livres.",
+       "ht": "« 1 200 bitasyon kafe », ak dega yo evalye a plis pase 600 milyon liv."
+      },
+      "src": [
+       "particular"
+      ]
+     },
+     {
+      "label": {
+       "en": "Baillio, end of September",
+       "fr": "Baillio, fin septembre",
+       "ht": "Baillio, fen septanm"
+      },
+      "value": 1100,
+      "high": 1200,
+      "tone": "gold",
+      "src": [
+       "particular"
+      ]
+     },
+     {
+      "label": {
+       "en": "A letter from Le Cap, 16 October",
+       "fr": "Une lettre du Cap, 16 octobre",
+       "ht": "Yon lèt ki soti Okap, 16 oktòb"
+      },
+      "value": 950,
+      "high": 1196,
+      "tone": "gold",
+      "note": {
+       "en": "950 coffee, cotton and indigo estates, “and 246 coffee estates” more since.",
+       "fr": "950 caféières, cotonneries et indigoteries, « et 246 caféières » de plus depuis.",
+       "ht": "950 bitasyon kafe, koton ak digo, « ak 246 bitasyon kafe » anplis depi lè a."
+      },
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Bryan Edwards, “within two months”",
+       "fr": "Bryan Edwards, « en deux mois »",
+       "ht": "Bryan Edwards, « nan de mwa »"
+      },
+      "value": 900,
+      "tone": "gold",
+      "note": {
+       "en": "“About 900” coffee, cotton and indigo settlements.",
+       "fr": "« Environ 900 » habitations en café, coton et indigo.",
+       "ht": "« Anviwon 900 » bitasyon kafe, koton ak digo."
+      },
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Garran-Coulon, end of September",
+       "fr": "Garran-Coulon, fin septembre",
+       "ht": "Garran-Coulon, fen septanm"
+      },
+      "value": 600,
+      "tone": "gold",
+      "note": {
+       "en": "Rapport, vol. II, p. 218.",
+       "fr": "Rapport, t. II, p. 218.",
+       "ht": "Rapport, t. II, p. 218."
+      },
+      "src": [
+       "garran2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "insurgents",
+    "kind": "bars",
+    "src": [
+     "dun",
+     "garran2",
+     "edwards"
+    ],
+    "unit": {
+     "en": "insurgents, as reported",
+     "fr": "insurgés, selon les récits",
+     "ht": "ensije, dapre sa yo rapòte"
+    },
+    "tab": {
+     "en": "Insurgents",
+     "fr": "Insurgés",
+     "ht": "Ensije"
+    },
+    "title": {
+     "en": "How many rose?",
+     "fr": "Combien se sont soulevés ?",
+     "ht": "Konbyen ki te leve?"
+    },
+    "lead": {
+     "en": "From two thousand to a hundred thousand in eight weeks, if every witness is believed. Garran-Coulon thought the letters from Le Cap were swollen by fear.",
+     "fr": "De deux mille à cent mille en huit semaines, si l'on croit tous les témoins. Garran-Coulon pensait que les lettres du Cap étaient grossies par la peur.",
+     "ht": "Soti de mil rive san mil nan uit semèn, si ou kwè tout temwen yo. Garran-Coulon te panse laperèz te gonfle lèt ki soti Okap yo."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "23 August",
+       "fr": "23 août",
+       "ht": "23 out"
+      },
+      "value": 2000,
+      "note": {
+       "en": "About 2,000 on the first morning.",
+       "fr": "Environ 2 000 au premier matin.",
+       "ht": "Anviwon 2 000 nan premye maten an."
+      },
+      "src": [
+       "dun"
+      ]
+     },
+     {
+      "label": {
+       "en": "25 August",
+       "fr": "25 août",
+       "ht": "25 out"
+      },
+      "value": 20000,
+      "note": {
+       "en": "“Nearly ten times” the first day's number.",
+       "fr": "« Près de dix fois » le nombre du premier jour.",
+       "ht": "« Prèske dis fwa » kantite premye jou a."
+      },
+      "src": [
+       "dun"
+      ]
+     },
+     {
+      "label": {
+       "en": "Marching on Le Cap, “it was said”",
+       "fr": "Marchant sur le Cap, « disait-on »",
+       "ht": "Ki t ap mache sou Okap, « yo te di »"
+      },
+      "value": 12000,
+      "high": 15000,
+      "note": {
+       "en": "A third of them with guns. Rapport, vol. II, pp. 214–215.",
+       "fr": "Dont un tiers avec des fusils. Rapport, t. II, p. 214–215.",
+       "ht": "Yon tyè ladan yo ak fizi. Rapport, t. II, p. 214–215."
+      },
+      "src": [
+       "garran2"
+      ]
+     },
+     {
+      "label": {
+       "en": "In letters from Le Cap",
+       "fr": "Dans les lettres du Cap",
+       "ht": "Nan lèt ki soti Okap"
+      },
+      "value": 40000,
+      "high": 50000,
+      "tone": "ink",
+      "note": {
+       "en": "Garran-Coulon: a number inflated by fear.",
+       "fr": "Garran-Coulon : un nombre grossi par la peur.",
+       "ht": "Garran-Coulon: yon chif laperèz gonfle."
+      },
+      "src": [
+       "garran2"
+      ]
+     },
+     {
+      "label": {
+       "en": "Mid-October, a letter from Le Cap",
+       "fr": "Mi-octobre, une lettre du Cap",
+       "ht": "Mitan oktòb, yon lèt ki soti Okap"
+      },
+      "value": 100000,
+      "tone": "ink",
+      "note": {
+       "en": "“One hundred thousand slaves in rebellion”, in a letter printed by Bryan Edwards.",
+       "fr": "« Cent mille esclaves en révolte », dans une lettre imprimée par Bryan Edwards.",
+       "ht": "« San mil esklav an revòlt », nan yon lèt Bryan Edwards enprime."
+      },
+      "src": [
+       "edwards"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dead",
+    "kind": "bars",
+    "src": [
+     "garran2",
+     "particular",
+     "edwards"
+    ],
+    "unit": {
+     "en": "people killed, as reported",
+     "fr": "personnes tuées, selon les récits",
+     "ht": "moun ki mouri, dapre sa yo rapòte"
+    },
+    "tab": {
+     "en": "The dead",
+     "fr": "Les morts",
+     "ht": "Mò yo"
+    },
+    "title": {
+     "en": "The dead, counted by one side",
+     "fr": "Les morts, comptés par un seul camp",
+     "ht": "Mò yo, yon sèl kan ki konte yo"
+    },
+    "lead": {
+     "en": "The colonists counted their own dead and guessed at the others. No one listed the insurgents who were shot, hanged or broken on the wheel at Le Cap.",
+     "fr": "Les colons ont compté leurs morts et estimé les autres. Personne n'a dressé la liste des insurgés fusillés, pendus ou roués au Cap.",
+     "ht": "Kolon yo konte mò pa yo e yo estime lòt yo. Pèsonn pa t fè lis ensije yo fiziye, pann oswa kraze sou wou Okap."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Whites killed on the first night",
+       "fr": "Blancs tués la première nuit",
+       "ht": "Blan ki mouri premye nuit la"
+      },
+      "value": 37,
+      "tone": "blue",
+      "note": {
+       "en": "Owners, managers and refiners, by the morning of 23 August.",
+       "fr": "Propriétaires, procureurs et raffineurs, au matin du 23 août.",
+       "ht": "Pwopriyetè, jeran ak rafinè, nan maten 23 out."
+      },
+      "src": [
+       "garran2"
+      ]
+     },
+     {
+      "label": {
+       "en": "Whites killed in two months",
+       "fr": "Blancs tués en deux mois",
+       "ht": "Blan ki mouri nan de mwa"
+      },
+      "value": 1000,
+      "high": 2000,
+      "tone": "blue",
+      "note": {
+       "en": "“More than 1,000” (the colonial deputies); “upwards of 2,000” (Edwards).",
+       "fr": "« Plus de 1 000 » (les députés des colons) ; « plus de 2 000 » (Edwards).",
+       "ht": "« Plis pase 1 000 » (depite kolon yo); « plis pase 2 000 » (Edwards)."
+      },
+      "src": [
+       "particular",
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Insurgents killed around Le Cap, in letters",
+       "fr": "Insurgés tués autour du Cap, dans les lettres",
+       "ht": "Ensije ki mouri bò Okap, nan lèt yo"
+      },
+      "value": 4000,
+      "high": 10000,
+      "note": {
+       "en": "Garran-Coulon calls these “great exaggerations” and writes “several hundred”.",
+       "fr": "Garran-Coulon y voit de « grandes exagérations » et écrit « plusieurs centaines ».",
+       "ht": "Garran-Coulon rele yo « gwo egzajerasyon » e li ekri « plizyè santèn »."
+      },
+      "src": [
+       "garran2"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "outro": [
+  {
+   "art": "ch3-09-west",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "September–November 1791",
+    "fr": "Septembre–novembre 1791",
+    "ht": "Septanm–novanm 1791"
+   },
+   "place": {
+    "en": "The West",
+    "fr": "L'Ouest",
+    "ht": "Lwès"
+   },
+   "title": {
+    "en": "In the West, the other revolution",
+    "fr": "Dans l'Ouest, l'autre révolution",
+    "ht": "Nan Lwès, lòt revolisyon an"
+   },
+   "lines": [
+    {
+     "en": "In the West, the free people of colour take up arms for their own cause: equal rights with the whites. Led by Beauvais, Rigaud and Pinchinat, they beat the white troops at Pernier on 2 September and force Port-au-Prince to sign: a concordat on 11 September, then a peace treaty between fourteen parishes at Damiens on 23 October.",
+     "fr": "Dans l'Ouest, les libres de couleur prennent les armes pour leur propre cause : l'égalité des droits avec les Blancs. Conduits par Beauvais, Rigaud et Pinchinat, ils battent les troupes blanches à Pernier le 2 septembre et forcent Port-au-Prince à signer : un concordat le 11 septembre, puis un traité de paix entre quatorze paroisses, à Damiens, le 23 octobre.",
+     "ht": "Nan Lwès, moun koulè lib yo pran zam pou pwòp kòz pa yo: menm dwa ak Blan yo. Ak Beauvais, Rigaud ak Pinchinat alatèt yo, yo bat twoup blan yo nan Pènye 2 septanm e yo fòse Pòtoprens siyen: yon konkòda 11 septanm, apre sa yon trete lapè ant katòz pawas, nan Damyen, 23 oktòb."
+    },
+    {
+     "en": "A few hundred enslaved men fought beside them: the “Swiss”. When peace is signed, the whites demand that they be removed, and their allies let them go. On 3 November 1791 between 213 and about 300 of them are put aboard the Emmanuel of Nantes, supposedly for the Mosquito Coast.",
+     "fr": "Quelques centaines d'esclaves ont combattu à leurs côtés : les « Suisses ». La paix signée, les Blancs exigent qu'on les éloigne, et leurs alliés les laissent partir. Le 3 novembre 1791, entre 213 et environ 300 d'entre eux sont embarqués sur l'Emmanuel de Nantes, en principe pour la côte des Mosquitos.",
+     "ht": "Kèk santèn esklav te goumen bò kote yo: « Suis » yo. Lè lapè siyen, Blan yo egzije pou yo retire yo, e alye yo kite yo ale. 3 novanm 1791, yo monte ant 213 ak anviwon 300 ladan yo sou bato Emmanuel ki soti Nant, swadizan pou kòt Moskito."
+    },
+    {
+     "en": "The captain abandons them; Jamaica sends them back; the colonial assembly chains them on a hulk at Môle Saint-Nicolas, where one night about sixty are beheaded. Eighteen are still alive in 1793.",
+     "fr": "Le capitaine les abandonne ; la Jamaïque les renvoie ; l'assemblée coloniale les fait enchaîner sur un ponton au Môle Saint-Nicolas, où une nuit une soixantaine sont décapités. Dix-huit vivent encore en 1793.",
+     "ht": "Kapitèn nan abandone yo; Jamayik voye yo tounen; asanble kolonyal la fè mete yo nan chenn sou yon ponton nan Mòl Sen Nikola, kote yon nuit yo koupe tèt anviwon swasant ladan yo. Dizwit vivan toujou an 1793."
+    },
+    {
+     "en": "The peace does not hold. On 21 November 1791 Port-au-Prince burns: between 500 and 800 houses. The war in the West begins again, and the enslaved enter it on their own account: in the plain of the Cul-de-Sac, led by a young man named Hyacinthe, they drive the army of Port-au-Prince out of Croix-des-Bouquets.",
+     "fr": "La paix ne tient pas. Le 21 novembre 1791, Port-au-Prince brûle : entre 500 et 800 maisons. La guerre reprend dans l'Ouest, et les esclaves y entrent pour leur propre compte : dans la plaine du Cul-de-Sac, conduits par un jeune homme nommé Hyacinthe, ils chassent l'armée de Port-au-Prince de la Croix-des-Bouquets.",
+     "ht": "Lapè a pa kenbe. 21 novanm 1791, Pòtoprens boule: ant 500 ak 800 kay. Lagè a rekòmanse nan Lwès, e esklav yo antre ladan l pou pwòp tèt yo: nan plèn Kildesak, ak yon jèn gason yo rele Hyacinthe alatèt yo, yo mete lame Pòtoprens deyò nan Kwadèbouke."
+    }
+   ],
+   "more": [
+    {
+     "en": "The leaders of colour who agreed to the deportation of the “Swiss” (Beauvais, Lambert, apparently Pinchinat) and those who protested (Rigaud and the young Pétion) are named by Beaubrun Ardouin, himself an heir of that class. The episode has weighed on Haitian memory ever since.",
+     "fr": "Les chefs de couleur qui acceptèrent la déportation des « Suisses » (Beauvais, Lambert, apparemment Pinchinat) et ceux qui protestèrent (Rigaud et le jeune Pétion) sont nommés par Beaubrun Ardouin, lui-même héritier de cette classe. L'épisode pèse depuis sur la mémoire haïtienne.",
+     "ht": "Chèf koulè ki te dakò pou yo depòte « Suis » yo (Beauvais, Lambert, sanble Pinchinat tou) ak sa ki te pwoteste yo (Rigaud ak jèn Petyon), se Beaubrun Ardouin ki nonmen yo, li menm ki eritye klas sa a. Depi lè sa a, istwa sa a peze sou memwa ayisyen an."
+    }
+   ],
+   "disputed": [
+    5
+   ],
+   "src": [
+    "ardouin1",
+    "garran3",
+    "dubois"
+   ],
+   "archive": [
+    "port-au-prince-view-ponce-1791"
+   ]
+  },
+  {
+   "art": "ch3-10-april",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "4 April 1792",
+    "fr": "4 avril 1792",
+    "ht": "4 avril 1792"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Pari"
+   },
+   "title": {
+    "en": "The law of 4 April",
+    "fr": "La loi du 4 avril",
+    "ht": "Lwa 4 avril la"
+   },
+   "lines": [
+    {
+     "en": "Paris needs allies against the insurgents. The Legislative Assembly votes on 24 and 28 March 1792; the king's sanction, on 4 April, gives the law its name: “men of colour and free Negroes must enjoy, like the white colonists, equality of political rights.”",
+     "fr": "Paris a besoin d'alliés contre les insurgés. L'Assemblée législative vote les 24 et 28 mars 1792 ; la sanction du roi, le 4 avril, donne son nom à la loi : « les hommes de couleur et nègres libres doivent jouir, ainsi que les colons blancs, de l'égalité des droits politiques ».",
+     "ht": "Pari bezwen alye kont ensije yo. Asanble lejislatif la vote 24 ak 28 mas 1792; sanksyon wa a, 4 avril, bay lwa a non li: « moun koulè ak nèg lib yo dwe jwi, menm jan ak kolon blan yo, egalite dwa politik »."
+    },
+    {
+     "en": "It overturns the colour line on which the colony was built. It says nothing of the half a million people still enslaved.",
+     "fr": "Elle renverse la barrière de couleur sur laquelle la colonie était bâtie. Elle ne dit rien du demi-million de personnes encore esclaves.",
+     "ht": "Li jete baryè koulè koloni an te bati sou li a. Li pa di anyen sou demi milyon moun ki esklav toujou."
+    },
+    {
+     "en": "Three commissioners and 6,000 soldiers will carry it to the colony. The governor and the colonial assembly had asked for at least 20,000; the minister judged 6,000 enough.",
+     "fr": "Trois commissaires et 6 000 soldats la porteront dans la colonie. Le gouverneur et l'assemblée coloniale en avaient demandé au moins 20 000 ; le ministre en juge 6 000 suffisants.",
+     "ht": "Twa komisè ak 6 000 sòlda pral pote l nan koloni an. Gouvènè a ak asanble kolonyal la te mande omwen 20 000; minis la jije 6 000 sifi."
+    },
+    {
+     "en": "Meanwhile the war goes on everywhere. In the South, the insurgents of the Platons mountains ask for three free days, an end to the whip and freedom for their leaders, and hold off the governor's army.",
+     "fr": "Pendant ce temps, la guerre continue partout. Dans le Sud, les insurgés des montagnes des Platons demandent trois jours libres, la fin du fouet et la liberté de leurs chefs, et tiennent en échec l'armée du gouverneur.",
+     "ht": "Pandan tan sa a, lagè a ap kontinye toupatou. Nan Sid, ensije mòn Platon yo mande twa jou lib, lafen fwèt la ak libète pou chèf yo, e yo kenbe tèt ak lame gouvènè a."
+    }
+   ],
+   "more": [
+    {
+     "en": "In July 1792 a letter signed “Biassou, Jean-François and Belair” asks for far more: “first, the general liberty of all men held in slavery”, an amnesty, and Spain's guarantee. It was printed in Paris in February 1793. The commissioner Roume thought the parish priest of Dondon had written it; the historians Nathalie Piquionne and Jeremy Popkin argue that it is genuine.",
+     "fr": "En juillet 1792, une lettre signée « Biassou, Jean-François et Belair » demande bien davantage : « premièrement la liberté général de tous les hommes détenus dans l'esclavage », une amnistie, et la garantie de l'Espagne. Elle est imprimée à Paris en février 1793. Le commissaire Roume l'attribuait au curé du Dondon ; les historiens Nathalie Piquionne et Jeremy Popkin la tiennent pour authentique.",
+     "ht": "An jiyè 1792, yon lèt ki siyen « Biassou, Jean-François ak Belair » mande pi plis toujou: « premyèman libète jeneral pou tout moun yo kenbe nan esklavaj », yon amnisti, ak garanti Lespay. Yo enprime l Pari an fevriye 1793. Komisè Roume te kwè se kire Dondon an ki ekri l; istoryen Nathalie Piquionne ak Jeremy Popkin defann li otantik."
+    }
+   ],
+   "src": [
+    "ardouin1",
+    "garran3",
+    "dubois",
+    "piquionne"
+   ],
+   "archive": [
+    "loi-4-avril-1792"
+   ],
+   "disputed": [
+    4
+   ]
+  },
+  {
+   "art": "ch3-11-commission",
+   "motif": "fleet",
+   "mood": "day",
+   "date": {
+    "en": "18 September 1792",
+    "fr": "18 septembre 1792",
+    "ht": "18 septanm 1792"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "The commissioners",
+    "fr": "Les commissaires",
+    "ht": "Komisè yo"
+   },
+   "lines": [
+    {
+     "en": "On 18 September 1792 the commissioners land at Le Cap with the 6,000 soldiers. Two will matter: Léger-Félicité Sonthonax, a lawyer of twenty-nine, and Étienne Polverel. They have come to enforce equality among the free, and nothing more.",
+     "fr": "Le 18 septembre 1792, les commissaires débarquent au Cap avec les 6 000 soldats. Deux compteront : Léger-Félicité Sonthonax, un avocat de vingt-neuf ans, et Étienne Polverel. Ils sont venus imposer l'égalité entre les libres, et rien de plus.",
+     "ht": "18 septanm 1792, komisè yo debake Okap ak 6 000 sòlda yo. De ladan yo pral konte: Léger-Félicité Sonthonax, yon avoka ki gen vennnèf an, ak Étienne Polverel. Yo vini pou enpoze egalite ant moun lib, e anyen anplis."
+    },
+    {
+     "en": "Their proclamation of 24 September says so: “We declare that slavery is necessary to the cultivation and the prosperity of the colonies.” They will recognise “only two classes of men: the free, without any distinction of colour, and the slaves.”",
+     "fr": "Leur proclamation du 24 septembre le dit : « Nous déclarons que l'esclavage est nécessaire à la culture et à la prospérité des colonies. » Ils ne reconnaîtront « que deux classes d'hommes : les libres sans aucune distinction de couleur, et les esclaves ».",
+     "ht": "Pwoklamasyon yo fè 24 septanm nan di sa: « Nou deklare esklavaj nesesè pou kilti ak pwosperite koloni yo. » Y ap rekonèt « de klas moun sèlman: moun lib, san okenn distenksyon koulè, ak esklav »."
+    },
+    {
+     "en": "They dissolve the colonial assembly, deport royalist officers, and give commands to men of colour. The white colonists never forgive them.",
+     "fr": "Ils dissolvent l'assemblée coloniale, déportent des officiers royalistes et donnent des commandements à des hommes de couleur. Les colons blancs ne le leur pardonneront jamais.",
+     "ht": "Yo kraze asanble kolonyal la, yo depòte ofisye wayalis, e yo bay moun koulè kòmandman. Kolon blan yo pa janm padone yo sa."
+    },
+    {
+     "en": "Yet an unsigned article of 1790 in a Paris newspaper, which historians attribute to Sonthonax, announced that the day was near when “an African with frizzy hair” would sit in the National Assembly. Within a year the same men will have abolished slavery.",
+     "fr": "Pourtant un article non signé de 1790, dans un journal parisien, que les historiens attribuent à Sonthonax, annonçait que le jour était proche où « un Africain à tête crépue » siégerait à l'Assemblée nationale. En moins d'un an, les mêmes hommes auront aboli l'esclavage.",
+     "ht": "Poutan yon atik san siyati ki parèt an 1790 nan yon jounal Pari, e istoryen yo di se Sonthonax ki ekri l, te anonse jou a pa lwen kote « yon Afriken tèt grenn » pral chita nan Asanble nasyonal la. Anvan yon ane, se menm mesye sa yo ki pral aboli esklavaj."
+    }
+   ],
+   "hero": "sonthonax",
+   "src": [
+    "procl-1792",
+    "ardouin2",
+    "garran3",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch3-12-spain",
+   "motif": "march",
+   "mood": "dawn",
+   "date": {
+    "en": "Spring 1793",
+    "fr": "Printemps 1793",
+    "ht": "Prentan 1793"
+   },
+   "place": {
+    "en": "The Spanish border",
+    "fr": "La frontière espagnole",
+    "ht": "Fwontyè panyòl la"
+   },
+   "title": {
+    "en": "Three kings",
+    "fr": "Trois rois",
+    "ht": "Twa wa"
+   },
+   "lines": [
+    {
+     "en": "In January 1793 the French army retakes the insurgents' strongholds of La Tannerie and Dondon; the chiefs escape into the hills. That same month France beheads its king. In February and March it goes to war with Britain and Spain. In Santo Domingo, the Spanish governor has orders to win over the insurgent chiefs with promises of freedom and land.",
+     "fr": "En janvier 1793, l'armée française reprend aux insurgés leurs places fortes de la Tannerie et du Dondon ; les chefs s'échappent dans les mornes. Le même mois, la France décapite son roi. En février et en mars, elle entre en guerre contre l'Angleterre et l'Espagne. À Santo Domingo, le gouverneur espagnol a ordre de gagner les chefs insurgés par des promesses de liberté et de terres.",
+     "ht": "An janvye 1793, lame fransè a reprann nan men ensije yo fò yo te genyen nan Latannri ak Dondon; chèf yo chape nan mòn yo. Menm mwa a, Lafrans koupe tèt wa li. An fevriye ak mas, li antre nan lagè ak Angletè ak Espay. Nan Sendomeng panyòl, gouvènè a resevwa lòd pou l genyen chèf ensije yo ak pwomès libète ak tè."
+    },
+    {
+     "en": "By June, Jean-François and Biassou have brought more than 10,000 soldiers over to the king of Spain. Toussaint goes with them. To the commissioners they write: “We have lost the king of France, but we are cherished by the king of Spain. We can recognise you as commissioners only when you have enthroned a king.”",
+     "fr": "En juin, Jean-François et Biassou ont fait passer plus de 10 000 soldats au service du roi d'Espagne. Toussaint les suit. Aux commissaires, ils écrivent : « Nous avons perdu le roi de France ; mais nous sommes chéris de celui d'Espagne. Nous ne pouvons vous reconnaître commissaires que lorsque vous aurez trôné un roi. »",
+     "ht": "Nan mwa jen, Jean-François ak Biassou gentan fè plis pase 10 000 sòlda pase nan sèvis wa Espay. Tousen ale avèk yo. Yo ekri komisè yo: « Nou pèdi wa Lafrans; men wa Espay renmen nou. Nou ka rekonèt nou kòm komisè sèlman lè n a mete yon wa sou twòn. »"
+    },
+    {
+     "en": "The chief Macaya is reported to have said that he was “the subject of three kings: the king of Congo, master of all the Blacks; the king of France, who stands for my father; and the king of Spain, who stands for my mother.” The words reach us through a French general writing in 1819, who was not there.",
+     "fr": "Le chef Macaya aurait dit qu'il était « le sujet de trois rois : du roi de Congo, maître de tous les noirs ; du roi de France, qui représente mon père, et du roi d'Espagne, qui représente ma mère ». Ces mots nous parviennent par un général français écrivant en 1819, qui n'y était pas.",
+     "ht": "Yo rapòte chèf Macaya te di li se « sijè twa wa: wa Kongo, mèt tout nwa yo; wa Lafrans, ki reprezante papa m; ak wa Espay, ki reprezante manman m ». Pawòl sa yo rive jwenn nou atravè yon jeneral fransè ki t ap ekri an 1819, e ki pa t la."
+    },
+    {
+     "en": "The Republic holds a few towns, and has almost no army left.",
+     "fr": "La République tient quelques villes, et n'a presque plus d'armée.",
+     "ht": "Repiblik la kenbe kèk vil, e li prèske pa gen lame ankò."
+    }
+   ],
+   "more": [
+    {
+     "en": "Jean-François signed “Grand Admiral” and Biassou “Generalissimo”. Jorge Victoria Ojeda, from the Spanish archives, shows that these titles were taken by the chiefs themselves and only tolerated by Spain, whose officers complained of it. To Spain they were “auxiliary troops”.",
+     "fr": "Jean-François signait « grand amiral » et Biassou « généralissime ». Jorge Victoria Ojeda, à partir des archives espagnoles, montre que ces titres ont été pris par les chefs eux-mêmes et seulement tolérés par l'Espagne, dont les officiers s'en plaignaient. Pour l'Espagne, ils étaient des « troupes auxiliaires ».",
+     "ht": "Jean-François te siyen « gran amiral » e Biassou « jeneralisim ». Jorge Victoria Ojeda, ki travay nan achiv panyòl yo, montre se chèf yo menm ki te pran tit sa yo, e Lespay te sèlman tolere yo; ofisye li yo te konn plenyen pou sa. Pou Lespay, yo te « twoup oksilyè »."
+    }
+   ],
+   "disputed": [
+    6
+   ],
+   "src": [
+    "victoria",
+    "dubois",
+    "lacroix",
+    "benot"
+   ]
+  },
+  {
+   "art": "ch3-13-galbaud",
+   "motif": "fleet",
+   "mood": "storm",
+   "date": {
+    "en": "20 June 1793",
+    "fr": "20 juin 1793",
+    "ht": "20 jen 1793"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Galbaud against the commissioners",
+    "fr": "Galbaud contre les commissaires",
+    "ht": "Galbaud kont komisè yo"
+   },
+   "lines": [
+    {
+     "en": "In May 1793 a new governor arrives: General Galbaud, a republican officer who owns land in the colony. He sides with the white colonists; the commissioners dismiss him and send him aboard ship.",
+     "fr": "En mai 1793 arrive un nouveau gouverneur : le général Galbaud, officier républicain et propriétaire dans la colonie. Il prend le parti des colons blancs ; les commissaires le destituent et le font embarquer.",
+     "ht": "An me 1793, yon nouvo gouvènè rive: jeneral Galbaud, yon ofisye repibliken ki gen tè nan koloni an. Li pran pati kolon blan yo; komisè yo revoke l e yo fè l monte bato."
+    },
+    {
+     "en": "On 20 June he lands at the head of the sailors of the fleet to seize them. Each side believes it is defending the Revolution.",
+     "fr": "Le 20 juin, il débarque à la tête des marins de la flotte pour s'emparer d'eux. Chaque camp croit défendre la Révolution.",
+     "ht": "20 jen, li debake alatèt maren flòt la pou l met men sou yo. Chak kan kwè se li k ap defann Revolisyon an."
+    },
+    {
+     "en": "Government House is defended by a few hundred free men of colour. Among their officers is a Black captain born on Gorée, Jean-Baptiste Belley, who is wounded six times. They hold through the evening, “scarcely three hundred against two thousand”.",
+     "fr": "Le Gouvernement est défendu par quelques centaines de libres de couleur. Parmi leurs officiers, un capitaine noir né à Gorée, Jean-Baptiste Belley, qui reçoit six blessures. Ils tiennent toute la soirée, « à peine trois cents contre deux mille ».",
+     "ht": "Se kèk santèn moun koulè lib ki defann Gouvènman an. Pami ofisye yo, yon kapitèn nwa ki fèt Gore, Jean-Baptiste Belley, ki pran sis blesi. Yo kenbe tout aswè a, « apèn twa san kont de mil »."
+    },
+    {
+     "en": "On the second morning the arsenal opens its gates to Galbaud and the commissioners' one cannon is knocked out. At half past eleven they withdraw to the Bréda estate at Haut-du-Cap.",
+     "fr": "Le deuxième matin, l'arsenal ouvre ses portes à Galbaud et l'unique canon des commissaires est démonté. À onze heures et demie, ils se replient sur l'habitation Bréda, au Haut-du-Cap.",
+     "ht": "Dezyèm maten an, asenal la louvri pòt li bay Galbaud e sèl kanon komisè yo te genyen an kraze. A onzè edmi, yo fè bak sou bitasyon Bréda, nan Odikap."
+    }
+   ],
+   "more": [
+    {
+     "en": "“Scarcely three hundred against two thousand” is the commissioners' own figure, in their letter to the Convention of 10 July 1793; Beaubrun Ardouin gives Galbaud 3,000 men. The reading of the day as a fight between two republican camps is Jeremy Popkin's.",
+     "fr": "« À peine trois cents contre deux mille » est le chiffre des commissaires eux-mêmes, dans leur lettre à la Convention du 10 juillet 1793 ; Beaubrun Ardouin donne 3 000 hommes à Galbaud. La lecture de la journée comme un combat entre deux camps républicains est celle de Jeremy Popkin.",
+     "ht": "« Apèn twa san kont de mil », se chif komisè yo menm, nan lèt yo ekri Konvansyon an 10 jiyè 1793; Beaubrun Ardouin bay Galbaud 3 000 gason. Se Jeremy Popkin ki li jounen an kòm yon batay ant de kan repibliken."
+    }
+   ],
+   "hero": "belley",
+   "src": [
+    "garran3",
+    "ardouin2",
+    "popkin-free"
+   ]
+  },
+  {
+   "art": "ch3-14-fire",
+   "motif": "fire",
+   "mood": "night",
+   "date": {
+    "en": "21 to 23 June 1793",
+    "fr": "21 au 23 juin 1793",
+    "ht": "21 rive 23 jen 1793"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Le Cap burns",
+    "fr": "Le Cap brûle",
+    "ht": "Okap ap boule"
+   },
+   "lines": [
+    {
+     "en": "Driven out of the town, the commissioners play their last card. From Haut-du-Cap, on 21 June, they promise freedom “to all the Negro warriors who will fight for the Republic”.",
+     "fr": "Chassés de la ville, les commissaires jouent leur dernière carte. Du Haut-du-Cap, le 21 juin, ils promettent la liberté « à tous les nègres guerriers qui combattront pour la république ».",
+     "ht": "Lè yo fin chase yo nan vil la, komisè yo jwe dènye kat yo. Depi Odikap, 21 jen, yo pwomèt libète « pou tout nèg gèrye ki va goumen pou repiblik la »."
+    },
+    {
+     "en": "Prisoners let out of the jails, the enslaved of the town and the insurgent bands of Pierrot and Macaya, called in by the commissioners, pour into the town in their thousands. Le Cap, the largest town of the colony, burns for days. The dead number between 3,000 and 10,000; who set the fire has been disputed since the first day.",
+     "fr": "Des prisonniers tirés des geôles, les esclaves de la ville et les bandes insurgées de Pierrot et de Macaya, appelées par les commissaires, entrent par milliers dans la ville. Le Cap, la plus grande ville de la colonie, brûle pendant des jours. On compte entre 3 000 et 10 000 morts ; qui a mis le feu, on en dispute depuis le premier jour.",
+     "ht": "Prizonye yo lage nan prizon yo, esklav vil la ak bann ensije Pierrot ak Macaya yo, komisè yo rele, antre nan vil la pa milye. Okap, pi gwo vil koloni an, boule pandan plizyè jou. Gen ant 3 000 ak 10 000 mò; kiyès ki mete dife a, moun ap diskite sa depi premye jou a."
+    },
+    {
+     "en": "Galbaud and the fleet sail for the United States. On 8 July 1793, 118 ships from Le Cap enter Chesapeake Bay; about 10,000 refugees reach American ports. The whites' power in the North goes with them.",
+     "fr": "Galbaud et la flotte font voile vers les États-Unis. Le 8 juillet 1793, 118 navires venus du Cap entrent dans la baie de Chesapeake ; environ 10 000 réfugiés gagnent les ports américains. Le pouvoir des Blancs dans le Nord part avec eux.",
+     "ht": "Galbaud ak flòt la pran lanmè pou Etazini. 8 jiyè 1793, 118 bato ki soti Okap antre nan bè Chesapeake; anviwon 10 000 refijye rive nan pò ameriken yo. Pouvwa Blan yo nan Nò a pati avèk yo."
+    },
+    {
+     "en": "The offer of 21 June is not an abolition: it frees those who will fight. But from that day the Republic in Saint-Domingue lives by the arms of the people it had come to keep enslaved.",
+     "fr": "L'offre du 21 juin n'est pas une abolition : elle libère ceux qui combattront. Mais à partir de ce jour, la République à Saint-Domingue vit par les armes de ceux qu'elle était venue maintenir en esclavage.",
+     "ht": "Òf 21 jen an pa yon abolisyon: li libere moun ki va goumen. Men apati jou sa a, Repiblik la nan Sendomeng ap viv gras a zam menm moun li te vin kenbe nan esklavaj yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "Garran-Coulon's inquiry declined to decide who set the fire: the colonists accused the commissioners of loosing the insurgents on the town, the commissioners accused Galbaud's sailors. The dead: “three to four thousand” in the first account printed at Norfolk; between 3,000 and 10,000 for Jeremy Popkin, who stresses that the fight began between whites and that the Black fighters entered on the second day, on the Republic's side.",
+     "fr": "L'enquête de Garran-Coulon a refusé de dire qui avait mis le feu : les colons accusaient les commissaires d'avoir lâché les insurgés sur la ville, les commissaires accusaient les marins de Galbaud. Les morts : « trois à quatre mille » dans le premier récit imprimé à Norfolk ; entre 3 000 et 10 000 pour Jeremy Popkin, qui souligne que le combat a commencé entre Blancs et que les combattants noirs sont entrés le deuxième jour, du côté de la République.",
+     "ht": "Ankèt Garran-Coulon an refize di kiyès ki mete dife a: kolon yo te akize komisè yo kòmkwa yo lage ensije yo sou vil la, komisè yo te akize maren Galbaud yo. Mò yo: « twa a kat mil » nan premye istwa yo enprime Norfolk; ant 3 000 ak 10 000 pou Jeremy Popkin, ki fè remake batay la te kòmanse ant Blan e konbatan nwa yo te antre dezyèm jou a, bò kote Repiblik la."
+    }
+   ],
+   "disputed": [
+    7
+   ],
+   "src": [
+    "procl-21juin",
+    "garran3",
+    "ardouin2",
+    "norfolk",
+    "popkin-free"
+   ],
+   "archive": [
+    "incendie-cap-chapuy-1793",
+    "plan-cap-incendie-1793"
+   ]
+  },
+  {
+   "art": "ch3-15-kreyol",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "11 July 1793",
+    "fr": "11 juillet 1793",
+    "ht": "11 jiyè 1793"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "The Republic speaks Creole",
+    "fr": "La République parle créole",
+    "ht": "Repiblik la pale kreyòl"
+   },
+   "lines": [
+    {
+     "en": "The offer of 21 June freed only the men who would fight. On 11 July the commissioners extend it to their women and children, on one condition: the couple must come before the municipality within fifteen days and marry. On 14 July a tree of liberty is planted at Le Cap.",
+     "fr": "L'offre du 21 juin ne libérait que les hommes qui combattraient. Le 11 juillet, les commissaires l'étendent à leurs femmes et à leurs enfants, à une condition : le couple doit se présenter devant la municipalité dans les quinze jours et se marier. Le 14 juillet, un arbre de la liberté est planté au Cap.",
+     "ht": "Òf 21 jen an te libere sèlman gason ki ta goumen. 11 jiyè, komisè yo lonje l bay fanm yo ak pitit yo, ak yon sèl kondisyon: koup la dwe prezante devan minisipalite a nan kenz jou epi marye. 14 jiyè, yo plante yon pyebwa libète Okap."
+    },
+    {
+     "en": "To be understood, the Republic must now speak the language of the people it frees. The proclamation of 11 July 1793 is printed in Creole:",
+     "fr": "Pour être comprise, la République doit maintenant parler la langue de ceux qu'elle libère. La proclamation du 11 juillet 1793 est imprimée en créole :",
+     "ht": "Pou moun konprann li, Repiblik la dwe pale kounye a lang moun l ap libere yo. Pwoklamasyon 11 jiyè 1793 la enprime an kreyòl:"
+    },
+    {
+     "en": "“Yo pas gagné maites encor, c'est la république qui maite à yo comme à nous toutes.” They have no masters any more; the Republic is master of them as of us all.",
+     "fr": "« Yo pas gagné maites encor, c'est la république qui maite à yo comme à nous toutes. » Ils n'ont plus de maîtres ; c'est la république qui est leur maître comme le nôtre à tous.",
+     "ht": "« Yo pas gagné maites encor, c'est la république qui maite à yo comme à nous toutes. » Yo pa gen mèt ankò; se repiblik la ki mèt yo menm jan li mèt nou tout."
+    },
+    {
+     "en": "These sheets are among the earliest official texts printed in Haitian Creole. The abolition of 29 August will be printed in Creole too: “Dans nom la République”.",
+     "fr": "Ces feuilles comptent parmi les plus anciens textes officiels imprimés en créole haïtien. L'abolition du 29 août sera elle aussi imprimée en créole : « Dans nom la République ».",
+     "ht": "Fèy sa yo pami pi ansyen tèks ofisyèl ki enprime an kreyòl ayisyen. Abolisyon 29 out la pral enprime an kreyòl tou: « Dans nom la République »."
+    }
+   ],
+   "more": [
+    {
+     "en": "The proclamation of 2 July 1793, on how the new soldiers were to be enrolled, was also “translated into the Creole language”; a regulation of May 1793 had already been ordered read aloud in Creole on every plantation. The wording above is read from a copy at the John Carter Brown Library; the spelling is the printer's.",
+     "fr": "La proclamation du 2 juillet 1793, sur l'enrôlement des nouveaux soldats, fut elle aussi « traduite en langue créole » ; un règlement de mai 1793 devait déjà être lu en créole sur chaque habitation. Le texte ci-dessus est lu sur un exemplaire de la John Carter Brown Library ; l'orthographe est celle de l'imprimeur.",
+     "ht": "Pwoklamasyon 2 jiyè 1793 la, sou jan pou yo anwole nouvo sòlda yo, te « tradui an lang kreyòl » tou; yon règleman me 1793 te deja dwe li an kreyòl sou chak bitasyon. Tèks ki anwo a, nou li l sou yon kopi ki nan John Carter Brown Library; òtograf la se pa enprimè a."
+    }
+   ],
+   "archive": [
+    "proclamation-kreyol-1793"
+   ],
+   "src": [
+    "procl-kreyol",
+    "procl-21juin",
+    "ardouin2",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch3-16-petition",
+   "motif": "dawn",
+   "mood": "day",
+   "date": {
+    "en": "25 August 1793",
+    "fr": "25 août 1793",
+    "ht": "25 out 1793"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "“Are we not men?”",
+    "fr": "« Ne sommes-nous pas des hommes ? »",
+    "ht": "« Èske nou pa moun? »"
+   },
+   "lines": [
+    {
+     "en": "“The tree of liberty was planted in Paris on 14 July 1789, and all the French were free. It was planted at Le Cap last 14 July, and we are still in slavery! Are we not men?”",
+     "fr": "« L'arbre de la liberté fut planté à Paris le 14 juillet 1789, et tous les Français furent libres. Il fut planté au Cap le 14 juillet dernier, et nous sommes encore dans l'esclavage ! Ne sommes-nous pas des hommes ? »",
+     "ht": "« Yo te plante pyebwa libète a Pari 14 jiyè 1789, e tout Fransè te lib. Yo plante l Okap 14 jiyè ki sot pase a, e nou nan esklavaj toujou! Èske nou pa moun? »"
+    },
+    {
+     "en": "The words are from letters written to Sonthonax in the name of the enslaved by the judge Guillaume-Henri Vergniaud, on 13 and 15 August 1793.",
+     "fr": "Ces mots viennent de lettres écrites à Sonthonax au nom des esclaves par le sénéchal Guillaume-Henri Vergniaud, les 13 et 15 août 1793.",
+     "ht": "Pawòl sa yo soti nan lèt senechal Guillaume-Henri Vergniaud ekri Sonthonax nan non esklav yo, 13 ak 15 out 1793."
+    },
+    {
+     "en": "On 25 August the people of Le Cap carry a petition to Sonthonax behind a cap of liberty; 842 citizens have signed it. “You took us from our country; very well, let your country become ours; but we want to be recognised as free and French!”",
+     "fr": "Le 25 août, la population du Cap porte une pétition à Sonthonax derrière un bonnet de la liberté ; 842 citoyens l'ont signée. « Vous nous avez expatriés, eh bien ! que votre patrie devienne la nôtre ; mais nous voulons être reconnus libres et Français ! »",
+     "ht": "25 out, popilasyon Okap pote yon petisyon bay Sonthonax dèyè yon bonè libète; 842 sitwayen siyen l. « Nou te rache nou nan peyi nou, ebyen! se pou peyi pa nou an tounen pa nou; men nou vle yo rekonèt nou lib e Fransè! »"
+    },
+    {
+     "en": "Women throw themselves at his feet. He promises an answer in four days. Abolition in the North will be decided by a commissioner; it is demanded first by the people it frees.",
+     "fr": "Des femmes se jettent à ses pieds. Il promet une réponse dans quatre jours. L'abolition dans le Nord sera décidée par un commissaire ; elle est d'abord exigée par ceux qu'elle libère.",
+     "ht": "Fanm lage kò yo nan pye l. Li pwomèt yon repons nan kat jou. Se yon komisè ki pral deside abolisyon an nan Nò; men se moun li libere yo ki egzije l an premye."
+    }
+   ],
+   "more": [
+    {
+     "en": "Laurent Dubois, after Florence Gauthier, writes that 15,000 people voted for freedom at an open meeting on 24 August.",
+     "fr": "Laurent Dubois, d'après Florence Gauthier, écrit que 15 000 personnes votèrent pour la liberté dans une assemblée ouverte le 24 août.",
+     "ht": "Laurent Dubois, dapre Florence Gauthier, ekri 15 000 moun te vote pou libète nan yon asanble piblik 24 out."
+    }
+   ],
+   "src": [
+    "ardouin2",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch3-17-abolition",
+   "motif": "flag",
+   "mood": "dawn",
+   "date": {
+    "en": "29 August 1793",
+    "fr": "29 août 1793",
+    "ht": "29 out 1793"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "29 August 1793: general liberty",
+    "fr": "29 août 1793 : la liberté générale",
+    "ht": "29 out 1793: libète jeneral"
+   },
+   "lines": [
+    {
+     "en": "“Men are born and remain free and equal in rights: that, citizens, is the gospel of France.” So begins the proclamation Sonthonax signs at Le Cap on 29 August 1793, two years and six days after the night of fire.",
+     "fr": "« Les hommes naissent et demeurent libres et égaux en droits : voilà, citoyens, l'Évangile de la France. » Ainsi commence la proclamation que Sonthonax signe au Cap le 29 août 1793, deux ans et six jours après la nuit de feu.",
+     "ht": "« Tout moun fèt lib e yo rete lib e egal nan dwa: men sa ki Levanjil Lafrans, sitwayen. » Se konsa pwoklamasyon Sonthonax siyen Okap 29 out 1793 la kòmanse, dezan ak sis jou apre nuit dife a."
+    },
+    {
+     "en": "“All Negroes and people of mixed blood now in slavery are declared free, to enjoy all the rights attached to the quality of French citizen.” He signs without orders and beyond his powers, with no army, in a burned town. The proclamation has thirty-eight articles and applies to the North alone. Article 27: “The punishment of the whip is absolutely abolished.”",
+     "fr": "« Tous les nègres et sang-mêlés, actuellement dans l'esclavage, sont déclarés libres pour jouir de tous les droits attachés à la qualité de citoyen français. » Il signe sans ordres et au-delà de ses pouvoirs, sans armée, dans une ville brûlée. La proclamation a trente-huit articles et ne s'applique qu'au Nord. Article 27 : « La correction du fouet est absolument supprimée. »",
+     "ht": "« Tout nèg ak san-mele ki nan esklavaj kounye a deklare lib, pou yo jwi tout dwa ki mache ak kalite sitwayen fransè. » Li siyen san lòd e li depase pouvwa l, san lame, nan yon vil ki boule. Pwoklamasyon an gen trannuit atik e li konsène Nò a sèlman. Atik 27: « Pinisyon fwèt la aboli nèt. »"
+    },
+    {
+     "en": "But the freed must stay on their plantations for a year, for a third of the crop; a woman receives two thirds of a man's share. Polverel, who had not been consulted, writes that his colleague “gave you freedom without property”. He frees the West and the South by his own steps, completed at Les Cayes on 31 October.",
+     "fr": "Mais les affranchis doivent rester un an sur leurs habitations, pour un tiers de la récolte ; une femme reçoit les deux tiers de la part d'un homme. Polverel, qui n'a pas été consulté, écrit que son collègue « vous a donné la liberté sans propriétés ». Il libère l'Ouest et le Sud par ses propres étapes, achevées aux Cayes le 31 octobre.",
+     "ht": "Men moun ki fèk lib yo dwe rete yon ane sou bitasyon yo, pou yon tyè rekòt la; yon fanm resevwa de tyè pati yon gason. Polverel, yo pa t konsilte, ekri kòlèg li a « ba nou libète san pwopriyete ». Li libere Lwès ak Sid nan etap pa l, li fini Okay 31 oktòb."
+    },
+    {
+     "en": "On 23 and 24 September the North elects six deputies. Three carry the news to Paris and take their seats on 3 February 1794: Jean-Baptiste Belley, Jean-Baptiste Mills and Louis Dufay. The next day the Convention “declares that the slavery of the Negroes in all the colonies is abolished”.",
+     "fr": "Les 23 et 24 septembre, le Nord élit six députés. Trois portent la nouvelle à Paris et prennent séance le 3 février 1794 : Jean-Baptiste Belley, Jean-Baptiste Mills et Louis Dufay. Le lendemain, la Convention « déclare que l'esclavage des Nègres dans toutes les Colonies est aboli ».",
+     "ht": "23 ak 24 septanm, Nò a eli sis depite. Twa ladan yo pote nouvèl la Pari e yo pran plas yo 3 fevriye 1794: Jean-Baptiste Belley, Jean-Baptiste Mills ak Louis Dufay. Nan demen, Konvansyon an « deklare esklavaj Nèg yo aboli nan tout Koloni yo »."
+    }
+   ],
+   "more": [
+    {
+     "en": "Article 9 keeps field workers on their former estates; article 12 divides the revenue in three: the owner, the costs, the cultivators. The Convention's decree is dated 16 pluviôse, year II (4 February 1794); Danton said that day: “until now we had decreed liberty only as egoists, for ourselves alone.”",
+     "fr": "L'article 9 maintient les cultivateurs sur leurs anciennes habitations ; l'article 12 partage le revenu en trois : le propriétaire, les frais, les cultivateurs. Le décret de la Convention est du 16 pluviôse an II (4 février 1794) ; Danton dit ce jour-là : « jusqu'ici nous n'avions décrété la liberté qu'en égoïstes et pour nous seuls. »",
+     "ht": "Atik 9 kenbe kiltivatè yo sou ansyen bitasyon yo; atik 12 separe revni an an twa: pwopriyetè a, depans yo, kiltivatè yo. Dekrè Konvansyon an gen dat 16 plivyoz ane II (4 fevriye 1794); jou sa a Danton di: « jouk kounye a, nou te dekrete libète tankou egoyis, pou tèt pa nou sèlman. »"
+    }
+   ],
+   "disputed": [
+    8
+   ],
+   "archive": [
+    "proclamation-abolition-1793",
+    "proclamation-sonthonax-kreyol-1793",
+    "abolition-decree-1794"
+   ],
+   "src": [
+    "procl-29aout",
+    "ardouin2",
+    "dubois",
+    "garran4",
+    "pluviose"
+   ],
+   "hero": "sonthonax"
+  },
+  {
+   "art": "ch3-18-turel",
+   "motif": "dawn",
+   "mood": "dusk",
+   "date": {
+    "en": "29 August 1793",
+    "fr": "29 août 1793",
+    "ht": "29 out 1793"
+   },
+   "place": {
+    "en": "Camp Turel",
+    "fr": "Camp Turel",
+    "ht": "Kan Turel"
+   },
+   "title": {
+    "en": "“My name is perhaps known to you”",
+    "fr": "« Mon nom s'est peut-être fait connaître jusqu'à vous »",
+    "ht": "« Non mwen petèt rive jwenn nou »"
+   },
+   "lines": [
+    {
+     "en": "The same day, from a camp in the Spanish lines, another voice: “Brothers and friends, I am Toussaint Louverture; my name is perhaps known to you. I want liberty and equality to reign in Saint-Domingue.”",
+     "fr": "Le même jour, d'un camp dans les lignes espagnoles, une autre voix : « Frères et amis, je suis Toussaint Louverture ; mon nom s'est peut-être fait connaître jusqu'à vous. Je veux que la liberté et l'égalité règnent à Saint-Domingue. »",
+     "ht": "Menm jou a, depi yon kan nan liy panyòl yo, yon lòt vwa: « Frè ak zanmi, mwen se Toussaint Louverture; non mwen petèt rive jwenn nou. Mwen vle libète ak egalite renye Sendomeng. »"
+    },
+    {
+     "en": "It is the first public text signed “Louverture”. He signs as a general of the armies of the king, and he does not come over to the Republic.",
+     "fr": "C'est le premier texte public signé « Louverture ». Il signe général des armées du roi, et il ne se rallie pas à la République.",
+     "ht": "Se premye tèks piblik ki siyen « Louverture ». Li siyen jeneral lame wa a, e li pa vin jwenn Repiblik la."
+    },
+    {
+     "en": "The planters do not wait either. On 3 September those of the Grande-Anse sign a capitulation with the governor of Jamaica. On 20 September, 677 British soldiers land at Jérémie; on the 22nd they take Môle Saint-Nicolas.",
+     "fr": "Les colons n'attendent pas non plus. Le 3 septembre, ceux de la Grande-Anse signent une capitulation avec le gouverneur de la Jamaïque. Le 20 septembre, 677 soldats britanniques débarquent à Jérémie ; le 22, ils prennent le Môle Saint-Nicolas.",
+     "ht": "Kolon yo pa tann non plis. 3 septanm, kolon Grandans yo siyen yon kapitilasyon ak gouvènè Jamayik. 20 septanm, 677 sòlda britanik debake Jeremi; jou ki 22 a, yo pran Mòl Sen Nikola."
+    },
+    {
+     "en": "Free in law, the people of Saint-Domingue must still win the war: against Spain, against Britain, against their former masters. Toussaint will change sides in the spring of 1794. That is the next chapter.",
+     "fr": "Libres en droit, les gens de Saint-Domingue doivent encore gagner la guerre : contre l'Espagne, contre l'Angleterre, contre leurs anciens maîtres. Toussaint changera de camp au printemps 1794. C'est le chapitre suivant.",
+     "ht": "Lib devan lalwa, moun Sendomeng yo dwe genyen lagè a toujou: kont Lespay, kont Angletè, kont ansyen mèt yo. Tousen pral chanje kan nan prentan 1794. Se pwochen chapit la."
+    }
+   ],
+   "more": [
+    {
+     "en": "The origin of the name Louverture is told in several ways, all of them later. Historians treat the Camp Turel appeal as genuine, though it was first printed only in 1889.",
+     "fr": "L'origine du nom Louverture est racontée de plusieurs façons, toutes postérieures. Les historiens tiennent l'appel du camp Turel pour authentique, bien qu'il n'ait été imprimé qu'en 1889.",
+     "ht": "Yo rakonte orijin non Louverture la plizyè fason, yo tout vin pita. Istoryen yo konsidere apèl kan Turel la otantik, menm si se an 1889 sèlman yo enprime l premye fwa."
+    }
+   ],
+   "hero": "toussaint",
+   "src": [
+    "fme-turel",
+    "dubois",
+    "edwards",
+    "ardouin2"
+   ]
+  }
+ ]
+}

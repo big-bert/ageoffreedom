@@ -1,0 +1,721 @@
+{
+ "id": "citadelle",
+ "years": "1804–1820",
+ "from": 1804,
+ "to": 1820,
+ "chapter": "6",
+ "icon": "citadel",
+ "at": [
+  -72.24,
+  19.57
+ ],
+ "title": {
+  "en": "The Citadelle",
+  "fr": "La Citadelle",
+  "ht": "Sitadèl la"
+ },
+ "teaser": {
+  "en": "A fortress on a mountaintop, built by a free people against a French return: how Christophe's Citadelle Henry rose, at what cost, and what it became.",
+  "fr": "Une forteresse au sommet d'une montagne, bâtie par un peuple libre contre le retour des Français : comment s'est élevée la Citadelle Henry de Christophe, à quel prix, et ce qu'elle est devenue.",
+  "ht": "Yon fò sou tèt yon mòn, yon pèp lib bati l kont retou Fransè yo: kijan Sitadèl Anri Kristòf la te monte, sa l te koute, ak sa l vin tounen."
+ },
+ "heroes": [
+  "christophe",
+  "dessalines"
+ ],
+ "slides": [
+  {
+   "art": "cit-01-order",
+   "motif": "fort",
+   "mood": "dawn",
+   "hero": "christophe",
+   "date": {
+    "en": "January – April 1804",
+    "fr": "Janvier – avril 1804",
+    "ht": "Janvye – avril 1804"
+   },
+   "place": {
+    "en": "Bonnet-à-l'Évêque, above Milot",
+    "fr": "Bonnet-à-l'Évêque, au-dessus de Milot",
+    "ht": "Bonnèt Alevèk, anwo Milo"
+   },
+   "title": {
+    "en": "A fortress against the return",
+    "fr": "Une forteresse contre le retour",
+    "ht": "Yon fò kont retou a"
+   },
+   "lines": [
+    {
+     "en": "Independence is three months old and everyone expects France to come back. On 9 April 1804 Dessalines orders the generals to build fortifications on the summits of the highest mountains of the interior.",
+     "fr": "L'indépendance a trois mois et tout le monde attend le retour de la France. Le 9 avril 1804, Dessalines ordonne aux généraux d'élever des fortifications au sommet des plus hautes montagnes de l'intérieur.",
+     "ht": "Endepandans lan gen twa mwa, epi tout moun ap tann Lafrans tounen. 9 avril 1804, Desalin bay jeneral yo lòd pou yo bati fòtifikasyon sou tèt mòn ki pi wo anndan peyi a."
+    },
+    {
+     "en": "In the North, Henri Christophe has not waited. From January 1804 he sets men to work on the peak of Laferrière, some 900 metres above the plain of Le Cap: the plan is to retreat to the mountains and hold out there.",
+     "fr": "Dans le Nord, Henri Christophe n'a pas attendu. Dès janvier 1804, il fait commencer les travaux sur le pic Laferrière, à quelque 900 mètres au-dessus de la plaine du Cap : en cas d'invasion, on se retirera dans les montagnes pour y tenir.",
+     "ht": "Nan Nò, Anri Kristòf pa t tann. Depi janvye 1804, li mete moun travay sou pik Laferyè a, anviwon 900 mèt anwo plenn Okap la: si lènmi an debake, se nan mòn yo pou moun ale kenbe."
+    }
+   ],
+   "more": [
+    {
+     "en": "The date is often given as 1805, but the period historians say early 1804: Madiou (1848) writes that work began in January 1804, Ardouin “in the first months of 1804”. The name comes from Laferrière, a colonial estate on the mountain.",
+     "fr": "On donne souvent 1805, mais les historiens du XIXe siècle disent début 1804 : Madiou (1848) écrit que les travaux commencent en janvier 1804, Ardouin « dès les premiers mois de 1804 ». Le nom vient de Laferrière, une habitation coloniale sur la montagne.",
+     "ht": "Yo souvan di 1805, men istoryen syèk 19yèm yo di kòmansman 1804: Madiou (1848) ekri travay la kòmanse an janvye 1804, Ardouin di « depi premye mwa 1804 yo ». Non an soti nan Laferyè, yon ansyen abitasyon kolonyal sou mòn nan."
+    },
+    {
+     "en": "UNESCO gives the summit as 970 metres; other surveys say 875 to 900. Some travellers believed the French had begun a fort there; restorers found that the first work was smaller and was enlarged later.",
+     "fr": "L'UNESCO donne 970 mètres au sommet ; d'autres relevés disent 875 à 900. Certains voyageurs croyaient que les Français y avaient commencé un fort ; les restaurateurs ont constaté que le premier ouvrage était plus petit, puis agrandi.",
+     "ht": "UNESCO bay 970 mèt sou tèt la; lòt mezi di 875 a 900. Kèk vwayajè te kwè se Fransè ki te kòmanse yon fò la; moun ki restore l yo wè premye travay la te pi piti, epi yo te vin agrandi l."
+    }
+   ],
+   "src": [
+    "madiou",
+    "unesco"
+   ],
+   "archive": [
+    "citadelle-aerial-usarmy-2010",
+    "cap-henry-ritter-1836"
+   ],
+   "credit": {
+    "en": "Image: the Citadelle from the air, photograph by Spc. Gibran Torres, US Army, 2010.",
+    "fr": "Image : la Citadelle vue du ciel, photographie du Spc. Gibran Torres, armée américaine, 2010.",
+    "ht": "Imaj: Sitadèl la anwo nan syèl, foto Spc. Gibran Torres, lame ameriken, 2010."
+   },
+   "disputed": [
+    0
+   ]
+  },
+  {
+   "art": "cit-02-engineer",
+   "motif": "fort",
+   "mood": "day",
+   "date": {
+    "en": "1804 – 1807",
+    "fr": "1804 – 1807",
+    "ht": "1804 – 1807"
+   },
+   "place": {
+    "en": "Bonnet-à-l'Évêque, above Milot",
+    "fr": "Bonnet-à-l'Évêque, au-dessus de Milot",
+    "ht": "Bonnèt Alevèk, anwo Milo"
+   },
+   "title": {
+    "en": "Who drew the plans?",
+    "fr": "Qui a dessiné les plans ?",
+    "ht": "Kiyès ki fè plan an?"
+   },
+   "lines": [
+    {
+     "en": "No construction file survives. Madiou and Ardouin name an officer of engineers, “Henri Barré, a man of colour”, chief engineer of the North; UNESCO repeats the name and adds that Christophe himself probably had the decisive say.",
+     "fr": "Aucun dossier de chantier n'a survécu. Madiou et Ardouin nomment un officier du génie, « Henri Barré, homme de couleur », ingénieur en chef du Nord ; l'UNESCO reprend ce nom et ajoute que Christophe a sans doute eu le rôle décisif.",
+     "ht": "Pa gen okenn dosye chantye ki rete. Madiou ak Ardouin bay non yon ofisye jeni, « Henri Barré, yon nonm koulè », enjenyè an chèf Nò a; UNESCO repete non sa a, epi l di se Kristòf menm ki te pwobableman gen dènye mo a."
+    },
+    {
+     "en": "In 2021 the architect Patrick Delatour went back to the signatures: the engineer was Jean-Étienne Barré, battalion commander of engineers, whose initials were misread. General Martial Besse probably took over the works from 1807.",
+     "fr": "En 2021, l'architecte Patrick Delatour est retourné aux signatures : l'ingénieur était Jean-Étienne Barré, chef de bataillon du génie, dont les initiales ont été mal lues. Le général Martial Besse a sans doute pris le relais à partir de 1807.",
+     "ht": "An 2021, achitèk Patrick Delatour tounen gade siyati yo: enjenyè a se te Jean-Étienne Barré, kòmandan batayon jeni, men yo te li inisyal li mal. Jeneral Martial Besse te pwobableman pran travay la nan men l apati 1807."
+    }
+   ],
+   "more": [
+    {
+     "en": "The name “Henri Besse”, found in many guides, first appears in a popular biography of 1928; it looks like a blend of Barré and Martial Besse. Travellers also named a young adventurer from La Rochelle, a Swiss, a Scot and a Munich engineer: none is documented.",
+     "fr": "Le nom « Henri Besse », répandu dans les guides, apparaît d'abord dans une biographie romancée de 1928 ; il semble mêler Barré et Martial Besse. Des voyageurs ont aussi parlé d'un jeune aventurier de La Rochelle, d'un Suisse, d'un Écossais et d'un ingénieur de Munich : aucun n'est documenté.",
+     "ht": "Non « Henri Besse » ou jwenn nan anpil gid parèt pou premye fwa nan yon biyografi womanse 1928; li sanble melanje Barré ak Martial Besse. Vwayajè yo te pale tou de yon jèn avantirye La Rochelle, yon Swis, yon Ekosè ak yon enjenyè Minik: pa gen prèv pou okenn."
+    }
+   ],
+   "src": [
+    "madiou",
+    "ardouin6",
+    "ispan43",
+    "unesco"
+   ],
+   "archive": [
+    "citadelle-murailles-laselve-1881"
+   ],
+   "credit": {
+    "en": "Image: the walls of the Citadelle, wood engraving in La Selve, Le Pays des nègres (Paris, 1881).",
+    "fr": "Image : les murailles de la Citadelle, gravure sur bois dans La Selve, Le Pays des nègres (Paris, 1881).",
+    "ht": "Imaj: miray Sitadèl la, gravi sou bwa nan La Selve, Le Pays des nègres (Pari, 1881)."
+   },
+   "disputed": [
+    4
+   ]
+  },
+  {
+   "art": "cit-03-king",
+   "motif": "flag",
+   "mood": "day",
+   "hero": "christophe",
+   "date": {
+    "en": "1811 – 1816",
+    "fr": "1811 – 1816",
+    "ht": "1811 – 1816"
+   },
+   "place": {
+    "en": "Kingdom of Haiti, the North",
+    "fr": "Royaume d'Haïti, le Nord",
+    "ht": "Wayòm Ayiti, Nò a"
+   },
+   "title": {
+    "en": "The Citadelle Henry",
+    "fr": "La Citadelle Henry",
+    "ht": "Sitadèl Anri"
+   },
+   "lines": [
+    {
+     "en": "The country splits in 1807. Christophe rules the North, first as president, then from 1811 as King Henry I. His fortress becomes the Citadelle Henry; UNESCO dates its inauguration to 1813, but work goes on until 1820.",
+     "fr": "Le pays se divise en 1807. Christophe gouverne le Nord, d'abord comme président, puis à partir de 1811 comme roi Henry Ier. Sa forteresse devient la Citadelle Henry ; l'UNESCO date son inauguration de 1813, mais les travaux continuent jusqu'en 1820.",
+     "ht": "Peyi a separe an 1807. Kristòf gouvène Nò a, premye kòm prezidan, apre sa apati 1811 kòm wa Anri 1ye. Fò li a vin rele Sitadèl Anri; UNESCO di yo te inogire l an 1813, men travay la kontinye jouk 1820."
+    },
+    {
+     "en": "The royal papers call it “that palladium of liberty… majestic bulwark of independence”. The crown's treasure is kept there, and Baron de Vastey boasts of a fortress “unique in the New World”.",
+     "fr": "Les textes royaux l'appellent « ce palladium de la liberté… boulevard majestueux de l'indépendance ». Le trésor de la couronne y est gardé, et le baron de Vastey vante une forteresse « unique dans le nouveau monde ».",
+     "ht": "Papye wayal yo rele l « palladyòm libète a… gwo ranpa majeste endepandans lan ». Se la trezò kouwòn nan ye, epi baron de Vastey vante yon fò « ki pa gen parèy nan nouvo monn nan »."
+    }
+   ],
+   "src": [
+    "unesco",
+    "haytian",
+    "vastey1814"
+   ],
+   "archive": [
+    "sanssouci-ritter-1836",
+    "code-henry-title-1812",
+    "christophe-letter-1814",
+    "coin-essai-2-gourdes-1811",
+    "henry-i-hofel-engraving",
+    "prince-victor-henry-evans-1816"
+   ],
+   "credit": {
+    "en": "Image: Sans-Souci, lithograph after Karl Ritter, who visited the kingdom in 1820 (Stuttgart, 1836).",
+    "fr": "Image : Sans-Souci, lithographie d'après Karl Ritter, qui visita le royaume en 1820 (Stuttgart, 1836).",
+    "ht": "Imaj: Sans-Souci, litografi apre Karl Ritter, ki te vizite wayòm nan an 1820 (Stuttgart, 1836)."
+   }
+  },
+  {
+   "art": "cit-04-labour",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "1804 – 1820",
+    "fr": "1804 – 1820",
+    "ht": "1804 – 1820"
+   },
+   "place": {
+    "en": "Bonnet-à-l'Évêque, above Milot",
+    "fr": "Bonnet-à-l'Évêque, au-dessus de Milot",
+    "ht": "Bonnèt Alevèk, anwo Milo"
+   },
+   "title": {
+    "en": "Built by hand",
+    "fr": "Bâtie à bras d'hommes",
+    "ht": "Bati ak fòs ponyèt"
+   },
+   "lines": [
+    {
+     "en": "Stone and brick are laid in lime mortar burnt on the spot; everything else comes up from the plain on people's backs. It takes a regiment a whole day to drag one heavy cannon up the slope.",
+     "fr": "La pierre et la brique sont liées au mortier de chaux, cuite sur place ; tout le reste monte de la plaine à dos d'homme. Il faut un régiment une journée entière pour hisser un seul gros canon.",
+     "ht": "Yo mare wòch ak brik yo ak mòtye lacho yo boule sou plas; tout lòt bagay monte soti nan plenn nan sou do moun. Yon rejiman pase yon jounen antye pou l rale yon sèl gwo kanon monte."
+    },
+    {
+     "en": "Soldiers, prisoners and levies of peasants do the work, men and women alike. Each plantation must send people every Saturday; officials who displease the king are sent “to the works of the citadel”.",
+     "fr": "Soldats, prisonniers et levées de paysans font le travail, hommes et femmes. Chaque habitation doit envoyer des gens tous les samedis ; les fonctionnaires qui déplaisent au roi sont envoyés « aux travaux de la citadelle ».",
+     "ht": "Sòlda, prizonye ak peyizan yo rekrite fè travay la, gason kou fanm. Chak abitasyon dwe voye moun chak samdi; fonksyonè ki pa fè wa a plezi, yo voye yo « nan travay sitadèl la »."
+    },
+    {
+     "en": "The toll is heavy, but no one counted it. Madiou speaks of several hundred dead in the first years; Ardouin, a fierce opponent of the king, reports that eyewitnesses put the dead at 20,000.",
+     "fr": "Le bilan est lourd, mais personne ne l'a compté. Madiou parle de plusieurs centaines de morts les premières années ; Ardouin, adversaire acharné du roi, rapporte que des témoins évaluaient les morts à 20 000.",
+     "ht": "Pèt la lou, men pèsonn pa t konte l. Madiou pale de plizyè santèn mò nan premye ane yo; Ardouin, yon gwo advèsè wa a, di temwen te estime mò yo a 20 000."
+    }
+   ],
+   "more": [
+    {
+     "en": "The “20,000” of the guides began as Ardouin's footnote about the dead, then became a count of the workers. ISPAN, which restored the fortress, estimates 10,000 to 20,000 people took part, out of a northern population of perhaps 250,000. Every figure is an estimate.",
+     "fr": "Les « 20 000 » des guides viennent de la note d'Ardouin sur les morts, devenue ensuite un nombre d'ouvriers. L'ISPAN, qui a restauré la forteresse, estime que 10 000 à 20 000 personnes y ont travaillé, sur une population du Nord d'environ 250 000. Tous ces chiffres sont des estimations.",
+     "ht": "« 20 000 » gid yo soti nan nòt Ardouin sou mò yo, apre sa li vin tounen kantite travayè. ISPAN, ki restore fò a, estime 10 000 a 20 000 moun te travay ladan l, sou yon popilasyon Nò ki te petèt 250 000. Tout chif sa yo se estimasyon."
+    },
+    {
+     "en": "The royal account is the opposite: Vastey describes the army and the people hauling the guns “with songs of joy”, the king working beside them. Both sides wrote to persuade. The tale of blood mixed into the mortar comes from a 1949 novel; the binder is lime.",
+     "fr": "Le récit royal dit l'inverse : Vastey montre l'armée et le peuple hissant les canons « avec des chants de joie », le roi travaillant à leurs côtés. Les deux camps écrivaient pour convaincre. L'histoire du sang mêlé au mortier vient d'un roman de 1949 ; le liant est de la chaux.",
+     "ht": "Istwa wayal la di lekontrè: Vastey montre lame ak pèp la k ap rale kanon yo « ak chan lajwa », wa a ap travay bò kote yo. De bò yo te ekri pou konvenk. Istwa san yo melanje nan mòtye a soti nan yon woman 1949; se lacho ki kenbe wòch yo."
+    }
+   ],
+   "src": [
+    "mackenzie1",
+    "mackenzie2",
+    "candler",
+    "madiou",
+    "ardouin8",
+    "ispan28"
+   ],
+   "archive": [
+    "citadelle-approach-kaupp-2006",
+    "sanssouci-mackenzie-1830",
+    "code-henry-title-1812"
+   ],
+   "credit": {
+    "en": "Image: the climb from Milot, photograph by Rémi Kaupp, 2006 (CC BY-SA 2.0).",
+    "fr": "Image : la montée depuis Milot, photographie de Rémi Kaupp, 2006 (CC BY-SA 2.0).",
+    "ht": "Imaj: wout k ap monte soti Milo, foto Rémi Kaupp, 2006 (CC BY-SA 2.0)."
+   },
+   "disputed": [
+    1,
+    2
+   ]
+  },
+  {
+   "art": "cit-05-walls",
+   "motif": "fort",
+   "mood": "day",
+   "date": {
+    "en": "The fortress",
+    "fr": "La forteresse",
+    "ht": "Fò a"
+   },
+   "place": {
+    "en": "Bonnet-à-l'Évêque, above Milot",
+    "fr": "Bonnet-à-l'Évêque, au-dessus de Milot",
+    "ht": "Bonnèt Alevèk, anwo Milo"
+   },
+   "title": {
+    "en": "A ship of stone",
+    "fr": "Un navire de pierre",
+    "ht": "Yon bato wòch"
+   },
+   "lines": [
+    {
+     "en": "The Citadelle covers about a hectare on several levels. Its northern bastion, the Batterie Coidavid named after the queen's family, rises like the prow of a ship: walls up to 45 metres high and 5 metres thick at the base.",
+     "fr": "La Citadelle couvre environ un hectare sur plusieurs niveaux. Son bastion nord, la batterie Coidavid, du nom de la famille de la reine, se dresse comme la proue d'un navire : des murs jusqu'à 45 mètres de haut et 5 mètres d'épaisseur à la base.",
+     "ht": "Sitadèl la kouvri anviwon yon ekta sou plizyè nivo. Bastyon nò li a, batri Koidavid, ki pote non fanmi rèn nan, kanpe tankou devan yon bato: miray jiska 45 mèt wotè ak 5 mèt epesè anba."
+    },
+    {
+     "en": "Inside: batteries in vaulted galleries, a parade ground, cisterns fed by the rain, powder magazines, officers' quarters and the governor's palace with its round, domed room. It draws on Vauban's forts and on the newer ideas of Montalembert.",
+     "fr": "À l'intérieur : des batteries sous voûtes, une place d'armes, des citernes alimentées par la pluie, des poudrières, le quartier des officiers et le palais du gouverneur avec sa salle ronde sous coupole. Elle s'inspire des forts de Vauban et des idées plus récentes de Montalembert.",
+     "ht": "Anndan l: batri anba vout, yon plas dam, sitèn ki ranpli ak dlo lapli, depo poud, katye ofisye yo ak palè gouvènè a ak sal won li ki anba yon koupòl. Li pran nan fò Vauban yo ak nan ide Montalembert ki te pi nouvo."
+    }
+   ],
+   "more": [
+    {
+     "en": "ISPAN lists eight batteries: Coidavid, the Rotonde, the Royale (the gallery of cannons), the Princesses, the Reine, the Prince Royal, the Grand-Boucan and the Pont-Levis. UNESCO puts the garrison at 2,000 men, 5,000 if needed.",
+     "fr": "L'ISPAN compte huit batteries : Coidavid, la Rotonde, la Royale (la galerie des canons), les Princesses, la Reine, le Prince Royal, le Grand-Boucan et le Pont-Levis. L'UNESCO estime la garnison à 2 000 hommes, 5 000 au besoin.",
+     "ht": "ISPAN konte uit batri: Koidavid, Wotonn nan, Wayal la (galri kanon yo), Prensès yo, Rèn nan, Prens Wayal la, Gran-Boukan an ak Pon-Levi a. UNESCO di ganizon an te 2 000 gason, 5 000 si sa te nesesè."
+    }
+   ],
+   "src": [
+    "ispan28",
+    "decauna",
+    "unesco"
+   ],
+   "archive": [
+    "citadelle-proimos-2012",
+    "citadelle-iconem-2014",
+    "citadelle-entrance-natgeo-1920",
+    "citadelle-murailles-laselve-1881"
+   ],
+   "credit": {
+    "en": "Image: the Citadelle on its ridge, photograph by Alex Proimos, 2012 (CC BY 2.0).",
+    "fr": "Image : la Citadelle sur sa crête, photographie d'Alex Proimos, 2012 (CC BY 2.0).",
+    "ht": "Imaj: Sitadèl la sou do mòn li, foto Alex Proimos, 2012 (CC BY 2.0)."
+   }
+  },
+  {
+   "art": "cit-06-guns",
+   "motif": "fort",
+   "mood": "dusk",
+   "date": {
+    "en": "The fortress",
+    "fr": "La forteresse",
+    "ht": "Fò a"
+   },
+   "place": {
+    "en": "Bonnet-à-l'Évêque, above Milot",
+    "fr": "Bonnet-à-l'Évêque, au-dessus de Milot",
+    "ht": "Bonnèt Alevèk, anwo Milo"
+   },
+   "title": {
+    "en": "163 cannons",
+    "fr": "163 canons",
+    "ht": "163 kanon"
+   },
+   "lines": [
+    {
+     "en": "The restorers inventoried more than 163 pieces: some 130 French iron guns, mostly 24-pounders, mortars cast in 1772, and bronze pieces from France, Britain and Spain. Many were taken from the forts of the coast.",
+     "fr": "Les restaurateurs ont inventorié plus de 163 pièces : quelque 130 canons de fer français, surtout de 24 livres, des mortiers fondus en 1772, et des pièces de bronze de France, d'Angleterre et d'Espagne. Beaucoup ont été retirés des forts de la côte.",
+     "ht": "Moun ki restore l yo konte plis pase 163 pyès: anviwon 130 kanon fè fransè, sitou 24 liv, mòtye yo fonn an 1772, ak pyès bwonz ki soti Lafrans, Angletè ak Espay. Yo te retire anpil ladan yo nan fò ki bò lanmè yo."
+    },
+    {
+     "en": "Around them, the piles of cannonballs are still there: about 50,000. A mortar weighs some two and a half tonnes, and as much again for its iron carriage, all brought up the mountain.",
+     "fr": "Autour, les piles de boulets sont toujours là : environ 50 000. Un mortier pèse quelque deux tonnes et demie, autant pour son affût de fonte, le tout monté jusqu'au sommet.",
+     "ht": "Bò kote yo, pil boulèt yo toujou la: anviwon 50 000. Yon mòtye peze anviwon de tòn edmi, epi menm pwa a ankò pou afi fè li a, tout monte rive sou tèt mòn nan."
+    }
+   ],
+   "more": [
+    {
+     "en": "Visitors' figures ran from 300 to 365 cannons, “one for each day of the year”: these are legends. In 1820 the armament was still unfinished.",
+     "fr": "Les chiffres des visiteurs allaient de 300 à 365 canons, « un pour chaque jour de l'année » : ce sont des légendes. En 1820, l'armement n'était pas achevé.",
+     "ht": "Chif vizitè yo te soti 300 rive 365 kanon, « youn pou chak jou nan ane a »: se lejann. An 1820, zam yo pa t fin mete."
+    }
+   ],
+   "src": [
+    "ispan14",
+    "decauna"
+   ],
+   "archive": [
+    "citadelle-gallery-krasowski-2012",
+    "citadelle-cannonballs-krasowski-2012",
+    "citadelle-guns-kaupp-2006"
+   ],
+   "credit": {
+    "en": "Image: a cannon in its casemate, photograph by Stefan Krasowski, 2012 (CC BY 2.0).",
+    "fr": "Image : un canon dans sa casemate, photographie de Stefan Krasowski, 2012 (CC BY 2.0).",
+    "ht": "Imaj: yon kanon nan kazmat li, foto Stefan Krasowski, 2012 (CC BY 2.0)."
+   },
+   "disputed": [
+    3
+   ]
+  },
+  {
+   "art": "cit-07-lightning",
+   "motif": "fire",
+   "mood": "storm",
+   "date": {
+    "en": "25 August 1818",
+    "fr": "25 août 1818",
+    "ht": "25 out 1818"
+   },
+   "place": {
+    "en": "Bonnet-à-l'Évêque, above Milot",
+    "fr": "Bonnet-à-l'Évêque, au-dessus de Milot",
+    "ht": "Bonnèt Alevèk, anwo Milo"
+   },
+   "title": {
+    "en": "Lightning",
+    "fr": "La foudre",
+    "ht": "Loraj la"
+   },
+   "lines": [
+    {
+     "en": "At a quarter past four in the afternoon, lightning strikes the top of the fortress and runs to the workshop where shells are made. The fire spreads; the king climbs up with 6,000 guards to fight it.",
+     "fr": "À quatre heures et quart de l'après-midi, la foudre frappe le sommet de la forteresse et court jusqu'à l'atelier des artifices. Le feu se propage ; le roi monte avec 6 000 gardes pour le combattre.",
+     "ht": "A katrè edka nan apremidi, loraj tonbe sou tèt fò a epi l kouri rive nan atelye kote yo fè bonm yo. Dife a gaye; wa a monte ak 6 000 gad pou goumen ak li."
+    },
+    {
+     "en": "The great powder magazines hold, but the buildings in the open burn. Prince Noël, the queen's brother and Duke of Port-de-Paix, is among the dead; his tomb is in the Citadelle.",
+     "fr": "Les grandes poudrières tiennent, mais les bâtiments à découvert brûlent. Le prince Noël, frère de la reine et duc de Port-de-Paix, est parmi les morts ; son tombeau est dans la Citadelle.",
+     "ht": "Gwo depo poud yo kenbe, men batiman ki dekouvri yo boule. Prens Noèl, frè rèn nan ak duk Pòdepè, mouri ladan l; tonm li nan Sitadèl la."
+    }
+   ],
+   "more": [
+    {
+     "en": "The account was written the next day at Sans-Souci by an officer of the garrison and printed in the Curaçaosche Courant on 7 November 1818. A German naturalist later dated the disaster to 1817 and said the whole garrison died: the letter of 1818 corrects both.",
+     "fr": "Le récit a été écrit le lendemain à Sans-Souci par un officier de la garnison et imprimé dans la Curaçaosche Courant du 7 novembre 1818. Un naturaliste allemand a plus tard daté la catastrophe de 1817 et dit que toute la garnison avait péri : la lettre de 1818 corrige les deux.",
+     "ht": "Yon ofisye ganizon an te ekri istwa a nan demen nan Sans-Souci, epi Curaçaosche Courant te enprime l 7 novanm 1818. Yon natiralis alman pita di sa te rive an 1817 epi tout ganizon an te mouri: lèt 1818 la korije toude."
+    }
+   ],
+   "src": [
+    "curacao",
+    "ardouin8",
+    "ispan28"
+   ],
+   "archive": [
+    "citadelle-interior-prichard-1900"
+   ],
+   "credit": {
+    "en": "Image: inside the ruined Citadelle, photograph of 1899 in Prichard, Where Black Rules White (1900).",
+    "fr": "Image : dans la Citadelle en ruine, photographie de 1899 dans Prichard, Where Black Rules White (1900).",
+    "ht": "Imaj: anndan Sitadèl la an ras, foto 1899 nan Prichard, Where Black Rules White (1900)."
+   }
+  },
+  {
+   "art": "cit-08-tomb",
+   "motif": "fort",
+   "mood": "night",
+   "hero": "christophe",
+   "date": {
+    "en": "8 October 1820",
+    "fr": "8 octobre 1820",
+    "ht": "8 oktòb 1820"
+   },
+   "place": {
+    "en": "Sans-Souci, then the Citadelle",
+    "fr": "Sans-Souci, puis la Citadelle",
+    "ht": "Sans-Souci, apre sa Sitadèl la"
+   },
+   "title": {
+    "en": "The king's grave",
+    "fr": "La tombe du roi",
+    "ht": "Tonm wa a"
+   },
+   "lines": [
+    {
+     "en": "On 15 August 1820 a stroke in the church of Limonade leaves the king half paralysed. In October his own army rises against him; on 8 October Henry I shoots himself at his palace of Sans-Souci.",
+     "fr": "Le 15 août 1820, une attaque d'apoplexie dans l'église de Limonade laisse le roi à moitié paralysé. En octobre, sa propre armée se soulève ; le 8 octobre, Henry Ier se tire une balle dans son palais de Sans-Souci.",
+     "ht": "15 out 1820, wa a fè yon kriz nan legliz Limonad, epi mwatye kò l paralize. An oktòb, pwòp lame li leve kont li; 8 oktòb, Anri 1ye tire tèt li nan palè Sans-Souci li a."
+    },
+    {
+     "en": "That night a few loyal officers carry his body up the mountain in a hammock, the queen and the princesses walking behind. He is buried in haste inside the Citadelle, in a pit of lime.",
+     "fr": "Cette nuit-là, quelques officiers fidèles montent son corps dans un hamac, la reine et les princesses à pied derrière. Il est enterré à la hâte dans la Citadelle, dans une fosse de chaux.",
+     "ht": "Nan nwit lan, kèk ofisye fidèl monte kò li nan yon ranmak, rèn nan ak prensès yo dèyè a pye. Yo antere l prese prese anndan Sitadèl la, nan yon twou lacho."
+    }
+   ],
+   "more": [
+    {
+     "en": "The fortress is looted and its treasure carried off. A gravestone was laid on the tomb in 1848; it still stands in the parade ground. The tales of a silver or golden bullet are later legends.",
+     "fr": "La forteresse est pillée et son trésor emporté. Une pierre tombale est posée en 1848 ; elle est toujours sur la place d'armes. Les histoires de balle d'argent ou d'or sont des légendes plus tardives.",
+     "ht": "Yo piye fò a epi yo pote trezò a ale. Yo mete yon wòch tonm sou li an 1848; li toujou la nan plas dam nan. Istwa bal ajan oswa bal lò yo se lejann ki vin pita."
+    }
+   ],
+   "src": [
+    "ardouin8",
+    "ritter",
+    "daut"
+   ],
+   "archive": [
+    "sanssouci-ruins-leger-1907",
+    "citadelle-sign-kaupp-2006",
+    "prince-victor-henry-evans-1816"
+   ],
+   "credit": {
+    "en": "Image: the ruins of Sans-Souci, where the king died, photograph in J. N. Léger, 1907.",
+    "fr": "Image : les ruines de Sans-Souci, où le roi est mort, photographie dans J. N. Léger, 1907.",
+    "ht": "Imaj: ras Sans-Souci, kote wa a mouri, foto nan J. N. Léger, 1907."
+   },
+   "disputed": [
+    5
+   ]
+  },
+  {
+   "art": "cit-09-heritage",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "1842 – today",
+    "fr": "1842 – aujourd'hui",
+    "ht": "1842 – jodi a"
+   },
+   "place": {
+    "en": "Bonnet-à-l'Évêque, above Milot",
+    "fr": "Bonnet-à-l'Évêque, au-dessus de Milot",
+    "ht": "Bonnèt Alevèk, anwo Milo"
+   },
+   "title": {
+    "en": "A symbol of freedom",
+    "fr": "Un symbole de liberté",
+    "ht": "Yon senbòl libète"
+   },
+   "lines": [
+    {
+     "en": "The earthquake of 7 May 1842 cracks almost every vault and wall. Under the republic the fortress has no more use, and it stands empty for more than a century.",
+     "fr": "Le séisme du 7 mai 1842 lézarde presque toutes les voûtes et les murailles. Sous la république, la forteresse n'a plus d'usage et reste vide plus d'un siècle.",
+     "ht": "Tranblemanntè 7 me 1842 la fann prèske tout vout ak miray yo. Anba repiblik la, fò a pa sèvi anyen ankò, epi l rete vid pandan plis pase yon syèk."
+    },
+    {
+     "en": "In 1978 it becomes a national park, and from 1979 ISPAN, led by the architect Albert Mangonès, restores it with UNESCO and the UNDP. In 1982 the Citadelle, Sans-Souci and Ramiers are inscribed as World Heritage: “universal symbols of liberty”, built by people who had freed themselves from slavery.",
+     "fr": "En 1978 elle devient parc national et, dès 1979, l'ISPAN, dirigé par l'architecte Albert Mangonès, la restaure avec l'UNESCO et le PNUD. En 1982, la Citadelle, Sans-Souci et les Ramiers sont inscrits au patrimoine mondial : « symboles universels de liberté », construits par des hommes qui s'étaient libérés de l'esclavage.",
+     "ht": "An 1978 li tounen pak nasyonal, epi depi 1979 ISPAN, achitèk Albert Mangonès alatèt li, restore l ak UNESCO ak PNUD. An 1982, Sitadèl la, Sans-Souci ak Ramye yo antre nan patrimwàn mondyal: « senbòl inivèsèl libète », moun ki te libere tèt yo anba esklavaj te bati yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "Restoration has continued with ISPAN and the World Monuments Fund. The Citadelle is on Haitian banknotes, and each Holy Thursday thousands of pilgrims climb to it.",
+     "fr": "La restauration se poursuit avec l'ISPAN et le World Monuments Fund. La Citadelle figure sur les billets haïtiens, et chaque Jeudi saint des milliers de pèlerins y montent.",
+     "ht": "Restorasyon an ap kontinye ak ISPAN ak World Monuments Fund. Sitadèl la sou biyè ayisyen yo, epi chak Jedi sen plizyè milye pèlren monte ladan l."
+    }
+   ],
+   "src": [
+    "ardouin8",
+    "unesco",
+    "decauna",
+    "mangones"
+   ],
+   "archive": [
+    "citadelle-view-cap-kaupp-2006",
+    "sanssouci-moise-2013",
+    "citadelle-aerial-usarmy-2010"
+   ],
+   "credit": {
+    "en": "Image: the view from the walls towards Cap-Haïtien, photograph by Rémi Kaupp, 2006 (CC BY-SA 2.0).",
+    "fr": "Image : la vue depuis les murs vers le Cap-Haïtien, photographie de Rémi Kaupp, 2006 (CC BY-SA 2.0).",
+    "ht": "Imaj: sa ou wè soti sou miray yo bò Kap Ayisyen, foto Rémi Kaupp, 2006 (CC BY-SA 2.0)."
+   }
+  }
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "1804 or 1805?",
+    "fr": "1804 ou 1805 ?",
+    "ht": "1804 oswa 1805?"
+   },
+   "note": {
+    "en": "Madiou and Ardouin say work began in the first months of 1804; Dessalines' order to fortify the heights is dated 9 April 1804. “1805”, common online, has no period source.",
+    "fr": "Madiou et Ardouin disent que les travaux commencent dans les premiers mois de 1804 ; l'ordre de Dessalines de fortifier les hauteurs date du 9 avril 1804. « 1805 », fréquent en ligne, n'a pas de source d'époque.",
+    "ht": "Madiou ak Ardouin di travay la kòmanse nan premye mwa 1804 yo; lòd Desalin pou fòtifye wotè yo date 9 avril 1804. « 1805 » ou jwenn souvan sou entènèt la pa gen sous epòk la."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many workers, how many dead?",
+    "fr": "Combien d'ouvriers, combien de morts ?",
+    "ht": "Konbyen travayè, konbyen mò?"
+   },
+   "note": {
+    "en": "No count exists. Ardouin (hostile to the king) reports eyewitnesses estimating 20,000 dead; Madiou says several hundred in the early years; ISPAN estimates 10,000–20,000 workers. Forced labour and a heavy toll are well attested; the numbers are not.",
+    "fr": "Aucun décompte n'existe. Ardouin (hostile au roi) rapporte des témoins évaluant les morts à 20 000 ; Madiou parle de plusieurs centaines les premières années ; l'ISPAN estime 10 000 à 20 000 ouvriers. Le travail forcé et un lourd bilan sont bien attestés ; les chiffres ne le sont pas.",
+    "ht": "Pa gen okenn kont. Ardouin (ki te kont wa a) di temwen te estime 20 000 mò; Madiou pale de plizyè santèn nan premye ane yo; ISPAN estime 10 000 a 20 000 travayè. Travay fòse ak anpil mò byen pwouve; chif yo pa pwouve."
+   }
+  },
+  {
+   "claim": {
+    "en": "Blood in the mortar",
+    "fr": "Du sang dans le mortier",
+    "ht": "San nan mòtye a"
+   },
+   "note": {
+    "en": "Alejo Carpentier's novel The Kingdom of This World (1949) has bulls slaughtered for their blood; guides tell of workers' blood. The documented binder is lime mortar.",
+    "fr": "Le roman d'Alejo Carpentier Le Royaume de ce monde (1949) fait abattre des taureaux pour leur sang ; les guides parlent du sang des ouvriers. Le liant documenté est un mortier de chaux.",
+    "ht": "Woman Alejo Carpentier, Wayòm monn sa a (1949), fè touye towo pou san yo; gid yo pale de san travayè yo. Sa ki kenbe wòch yo, dapre dokiman yo, se mòtye lacho."
+   }
+  },
+  {
+   "claim": {
+    "en": "365 cannons",
+    "fr": "365 canons",
+    "ht": "365 kanon"
+   },
+   "note": {
+    "en": "“One for each day of the year” comes from a 1928 popular biography. The restorers' inventory gives about 163 pieces.",
+    "fr": "« Un pour chaque jour de l'année » vient d'une biographie romancée de 1928. L'inventaire des restaurateurs donne environ 163 pièces.",
+    "ht": "« Youn pou chak jou nan ane a » soti nan yon biyografi womanse 1928. Envantè moun ki restore l yo bay anviwon 163 pyès."
+   }
+  },
+  {
+   "claim": {
+    "en": "Henri Barré or Henri Besse?",
+    "fr": "Henri Barré ou Henri Besse ?",
+    "ht": "Henri Barré oswa Henri Besse?"
+   },
+   "note": {
+    "en": "The 19th-century historians name Henri Barré; ISPAN's archival study (2021) identifies Jean-Étienne Barré, with General Martial Besse from 1807. “Henri Besse” first appears in 1928.",
+    "fr": "Les historiens du XIXe siècle nomment Henri Barré ; l'étude d'archives de l'ISPAN (2021) identifie Jean-Étienne Barré, avec le général Martial Besse à partir de 1807. « Henri Besse » apparaît en 1928.",
+    "ht": "Istoryen syèk 19yèm yo bay non Henri Barré; etid achiv ISPAN (2021) idantifye Jean-Étienne Barré, ak jeneral Martial Besse apati 1807. « Henri Besse » parèt an 1928."
+   }
+  },
+  {
+   "claim": {
+    "en": "Soldiers marching off the walls",
+    "fr": "Des soldats précipités des murailles",
+    "ht": "Sòlda ki sote sou miray yo"
+   },
+   "note": {
+    "en": "The story of soldiers ordered to march off the parapet to prove their loyalty has no early source. Ardouin, a hostile witness, says some victims were thrown into the ravine; it remains unverified.",
+    "fr": "L'histoire de soldats sommés de marcher dans le vide pour prouver leur loyauté n'a aucune source ancienne. Ardouin, témoin hostile, dit que des victimes furent jetées dans le ravin ; rien n'est vérifié.",
+    "ht": "Istwa sòlda yo te bay lòd mache tonbe nan vid pou montre yo fidèl la pa gen okenn ansyen sous. Ardouin, yon temwen ki te kont wa a, di yo te jete kèk viktim nan ravin nan; anyen pa verifye."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "madiou",
+   "short": "Madiou, 1848",
+   "label": "Thomas Madiou, Histoire d'Haïti, vol. 3 (Port-au-Prince, 1848), pp. 145–148, 165",
+   "url": "https://archive.org/details/histoiredhaiti03madi/page/146"
+  },
+  {
+   "id": "ardouin6",
+   "short": "Ardouin, vol. 6",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 6, p. 84, note 2",
+   "url": "https://archive.org/details/tudessurlhisto06ardo"
+  },
+  {
+   "id": "ardouin8",
+   "short": "Ardouin, vol. 8",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 8, pp. 380, 451–452, 458–460",
+   "url": "https://archive.org/details/tudessurlhisto08ardo"
+  },
+  {
+   "id": "unesco",
+   "short": "UNESCO",
+   "label": "UNESCO World Heritage Centre, National History Park – Citadel, Sans Souci, Ramiers (inscribed 1982), and the ICOMOS evaluation no. 180",
+   "url": "https://whc.unesco.org/en/list/180/"
+  },
+  {
+   "id": "ispan14",
+   "short": "ISPAN no. 14",
+   "label": "ISPAN, Bulletin de l'ISPAN no. 14 (July 2010), “La formidable artillerie de la Citadelle Henry”",
+   "url": "https://web.archive.org/web/20231220143010/http://www.lacult.unesco.org/docc/BULLETIN_DE_LISPAN_No_14.pdf"
+  },
+  {
+   "id": "ispan28",
+   "short": "ISPAN no. 28",
+   "label": "ISPAN, Bulletin de l'ISPAN no. 28 (September 2011), “La Citadelle Henry”",
+   "url": "https://web.archive.org/web/20260615061209/https://ispan.gouv.ht/wp-content/uploads/2022/10/BULLETIN-DE-LISPAN-No-28-WEB-recto1.pdf"
+  },
+  {
+   "id": "ispan43",
+   "short": "Delatour, ISPAN 2021",
+   "label": "Patrick Delatour, “Qui est l'architecte de la Citadelle Henry ?”, Bulletin de l'ISPAN no. 43 (April 2021)",
+   "url": "https://web.archive.org/web/20260804062047/https://www.ispan.gouv.ht/wp-content/uploads/2022/10/BULLETIN-DE-LISPAN-No-43-1.pdf"
+  },
+  {
+   "id": "decauna",
+   "short": "de Cauna, 2023",
+   "label": "Jacques de Cauna, “Préserver pour transmettre et faire vivre : la Citadelle Laferrière”, Leaves no. 15 (Université Bordeaux Montaigne, 2023)",
+   "url": "https://revues.u-bordeaux-montaigne.fr/leaves/article/view/23"
+  },
+  {
+   "id": "mackenzie1",
+   "short": "Mackenzie, 1830",
+   "label": "Charles Mackenzie, Notes on Haiti, made during a residence in that republic, vol. 1 (London, 1830), pp. 169–181",
+   "url": "https://archive.org/details/notesonhaitimade01mack/page/176"
+  },
+  {
+   "id": "mackenzie2",
+   "short": "Mackenzie, vol. 2",
+   "label": "Charles Mackenzie, Notes on Haiti, vol. 2 (London, 1830), pp. 147–151 and appendix F, p. 215",
+   "url": "https://archive.org/details/notesonhaitimade02mack"
+  },
+  {
+   "id": "curacao",
+   "short": "Curaçaosche Courant, 1818",
+   "label": "“Disaster at Cape Henry (Hayti)”, letter from Sans-Souci dated 26 August, Curaçaosche Courant, 7 November 1818",
+   "url": "https://archive.org/details/KB-DIG-CURACAOSCHE-COURANT-1818-11-07"
+  },
+  {
+   "id": "ritter",
+   "short": "Ritter, 1836",
+   "label": "Karl Ritter, Naturhistorische Reise nach der westindischen Insel Hayti (Stuttgart, 1836), pp. 62, 80–81",
+   "url": "https://archive.org/details/naturhistorische00ritt/page/80"
+  },
+  {
+   "id": "haytian",
+   "short": "Haytian Papers, 1816",
+   "label": "Prince Saunders (ed.), Haytian Papers (London, 1816), pp. 79–81",
+   "url": "https://archive.org/details/haytianpaperscol00henr/page/79"
+  },
+  {
+   "id": "vastey1814",
+   "short": "Vastey, 1814",
+   "label": "Baron de Vastey, Le Système colonial dévoilé (Cap-Henry, 1814); and Essai sur les causes de la révolution (1819), pp. 282–283",
+   "url": "https://archive.org/details/lesystemecolonia00vast"
+  },
+  {
+   "id": "daut",
+   "short": "Daut, 2025",
+   "label": "Marlene L. Daut, The First and Last King of Haiti (Knopf, 2025); excerpt “The Other King Henry”, Literary Hub, 22 September 2025",
+   "url": "https://canada-haiti.ca/content/other-king-henry-many-afterlives-haitis-misunderstood-henry-christophe"
+  },
+  {
+   "id": "mangones",
+   "short": "F. Mangonès, 1992",
+   "label": "Frédérick Mangonès, “The Citadel as Site of Haitian Memory”, Callaloo 15:3 (1992), pp. 857–861",
+   "url": "https://www.jstor.org/stable/2932029"
+  },
+  {
+   "id": "candler",
+   "short": "Candler, 1842",
+   "label": "John Candler, Brief Notices of Hayti (London, 1842), pp. 28–33",
+   "url": "https://archive.org/details/briefnoticesofha00cand/page/32"
+  }
+ ]
+}

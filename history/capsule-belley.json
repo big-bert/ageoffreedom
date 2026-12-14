@@ -1,0 +1,531 @@
+{
+ "id": "belley",
+ "years": "1747–1805",
+ "from": 1747,
+ "to": 1805,
+ "chapter": "3",
+ "icon": "quill",
+ "title": {
+  "en": "Belley: From Gorée to the Convention",
+  "fr": "Belley : de Gorée à la Convention",
+  "ht": "Belley: soti Gore rive nan Konvansyon an"
+ },
+ "teaser": {
+  "en": "Jean-Baptiste Belley, born on Gorée by his own account and enslaved in Saint-Domingue, became the first Black deputy in a French assembly, the day before slavery was abolished.",
+  "fr": "Jean-Baptiste Belley, né à Gorée selon ses dires et esclave à Saint-Domingue, devient le premier député noir d'une assemblée française, la veille de l'abolition de l'esclavage.",
+  "ht": "Jan-Batis Bele, ki fèt Gore dapre sa li di e ki te esklav Sendomeng, vin premye depite nwa nan yon asanble fransè, jou anvan yo aboli esklavaj."
+ },
+ "heroes": [
+  "belley",
+  "toussaint"
+ ],
+ "slides": [
+  {
+   "art": "bel-01-goree",
+   "motif": "fleet",
+   "mood": "dawn",
+   "date": {
+    "en": "Around 1747",
+    "fr": "Vers 1747",
+    "ht": "Anviwon 1747"
+   },
+   "place": {
+    "en": "Gorée, off Cap-Vert (Senegal)",
+    "fr": "Gorée, au large du Cap-Vert (Sénégal)",
+    "ht": "Gore, bò Kap-Vè (Senegal)"
+   },
+   "title": {
+    "en": "Born on Gorée",
+    "fr": "Né à Gorée",
+    "ht": "Li fèt Gore"
+   },
+   "lines": [
+    {
+     "en": "By his own account, Jean-Baptiste Belley was born around 1747 on Gorée, a small island off the coast of Senegal. Gorée is then a French trading post of the slave trade.",
+     "fr": "Selon ses propres dires, Jean-Baptiste Belley est né vers 1747 à Gorée, une petite île au large du Sénégal. Gorée est alors un comptoir français de la traite.",
+     "ht": "Dapre sa li menm li di, Jan-Batis Bele fèt anviwon 1747 Gore, yon ti zile bò kòt Senegal. Lè sa a, Gore se yon kontwa fransè pou trèt esklav."
+    },
+    {
+     "en": "Still a small child, he is carried across the Atlantic and sold in Saint-Domingue.",
+     "fr": "Encore tout enfant, il est emmené de l'autre côté de l'Atlantique et vendu à Saint-Domingue.",
+     "ht": "Tou piti toujou, yo fè l travèse Atlantik la epi yo vann li Sendomeng."
+    }
+   ],
+   "more": [
+    {
+     "en": "In 1795 Belley declared that he was born on Gorée and had lived 46 years at Cap-Français. His death record of 1805 says he was born at Léogâne, in Saint-Domingue: historians still weigh the two.",
+     "fr": "En 1795, Belley déclare être né à Gorée et avoir vécu 46 ans au Cap-Français. Son acte de décès de 1805 le dit natif de Léogâne, à Saint-Domingue : les historiens pèsent encore les deux.",
+     "ht": "An 1795, Bele deklare li fèt Gore e li viv 46 an Okap. Batistè lanmò li an 1805 di li fèt Leyogàn, Sendomeng: istoryen yo toujou ap peze de vèsyon yo."
+    },
+    {
+     "en": "Gorée is a UNESCO World Heritage site (1978) and a place of memory of the slave trade. How many captives left from the island itself is debated: estimates for the 18th century run from tens of thousands to over 100,000, far fewer than the millions once claimed.",
+     "fr": "Gorée est inscrite au patrimoine mondial de l'UNESCO (1978) et c'est un lieu de mémoire de la traite. Le nombre de captifs partis de l'île même est débattu : pour le XVIIIe siècle, les estimations vont de quelques dizaines de milliers à plus de 100 000, bien moins que les millions parfois avancés.",
+     "ht": "Gore sou lis eritaj mondyal UNESCO (1978) e se yon kote memwa trèt la. Kantite kaptif ki te pati sou zile a menm, se yon deba: pou 18yèm syèk la, estimasyon yo soti kèk dizèn milye rive plis pase 100 000, pi piti anpil pase milyon yo te konn di."
+    }
+   ],
+   "archive": [
+    "goree-plan-compagnon-1747",
+    "goree-door-of-no-return-2005",
+    "goree-aerial-2008"
+   ],
+   "credit": {
+    "en": "Image: bird's-eye plan of Gorée, after Compagnon, 1747 (Koninklijke Bibliotheek).",
+    "fr": "Image : plan de Gorée à vol d'oiseau, d'après Compagnon, 1747 (Koninklijke Bibliotheek).",
+    "ht": "Imaj: plan Gore jan zwazo wè l, apre Compagnon, 1747 (Koninklijke Bibliotheek)."
+   },
+   "src": [
+    "albiges",
+    "frwiki",
+    "unesco",
+    "curtin"
+   ]
+  },
+  {
+   "art": "bel-02-cap",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "1777",
+    "fr": "1777",
+    "ht": "1777"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Free by his own work",
+    "fr": "Libre par son travail",
+    "ht": "Lib pa travay li"
+   },
+   "lines": [
+    {
+     "en": "In Le Cap he becomes a wigmaker. In 1777 the parish registers call him a free Black man, nicknamed “Timbazé”.",
+     "fr": "Au Cap, il devient perruquier. En 1777, les registres paroissiaux le disent « nègre libre », surnommé « Timbazé ».",
+     "ht": "Okap, li vin pèrikye. An 1777, rejis pawas yo di li se yon « nèg lib », yo rele l « Timbazé »."
+    },
+    {
+     "en": "How he won his freedom is not recorded. He told the Convention he was free “by his own industry”; the historian Thomas Madiou says he bought it with his earnings.",
+     "fr": "Comment il a obtenu sa liberté n'est pas consigné. Il dira à la Convention être libre « par son industrie » ; l'historien Thomas Madiou écrit qu'il l'a achetée avec ses gains.",
+     "ht": "Pa gen papye ki di kijan li te vin lib. Li di Konvansyon an li lib « pa travay li »; istoryen Thomas Madiou ekri li te achte libète l ak lajan li te fè."
+    }
+   ],
+   "more": [
+    {
+     "en": "Like many free men of colour of his time, he owned slaves himself: the registers show him buying a woman named Fanchonette in 1780 and selling a man named Laurore in 1787.",
+     "fr": "Comme beaucoup de libres de couleur de son temps, il possédait lui-même des esclaves : les registres le montrent achetant une femme nommée Fanchonette en 1780 et vendant un homme nommé Laurore en 1787.",
+     "ht": "Tankou anpil moun lib koulè nan epòk li, li menm tou te gen esklav: rejis yo montre l achte yon fanm yo rele Fanchonette an 1780 epi vann yon nonm yo rele Laurore an 1787."
+    }
+   ],
+   "archive": [
+    "rainsford-plan-cape-francois-1805"
+   ],
+   "credit": {
+    "en": "Image: plan of Cap-Français in Rainsford, An Historical Account of the Black Empire of Hayti (London, 1805).",
+    "fr": "Image : plan du Cap-Français dans Rainsford, An Historical Account of the Black Empire of Hayti (Londres, 1805).",
+    "ht": "Imaj: plan Okap nan Rainsford, An Historical Account of the Black Empire of Hayti (Lonn, 1805)."
+   },
+   "src": [
+    "frwiki",
+    "albiges"
+   ]
+  },
+  {
+   "art": "bel-03-savannah",
+   "motif": "march",
+   "mood": "dusk",
+   "date": {
+    "en": "October 1779",
+    "fr": "Octobre 1779",
+    "ht": "Oktòb 1779"
+   },
+   "place": {
+    "en": "Savannah, Georgia",
+    "fr": "Savannah, Géorgie",
+    "ht": "Savannah, Jòji"
+   },
+   "title": {
+    "en": "For American independence",
+    "fr": "Pour l'indépendance américaine",
+    "ht": "Pou endepandans ameriken an"
+   },
+   "lines": [
+    {
+     "en": "France goes to war beside the American rebels. In 1779 more than 500 free men of colour from Saint-Domingue, the Chasseurs-Volontaires, sail to besiege the British in Savannah.",
+     "fr": "La France entre en guerre aux côtés des insurgés américains. En 1779, plus de 500 libres de couleur de Saint-Domingue, les Chasseurs-Volontaires, partent assiéger les Britanniques à Savannah.",
+     "ht": "Lafrans antre nan lagè bò kote rebèl ameriken yo. An 1779, plis pase 500 moun lib koulè Sendomeng, Chasè-Volontè yo, ale fè syèj Britanik yo Savannah."
+    },
+    {
+     "en": "Belley is said to be among them: his name is carved on the monument Savannah raised to them in 2007. From 1781 the registers of Le Cap call him “Mars”, an officer of the free Black militia.",
+     "fr": "Belley aurait été du nombre : son nom est gravé sur le monument que Savannah leur a élevé en 2007. Dès 1781, les registres du Cap l'appellent « Mars », officier de la milice des libres noirs.",
+     "ht": "Yo di Bele te ladan yo: non l grave sou moniman Savannah te monte pou yo an 2007. Depi 1781, rejis Okap yo rele l « Mars », ofisye nan milis nwa lib yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "No muster roll naming him has been published: the Fondation pour la mémoire de l'esclavage gives his presence at Savannah as fact, other historians as likely. By tradition, Henri Christophe also served there; André Rigaud and Louis-Jacques Beauvais did.",
+     "fr": "Aucun rôle d'engagés à son nom n'a été publié : la Fondation pour la mémoire de l'esclavage tient sa présence à Savannah pour acquise, d'autres historiens pour probable. Selon la tradition, Henri Christophe y servit aussi ; André Rigaud et Louis-Jacques Beauvais en furent.",
+     "ht": "Pa gen okenn lis sòlda ak non l ki pibliye: Fondasyon pou memwa esklavaj la di li te la vre, lòt istoryen di se pwobab. Dapre tradisyon an, Anri Kristòf te la tou; Andre Rigo ak Lwi-Jak Bovè te ladan l."
+    }
+   ],
+   "archive": [
+    "savannah-siege-ozanne-1779"
+   ],
+   "credit": {
+    "en": "Image: manuscript map of the siege of Savannah by Pierre Ozanne, 1779 (Library of Congress).",
+    "fr": "Image : carte manuscrite du siège de Savannah par Pierre Ozanne, 1779 (Library of Congress).",
+    "ht": "Imaj: kat siyè Savannah Pierre Ozanne fè alamen, 1779 (Library of Congress)."
+   },
+   "src": [
+    "fme",
+    "hmdb",
+    "frwiki"
+   ]
+  },
+  {
+   "art": "bel-04-le-cap-1793",
+   "motif": "fire",
+   "mood": "fire",
+   "date": {
+    "en": "20–21 June 1793",
+    "fr": "20-21 juin 1793",
+    "ht": "20-21 jen 1793"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Six wounds",
+    "fr": "Six blessures",
+    "ht": "Sis blesi"
+   },
+   "lines": [
+    {
+     "en": "Civil war in Le Cap: Governor Galbaud turns his sailors against the commissioners of the Republic, Sonthonax and Polverel. Captain Belley fights for the commissioners and is wounded six times. The town burns.",
+     "fr": "Guerre civile au Cap : le gouverneur Galbaud lance ses marins contre les commissaires de la République, Sonthonax et Polverel. Le capitaine Belley se bat pour les commissaires et reçoit six blessures. La ville brûle.",
+     "ht": "Lagè sivil Okap: gouvènè Galbaud lage maren l yo sou komisè Repiblik la, Sonthonax ak Polverel. Kapitèn Bele goumen pou komisè yo, li pran sis blesi. Vil la boule."
+    },
+    {
+     "en": "To win, the commissioners promise freedom to the enslaved who fight for the Republic. On 29 August Sonthonax proclaims the abolition of slavery in the North.",
+     "fr": "Pour l'emporter, les commissaires promettent la liberté aux esclaves qui combattent pour la République. Le 29 août, Sonthonax proclame l'abolition de l'esclavage dans le Nord.",
+     "ht": "Pou yo genyen, komisè yo pwomèt libète bay esklav ki goumen pou Repiblik la. 29 out, Sonthonax pwoklame abolisyon esklavaj nan Nò."
+    }
+   ],
+   "src": [
+    "albiges",
+    "frwiki"
+   ]
+  },
+  {
+   "art": "bel-05-convention",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "24 Sept 1793 – 3 Feb 1794",
+    "fr": "24 sept. 1793 – 3 févr. 1794",
+    "ht": "24 sept 1793 – 3 fevriye 1794"
+   },
+   "place": {
+    "en": "Le Cap, Philadelphia, Paris",
+    "fr": "Le Cap, Philadelphie, Paris",
+    "ht": "Okap, Filadèlfi, Pari"
+   },
+   "title": {
+    "en": "“A Black, a yellow, a white”",
+    "fr": "« Un noir, un jaune, un blanc »",
+    "ht": "« Yon nwa, yon jòn, yon blan »"
+   },
+   "lines": [
+    {
+     "en": "Le Cap elects three deputies to the Convention: Belley, who is Black, Jean-Baptiste Mills, of mixed race, and Louis Dufay, who is white. In Philadelphia colonists hold a dagger to Belley's chest to tear off his tricolour cockade.",
+     "fr": "Le Cap élit trois députés à la Convention : Belley, qui est noir, Jean-Baptiste Mills, métis, et Louis Dufay, qui est blanc. À Philadelphie, des colons lui mettent un poignard sur la poitrine pour lui arracher sa cocarde tricolore.",
+     "ht": "Okap eli twa depite pou Konvansyon an: Bele, ki nwa, Jan-Batis Mills, ki milat, ak Lwi Difay, ki blan. Filadèlfi, kolon mete yon ponya sou lestomak Bele pou rache kokad tri-koulè l la."
+    },
+    {
+     "en": "In Paris the colonists' lobby has Mills and Dufay arrested; Belley, missed because the warrant names “Mars Belley”, gets them freed. On 3 February 1794 the three take their seats. “A Black, a yellow, a white,” a deputy calls out, and the president gives them the fraternal embrace.",
+     "fr": "À Paris, le lobby colon fait arrêter Mills et Dufay ; Belley, épargné parce que le mandat porte « Mars Belley », obtient leur libération. Le 3 février 1794, les trois prennent place. « Un noir, un jaune, un blanc », lance un député, et le président leur donne l'accolade fraternelle.",
+     "ht": "Pari, lobi kolon yo fè arete Mills ak Difay; Bele chape paske manda a di « Mars Belley », epi li fè yo libere. 3 fevriye 1794, twa yo chita. « Yon nwa, yon jòn, yon blan », yon depite rele, epi prezidan an ba yo akolad fratènèl la."
+    }
+   ],
+   "more": [
+    {
+     "en": "“Yellow” is the period's word for a man of mixed race. Belley is the first Black deputy to sit in a French assembly.",
+     "fr": "« Jaune » est le mot de l'époque pour un métis. Belley est le premier député noir à siéger dans une assemblée française.",
+     "ht": "« Jòn » se mo epòk la pou yon milat. Bele se premye depite nwa ki chita nan yon asanble fransè."
+    }
+   ],
+   "archive": [
+    "belley-mills-lesueur-c1795",
+    "abolition-convention-monsiau-1794"
+   ],
+   "credit": {
+    "en": "Image: Black citizens before the Convention, drawing attributed to Monsiau, c. 1794 (Musée Carnavalet). An allegory.",
+    "fr": "Image : des citoyens noirs devant la Convention, dessin attribué à Monsiau, vers 1794 (musée Carnavalet). Une allégorie.",
+    "ht": "Imaj: sitwayen nwa devan Konvansyon an, desen yo di se Monsiau ki fè l, anviwon 1794 (mize Carnavalet). Se yon alegori."
+   },
+   "src": [
+    "ap3",
+    "frwiki"
+   ]
+  },
+  {
+   "art": "bel-06-decree",
+   "motif": "flag",
+   "mood": "dawn",
+   "date": {
+    "en": "4 February 1794",
+    "fr": "4 février 1794",
+    "ht": "4 fevriye 1794"
+   },
+   "place": {
+    "en": "Paris, the National Convention",
+    "fr": "Paris, la Convention nationale",
+    "ht": "Pari, Konvansyon nasyonal la"
+   },
+   "title": {
+    "en": "16 Pluviôse Year II",
+    "fr": "16 pluviôse an II",
+    "ht": "16 Pliyvyoz ane II"
+   },
+   "lines": [
+    {
+     "en": "The next day Dufay speaks for the colony and tells of Belley in Philadelphia. The Convention abolishes slavery in all the French colonies, by acclamation.",
+     "fr": "Le lendemain, Dufay parle au nom de la colonie et raconte Belley à Philadelphie. La Convention abolit l'esclavage dans toutes les colonies françaises, par acclamation.",
+     "ht": "Nan demen, Difay pale pou koloni an epi li rakonte sa ki te rive Bele Filadèlfi. Konvansyon an aboli esklavaj nan tout koloni fransè yo, tout moun ap aplodi."
+    },
+    {
+     "en": "A freedom won by the insurgents of Saint-Domingue becomes the law of the Republic. In the gallery, a woman of colour faints for joy.",
+     "fr": "Une liberté conquise par les insurgés de Saint-Domingue devient la loi de la République. Dans les tribunes, une citoyenne de couleur s'évanouit de joie.",
+     "ht": "Yon libète ensije Sendomeng yo te goumen pou li vin lalwa Repiblik la. Nan tribin yo, yon sitwayèn koulè endispoze tank li kontan."
+    }
+   ],
+   "more": [
+    {
+     "en": "The decree: “The National Convention declares the slavery of the negroes abolished in all the colonies; in consequence it decrees that all men, without distinction of colour, living in the colonies, are French citizens and enjoy all the rights guaranteed by the Constitution.” In 1802 Bonaparte restores it in Guadeloupe.",
+     "fr": "Le décret : « La Convention nationale déclare aboli l'esclavage des nègres dans toutes les colonies ; en conséquence, elle décrète que tous les hommes, sans distinction de couleur, domiciliés dans les colonies, sont citoyens français et jouiront de tous les droits assurés par la Constitution. » En 1802, Bonaparte le rétablit en Guadeloupe.",
+     "ht": "Dekrè a: « Konvansyon nasyonal la deklare esklavaj nèg yo aboli nan tout koloni yo; kidonk li dekrete tout moun, san distenksyon koulè, ki rete nan koloni yo, se sitwayen fransè e y ap jwi tout dwa Konstitisyon an garanti. » An 1802, Bonapat remete l Gwadloup."
+    }
+   ],
+   "archive": [
+    "abolition-decree-1794"
+   ],
+   "credit": {
+    "en": "Image: certified copy of the decree of 16 Pluviôse Year II (Archives nationales, BB/34/1/58).",
+    "fr": "Image : expédition du décret du 16 pluviôse an II (Archives nationales, BB/34/1/58).",
+    "ht": "Imaj: kopi dekrè 16 Pliyvyoz ane II a (Archives nationales, BB/34/1/58)."
+   },
+   "src": [
+    "ap4",
+    "frwiki"
+   ]
+  },
+  {
+   "art": "bel-07-portrait",
+   "motif": "flag",
+   "mood": "dusk",
+   "hero": "belley",
+   "date": {
+    "en": "1797",
+    "fr": "1797",
+    "ht": "1797"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Pari"
+   },
+   "title": {
+    "en": "The portrait",
+    "fr": "Le portrait",
+    "ht": "Pòtrè a"
+   },
+   "lines": [
+    {
+     "en": "Belley sits in the Convention, then the Council of Five Hundred, until 1797. Against the colonists' lobby he writes a pamphlet, Le Bout d'oreille des colons (1794).",
+     "fr": "Belley siège à la Convention puis au Conseil des Cinq-Cents jusqu'en 1797. Contre le lobby colon, il publie un pamphlet, Le Bout d'oreille des colons (1794).",
+     "ht": "Bele chita nan Konvansyon an, apre sa nan Konsèy Senksan an, jiska 1797. Kont lobi kolon yo, li pibliye yon ti liv, Le Bout d'oreille des colons (1794)."
+    },
+    {
+     "en": "Girodet paints him leaning on a bust of the abbé Raynal, whose history of the colonies had foretold a Black avenger. It is his only known likeness.",
+     "fr": "Girodet le peint appuyé sur un buste de l'abbé Raynal, dont l'histoire des colonies annonçait un vengeur noir. C'est son seul portrait connu.",
+     "ht": "Jirode pentire l apiye sou yon bis abbé Raynal, ki te anonse nan istwa koloni l lan yon nwa ki t ap vin tire revanj. Se sèl pòtrè yo konnen ki gen figi l."
+    }
+   ],
+   "archive": [
+    "belley-girodet-1797"
+   ],
+   "credit": {
+    "en": "Image: Anne-Louis Girodet, Portrait of citizen Belley, 1797 (Versailles), detail.",
+    "fr": "Image : Anne-Louis Girodet, Portrait du citoyen Belley, 1797 (Versailles), détail.",
+    "ht": "Imaj: Anne-Louis Girodet, Pòtrè sitwayen Bele, 1797 (Vèsay), detay."
+   },
+   "src": [
+    "girodet",
+    "bout",
+    "albiges"
+   ]
+  },
+  {
+   "art": "bel-08-belle-ile",
+   "motif": "cell",
+   "mood": "night",
+   "date": {
+    "en": "1802 – 6 August 1805",
+    "fr": "1802 – 6 août 1805",
+    "ht": "1802 – 6 out 1805"
+   },
+   "place": {
+    "en": "Belle-Île-en-Mer, Brittany",
+    "fr": "Belle-Île-en-Mer, Bretagne",
+    "ht": "Bèl-Il-an-Mè, Bretay"
+   },
+   "title": {
+    "en": "Prisoner of Belle-Île",
+    "fr": "Prisonnier de Belle-Île",
+    "ht": "Prizonye Bèl-Il"
+   },
+   "lines": [
+    {
+     "en": "In 1802 Belley sails home with Leclerc's expedition as an officer of the gendarmerie. Bonaparte's secret orders say no Black officer above the rank of captain is to stay on the island.",
+     "fr": "En 1802, Belley repart avec l'expédition Leclerc comme officier de gendarmerie. Les instructions secrètes de Bonaparte : aucun Noir ayant eu un grade au-dessus de capitaine ne doit rester dans l'île.",
+     "ht": "An 1802, Bele tounen ak ekspedisyon Leklè a kòm ofisye jandamri. Lòd sekrè Bonapat yo: okenn Nwa ki te gen grad pi wo pase kapitèn pa dwe rete sou zile a."
+    },
+    {
+     "en": "Arrested in April, he is shipped to France and held in the citadel of Le Palais, on Belle-Île, where Toussaint Louverture's son Placide is also held. He dies there on 6 August 1805.",
+     "fr": "Arrêté en avril, il est renvoyé en France et enfermé dans la citadelle du Palais, à Belle-Île, où est aussi détenu Placide, le fils de Toussaint Louverture. Il y meurt le 6 août 1805.",
+     "ht": "Yo arete l an avril, yo voye l an Frans epi yo fèmen l nan sitadèl Le Palais, Bèl-Il, kote Plasid, pitit Tousen Louvèti, te prizonye tou. Li mouri la 6 out 1805."
+    }
+   ],
+   "more": [
+    {
+     "en": "On 2 December 2026 a copy of Girodet's portrait was hung at the entrance of the chamber of the French National Assembly. A street in Basse-Terre (Guadeloupe) and a square in Pantin bear his name.",
+     "fr": "Le 2 décembre 2026, une reproduction du portrait de Girodet a été accrochée à l'entrée de l'hémicycle de l'Assemblée nationale. Une rue de Basse-Terre (Guadeloupe) et une place de Pantin portent son nom.",
+     "ht": "2 desanm 2026, yo kwoke yon kopi pòtrè Jirode a nan antre sal Asanble nasyonal fransè a. Yon ri Bastè (Gwadloup) ak yon plas Panten pote non l."
+    }
+   ],
+   "archive": [
+    "belle-ile-citadelle-le-palais-2015"
+   ],
+   "credit": {
+    "en": "Image: the citadel of Le Palais, Belle-Île, photograph by Franck-fnba, 2015 (CC BY-SA 4.0).",
+    "fr": "Image : la citadelle du Palais, Belle-Île, photographie de Franck-fnba, 2015 (CC BY-SA 4.0).",
+    "ht": "Imaj: sitadèl Le Palais, Bèl-Il, foto Franck-fnba, 2015 (CC BY-SA 4.0)."
+   },
+   "src": [
+    "albiges",
+    "fme",
+    "frwiki",
+    "la1ere"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "Born on Gorée, or in Saint-Domingue?",
+    "fr": "Né à Gorée, ou à Saint-Domingue ?",
+    "ht": "Li fèt Gore, oswa Sendomeng?"
+   },
+   "note": {
+    "en": "Belley himself declared Gorée in 1795; his death record of 1805 says Léogâne. Gorée rests on his own word, which most historians accept.",
+    "fr": "Belley a lui-même déclaré Gorée en 1795 ; son acte de décès de 1805 dit Léogâne. Gorée repose sur sa propre parole, que la plupart des historiens retiennent.",
+    "ht": "Bele menm te deklare Gore an 1795; batistè lanmò li an 1805 di Leyogàn. Gore chita sou pwòp pawòl li, e pifò istoryen asepte l."
+   }
+  },
+  {
+   "claim": {
+    "en": "Was he at Savannah?",
+    "fr": "Était-il à Savannah ?",
+    "ht": "Èske li te Savannah?"
+   },
+   "note": {
+    "en": "Likely, not proven: no published muster roll names him. The monument in Savannah lists him; the nickname “Mars”, often said to come from that campaign, is recorded from 1781.",
+    "fr": "Probable, non prouvé : aucun rôle publié ne le nomme. Le monument de Savannah le cite ; le surnom « Mars », souvent rattaché à cette campagne, est attesté dès 1781.",
+    "ht": "Pwobab, men pa pwouve: okenn lis pibliye pa gen non l. Moniman Savannah lan site l; tinon « Mars », yo souvan di ki soti nan kanpay sa a, parèt depi 1781."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many captives left from Gorée?",
+    "fr": "Combien de captifs sont partis de Gorée ?",
+    "ht": "Konbyen kaptif ki te pati Gore?"
+   },
+   "note": {
+    "en": "Philip Curtin estimated a few hundred a year at most; other counts reach some 100,000 for the 18th century; the Maison des Esclaves once spoke of millions. Gorée's weight as a place of memory does not depend on the figure.",
+    "fr": "Philip Curtin estimait quelques centaines par an au plus ; d'autres décomptes atteignent quelque 100 000 pour le XVIIIe siècle ; la Maison des Esclaves a parlé de millions. Le poids de Gorée comme lieu de mémoire ne dépend pas du chiffre.",
+    "ht": "Philip Curtin te estime kèk santèn pa ane pou pi plis; lòt kalkil rive anviwon 100 000 pou 18yèm syèk la; Kay Esklav yo te konn pale de milyon. Enpòtans Gore kòm kote memwa pa depann de chif la."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "albiges",
+   "short": "Albigès, 2006",
+   "label": "Luce-Marie Albigès, « Jean-Baptiste Belley, député de Saint-Domingue à la Convention », L'histoire par l'image (2006), after Belley's declaration of 1795 (Archives nationales, C 352)",
+   "url": "https://histoire-image.org/etudes/jean-baptiste-belley-depute-saint-domingue-convention"
+  },
+  {
+   "id": "frwiki",
+   "short": "Wikipédia",
+   "label": "Wikipédia, « Jean-Baptiste Belley » (Cap-Français parish registers; death record, Archives du Morbihan; after Jean-Louis Donnadieu, Bulletin de la Société d'histoire de la Guadeloupe no. 170, 2015, and Florence Gauthier)",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Belley"
+  },
+  {
+   "id": "fme",
+   "short": "FME",
+   "label": "Fondation pour la mémoire de l'esclavage, « Jean-Baptiste Belley »",
+   "url": "https://memoire-esclavage.org/biographies/jean-baptiste-belley"
+  },
+  {
+   "id": "ap3",
+   "short": "Convention, 15 pluviôse an II",
+   "label": "Archives parlementaires, vol. 83: sitting of the National Convention of 15 Pluviôse Year II (3 February 1794)",
+   "url": "http://web.archive.org/web/2015/http://www.royet.org/nea1789-1794/archives/journal_debats/an/1794/convention_1794_02_03.htm"
+  },
+  {
+   "id": "ap4",
+   "short": "Convention, 16 pluviôse an II",
+   "label": "Archives parlementaires, vol. 83: sitting of 16 Pluviôse Year II (4 February 1794), Dufay's report and the decree of abolition",
+   "url": "http://web.archive.org/web/20061126014552/http://www.royet.org/nea1789-1794/archives/journal_debats/an/1794/convention_1794_02_04.htm"
+  },
+  {
+   "id": "hmdb",
+   "short": "Savannah monument",
+   "label": "Haitian Monument, Franklin Square, Savannah (2007): the Chasseurs-Volontaires de Saint-Domingue, Historical Marker Database",
+   "url": "https://www.hmdb.org/m.asp?m=22345"
+  },
+  {
+   "id": "girodet",
+   "short": "Girodet, 1797",
+   "label": "Anne-Louis Girodet, Portrait du citoyen Belley, ex-représentant des colonies, 1797, Musée national des châteaux de Versailles et de Trianon, MV 4616",
+   "url": "https://commons.wikimedia.org/wiki/File:Anne-Louis_Girodet_De_Roucy-Trioson_-_Portrait_of_J._B._Belley,_Deputy_for_Saint-Domingue_-_WGA09508.jpg"
+  },
+  {
+   "id": "bout",
+   "short": "Belley, 1794",
+   "label": "Jean-Baptiste Belley, Le Bout d'oreille des colons, ou le Système de l'hôtel de Massiac, mis au jour par Gouli (Paris, Imprimerie de Pain, an II [1794]), 8 pp.",
+   "url": "https://www.wikidata.org/wiki/Q32589191"
+  },
+  {
+   "id": "unesco",
+   "short": "UNESCO",
+   "label": "UNESCO World Heritage Centre, Island of Gorée (inscribed 1978)",
+   "url": "https://whc.unesco.org/en/list/26"
+  },
+  {
+   "id": "curtin",
+   "short": "Curtin",
+   "label": "Philip D. Curtin and others, the debate on the number of captives shipped from Gorée, H-Africa (1995); see also Wikipedia, “House of Slaves”",
+   "url": "https://en.wikipedia.org/wiki/House_of_Slaves"
+  },
+  {
+   "id": "la1ere",
+   "short": "La 1ère, 2026",
+   "label": "Franceinfo La 1ère, « Jean-Baptiste Belley, premier député noir de France, célébré dans une Assemblée plus inclusive » (2 December 2026)",
+   "url": "https://la1ere.franceinfo.fr/jean-baptiste-belley-premier-depute-noir-de-france-celebre-dans-une-assemblee-plus-inclusive-1763684.html"
+  }
+ ]
+}

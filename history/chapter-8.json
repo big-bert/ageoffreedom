@@ -1,0 +1,1928 @@
+{
+ "id": "8",
+ "heroes": [
+  "peralte",
+  "batraville",
+  "bobo",
+  "dartiguenave",
+  "butler",
+  "sylvain",
+  "borno",
+  "pricemars"
+ ],
+ "sources": [
+  {
+   "id": "hearings",
+   "short": "Senate hearings, 1922",
+   "label": "United States Senate, Inquiry into Occupation and Administration of Haiti and Santo Domingo: Hearings before a Select Committee (Washington, 1922): Admiral Caperton's testimony and radiograms of 1915 (pp. 306–334), the Convention of 1915 (p. 206), the martial-law and press orders, General Barnett (pp. 433–434), Major Turner (pp. 507–508), the testimony of Generals Butler and Cole, of the Reverend L. Ton Evans and of Roger Farnham, and the memoir of the Union Patriotique",
+   "url": "https://archive.org/details/inquiryintooccu00conggoog"
+  },
+  {
+   "id": "us1915",
+   "short": "US Dept. of State",
+   "label": "US Department of State, Office of the Historian, “U.S. Invasion and Occupation of Haiti, 1915–34” (Milestones series, retired)",
+   "url": "https://history.state.gov/milestones/1914-1920/haiti"
+  },
+  {
+   "id": "frus1914",
+   "short": "FRUS, 1914",
+   "label": "Papers Relating to the Foreign Relations of the United States, 1914, document 583: the gold of the Banque Nationale carried to New York on the gunboat Machias, 17 December 1914",
+   "url": "https://history.state.gov/historicaldocuments/frus1914/d583"
+  },
+  {
+   "id": "belleau",
+   "short": "Belleau, 2008",
+   "label": "Jean-Philippe Belleau, “Massacres perpetrated in the 20th Century in Haiti”, Mass Violence and Resistance (Sciences Po, Paris, 2 April 2008): 27 July 1915, the Caco wars, the corvée, Marchaterre, after Roger Gaillard, Les Blancs débarquent (7 vols., 1973–1983), Suzy Castor and Michel-Rolph Trouillot",
+   "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/massacres-perpetrated-20th-century-haiti.html"
+  },
+  {
+   "id": "const1918",
+   "short": "Constitution of 1918",
+   "label": "Constitution de la République d'Haïti du 12 juin 1918, text and note on the plebiscite (Digithèque de matériaux juridiques et politiques, Université de Perpignan), after the Bulletin des lois et actes, 1919",
+   "url": "https://mjp.univ-perp.fr/constit/ht1918.htm"
+  },
+  {
+   "id": "johnson",
+   "short": "Johnson, 1920",
+   "label": "James Weldon Johnson, Self-Determining Haiti: four articles reprinted from The Nation (New York, 1920), with the Nation's note on General Barnett's report",
+   "url": "https://www.gutenberg.org/ebooks/35025"
+  },
+  {
+   "id": "forbes",
+   "short": "Forbes Commission, 1930",
+   "label": "Report of the President's Commission for the Study and Review of Conditions in the Republic of Haiti, 26 March 1930 (the Forbes Commission), as printed in Foreign Relations of the United States, 1930, vol. III, pp. 217–237",
+   "url": "https://history.state.gov/historicaldocuments/frus1930v03/d185"
+  },
+  {
+   "id": "frus1929",
+   "short": "FRUS, 1929",
+   "label": "Foreign Relations of the United States, 1929, vol. III, “Students' strike and declaration of martial law” (documents 177–217): the telegrams of High Commissioner Russell and Secretary Stimson, November–December 1929",
+   "url": "https://history.state.gov/historicaldocuments/frus1929v03/ch15"
+  },
+  {
+   "id": "russell-cayes",
+   "short": "Russell, 6 Dec. 1929",
+   "label": "The High Commissioner in Haiti (Russell) to the Secretary of State, telegram of 6 December 1929, midnight: the first report of the shooting outside Les Cayes (FRUS, 1929, vol. III, document 199)",
+   "url": "https://history.state.gov/historicaldocuments/frus1929v03/d199"
+  },
+  {
+   "id": "hoover",
+   "short": "Hoover, 7 Dec. 1929",
+   "label": "Message of the President of the United States to Congress, 7 December 1929, asking for a commission on Haiti (FRUS, 1929, vol. III, document 221)",
+   "url": "https://history.state.gov/historicaldocuments/frus1929v03/d221"
+  },
+  {
+   "id": "cayes-wp",
+   "short": "Wikipedia, Les Cayes",
+   "label": "Wikipedia, “Les Cayes massacre”: the published counts of the dead and wounded of 6 December 1929, gathered from Hans Schmidt, Mary Renda and the press of the time",
+   "url": "https://en.wikipedia.org/wiki/Les_Cayes_massacre"
+  },
+  {
+   "id": "frus1934",
+   "short": "FRUS, 1934",
+   "label": "Foreign Relations of the United States, 1934, vol. V, “Withdrawal of American Marines from Haiti” (documents 305–320): the minister Armour's telegram of 5 July 1934, the agreement of 24 July, Roosevelt's letter to Vincent for 21 August",
+   "url": "https://history.state.gov/historicaldocuments/frus1934v05/ch17"
+  },
+  {
+   "id": "fdr1934",
+   "short": "Roosevelt, 1934",
+   "label": "Franklin D. Roosevelt, Remarks at Cape Haitien, Haiti, July 1934 (The American Presidency Project, University of California, Santa Barbara)",
+   "url": "https://www.presidency.ucsb.edu/documents/remarks-cape-haitien-haiti"
+  },
+  {
+   "id": "frus1947",
+   "short": "FRUS, 1947",
+   "label": "Foreign Relations of the United States, 1947, vol. VIII, document 644: the redemption of the 1922 bonds and the end of American financial control",
+   "url": "https://history.state.gov/historicaldocuments/frus1947v08/d644"
+  },
+  {
+   "id": "schmidt",
+   "short": "Schmidt, 1971",
+   "label": "Hans Schmidt, The United States Occupation of Haiti, 1915–1934 (Rutgers University Press, 1971; new edition 1995): the standard history, from the American archives (cited here for what we could not read in the documents themselves)",
+   "url": "https://www.rutgersuniversitypress.org/the-united-states-occupation-of-haiti-1915-1934/9780813522036/"
+  },
+  {
+   "id": "renda",
+   "short": "Renda, 2001",
+   "label": "Mary A. Renda, Taking Haiti: Military Occupation and the Culture of U.S. Imperialism, 1915–1940 (University of North Carolina Press, 2001)",
+   "url": "https://uncpress.org/book/9780807849385/taking-haiti/"
+  },
+  {
+   "id": "dubois",
+   "short": "Dubois, 2012",
+   "label": "Laurent Dubois, Haiti: The Aftershocks of History (Metropolitan Books, 2012), chs. 6–7",
+   "url": "https://us.macmillan.com/books/9781250002365/haititheaftershocksofhistory/"
+  },
+  {
+   "id": "casey",
+   "short": "Casey, 2017",
+   "label": "Matthew Casey, Empire's Guestworkers: Haitian Migrants in Cuba during the Age of US Occupation (Cambridge University Press, 2017)",
+   "url": "https://www.cambridge.org/core/books/empires-guestworkers/0F2AE7339EB095A1D0E8157DAF275F00"
+  },
+  {
+   "id": "balch",
+   "short": "Balch, 1927",
+   "label": "Emily Greene Balch (ed.), Occupied Haiti: being the report of a committee of six disinterested Americans (New York, 1927)",
+   "url": "https://archive.org/details/occupiedhaitibei0000balc"
+  },
+  {
+   "id": "millspaugh",
+   "short": "Millspaugh, 1931",
+   "label": "Arthur C. Millspaugh, Haiti under American Control, 1915–1930 (Boston, 1931): the account of a former American financial adviser",
+   "url": "https://archive.org/details/haitiunderameric0000mill"
+  },
+  {
+   "id": "mccrocklin",
+   "short": "McCrocklin, 1956",
+   "label": "James H. McCrocklin (comp.), Garde d'Haïti, 1915–1934: Twenty Years of Organization and Training by the United States Marine Corps (Annapolis, 1956)",
+   "url": "https://archive.org/details/gardedhaiti191510000mccr"
+  }
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "Why did the United States occupy Haiti?",
+    "fr": "Pourquoi les États-Unis ont-ils occupé Haïti ?",
+    "ht": "Poukisa Etazini te okipe Ayiti?"
+   },
+   "note": {
+    "en": "Washington said in 1915: to restore order after the death of President Sam and to protect foreigners. Its own cables add the customs houses, the Môle Saint-Nicolas and the fear of Germany in wartime. James Weldon Johnson wrote in 1920 that one had first to know “that the National City Bank of New York is very much interested in Haiti”. Hans Schmidt and most historians since hold the reasons together: strategy, finance, and the conviction that Haitians could not govern themselves. The gold had been carried off seven months before the landing.",
+    "fr": "Washington dit en 1915 : rétablir l'ordre après la mort du président Sam et protéger les étrangers. Ses propres câbles y ajoutent les douanes, le Môle Saint-Nicolas et la crainte de l'Allemagne en pleine guerre. James Weldon Johnson écrit en 1920 qu'il faut d'abord savoir « que la National City Bank de New York s'intéresse beaucoup à Haïti ». Hans Schmidt et la plupart des historiens depuis tiennent ces raisons ensemble : la stratégie, la finance, et la conviction que les Haïtiens ne pouvaient pas se gouverner. L'or avait été emporté sept mois avant le débarquement.",
+    "ht": "An 1915 Wachintonn di: se pou remete lòd apre lanmò prezidan Sam epi pou pwoteje etranje yo. Pwòp kab li yo ajoute ladwann, Mòl Sen Nikola ak laperèz Almay nan mitan lagè a. James Weldon Johnson ekri an 1920 fòk ou konnen anvan tout bagay « National City Bank nan Nouyòk enterese anpil nan Ayiti ». Hans Schmidt ak pifò istoryen apre l kenbe rezon sa yo ansanm: estrateji, lajan, ak lide Ayisyen pa t kapab gouvène tèt yo. Lò a te gentan pati sèt mwa anvan debakman an."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many Haitians were killed between 1915 and 1920?",
+    "fr": "Combien d'Haïtiens ont été tués entre 1915 et 1920 ?",
+    "ht": "Konbyen Ayisyen yo te touye ant 1915 ak 1920?"
+   },
+   "note": {
+    "en": "General Barnett, former commandant of the Marine Corps, wrote 3,250 in 1920; before the naval court he corrected it to 2,250, “a mistake in addition”. Major Turner told the Senate “about 2,100”, of whom 1,132 in the single year from October 1919. All these are the Marines' own counts of people they called bandits killed in action. Johnson and Herbert Seligmann wrote 3,000 in 1920, civilians included. Roger Gaillard, who gathered oral testimony in the 1970s, reached 15,000 for the whole occupation, fighters and civilians together. No one counted from the Haitian side at the time.",
+    "fr": "Le général Barnett, ancien commandant du corps des Marines, écrit 3 250 en 1920 ; devant la cour navale il corrige en 2 250, « une erreur d'addition ». Le major Turner dit au Sénat « environ 2 100 », dont 1 132 pour la seule année qui suit octobre 1919. Ce sont les comptes des Marines eux-mêmes : des gens qu'ils appelaient bandits, tués au combat. Johnson et Herbert Seligmann écrivent 3 000 en 1920, civils compris. Roger Gaillard, qui recueille des témoignages oraux dans les années 1970, arrive à 15 000 pour toute l'occupation, combattants et civils ensemble. Personne n'a compté du côté haïtien à l'époque.",
+    "ht": "Jeneral Barnett, ansyen kòmandan kò Marin yo, ekri 3 250 an 1920; devan tribinal lamarin nan li korije l an 2 250, « yon erè nan adisyon ». Majò Turner di Sena a « anviwon 2 100 », e 1 132 ladan yo nan yon sèl ane apre oktòb 1919. Tout sa se kont Marin yo menm: moun yo te rele bandi, ki mouri nan batay. Johnson ak Herbert Seligmann ekri 3 000 an 1920, sivil ladan l. Roger Gaillard, ki ranmase temwayaj nan bouch moun nan ane 1970 yo, rive sou 15 000 pou tout okipasyon an, konbatan ak sivil ansanm. Pèsonn pa t konte bò kote Ayisyen yo lè sa a."
+   }
+  },
+  {
+   "claim": {
+    "en": "The plebiscite of 1918: a vote?",
+    "fr": "Le plébiscite de 1918 : un vote ?",
+    "ht": "Plebisit 1918 la: èske se te yon vòt?"
+   },
+   "note": {
+    "en": "The official result is 98,225 for and 768 against (98,294 and 769 in the Bulletin des lois). The ballots were handed out and collected by the gendarmerie under American officers; a white ballot meant yes, a pink one no, in a country where few could read. The Union Patriotique told the Senate that force and threats were used and that officials who voted no were dismissed. Colonel Russell reported “no disorders”. Haiti then had more than two million people.",
+    "fr": "Le résultat officiel est de 98 225 oui contre 768 non (98 294 et 769 dans le Bulletin des lois). Les bulletins sont distribués et recueillis par la gendarmerie sous ses officiers américains ; un bulletin blanc vaut oui, un rose vaut non, dans un pays où peu de gens savent lire. L'Union patriotique dit au Sénat que l'on a usé de force et de menaces et que des fonctionnaires qui avaient voté non ont été révoqués. Le colonel Russell rapporte « aucun désordre ». Haïti compte alors plus de deux millions d'habitants.",
+    "ht": "Rezilta ofisyèl la se 98 225 wi kont 768 non (98 294 ak 769 nan Bulletin des lois). Se jandamri a, anba ofisye ameriken li yo, ki bay bilten yo epi ki ranmase yo; yon bilten blan vle di wi, yon woz vle di non, nan yon peyi kote pa gen anpil moun ki konn li. Inyon Patriyotik di Sena a yo te sèvi ak fòs ak menas, e yo te revoke anplwaye Leta ki te vote non. Kolonèl Russell rapòte « okenn dezòd ». Lè sa a Ayiti gen plis pase de milyon moun."
+   }
+  },
+  {
+   "claim": {
+    "en": "The corvée: how long, and how many died?",
+    "fr": "La corvée : combien de temps, et combien de morts ?",
+    "ht": "Kòve a: pandan konbyen tan, e konbyen moun ki mouri?"
+   },
+   "note": {
+    "en": "The corvée was ordered ended on 1 October 1918; Marine officers testified that it went on around Maïssade and Hinche until March 1919. Major Turner told the Senate he had “no doubt” that men were killed trying to escape, and then pared his estimate down. A petition from Le Cap in 1920 counted more than 4,000 dead in the town's prison in three years and 5,475 in the camp at Chabert; Michel-Rolph Trouillot writes of 5,500 dead in the labour camps. The naval court of 1920 confirmed none of these figures and looked for none.",
+    "fr": "La corvée est supprimée par ordre le 1er octobre 1918 ; des officiers des Marines témoignent qu'elle a continué autour de Maïssade et de Hinche jusqu'en mars 1919. Le major Turner dit au Sénat n'avoir « aucun doute » que des hommes ont été tués en tentant de fuir, puis revoit son estimation à la baisse. Une pétition du Cap, en 1920, compte plus de 4 000 morts en trois ans dans la prison de la ville et 5 475 au camp de Chabert ; Michel-Rolph Trouillot écrit 5 500 morts dans les camps de travail. La cour navale de 1920 n'a confirmé aucun de ces chiffres et n'en a cherché aucun.",
+    "ht": "Yo bay lòd pou kòve a sispann 1ye oktòb 1918; ofisye Marin yo temwaye li kontinye bò Mayisad ak Ench jouk mas 1919. Majò Turner di Sena a li pa gen « okenn dout » yo te touye moun ki t ap eseye sove, epi apre sa li desann chif li a. Yon petisyon Okap, an 1920, konte plis pase 4 000 mò nan twa zan nan prizon vil la ak 5 475 nan kan Chabè; Michel-Rolph Trouillot ekri 5 500 mò nan kan travay yo. Tribinal lamarin 1920 an pa konfime okenn nan chif sa yo, ni li pa chèche okenn."
+   }
+  },
+  {
+   "claim": {
+    "en": "Marchaterre: how many dead?",
+    "fr": "Marchaterre : combien de morts ?",
+    "ht": "Machatè: konbyen mò?"
+   },
+   "note": {
+    "en": "High Commissioner Russell cabled at midnight: “killing 5 and wounding 20”. The count the Marines later accepted is 12 dead and 23 wounded. Haitian accounts, followed by Suzy Castor and Roger Gaillard, give up to 22 dead and 51 wounded. Russell wrote that the patrol fired “in self-defense” after being stoned; Haitian witnesses describe a crowd of peasants with sticks and machetes who had come to ask for three prisoners.",
+    "fr": "Le haut-commissaire Russell câble à minuit : « tuant 5 personnes et en blessant 20 ». Le compte que les Marines ont ensuite admis est de 12 morts et 23 blessés. Les récits haïtiens, suivis par Suzy Castor et Roger Gaillard, vont jusqu'à 22 morts et 51 blessés. Russell écrit que la patrouille a tiré « en légitime défense » après avoir reçu des pierres ; les témoins haïtiens décrivent une foule de paysans, avec des bâtons et des machettes, venue réclamer trois prisonniers.",
+    "ht": "O komisè Russell voye yon kab a minwi: « 5 mò ak 20 blese ». Kont Marin yo vin aksepte apre a se 12 mò ak 23 blese. Sa Ayisyen yo rakonte, e Suzy Castor ak Roger Gaillard suiv yo, rive jiska 22 mò ak 51 blese. Russell ekri patwouy la tire « pou defann tèt li » apre yo te voye wòch sou li; temwen ayisyen yo pale de yon foul peyizan, ak baton ak manchèt, ki te vin mande twa prizonye."
+   }
+  },
+  {
+   "claim": {
+    "en": "What did the occupation leave?",
+    "fr": "Qu'a laissé l'occupation ?",
+    "ht": "Kisa okipasyon an kite?"
+   },
+   "note": {
+    "en": "The Forbes Commission of 1930 listed roads, clinics, hospitals and balanced accounts, and wrote in the same report of “the failure of the Occupation to understand the social problems of Haiti”. Arthur Millspaugh, an American financial adviser, defended the finances. Haitian historians (Suzy Castor, Kethly Millet, Roger Gaillard) stress the land, the corvée, the dead and the emigration. Michel-Rolph Trouillot and Laurent Dubois argue that its most lasting legacies were a single army trained for use inside the country and a state gathered in Port-au-Prince.",
+    "fr": "La commission Forbes de 1930 énumère routes, dispensaires, hôpitaux et comptes en équilibre, et écrit dans le même rapport « l'échec de l'Occupation à comprendre les problèmes sociaux d'Haïti ». Arthur Millspaugh, conseiller financier américain, défend les finances. Les historiens haïtiens (Suzy Castor, Kethly Millet, Roger Gaillard) insistent sur la terre, la corvée, les morts et l'émigration. Michel-Rolph Trouillot et Laurent Dubois soutiennent que ses héritages les plus durables sont une armée unique, formée pour servir à l'intérieur du pays, et un État rassemblé à Port-au-Prince.",
+    "ht": "Komisyon Forbes 1930 la bay lis wout, dispansè, lopital ak kont ki ekilibre, epi nan menm rapò a li ekri « echèk Okipasyon an pou l konprann pwoblèm sosyal Ayiti ». Arthur Millspaugh, yon konseye finansye ameriken, defann finans yo. Istoryen ayisyen yo (Suzy Castor, Kethly Millet, Roger Gaillard) ensiste sou tè a, kòve a, mò yo ak moun ki pati. Michel-Rolph Trouillot ak Laurent Dubois di sa ki dire plis nan eritaj li se yon sèl lame, ki fòme pou sèvi anndan peyi a, ak yon Leta ki rasanble Pòtoprens."
+   }
+  }
+ ],
+ "intro": [
+  {
+   "art": "ch8-01-presidents",
+   "motif": "bank",
+   "mood": "dusk",
+   "date": {
+    "en": "1911–1915",
+    "fr": "1911-1915",
+    "ht": "1911-1915"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "1915: seven presidents in four years",
+    "fr": "1915 : sept présidents en quatre ans",
+    "ht": "1915: sèt prezidan nan kat ane"
+   },
+   "lines": [
+    {
+     "en": "Between 1911 and 1915 seven presidents of Haiti are overthrown or killed. One of them, Cincinnatus Leconte, dies in August 1912 when the National Palace blows up in the night.",
+     "fr": "Entre 1911 et 1915, sept présidents d'Haïti sont renversés ou tués. L'un d'eux, Cincinnatus Leconte, meurt en août 1912 dans l'explosion du Palais national, en pleine nuit.",
+     "ht": "Ant 1911 ak 1915, yo ranvèse oswa touye sèt prezidan Ayiti. Youn ladan yo, Sensinatis Lekont, mouri an out 1912 lè Palè nasyonal la eklate nan mitan lannuit."
+    },
+    {
+     "en": "Almost every one comes down from the North at the head of cacos: peasants of the mountains who take up arms for a campaign, for pay. Merchants advance the money and are repaid from the customs houses, the state's only real income.",
+     "fr": "Presque tous descendent du Nord à la tête de cacos : des paysans des mornes qui prennent les armes le temps d'une campagne, pour une solde. Des négociants avancent l'argent et se remboursent sur les douanes, seul vrai revenu de l'État.",
+     "ht": "Prèske yo tout desann soti nan Nò alatèt kako: peyizan mòn yo ki pran zam pou yon kanpay, pou yon ti lajan. Se komèsan ki avanse lajan an, epi yo ranbouse tèt yo sou ladwann, sèl vrè revni Leta a."
+    },
+    {
+     "en": "Those customs are pledged to foreign creditors, and the treasury is kept by a bank owned abroad, in which the National City Bank of New York holds a share. Since 1914 Washington has asked again and again for control of the customs. Each Haitian government has refused.",
+     "fr": "Ces douanes sont gagées auprès de créanciers étrangers, et le Trésor est tenu par une banque à capitaux étrangers, où la National City Bank de New York a une part. Depuis 1914, Washington demande avec insistance le contrôle des douanes. Chaque gouvernement haïtien a refusé.",
+     "ht": "Ladwann sa yo an gaj nan men kreyansye etranje, epi se yon bank ki gen mèt lòt bò dlo ki kenbe kès Leta a; National City Bank nan Nouyòk gen yon pati ladan l. Depi 1914, Wachintonn ap mande san rete pou l kontwole ladwann yo. Chak gouvènman ayisyen refize."
+    },
+    {
+     "en": "On 17 December 1914 Marines from the gunboat Machias walk into the bank in Port-au-Prince and carry $500,000 of its gold to New York. Seven months later they come back to stay.",
+     "fr": "Le 17 décembre 1914, des Marines de la canonnière Machias entrent dans la banque à Port-au-Prince et emportent 500 000 dollars de son or à New York. Sept mois plus tard, ils reviennent pour rester.",
+     "ht": "17 desanm 1914, Marin ki sou kannonyè Machias la antre nan bank lan Pòtoprens epi yo pote 500 000 dola lò ale Nouyòk. Sèt mwa apre, yo tounen pou yo rete."
+    }
+   ],
+   "more": [
+    {
+     "en": "“Between 1911 and 1915, seven presidents were assassinated or overthrown” is the State Department's own summary. The story of the bank, of its gold and of the loans that follow is told in the capsule “The Debt of Independence”; we do not repeat it here.",
+     "fr": "« Entre 1911 et 1915, sept présidents sont assassinés ou renversés » : c'est le résumé du département d'État lui-même. L'histoire de la banque, de son or et des emprunts qui suivent est racontée dans la capsule « La dette de l'indépendance » ; nous ne la répétons pas ici.",
+     "ht": "« Ant 1911 ak 1915, yo asasinen oswa ranvèse sèt prezidan »: se rezime Depatman Deta a menm. Istwa bank lan, lò a ak prè ki vin apre yo rakonte nan kapsil « Dèt endepandans lan »; nou pa repete l isit la."
+    },
+    {
+     "en": "The world is at war since August 1914. German merchants hold much of Haiti's trade and lend to its governments; the United States fears a German coaling station at Môle Saint-Nicolas, on the passage that leads to the Panama Canal, opened that same month.",
+     "fr": "Le monde est en guerre depuis août 1914. Des négociants allemands tiennent une grande part du commerce d'Haïti et prêtent à ses gouvernements ; les États-Unis redoutent une base allemande au Môle Saint-Nicolas, sur le passage qui mène au canal de Panama, ouvert ce même mois.",
+     "ht": "Lemonn nan lagè depi out 1914. Komèsan alman kenbe yon gwo pati nan komès Ayiti epi yo prete gouvènman li yo lajan; Etazini pè pou Almay pa pran yon baz nan Mòl Sen Nikola, sou pasaj ki mennen nan kanal Panama a, ki louvri menm mwa sa a."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "archive": [
+    "uss-machias-1901",
+    "haiti-map-1921"
+   ],
+   "src": [
+    "us1915",
+    "frus1914",
+    "schmidt",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch8-02-july",
+   "motif": "fire",
+   "mood": "storm",
+   "date": {
+    "en": "27–28 July 1915",
+    "fr": "27-28 juillet 1915",
+    "ht": "27-28 jiyè 1915"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "Two days in July: the prison, the legation, the landing",
+    "fr": "Deux jours de juillet : la prison, la légation, le débarquement",
+    "ht": "De jou an jiyè: prizon an, legasyon an, debakman an"
+   },
+   "lines": [
+    {
+     "en": "President Vilbrun Guillaume Sam has been in power four months. In the North Dr Rosalvo Bobo has raised the cacos against him; in the capital Sam has filled the National Penitentiary with hostages from the families of his opponents.",
+     "fr": "Le président Vilbrun Guillaume Sam est au pouvoir depuis quatre mois. Dans le Nord, le docteur Rosalvo Bobo a soulevé les cacos contre lui ; dans la capitale, Sam a rempli le Pénitencier national d'otages pris dans les familles de ses adversaires.",
+     "ht": "Prezidan Vilbren Giyòm Sam gen kat mwa sou pouvwa a. Nan Nò, doktè Wozalvo Bobo leve kako yo kont li; nan kapital la, Sam plen Penitansye nasyonal la ak otaj li pran nan fanmi advèsè l yo."
+    },
+    {
+     "en": "On 27 July the palace is attacked. In the prison 167 political prisoners are shot in their cells by the troops of General Charles Oscar Étienne. Sam takes refuge in the French legation, Étienne in the Dominican one.",
+     "fr": "Le 27 juillet, le palais est attaqué. Dans la prison, 167 prisonniers politiques sont fusillés dans leurs cellules par les troupes du général Charles Oscar Étienne. Sam se réfugie à la légation de France, Étienne à celle de la République dominicaine.",
+     "ht": "27 jiyè, yo atake palè a. Nan prizon an, sòlda jeneral Chal Oska Etyèn yo fizye 167 prizonye politik nan selil yo. Sam al kache nan legasyon Lafrans, Etyèn nan legasyon dominiken an."
+    },
+    {
+     "en": "The next morning the families bury their dead. Then a crowd breaks into both legations, drags the two men out and kills them in the street.",
+     "fr": "Le lendemain matin, les familles enterrent leurs morts. Puis une foule force les deux légations, en tire les deux hommes et les tue dans la rue.",
+     "ht": "Nan demen maten, fanmi yo antere mò yo. Apre sa yon foul kase pòt de legasyon yo, rale de mesye yo deyò epi touye yo nan lari a."
+    },
+    {
+     "en": "The cruiser Washington is already steaming from Cap-Haïtien. That afternoon Rear Admiral William Caperton cables: “Landing made at Bizoton with two companies of marines and three companies of seamen at 5.45 p.m.”",
+     "fr": "Le croiseur Washington arrive déjà du Cap-Haïtien. Dans l'après-midi, le contre-amiral William Caperton câble : « Débarquement effectué à Bizoton avec deux compagnies de Marines et trois compagnies de marins à 17 h 45. »",
+     "ht": "Kwazè Washington deja sou wout soti Okap. Nan apremidi a, kontramiral William Caperton voye yon kab: « Nou debake Bizoton ak de konpayi Marin ak twa konpayi maren a 5 è 45 nan aswè. »"
+    }
+   ],
+   "more": [
+    {
+     "en": "The figure of 167 is the one retained by Jean-Philippe Belleau after Roger Gaillard; most of the dead belonged to the families of the capital's elite. Some of the guards and soldiers were tried and acquitted in July 1917.",
+     "fr": "Le chiffre de 167 est celui que retient Jean-Philippe Belleau d'après Roger Gaillard ; la plupart des morts appartenaient aux familles de l'élite de la capitale. Des gardiens et des soldats sont jugés et acquittés en juillet 1917.",
+     "ht": "Chif 167 la se sa Jean-Philippe Belleau kenbe dapre Roger Gaillard; pifò mò yo te soti nan fanmi elit kapital la. Yo jije kèk gadyen ak sòlda epi yo akite yo an jiyè 1917."
+    },
+    {
+     "en": "Haitian memory keeps one name from that night: Pierre Sully, a soldier said to have been killed at his post rather than give it up. We have found no document of 1915 for it, and give it as tradition.",
+     "fr": "La mémoire haïtienne garde un nom de cette nuit-là : Pierre Sully, un soldat qui se serait fait tuer à son poste plutôt que de le rendre. Nous n'en avons trouvé aucun document de 1915 et le donnons comme une tradition.",
+     "ht": "Memwa ayisyen an kenbe yon non nan nuit sa a: Pyè Sili, yon sòlda yo di ki te pito mouri nan pòs li pase l renmèt li. Nou pa jwenn okenn dokiman 1915 sou sa, e nou bay li kòm yon tradisyon."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "archive": [
+    "marines-port-au-prince-1915",
+    "caperton-1914"
+   ],
+   "src": [
+    "belleau",
+    "hearings",
+    "schmidt"
+   ],
+   "credit": {
+    "en": "Image: Marines and sailors of the USS Washington at Port-au-Prince, 1915 (photographer unknown).",
+    "fr": "Image : Marines et marins de l'USS Washington à Port-au-Prince, 1915 (photographe inconnu).",
+    "ht": "Imaj: Marin ak maren USS Washington Pòtoprens, 1915 (nou pa konnen ki moun ki pran foto a)."
+   }
+  },
+  {
+   "art": "ch8-03-election",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "12 August 1915",
+    "fr": "12 août 1915",
+    "ht": "12 out 1915"
+   },
+   "place": {
+    "en": "Port-au-Prince, the National Assembly",
+    "fr": "Port-au-Prince, l'Assemblée nationale",
+    "ht": "Pòtoprens, Asanble nasyonal la"
+   },
+   "title": {
+    "en": "A president chosen under guard",
+    "fr": "Un président choisi sous bonne garde",
+    "ht": "Yon prezidan yo chwazi anba gad"
+   },
+   "lines": [
+    {
+     "en": "Haiti has no president. By the custom of those years the place belongs to Rosalvo Bobo, the physician whose rising has just won. Bobo has said for months that he will sign away neither the customs nor the Môle.",
+     "fr": "Haïti n'a plus de président. Selon l'usage de ces années-là, la place revient à Rosalvo Bobo, le médecin dont le soulèvement vient de vaincre. Bobo répète depuis des mois qu'il ne cédera ni les douanes ni le Môle.",
+     "ht": "Ayiti pa gen prezidan ankò. Dapre koutim ane sa yo, plas la se pou Wozalvo Bobo, doktè ki fèk genyen ak soulèvman li a. Depi plizyè mwa Bobo ap repete li p ap bay ni ladwann ni Mòl la."
+    },
+    {
+     "en": "Caperton looks for another man. On 5 August he recommends the president of the Senate, Philippe Sudre Dartiguenave: he “realizes that Haiti must agree to any terms demanded by the United States”.",
+     "fr": "Caperton cherche un autre homme. Le 5 août, il recommande le président du Sénat, Philippe Sudre Dartiguenave : celui-ci « comprend qu'Haïti doit accepter toutes les conditions exigées par les États-Unis ».",
+     "ht": "Caperton ap chèche yon lòt moun. 5 out, li rekòmande prezidan Sena a, Filip Sid Datigenav: msye « konprann Ayiti dwe dakò ak tout kondisyon Etazini mande »."
+    },
+    {
+     "en": "On 10 August the Secretary of the Navy answers: “Allow election of president to take place whenever Haitians wish. The United States prefers election of Dartiguenave.”",
+     "fr": "Le 10 août, le secrétaire à la Marine répond : « Laissez l'élection du président se tenir quand les Haïtiens le voudront. Les États-Unis préfèrent l'élection de Dartiguenave. »",
+     "ht": "10 out, sekretè Lamarin nan reponn: « Kite eleksyon prezidan an fèt lè Ayisyen yo vle. Etazini pito se Datigenav ki eli. »"
+    },
+    {
+     "en": "On 12 August, with Marines guarding the hall, the deputies and senators vote: Dartiguenave 94, Cauvin 14, Thézan 4, Bobo 3, one blank. Bobo leaves for exile and never comes home.",
+     "fr": "Le 12 août, des Marines gardant la salle, députés et sénateurs votent : Dartiguenave 94, Cauvin 14, Thézan 4, Bobo 3, un bulletin blanc. Bobo part en exil et ne reviendra jamais.",
+     "ht": "12 out, pandan Marin ap veye sal la, depite ak senatè yo vote: Datigenav 94, Kòven 14, Tezan 4, Bobo 3, yon bilten blan. Bobo pati ann egzil e li pa janm tounen."
+    }
+   ],
+   "more": [
+    {
+     "en": "The two cables and the count of the vote are in Admiral Caperton's testimony to the Senate in 1921. Arthur Millspaugh, later the American financial adviser, adds that Bobo's committee tried to seal the doors of the Assembly and that Marines prevented it.",
+     "fr": "Les deux câbles et le décompte du vote sont dans la déposition de l'amiral Caperton devant le Sénat en 1921. Arthur Millspaugh, plus tard conseiller financier américain, ajoute que le comité de Bobo a tenté de sceller les portes de l'Assemblée et que les Marines l'en ont empêché.",
+     "ht": "De kab yo ak kont vòt la nan depozisyon amiral Caperton devan Sena a an 1921. Arthur Millspaugh, ki pita vin konseye finansye ameriken, ajoute komite Bobo a te eseye sele pòt Asanble a e se Marin yo ki anpeche sa."
+    },
+    {
+     "en": "Dartiguenave is the first president from the South in a generation, and the first in years who is not a general. He will find that he has agreed to more than he knew.",
+     "fr": "Dartiguenave est le premier président venu du Sud depuis une génération, et le premier depuis des années qui ne soit pas général. Il découvrira qu'il a consenti à plus qu'il ne savait.",
+     "ht": "Datigenav se premye prezidan ki soti nan Sid depi yon jenerasyon, e premye depi plizyè ane ki pa yon jeneral. Li pral dekouvri li te dakò ak plis bagay pase sa l te konnen."
+    }
+   ],
+   "hero": "bobo",
+   "archive": [
+    "dartiguenave-portrait",
+    "bobo-portrait"
+   ],
+   "src": [
+    "hearings",
+    "millspaugh",
+    "schmidt"
+   ]
+  },
+  {
+   "art": "ch8-04-convention",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "16 September 1915",
+    "fr": "16 septembre 1915",
+    "ht": "16 septanm 1915"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "The Convention: customs, treasury, police",
+    "fr": "La Convention : douanes, Trésor, police",
+    "ht": "Konvansyon an: ladwann, kès Leta, lapolis"
+   },
+   "lines": [
+    {
+     "en": "Before any treaty is signed, naval officers take over the customs houses of the open ports, one after another. On 3 September Caperton proclaims martial law in Port-au-Prince; it is extended to the country and is still in force when the Senate investigates in 1921.",
+     "fr": "Avant toute signature, des officiers de marine prennent les douanes des ports ouverts, l'une après l'autre. Le 3 septembre, Caperton proclame la loi martiale à Port-au-Prince ; elle est étendue au pays et reste en vigueur quand le Sénat enquête en 1921.",
+     "ht": "Anvan yo siyen okenn trete, ofisye lamarin pran ladwann pò ouvè yo, youn apre lòt. 3 septanm, Caperton pwoklame lwa masyal Pòtoprens; yo lonje l sou peyi a e li toujou la lè Sena a ap fè ankèt an 1921."
+    },
+    {
+     "en": "The same day an order goes to the newspapers: “The freedom of the press will not be interfered with, but license will not be tolerated.” Whoever publishes “false or incendiary propaganda” against either government will be tried by American military courts.",
+     "fr": "Le même jour, un ordre est adressé aux journaux : « Il ne sera pas porté atteinte à la liberté de la presse, mais la licence ne sera pas tolérée. » Quiconque publie une « propagande fausse ou incendiaire » contre l'un des deux gouvernements sera jugé par les tribunaux militaires américains.",
+     "ht": "Menm jou a, yon lòd rive jwenn jounal yo: « Nou p ap manyen libète laprès, men nou p ap tolere lisans. » Nenpòt moun ki pibliye « pwopagann ki fo oswa ki ka mete dife » kont youn nan de gouvènman yo pral pase devan tribinal militè ameriken."
+    },
+    {
+     "en": "The Convention is signed on 16 September. A General Receiver and a Financial Adviser, both named by the President of the United States, will collect the customs and oversee the budget. Haiti may not raise its debt or change its tariffs without Washington's consent.",
+     "fr": "La Convention est signée le 16 septembre. Un receveur général et un conseiller financier, nommés tous deux par le président des États-Unis, percevront les douanes et surveilleront le budget. Haïti ne peut ni accroître sa dette ni modifier ses tarifs sans l'accord de Washington.",
+     "ht": "Yo siyen Konvansyon an 16 septanm. Yon reseveur jeneral ak yon konseye finansye, se prezidan Etazini ki nonmen yo tou de, pral ranmase lajan ladwann epi siveye bidjè a. Ayiti pa ka ogmante dèt li ni chanje tarif li san Wachintonn pa dakò."
+    },
+    {
+     "en": "Article X dissolves the army: Haiti will have “an efficient constabulary, urban and rural, composed of native Haitians”, which “shall be organized and officered by Americans”. The treaty is for ten years. In 1917 it is extended to twenty.",
+     "fr": "L'article X dissout l'armée : Haïti aura « une gendarmerie efficace, urbaine et rurale, composée d'Haïtiens », qui « sera organisée et commandée par des Américains ». Le traité vaut pour dix ans. En 1917, il est prolongé à vingt.",
+     "ht": "Atik X la kraze lame a: Ayiti ap gen « yon jandamri efikas, nan vil ak andeyò, ki fèt ak Ayisyen natifnatal », men « se Ameriken ki pral òganize l e ki pral kòmande l ». Trete a se pou dizan. An 1917 yo lonje l pou l rive ven."
+    }
+   ],
+   "more": [
+    {
+     "en": "Caperton's cable of 2 September gives his reasons for martial law: “propagation by newspapers and public men of inflammatory propaganda against Government and American occupation”. The Haitian Chamber ratifies the Convention in October and the Senate in November 1915; the United States Senate ratifies it in February 1916.",
+     "fr": "Le câble de Caperton du 2 septembre donne ses raisons pour la loi martiale : « la diffusion, par des journaux et des hommes publics, d'une propagande incendiaire contre le gouvernement et l'occupation américaine ». La Chambre haïtienne ratifie la Convention en octobre et le Sénat en novembre 1915 ; le Sénat des États-Unis la ratifie en février 1916.",
+     "ht": "Kab Caperton 2 septanm nan bay rezon l pou lwa masyal la: « jounal ak moun piblik k ap gaye pwopagann ki ka mete dife kont gouvènman an ak okipasyon ameriken an ». Chanm ayisyen an ratifye Konvansyon an an oktòb e Sena a an novanm 1915; Sena Etazini ratifye l an fevriye 1916."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "hearings",
+    "schmidt",
+    "millspaugh"
+   ]
+  },
+  {
+   "art": "ch8-05-fort-riviere",
+   "motif": "fort",
+   "mood": "dawn",
+   "date": {
+    "en": "September–November 1915",
+    "fr": "Septembre-novembre 1915",
+    "ht": "Septanm-novanm 1915"
+   },
+   "place": {
+    "en": "The North: Fort Rivière",
+    "fr": "Le Nord : Fort Rivière",
+    "ht": "Nò a: Fò Rivyè"
+   },
+   "title": {
+    "en": "The first Caco war: Fort Rivière",
+    "fr": "La première guerre des Cacos : Fort Rivière",
+    "ht": "Premye lagè Kako yo: Fò Rivyè"
+   },
+   "lines": [
+    {
+     "en": "In the North the cacos who marched for Bobo are still under arms. Caperton offers to buy them out: “15 gourdes per soldier and 100 gourdes per chief” for each rifle handed in. Some chiefs sign. The men, he reports in September, “will not come within our lines”.",
+     "fr": "Dans le Nord, les cacos qui marchaient pour Bobo sont toujours en armes. Caperton offre de les désarmer à prix d'argent : « 15 gourdes par soldat et 100 gourdes par chef » pour chaque fusil rendu. Quelques chefs signent. Les hommes, rapporte-t-il en septembre, « ne veulent pas entrer dans nos lignes ».",
+     "ht": "Nan Nò, kako ki te mache pou Bobo yo toujou gen zam nan men yo. Caperton ofri achte zam yo: « 15 goud pou chak sòlda ak 100 goud pou chak chèf » pou chak fizi yo renmèt. Kèk chèf siyen. Men mesye yo, li rapòte an septanm, « pa vle antre nan liy nou yo »."
+    },
+    {
+     "en": "The Marines go after them from fort to fort. The last is Fort Rivière, an old French work on a mountain south of Grande-Rivière-du-Nord. On 17 November 1915 Major Smedley Butler crawls in through a drain at the head of his men.",
+     "fr": "Les Marines les poursuivent de fort en fort. Le dernier est le Fort Rivière, un vieil ouvrage français sur une montagne au sud de la Grande-Rivière-du-Nord. Le 17 novembre 1915, le major Smedley Butler s'y glisse par un conduit d'écoulement, à la tête de ses hommes.",
+     "ht": "Marin yo kouri dèyè yo, fò apre fò. Dènye a se Fò Rivyè, yon ansyen fò fransè sou yon mòn nan sid Grann Rivyè di Nò. 17 novanm 1915, majò Smedley Butler rale sou vant antre ladan l nan yon twou egou, alatèt mesye l yo."
+    },
+    {
+     "en": "The fight inside lasts minutes, with rifles against machetes, stones and a few old guns. About fifty Haitians are killed, by the Marines' count; no American dies. Two days later the Secretary of the Navy cables: “In view of heavy losses to Haitians in recent engagement department desires our offensive be suspended in order to prevent further loss of life.”",
+     "fr": "Le combat à l'intérieur dure quelques minutes, fusils contre machettes, pierres et quelques vieux fusils. Une cinquantaine d'Haïtiens sont tués, selon le compte des Marines ; aucun Américain ne meurt. Deux jours plus tard, le secrétaire à la Marine câble : « Vu les lourdes pertes haïtiennes dans le récent engagement, le département désire que notre offensive soit suspendue afin d'éviter de nouvelles pertes de vies. »",
+     "ht": "Batay anndan an dire kèk minit, fizi kont manchèt, wòch ak kèk vye fizi. Anviwon senkant Ayisyen mouri, dapre kont Marin yo; pa gen okenn Ameriken ki mouri. De jou apre, sekretè Lamarin nan voye kab: « Poutèt gwo pèt Ayisyen yo fè nan dènye batay la, depatman an vle nou sispann ofansif la pou pa gen plis moun ki mouri. »"
+    },
+    {
+     "en": "Butler receives the Medal of Honor for it, his second. The mountains are quiet for three years.",
+     "fr": "Butler en reçoit la médaille d'honneur, sa seconde. Les mornes restent calmes trois ans.",
+     "ht": "Butler resevwa meday donè pou sa, dezyèm li. Mòn yo rete trankil pandan twa zan."
+    }
+   ],
+   "more": [
+    {
+     "en": "Caperton's report of the same week gives the American side of the whole campaign in the North: “Our casualties to date in this campaign one officer and one man wounded.” The figure of about fifty dead at Fort Rivière is the one Hans Schmidt takes from the Marine reports; Butler in later years spoke of more. Before the Senate in 1921, General Barnett said the Marines “went after” the cacos “wherever they met any of them”.",
+     "fr": "Le rapport de Caperton, la même semaine, donne le côté américain de toute la campagne du Nord : « Nos pertes à ce jour dans cette campagne : un officier et un homme blessés. » Le chiffre d'une cinquantaine de morts au Fort Rivière est celui que Hans Schmidt tire des rapports des Marines ; Butler, plus tard, en a dit davantage. Devant le Sénat en 1921, le général Barnett dit que les Marines « allaient chercher » les cacos « partout où ils en rencontraient ».",
+     "ht": "Rapò Caperton an, menm semèn nan, bay bò ameriken an pou tout kanpay Nò a: « Pèt nou jouk jodi a nan kanpay sa a: yon ofisye ak yon sòlda blese. » Chif anviwon senkant mò nan Fò Rivyè a, se sa Hans Schmidt pran nan rapò Marin yo; pita Butler te konn di plis. Devan Sena a an 1921, jeneral Barnett di Marin yo te « al chèche » kako yo « tout kote yo te kontre yo »."
+    }
+   ],
+   "hero": "butler",
+   "disputed": [
+    1
+   ],
+   "archive": [
+    "fort-riviere-1915",
+    "waller-cacos-1915"
+   ],
+   "src": [
+    "hearings",
+    "schmidt",
+    "renda"
+   ],
+   "credit": {
+    "en": "Image: Fort Rivière after its capture, November 1915 (photographer unknown).",
+    "fr": "Image : le Fort Rivière après sa prise, novembre 1915 (photographe inconnu).",
+    "ht": "Imaj: Fò Rivyè apre yo fin pran l, novanm 1915 (nou pa konnen ki moun ki pran foto a)."
+   }
+  },
+  {
+   "art": "ch8-06-gendarmerie",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "1916–1917",
+    "fr": "1916-1917",
+    "ht": "1916-1917"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "A gendarmerie under American officers, a parliament sent home",
+    "fr": "Une gendarmerie sous officiers américains, un parlement renvoyé",
+    "ht": "Yon jandamri anba ofisye ameriken, yon palman yo voye lakay"
+   },
+   "lines": [
+    {
+     "en": "The old army is disbanded. In its place stands the Gendarmerie d'Haïti: Haitian privates, and Marine sergeants and lieutenants who serve as its captains and colonels. Smedley Butler is its first chief, with the rank of major general of Haiti.",
+     "fr": "L'ancienne armée est licenciée. À sa place, la Gendarmerie d'Haïti : des soldats haïtiens, et des sergents et lieutenants des Marines qui y servent comme capitaines et colonels. Smedley Butler en est le premier chef, avec le grade de général de division d'Haïti.",
+     "ht": "Yo kraze ansyen lame a. Nan plas li gen Jandamri d Ayiti: sòlda ayisyen, ak sèjan ak lyetnan Marin ki sèvi ladan l kòm kapitèn ak kolonèl. Smedley Butler se premye chèf li, ak grad jeneral divizyon Ayiti."
+    },
+    {
+     "en": "It is police, army, prison service and road-builder at once, and in the countryside its American officer is the government people meet. Butler will tell the Senate how he saw it: “We were all imbued with the fact that we were trustees of a huge estate that belonged to minors… the Haitians were our wards.”",
+     "fr": "Elle est à la fois police, armée, service des prisons et constructeur de routes, et dans les campagnes son officier américain est le gouvernement que les gens rencontrent. Butler dira au Sénat comment il la voyait : « Nous étions tous pénétrés de l'idée que nous étions les curateurs d'un vaste domaine appartenant à des mineurs… les Haïtiens étaient nos pupilles. »",
+     "ht": "Li se lapolis, lame, sèvis prizon ak bòs wout an menm tan, epi andeyò se ofisye ameriken li a ki gouvènman moun yo kontre. Butler pral di Sena a jan l te wè sa: « Nou tout te gen nan tèt nou se jeran nou te ye pou yon gwo byen ki te pou timoun minè… Ayisyen yo se pipil nou yo te ye. »"
+    },
+    {
+     "en": "The legislature resists. In April 1916 Dartiguenave dissolves the Senate by decree. A new Assembly, elected in January 1917, is given a draft constitution from Washington that would let foreigners own land. It refuses, and begins to write its own.",
+     "fr": "Le corps législatif résiste. En avril 1916, Dartiguenave dissout le Sénat par décret. Une nouvelle Assemblée, élue en janvier 1917, reçoit de Washington un projet de constitution qui permettrait aux étrangers de posséder la terre. Elle refuse, et commence à rédiger la sienne.",
+     "ht": "Kò lejislatif la reziste. An avril 1916, Datigenav kraze Sena a ak yon dekrè. Yon nouvo Asanble, yo eli an janvye 1917, resevwa nan men Wachintonn yon pwojè konstitisyon ki ta kite etranje posede tè. Li refize, epi li kòmanse ekri pa l."
+    },
+    {
+     "en": "On 19 June 1917 the decree of dissolution is carried into the chamber by Butler himself. The Marine commander, General Cole, had a proclamation of his own “ready to use in case the President absolutely refused”. Haiti will have no elected parliament again until 1930.",
+     "fr": "Le 19 juin 1917, le décret de dissolution est porté dans la salle par Butler lui-même. Le commandant des Marines, le général Cole, tenait sa propre proclamation « prête à servir au cas où le président refuserait absolument ». Haïti n'aura plus de parlement élu avant 1930.",
+     "ht": "19 jen 1917, se Butler menm ki pote dekrè disolisyon an nan sal la. Kòmandan Marin yo, jeneral Cole, te gen pwoklamasyon pa l « tou pare pou l sèvi si prezidan an ta refize nèt ». Ayiti p ap gen palman eli ankò anvan 1930."
+    }
+   ],
+   "more": [
+    {
+     "en": "Cole's words are from his own testimony in 1921, reading his report of 19 June 1917. That Butler carried the decree and had the archives of the two chambers searched the next day is told by the Union Patriotique in its memoir to the Senate. From 1918 the laws are voted by a Council of State of twenty-one members named by the president.",
+     "fr": "Les mots de Cole viennent de sa propre déposition en 1921, lisant son rapport du 19 juin 1917. Que Butler ait porté le décret et fait fouiller le lendemain les archives des deux chambres est raconté par l'Union patriotique dans son mémoire au Sénat. À partir de 1918, les lois sont votées par un Conseil d'État de vingt et un membres nommés par le président.",
+     "ht": "Pawòl Cole yo soti nan pwòp depozisyon l an 1921, lè l ap li rapò l 19 jen 1917 la. Se Inyon Patriyotik, nan memwa li voye bay Sena a, ki rakonte Butler te pote dekrè a e li te fè fouye achiv de chanm yo nan demen. Apati 1918, se yon Konsèy Deta ven-e-en manm prezidan an nonmen ki vote lwa yo."
+    }
+   ],
+   "hero": "butler",
+   "archive": [
+    "gendarmerie-officers-1926",
+    "butler-c1925"
+   ],
+   "src": [
+    "hearings",
+    "mccrocklin",
+    "schmidt"
+   ]
+  },
+  {
+   "art": "ch8-07-constitution",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "12 June 1918",
+    "fr": "12 juin 1918",
+    "ht": "12 jen 1918"
+   },
+   "place": {
+    "en": "Haiti",
+    "fr": "Haïti",
+    "ht": "Ayiti"
+   },
+   "title": {
+    "en": "1918: a constitution voted 98,225 to 768",
+    "fr": "1918 : une constitution votée par 98 225 voix contre 768",
+    "ht": "1918: yon konstitisyon ki pase ak 98 225 vwa kont 768"
+   },
+   "lines": [
+    {
+     "en": "Since Dessalines's constitution of 1805, every Haitian constitution has forbidden foreigners to own the soil. It was the guarantee, written by former slaves, that the plantation would not come back.",
+     "fr": "Depuis la constitution de Dessalines en 1805, toutes les constitutions haïtiennes interdisent aux étrangers de posséder le sol. C'était la garantie, écrite par d'anciens esclaves, que la plantation ne reviendrait pas.",
+     "ht": "Depi konstitisyon Desalin nan an 1805, tout konstitisyon ayisyen yo defann etranje posede tè peyi a. Se te garanti ansyen esklav yo te ekri pou plantasyon an pa janm tounen."
+    },
+    {
+     "en": "Article 5 of the new text ends it: “Le droit de propriété immobilière est accordé à l'étranger résidant en Haïti et aux sociétés formées par des étrangers.” The right to own land is granted to the foreigner residing in Haiti and to companies formed by foreigners.",
+     "fr": "L'article 5 du nouveau texte y met fin : « Le droit de propriété immobilière est accordé à l'étranger résidant en Haïti et aux sociétés formées par des étrangers. »",
+     "ht": "Atik 5 nouvo tèks la mete fen nan sa: « Le droit de propriété immobilière est accordé à l'étranger résidant en Haïti et aux sociétés formées par des étrangers. » Etranje ki abite ann Ayiti ak konpayi etranje fòme gen dwa posede tè."
+    },
+    {
+     "en": "With no parliament to vote it, it is put to a plebiscite on 12 June 1918. The polls are held by the gendarmerie. A missionary who watched the vote describes a white slip marked “oui” put in each voter's hand, and the pink slips marked “non” left tied in their bundle. Result: 98,225 yes, 768 no.",
+     "fr": "Faute de parlement pour la voter, elle est soumise à un plébiscite le 12 juin 1918. Les bureaux sont tenus par la gendarmerie. Un missionnaire qui assiste au vote décrit un bulletin blanc marqué « oui » mis dans la main de chaque votant, et les bulletins roses marqués « non » restés ficelés en paquet. Résultat : 98 225 oui, 768 non.",
+     "ht": "Kòm pa gen palman pou vote l, yo pase l nan yon plebisit 12 jen 1918. Se jandamri a ki kenbe biwo vòt yo. Yon misyonè ki t ap gade vòt la dekri yon bilten blan ki make « oui » yo mete nan men chak votan, ak bilten woz ki make « non » yo ki rete mare an pakèt. Rezilta: 98 225 wi, 768 non."
+    },
+    {
+     "en": "Two years later, campaigning for the vice-presidency at Butte, Montana, the former Assistant Secretary of the Navy says: “The facts are that I wrote Haiti's constitution myself, and if I do say it, I think it is a pretty good constitution.” His name is Franklin D. Roosevelt.",
+     "fr": "Deux ans plus tard, en campagne pour la vice-présidence à Butte, dans le Montana, l'ancien secrétaire adjoint à la Marine déclare : « Le fait est que j'ai écrit moi-même la constitution d'Haïti et, si je puis le dire, je la trouve plutôt bonne. » Il s'appelle Franklin D. Roosevelt.",
+     "ht": "Dezan apre, pandan l ap fè kanpay pou vis-prezidan nan Butte, Montana, ansyen sekretè adjwen Lamarin nan di: « Laverite se mwen menm ki ekri konstitisyon Ayiti a, e si m ka di sa, mwen jwenn li se yon bon ti konstitisyon. » Non l se Franklin D. Roosevelt."
+    }
+   ],
+   "more": [
+    {
+     "en": "The Bulletin des lois gives 98,294 yes and 769 no; the figures 98,225 and 768 are those most often printed since. Either way fewer than one inhabitant in twenty voted. The witness is the Reverend L. Ton Evans, a Baptist missionary, before the Senate committee.",
+     "fr": "Le Bulletin des lois donne 98 294 oui et 769 non ; les chiffres de 98 225 et 768 sont ceux que l'on imprime le plus souvent depuis. Dans les deux cas, moins d'un habitant sur vingt a voté. Le témoin est le révérend L. Ton Evans, missionnaire baptiste, devant la commission du Sénat.",
+     "ht": "Bulletin des lois la bay 98 294 wi ak 769 non; chif 98 225 ak 768 yo se sa yo plis enprime depi lè sa a. Nan tou de ka yo, mwens pase yon abitan sou ven te vote. Temwen an se pastè L. Ton Evans, yon misyonè batis, devan komisyon Sena a."
+    },
+    {
+     "en": "Roosevelt's sentence was quoted against him at once by the Republican candidate, Warren Harding, and is printed in the Senate hearings. Historians judge it a boast: the draft was written in the State Department and the Marine command in 1917–1918, and Roosevelt saw it as Assistant Secretary. A “special article” of the same constitution validates in advance every act of the occupation.",
+     "fr": "La phrase de Roosevelt est aussitôt retournée contre lui par le candidat républicain, Warren Harding, et figure dans les auditions du Sénat. Les historiens y voient une vantardise : le projet a été rédigé au département d'État et au commandement des Marines en 1917-1918, et Roosevelt l'a vu passer comme secrétaire adjoint. Un « article spécial » de la même constitution valide d'avance tous les actes de l'occupation.",
+     "ht": "Kandida repibliken an, Warren Harding, sèvi ak fraz Roosevelt la kont li menm lè a, e li enprime nan odisyon Sena a. Istoryen yo wè sa kòm yon vantadò: se nan Depatman Deta ak nan kòmandman Marin yo pwojè a te ekri an 1917-1918, e Roosevelt te wè l pase kòm sekretè adjwen. Yon « atik espesyal » nan menm konstitisyon an valide davans tout sa okipasyon an fè."
+    }
+   ],
+   "disputed": [
+    2
+   ],
+   "src": [
+    "const1918",
+    "hearings",
+    "schmidt",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch8-08-corvee",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "1916–1919",
+    "fr": "1916-1919",
+    "ht": "1916-1919"
+   },
+   "place": {
+    "en": "The roads of the North and the Centre",
+    "fr": "Les routes du Nord et du Centre",
+    "ht": "Wout Nò ak Sant yo"
+   },
+   "title": {
+    "en": "The corvée: roads built by force",
+    "fr": "La corvée : des routes construites de force",
+    "ht": "Kòve a: wout yo bati ak fòs"
+   },
+   "lines": [
+    {
+     "en": "To move troops the occupation needs roads, and has no money for them. In 1916 the gendarmerie revives a sleeping law, articles 52 to 65 of the Rural Code of 1864: every peasant owes days of labour on the roads of his own section, or a tax.",
+     "fr": "Pour déplacer ses troupes, l'occupation a besoin de routes et n'a pas d'argent pour les faire. En 1916, la gendarmerie réveille une loi endormie, les articles 52 à 65 du Code rural de 1864 : chaque paysan doit des journées de travail sur les routes de sa section, ou une taxe.",
+     "ht": "Pou l deplase twoup li yo, okipasyon an bezwen wout, e li pa gen lajan pou sa. An 1916, jandamri a reveye yon lwa ki t ap dòmi, atik 52 jiska 65 Kòd riral 1864 la: chak peyizan dwe kèk jou travay sou wout seksyon pa l, oswa yon taks."
+    },
+    {
+     "en": "It is not applied as written. Men are taken far from their sections, kept for weeks under armed guard, and marched to the works tied together. An American report read to the Senate admits it: “I find no authority in the Rural Code for taking the inhabitants from one section and making them work in another section, but I am convinced… that this was done.”",
+     "fr": "Elle n'est pas appliquée comme elle est écrite. Des hommes sont emmenés loin de leur section, retenus des semaines sous garde armée, conduits aux chantiers attachés les uns aux autres. Un rapport américain lu au Sénat le reconnaît : « Je ne trouve dans le Code rural aucune disposition autorisant à prendre les habitants d'une section pour les faire travailler dans une autre, mais je suis convaincu… que cela s'est fait. »",
+     "ht": "Yo pa aplike l jan l ekri a. Yo pran gason mennen lwen seksyon yo, yo kenbe yo plizyè semèn anba gad ak zam, yo mennen yo sou chantye yo mare youn ak lòt. Yon rapò ameriken yo li devan Sena a rekonèt sa: « Mwen pa jwenn anyen nan Kòd riral la ki bay dwa pran abitan yon seksyon pou fè yo travay nan yon lòt, men mwen kwè… sa te fèt. »"
+    },
+    {
+     "en": "The road from Port-au-Prince to Cap-Haïtien is finished at the end of December 1917. In the mountains, people who had held their land since 1804 say that the whites have brought slavery back.",
+     "fr": "La route de Port-au-Prince au Cap-Haïtien est achevée à la fin de décembre 1917. Dans les mornes, des gens qui tenaient leur terre depuis 1804 disent que les Blancs ont ramené l'esclavage.",
+     "ht": "Wout Pòtoprens–Okap la fini nan fen desanm 1917. Nan mòn yo, moun ki te kenbe tè yo depi 1804 di Blan yo tounen ak esklavaj."
+    },
+    {
+     "en": "The corvée is ended by order on 1 October 1918. Around Maïssade and Hinche, Marine officers testify, the order “was disobeyed… until some time in March, 1919”. It is there that the next war begins.",
+     "fr": "La corvée est supprimée par ordre le 1er octobre 1918. Autour de Maïssade et de Hinche, témoignent des officiers des Marines, l'ordre « a été désobéi… jusqu'à un moment de mars 1919 ». C'est là que commence la guerre suivante.",
+     "ht": "Yo sispann kòve a ak yon lòd 1ye oktòb 1918. Bò Mayisad ak Ench, ofisye Marin yo temwaye, lòd la « pa t respekte… jouk yon lè nan mwa mas 1919 ». Se la lagè ki vin apre a kòmanse."
+    }
+   ],
+   "more": [
+    {
+     "en": "Witnesses before the Senate disagreed about everything else. The banker Roger Farnham said men were “taken for three days and then told to get out” and that many asked to stay for the food. The missionary Evans spoke of “roped gangs”. Major Turner, of the Marines, had “no doubt there were many killings of men working under the corvée while they attempted to escape”, and then pared his estimate down.",
+     "fr": "Devant le Sénat, les témoins s'opposent sur tout le reste. Le banquier Roger Farnham dit que les hommes étaient « pris pour trois jours puis renvoyés » et que beaucoup demandaient à rester pour la nourriture. Le missionnaire Evans parle d'« équipes encordées ». Le major Turner, des Marines, n'a « aucun doute qu'il y a eu beaucoup d'hommes tués, travaillant à la corvée, alors qu'ils tentaient de s'échapper », puis revoit son estimation à la baisse.",
+     "ht": "Devan Sena a, temwen yo pa dakò sou tout rès la. Bankye Roger Farnham di yo te « pran mesye yo pou twa jou epi voye yo ale » e anpil te mande rete pou manje a. Misyonè Evans pale de « ekip mare nan kòd ». Majò Turner, nan Marin yo, pa gen « okenn dout yo te touye anpil gason ki t ap travay nan kòve a pandan yo t ap eseye sove », epi apre sa li desann chif li a."
+    }
+   ],
+   "disputed": [
+    3
+   ],
+   "src": [
+    "hearings",
+    "belleau",
+    "schmidt"
+   ]
+  },
+  {
+   "art": "ch8-09-peralte",
+   "motif": "march",
+   "mood": "dusk",
+   "date": {
+    "en": "1918 – 1920",
+    "fr": "1918 – 1920",
+    "ht": "1918 – 1920"
+   },
+   "place": {
+    "en": "Hinche, the Central Plateau, the North",
+    "fr": "Hinche, le Plateau central, le Nord",
+    "ht": "Ench, Plato Santral, Nò a"
+   },
+   "title": {
+    "en": "Charlemagne Péralte: the Cacos rise again",
+    "fr": "Charlemagne Péralte : les Cacos se relèvent",
+    "ht": "Chalmay Peral: Kako yo leve ankò"
+   },
+   "lines": [
+    {
+     "en": "Charlemagne Masséna Péralte, of Hinche, was an officer who refused in 1915 to hand his command to the Marines. Arrested in 1917 after an attack on the gendarmerie at Hinche, he is sentenced by an American military court to five years of hard labour and made to sweep the streets of Cap-Haïtien in a convict's dress.",
+     "fr": "Charlemagne Masséna Péralte, de Hinche, est un officier qui a refusé en 1915 de remettre son commandement aux Marines. Arrêté en 1917 après une attaque contre la gendarmerie de Hinche, il est condamné par un tribunal militaire américain à cinq ans de travaux forcés et contraint de balayer les rues du Cap-Haïtien en tenue de forçat.",
+     "ht": "Chalmay Masena Peral, moun Ench, se yon ofisye ki te refize an 1915 renmèt kòmandman l bay Marin yo. Yo arete l an 1917 apre yon atak sou jandamri Ench la; yon tribinal militè ameriken kondane l senk an travo fòse e yo fè l bale lari Okap ak rad prizonye sou li."
+    },
+    {
+     "en": "In September 1918 he escapes to the mountains. Within months several thousand men follow him, in the country the corvée has just crossed. He signs as chief of the revolution and writes to foreign diplomats that he fights to drive out the invader.",
+     "fr": "En septembre 1918, il s'évade et gagne les mornes. En quelques mois, plusieurs milliers d'hommes le suivent, dans le pays que la corvée vient de traverser. Il signe chef de la révolution et écrit aux diplomates étrangers qu'il combat pour chasser l'envahisseur.",
+     "ht": "An septanm 1918, li sove epi l pran mòn. Nan kèk mwa, plizyè milye gason suiv li, nan menm zòn kòve a fèk travèse a. Li siyen chèf revolisyon an epi li ekri diplomat etranje yo se pou l mete anvayisè a deyò l ap goumen."
+    },
+    {
+     "en": "In the night of 31 October to 1 November 1919 two Marines blackened with cork, guided by a Haitian who has betrayed him, walk through his sentries near Grande-Rivière-du-Nord and shoot him by his fire. His body is tied to a door and photographed, and the picture is spread through the country to prove that he is dead.",
+     "fr": "Dans la nuit du 31 octobre au 1er novembre 1919, deux Marines noircis au bouchon, guidés par un Haïtien qui l'a trahi, franchissent ses sentinelles près de la Grande-Rivière-du-Nord et l'abattent près de son feu. Son corps est attaché à une porte et photographié, et l'image est répandue dans le pays pour prouver qu'il est mort.",
+     "ht": "Nan nuit 31 oktòb pou 1ye novanm 1919, de Marin ki nwasi figi yo ak bouchon boule, ak yon Ayisyen ki trayi l k ap mennen yo, pase nan mitan santinèl li yo toupre Grann Rivyè di Nò epi yo tire l bò dife l. Yo mare kò l sou yon pòt, yo pran foto l, epi yo gaye foto a nan peyi a pou montre li mouri."
+    },
+    {
+     "en": "Haitians see in it a man on a cross. Benoît Batraville, a schoolteacher of Mirebalais, carries the war on and attacks Port-au-Prince in January 1920; he is killed on 19 May 1920. The capsule “Charlemagne Péralte and the Cacos” tells it in full.",
+     "fr": "Les Haïtiens y voient un homme en croix. Benoît Batraville, instituteur de Mirebalais, poursuit la guerre et attaque Port-au-Prince en janvier 1920 ; il est tué le 19 mai 1920. La capsule « Charlemagne Péralte et les Cacos » raconte tout cela en détail.",
+     "ht": "Ayisyen yo wè ladan l yon nonm sou lakwa. Benwa Batravil, yon mèt lekòl Mibalè, kontinye lagè a epi li atake Pòtoprens an janvye 1920; yo touye l 19 me 1920. Kapsil « Chalmay Peral ak Kako yo » rakonte tout istwa a."
+    }
+   ],
+   "more": [
+    {
+     "en": "The two Marines, Herman Hanneken and William Button, served as officers of the gendarmerie; both received the Medal of Honor “for the successful attack on Charlemagne M. Péralte”, says the gendarmerie's own report. We do not show the photograph. Philomé Obin painted it decades later as a crucifixion, under the flag.",
+     "fr": "Les deux Marines, Herman Hanneken et William Button, servaient comme officiers de la gendarmerie ; tous deux reçoivent la médaille d'honneur « pour l'attaque réussie contre Charlemagne M. Péralte », dit le rapport de la gendarmerie elle-même. Nous ne montrons pas la photographie. Philomé Obin l'a peinte, des décennies plus tard, comme une crucifixion, sous le drapeau.",
+     "ht": "De Marin yo, Herman Hanneken ak William Button, te sèvi kòm ofisye nan jandamri a; tou de resevwa meday donè « pou atak ki reyisi kont Charlemagne M. Péralte », dapre rapò jandamri a menm. Nou pa montre foto a. Filome Oben pentire l plizyè dizèn ane apre, tankou yon krisifiksyon, anba drapo a."
+    },
+    {
+     "en": "The Marines used aeroplanes against the cacos from 1919. Roger Gaillard collected in the 1970s the testimony of villagers of the Centre on prisoners shot, houses burned and bombs dropped on gatherings; a letter from the survivors of two hamlets near Thomazeau to a French priest is the one document of it written at the time.",
+     "fr": "Les Marines emploient des avions contre les cacos à partir de 1919. Roger Gaillard a recueilli dans les années 1970 le témoignage des villageois du Centre sur des prisonniers fusillés, des maisons brûlées et des bombes lancées sur des rassemblements ; une lettre des survivants de deux hameaux près de Thomazeau à un prêtre français en est le seul document écrit sur le moment.",
+     "ht": "Marin yo sèvi ak avyon kont kako yo apati 1919. Nan ane 1970 yo Roger Gaillard ranmase temwayaj moun bouk Sant yo sou prizonye yo fizye, kay yo boule ak bonm yo lage sou rasanbleman; yon lèt sivivan de ti bouk toupre Tomazo ekri bay yon pè fransè se sèl dokiman sou sa ki ekri menm lè a."
+    }
+   ],
+   "hero": "peralte",
+   "disputed": [
+    1
+   ],
+   "archive": [
+    "peralte-portrait"
+   ],
+   "src": [
+    "hearings",
+    "belleau",
+    "renda",
+    "schmidt"
+   ]
+  }
+ ],
+ "figures": {
+  "date": {
+   "en": "1915–1930",
+   "fr": "1915-1930",
+   "ht": "1915-1930"
+  },
+  "credit": {
+   "en": "Figures as given by those who counted: the Marine Corps before the United States Senate (1921–1922), the Haitian Bulletin des lois, a petition from Cap-Haïtien (1920), the telegrams of the High Commissioner (1929) and the Forbes Commission (1930).",
+   "fr": "Chiffres tels que les donnent ceux qui ont compté : le corps des Marines devant le Sénat des États-Unis (1921-1922), le Bulletin des lois haïtien, une pétition du Cap-Haïtien (1920), les télégrammes du haut-commissaire (1929) et la commission Forbes (1930).",
+   "ht": "Chif yo jan moun ki te konte yo bay yo: kò Marin yo devan Sena Etazini (1921-1922), Bulletin des lois ayisyen an, yon petisyon Okap (1920), telegram o komisè a (1929) ak komisyon Forbes (1930)."
+  },
+  "method": {
+   "en": "For nineteen years the occupier kept the books: the dead, the votes and the budgets of the occupation were counted by the occupation. Where Haitians counted, it was in petitions and newspapers that the censorship could close, and later in memory. We therefore show each count on a line of its own, name who made it, and add nothing up. A hatched bar is a range. The American figures were read in the printed Senate hearings and in the diplomatic papers; the Haitian and later ones are cited from the historians who give them.",
+   "fr": "Pendant dix-neuf ans, c'est l'occupant qui tient les registres : les morts, les votes et les budgets de l'occupation sont comptés par l'occupation. Là où des Haïtiens ont compté, c'est dans des pétitions et des journaux que la censure pouvait fermer, puis dans la mémoire. Nous montrons donc chaque compte sur sa propre ligne, en nommant qui l'a fait, et nous n'additionnons rien. Une barre hachurée est une fourchette. Les chiffres américains ont été lus dans les auditions imprimées du Sénat et dans les papiers diplomatiques ; les chiffres haïtiens et postérieurs sont cités d'après les historiens qui les donnent.",
+   "ht": "Pandan diznèf an, se moun k ap okipe a ki kenbe rejis yo: mò, vòt ak bidjè okipasyon an, se okipasyon an ki konte yo. Kote Ayisyen te konte, se nan petisyon ak jounal sansi a te ka fèmen, epi pita nan memwa. Se sa k fè nou montre chak kont sou liy pa l, nou di ki moun ki fè l, e nou pa adisyone anyen. Yon ba ki gen ti tras se yon fouchèt. Chif ameriken yo, nou li yo nan odisyon Sena a ki enprime ak nan papye diplomatik yo; chif ayisyen yo ak sa ki vin apre yo, nou site yo dapre istoryen ki bay yo."
+  },
+  "panels": [
+   {
+    "id": "dead",
+    "kind": "bars",
+    "src": [
+     "hearings",
+     "johnson",
+     "belleau"
+    ],
+    "unit": {
+     "en": "Haitians killed, as reported",
+     "fr": "Haïtiens tués, selon les sources",
+     "ht": "Ayisyen yo touye, dapre sous yo"
+    },
+    "tab": {
+     "en": "The dead",
+     "fr": "Les morts",
+     "ht": "Mò yo"
+    },
+    "title": {
+     "en": "Haitians killed, 1915–1920, by who counted",
+     "fr": "Haïtiens tués, 1915-1920, selon qui compte",
+     "ht": "Ayisyen yo touye, 1915-1920, dapre ki moun ki konte"
+    },
+    "lead": {
+     "en": "From 2,100 to 15,000. The lower figures are the Marines' own, and count only those they reported killed in action.",
+     "fr": "De 2 100 à 15 000. Les chiffres les plus bas sont ceux des Marines eux-mêmes, et ne comptent que ceux qu'ils ont déclarés tués au combat.",
+     "ht": "Soti 2 100 rive 15 000. Chif ki pi ba yo se pa Marin yo menm, e yo konte sèlman moun yo deklare ki mouri nan batay."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "General Barnett's letter, 1920",
+       "fr": "Lettre du général Barnett, 1920",
+       "ht": "Lèt jeneral Barnett, 1920"
+      },
+      "value": 3250,
+      "note": {
+       "en": "The former commandant of the Marine Corps, in a report made public in October 1920. In the same file he writes of “practically indiscriminate killing of natives”.",
+       "fr": "L'ancien commandant du corps des Marines, dans un rapport rendu public en octobre 1920. Dans le même dossier, il écrit que l'on tue les indigènes « pratiquement sans discernement ».",
+       "ht": "Ansyen kòmandan kò Marin yo, nan yon rapò ki vin piblik an oktòb 1920. Nan menm dosye a li ekri y ap touye moun peyi a « prèske san gade sou ki moun »."
+      },
+      "tone": "ink",
+      "src": [
+       "hearings",
+       "johnson"
+      ]
+     },
+     {
+      "label": {
+       "en": "The same, corrected before the naval court",
+       "fr": "Le même, corrigé devant la cour navale",
+       "ht": "Menm chif la, korije devan tribinal lamarin nan"
+      },
+      "value": 2250,
+      "note": {
+       "en": "“Maj. McClellan… had made a mistake in addition, and instead of being 3,250 there were 2,250 killed” (Barnett to the Senate, p. 433).",
+       "fr": "« Le major McClellan… avait fait une erreur d'addition, et au lieu de 3 250 il y avait 2 250 tués » (Barnett devant le Sénat, p. 433).",
+       "ht": "« Majò McClellan… te fè yon erè nan adisyon, e olye 3 250 se 2 250 moun ki te mouri » (Barnett devan Sena a, p. 433)."
+      },
+      "tone": "ink",
+      "src": [
+       "hearings"
+      ]
+     },
+     {
+      "label": {
+       "en": "Major Turner, to the Senate",
+       "fr": "Le major Turner, devant le Sénat",
+       "ht": "Majò Turner, devan Sena a"
+      },
+      "value": 2100,
+      "note": {
+       "en": "“I should say about 2,100”, for the whole country since 1915; of these 1,132 between 1 October 1919 and 1 October 1920, “the official figures” (pp. 507–508).",
+       "fr": "« Je dirais environ 2 100 », pour tout le pays depuis 1915 ; dont 1 132 entre le 1er octobre 1919 et le 1er octobre 1920, « les chiffres officiels » (p. 507-508).",
+       "ht": "« M ta di anviwon 2 100 », pou tout peyi a depi 1915; ladan yo 1 132 ant 1ye oktòb 1919 ak 1ye oktòb 1920, « chif ofisyèl yo » (p. 507-508)."
+      },
+      "tone": "ink",
+      "src": [
+       "hearings"
+      ]
+     },
+     {
+      "label": {
+       "en": "The year 1919 alone, in the Marines' table",
+       "fr": "La seule année 1919, dans le tableau des Marines",
+       "ht": "Ane 1919 la sèlman, nan tablo Marin yo"
+      },
+      "value": 1861,
+      "note": {
+       "en": "The casualties “reported to have been 1,861” in 1919, in the table drawn up for General Barnett.",
+       "fr": "Les pertes « rapportées comme étant de 1 861 » en 1919, dans le tableau dressé pour le général Barnett.",
+       "ht": "Pèt yo « rapòte ki te 1 861 » an 1919, nan tablo yo te fè pou jeneral Barnett."
+      },
+      "tone": "ink",
+      "src": [
+       "hearings"
+      ]
+     },
+     {
+      "label": {
+       "en": "James Weldon Johnson, The Nation, 1920",
+       "fr": "James Weldon Johnson, The Nation, 1920",
+       "ht": "James Weldon Johnson, The Nation, 1920"
+      },
+      "value": 3000,
+      "note": {
+       "en": "“Some three thousand Haitian men, women, and children… shot down by American rifles and machine guns.” Herbert Seligmann gave the same figure in July 1920.",
+       "fr": "« Quelque trois mille hommes, femmes et enfants haïtiens… abattus par les fusils et les mitrailleuses américains. » Herbert Seligmann donne le même chiffre en juillet 1920.",
+       "ht": "« Anviwon twa mil gason, fanm ak timoun ayisyen… fizi ak mitrayèz ameriken kouche. » Herbert Seligmann bay menm chif la an jiyè 1920."
+      },
+      "src": [
+       "johnson",
+       "belleau"
+      ]
+     },
+     {
+      "label": {
+       "en": "Roger Gaillard, 1983: the whole occupation",
+       "fr": "Roger Gaillard, 1983 : toute l'occupation",
+       "ht": "Roger Gaillard, 1983: tout okipasyon an"
+      },
+      "value": 15000,
+      "note": {
+       "en": "Fighters and civilians together, from oral testimony gathered in the 1970s; as reported by Jean-Philippe Belleau.",
+       "fr": "Combattants et civils ensemble, d'après des témoignages oraux recueillis dans les années 1970 ; tel que le rapporte Jean-Philippe Belleau.",
+       "ht": "Konbatan ak sivil ansanm, dapre temwayaj li ranmase nan bouch moun nan ane 1970 yo; jan Jean-Philippe Belleau rapòte l."
+      },
+      "src": [
+       "belleau"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "prisons",
+    "kind": "bars",
+    "src": [
+     "hearings",
+     "belleau"
+    ],
+    "unit": {
+     "en": "deaths in custody and at forced labour, as claimed",
+     "fr": "morts en détention et au travail forcé, selon les sources",
+     "ht": "moun ki mouri nan prizon ak nan travo fòse, dapre sous yo"
+    },
+    "tab": {
+     "en": "Prisons",
+     "fr": "Prisons",
+     "ht": "Prizon"
+    },
+    "title": {
+     "en": "The dead no report counted: prisons and labour camps",
+     "fr": "Les morts qu'aucun rapport n'a comptés : prisons et camps de travail",
+     "ht": "Mò okenn rapò pa t konte: prizon ak kan travay"
+    },
+    "lead": {
+     "en": "These figures come from a petition of citizens of Cap-Haïtien, printed in a Haitian newspaper in 1921 and laid before the Senate. No American inquiry confirmed them, and none tried to.",
+     "fr": "Ces chiffres viennent d'une pétition de citoyens du Cap-Haïtien, imprimée dans un journal haïtien en 1921 et déposée devant le Sénat. Aucune enquête américaine ne les a confirmés, et aucune n'a essayé.",
+     "ht": "Chif sa yo soti nan yon petisyon sitwayen Okap, ki enprime nan yon jounal ayisyen an 1921 epi yo depoze devan Sena a. Okenn ankèt ameriken pa konfime yo, e okenn pa t eseye."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Camp of Chabert, 1918–1920",
+       "fr": "Camp de Chabert, 1918-1920",
+       "ht": "Kan Chabè, 1918-1920"
+      },
+      "value": 5475,
+      "note": {
+       "en": "“At Chabert, an American camp, 5,475 prisoners died during these three years, the average being five deaths a day” (petition of the League for the Public Good, 16 December 1920).",
+       "fr": "« À Chabert, camp américain, 5 475 prisonniers sont morts pendant ces trois années, soit en moyenne cinq décès par jour » (pétition de la Ligue du bien public, 16 décembre 1920).",
+       "ht": "« Nan Chabè, yon kan ameriken, 5 475 prizonye mouri pandan twa zan sa yo, an mwayèn senk mò pa jou » (petisyon Lig Byen Piblik la, 16 desanm 1920)."
+      },
+      "src": [
+       "hearings"
+      ]
+     },
+     {
+      "label": {
+       "en": "Prison of Cap-Haïtien, 1918–1920",
+       "fr": "Prison du Cap-Haïtien, 1918-1920",
+       "ht": "Prizon Okap, 1918-1920"
+      },
+      "value": 4000,
+      "note": {
+       "en": "“More than 4,000 prisoners died” in the prisons of Cap-Haïtien in 1918, 1919 and 1920, says the same petition, signed first by the Baptist pastor Auguste Albert.",
+       "fr": "« Plus de 4 000 prisonniers sont morts » dans les prisons du Cap-Haïtien en 1918, 1919 et 1920, dit la même pétition, signée d'abord par le pasteur baptiste Auguste Albert.",
+       "ht": "« Plis pase 4 000 prizonye mouri » nan prizon Okap yo an 1918, 1919 ak 1920, dapre menm petisyon an; premye moun ki siyen l se pastè batis Auguste Albert."
+      },
+      "src": [
+       "hearings"
+      ]
+     },
+     {
+      "label": {
+       "en": "Michel-Rolph Trouillot, 1990: the labour camps",
+       "fr": "Michel-Rolph Trouillot, 1990 : les camps de travail",
+       "ht": "Michel-Rolph Trouillot, 1990: kan travay yo"
+      },
+      "value": 5500,
+      "note": {
+       "en": "“5,500 people died in forced labor camps”, as cited by Jean-Philippe Belleau; the figure is close to the petition's count for Chabert and may come from it.",
+       "fr": "« 5 500 personnes sont mortes dans les camps de travail forcé », tel que le cite Jean-Philippe Belleau ; le chiffre est proche du compte de la pétition pour Chabert et en vient peut-être.",
+       "ht": "« 5 500 moun mouri nan kan travo fòse yo », jan Jean-Philippe Belleau site l; chif la pre kont petisyon an bay pou Chabè e petèt se la l soti."
+      },
+      "tone": "ink",
+      "src": [
+       "belleau"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "plebiscite",
+    "kind": "bars",
+    "src": [
+     "const1918",
+     "hearings"
+    ],
+    "unit": {
+     "en": "ballots, 12 June 1918",
+     "fr": "bulletins, 12 juin 1918",
+     "ht": "bilten, 12 jen 1918"
+    },
+    "tab": {
+     "en": "The vote",
+     "fr": "Le vote",
+     "ht": "Vòt la"
+    },
+    "title": {
+     "en": "The plebiscite of 12 June 1918",
+     "fr": "Le plébiscite du 12 juin 1918",
+     "ht": "Plebisit 12 jen 1918 la"
+    },
+    "lead": {
+     "en": "Ninety-nine ballots in a hundred say yes. The polling places were kept by the gendarmerie, in a country of more than two million people.",
+     "fr": "Quatre-vingt-dix-neuf bulletins sur cent disent oui. Les bureaux étaient tenus par la gendarmerie, dans un pays de plus de deux millions d'habitants.",
+     "ht": "Katreven-diznèf bilten sou san di wi. Se jandamri a ki te kenbe biwo yo, nan yon peyi ki gen plis pase de milyon moun."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Yes",
+       "fr": "Oui",
+       "ht": "Wi"
+      },
+      "value": 98225,
+      "note": {
+       "en": "98,294 in the Bulletin des lois et actes of 1919. The day after the vote Colonel Russell reported 69,337 yes “up to the present time”, and “no disorders”.",
+       "fr": "98 294 dans le Bulletin des lois et actes de 1919. Le lendemain du vote, le colonel Russell signalait 69 337 oui « jusqu'à présent », et « aucun désordre ».",
+       "ht": "98 294 nan Bulletin des lois et actes 1919 la. Nan demen vòt la, kolonèl Russell te siyale 69 337 wi « jouk kounye a », ak « okenn dezòd »."
+      },
+      "high": 98294,
+      "tone": "gold",
+      "src": [
+       "const1918",
+       "hearings"
+      ]
+     },
+     {
+      "label": {
+       "en": "No",
+       "fr": "Non",
+       "ht": "Non"
+      },
+      "value": 768,
+      "note": {
+       "en": "769 in the Bulletin des lois; 335 in Russell's first report. The Union Patriotique told the Senate that officials who voted no were dismissed.",
+       "fr": "769 dans le Bulletin des lois ; 335 dans le premier rapport de Russell. L'Union patriotique dit au Sénat que des fonctionnaires qui avaient voté non ont été révoqués.",
+       "ht": "769 nan Bulletin des lois la; 335 nan premye rapò Russell la. Inyon Patriyotik di Sena a yo te revoke anplwaye Leta ki te vote non."
+      },
+      "high": 769,
+      "tone": "ink",
+      "src": [
+       "const1918",
+       "hearings"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "marchaterre",
+    "kind": "bars",
+    "src": [
+     "russell-cayes",
+     "belleau",
+     "cayes-wp"
+    ],
+    "unit": {
+     "en": "people shot at Marchaterre, 6 December 1929",
+     "fr": "personnes atteintes à Marchaterre, 6 décembre 1929",
+     "ht": "moun ki pran bal Machatè, 6 desanm 1929"
+    },
+    "tab": {
+     "en": "Marchaterre",
+     "fr": "Marchaterre",
+     "ht": "Machatè"
+    },
+    "title": {
+     "en": "Marchaterre, by who counted",
+     "fr": "Marchaterre, selon qui compte",
+     "ht": "Machatè, dapre ki moun ki konte"
+    },
+    "lead": {
+     "en": "A patrol of twenty Marines fires into a crowd of about 1,500 peasants. The first American count is half the later one; the Haitian count is double that again.",
+     "fr": "Une patrouille de vingt Marines tire sur une foule d'environ 1 500 paysans. Le premier compte américain est la moitié du suivant ; le compte haïtien en est encore le double.",
+     "ht": "Yon patwouy ven Marin tire sou yon foul anviwon 1 500 peyizan. Premye kont ameriken an se mwatye sa ki vin apre a; kont ayisyen an se de fwa sa ankò."
+    },
+    "legend": [
+     {
+      "label": {
+       "en": "Killed",
+       "fr": "Tués",
+       "ht": "Mò"
+      },
+      "tone": "red"
+     },
+     {
+      "label": {
+       "en": "Wounded",
+       "fr": "Blessés",
+       "ht": "Blese"
+      },
+      "tone": "gold"
+     }
+    ],
+    "data": [
+     {
+      "label": {
+       "en": "Russell's telegram, midnight",
+       "fr": "Télégramme de Russell, minuit",
+       "ht": "Telegram Russell, minwi"
+      },
+      "value": 25,
+      "note": {
+       "en": "“The patrol fired into the mob killing 5 and wounding 20.”",
+       "fr": "« La patrouille a tiré dans la foule, tuant 5 personnes et en blessant 20. »",
+       "ht": "« Patwouy la tire nan foul la, li touye 5 moun e li blese 20. »"
+      },
+      "parts": [
+       5,
+       20
+      ],
+      "text": {
+       "en": "5 killed, 20 wounded",
+       "fr": "5 tués, 20 blessés",
+       "ht": "5 mò, 20 blese"
+      },
+      "src": [
+       "russell-cayes"
+      ]
+     },
+     {
+      "label": {
+       "en": "The count accepted afterwards by the Americans",
+       "fr": "Le compte admis ensuite par les Américains",
+       "ht": "Kont Ameriken yo vin aksepte apre a"
+      },
+      "value": 35,
+      "note": {
+       "en": "The figure in most histories written from the American archives.",
+       "fr": "Le chiffre de la plupart des histoires écrites à partir des archives américaines.",
+       "ht": "Se chif pifò liv istwa ki ekri ak achiv ameriken yo bay."
+      },
+      "parts": [
+       12,
+       23
+      ],
+      "text": {
+       "en": "12 killed, 23 wounded",
+       "fr": "12 tués, 23 blessés",
+       "ht": "12 mò, 23 blese"
+      },
+      "src": [
+       "cayes-wp",
+       "belleau"
+      ]
+     },
+     {
+      "label": {
+       "en": "Haitian accounts",
+       "fr": "Récits haïtiens",
+       "ht": "Sa Ayisyen yo rakonte"
+      },
+      "value": 73,
+      "note": {
+       "en": "The upper figures, followed by Suzy Castor and Roger Gaillard.",
+       "fr": "Les chiffres hauts, suivis par Suzy Castor et Roger Gaillard.",
+       "ht": "Chif ki pi wo yo, Suzy Castor ak Roger Gaillard suiv yo."
+      },
+      "parts": [
+       22,
+       51
+      ],
+      "text": {
+       "en": "22 killed, 51 wounded",
+       "fr": "22 tués, 51 blessés",
+       "ht": "22 mò, 51 blese"
+      },
+      "src": [
+       "belleau",
+       "cayes-wp"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "garde",
+    "kind": "bars",
+    "src": [
+     "forbes"
+    ],
+    "unit": {
+     "en": "officers of the Garde d'Haïti, March 1930",
+     "fr": "officiers de la Garde d'Haïti, mars 1930",
+     "ht": "ofisye Gad d Ayiti, mas 1930"
+    },
+    "tab": {
+     "en": "The Garde",
+     "fr": "La Garde",
+     "ht": "Gad la"
+    },
+    "title": {
+     "en": "Who commands the Garde after fifteen years",
+     "fr": "Qui commande la Garde après quinze ans",
+     "ht": "Ki moun k ap kòmande Gad la apre kenz an"
+    },
+    "lead": {
+     "en": "The treaty of 1915 promised that American officers would be replaced by Haitians as they qualified. The Forbes Commission counts them in 1930: “There is not now and there never has been a Haitian officer of the Garde above the grade of captain.”",
+     "fr": "Le traité de 1915 promettait que les officiers américains seraient remplacés par des Haïtiens à mesure qu'ils seraient qualifiés. La commission Forbes les compte en 1930 : « Il n'y a pas et il n'y a jamais eu d'officier haïtien de la Garde au-dessus du grade de capitaine. »",
+     "ht": "Trete 1915 la te pwomèt Ayisyen ta ranplase ofisye ameriken yo amezi yo kalifye. Komisyon Forbes konte yo an 1930: « Pa gen kounye a, e pa janm te genyen, yon ofisye ayisyen nan Gad la ki pi wo pase grad kapitèn. »"
+    },
+    "legend": [
+     {
+      "label": {
+       "en": "Haitian",
+       "fr": "Haïtiens",
+       "ht": "Ayisyen"
+      },
+      "tone": "red"
+     },
+     {
+      "label": {
+       "en": "American",
+       "fr": "Américains",
+       "ht": "Ameriken"
+      },
+      "tone": "blue"
+     }
+    ],
+    "data": [
+     {
+      "label": {
+       "en": "Captains with troops",
+       "fr": "Capitaines à la troupe",
+       "ht": "Kapitèn ki ak twoup"
+      },
+      "value": 23,
+      "parts": [
+       2,
+       21
+      ],
+      "text": {
+       "en": "2 Haitians of 23",
+       "fr": "2 Haïtiens sur 23",
+       "ht": "2 Ayisyen sou 23"
+      },
+      "src": [
+       "forbes"
+      ]
+     },
+     {
+      "label": {
+       "en": "First lieutenants",
+       "fr": "Lieutenants",
+       "ht": "Premye lyetnan"
+      },
+      "value": 58,
+      "parts": [
+       17,
+       41
+      ],
+      "text": {
+       "en": "17 Haitians of 58",
+       "fr": "17 Haïtiens sur 58",
+       "ht": "17 Ayisyen sou 58"
+      },
+      "src": [
+       "forbes"
+      ]
+     },
+     {
+      "label": {
+       "en": "Second lieutenants",
+       "fr": "Sous-lieutenants",
+       "ht": "Dezyèm lyetnan"
+      },
+      "value": 57,
+      "parts": [
+       19,
+       38
+      ],
+      "text": {
+       "en": "19 Haitians of 57",
+       "fr": "19 Haïtiens sur 57",
+       "ht": "19 Ayisyen sou 57"
+      },
+      "src": [
+       "forbes"
+      ]
+     },
+     {
+      "label": {
+       "en": "Cadets",
+       "fr": "Aspirants",
+       "ht": "Aspiran"
+      },
+      "value": 28,
+      "note": {
+       "en": "“28 aspirant officers (cadets), all of whom are Haitians.”",
+       "fr": "« 28 aspirants officiers (cadets), tous Haïtiens. »",
+       "ht": "« 28 aspiran ofisye (kadè), yo tout se Ayisyen. »"
+      },
+      "parts": [
+       28,
+       0
+      ],
+      "text": {
+       "en": "28, all Haitian",
+       "fr": "28, tous Haïtiens",
+       "ht": "28, tout se Ayisyen"
+      },
+      "src": [
+       "forbes"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "outro": [
+  {
+   "art": "ch8-10-inquiry",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "1920–1922",
+    "fr": "1920-1922",
+    "ht": "1920-1922"
+   },
+   "place": {
+    "en": "New York · Port-au-Prince · Washington",
+    "fr": "New York · Port-au-Prince · Washington",
+    "ht": "Nouyòk · Pòtoprens · Wachintonn"
+   },
+   "title": {
+    "en": "1920: the scandal reaches Washington",
+    "fr": "1920 : le scandale arrive à Washington",
+    "ht": "1920: eskandal la rive Wachintonn"
+   },
+   "lines": [
+    {
+     "en": "In the spring of 1920 James Weldon Johnson, of the NAACP, spends several weeks in Haiti. His four articles in The Nation, from August, begin: to understand “why some three thousand Haitian men, women, and children have been shot down by American rifles and machine guns, it is necessary… to know that the National City Bank of New York is very much interested in Haiti.”",
+     "fr": "Au printemps 1920, James Weldon Johnson, de la NAACP, passe plusieurs semaines en Haïti. Ses quatre articles dans The Nation, à partir d'août, commencent ainsi : pour comprendre « pourquoi quelque trois mille hommes, femmes et enfants haïtiens ont été abattus par les fusils et les mitrailleuses américains, il faut… savoir que la National City Bank de New York s'intéresse beaucoup à Haïti ».",
+     "ht": "Nan prentan 1920, James Weldon Johnson, manm NAACP, pase plizyè semèn ann Ayiti. Kat atik li yo nan The Nation, apati mwa out, kòmanse konsa: pou w konprann « poukisa fizi ak mitrayèz ameriken kouche anviwon twa mil gason, fanm ak timoun ayisyen, fòk ou… konnen National City Bank nan Nouyòk enterese anpil nan Ayiti »."
+    },
+    {
+     "en": "It is an election year. In October the Navy publishes a report in which General Barnett, former commandant of the Marines, counts 3,250 Haitians killed, and a letter in which he had written of “practically indiscriminate killing of natives”.",
+     "fr": "C'est une année d'élection. En octobre, la Marine publie un rapport où le général Barnett, ancien commandant des Marines, compte 3 250 Haïtiens tués, et une lettre où il avait écrit que l'on tuait les indigènes « pratiquement sans discernement ».",
+     "ht": "Se yon ane eleksyon. An oktòb, Lamarin pibliye yon rapò kote jeneral Barnett, ansyen kòmandan Marin yo, konte 3 250 Ayisyen yo touye, ak yon lèt kote l te ekri y ap touye moun peyi a « prèske san gade sou ki moun »."
+    },
+    {
+     "en": "A naval court sits in Haiti for some weeks and finds “no proper grounds” for the phrase. In Port-au-Prince the poet and lawyer Georges Sylvain revives the Union Patriotique; in 1921 its delegates lay a memoir before the United States Senate.",
+     "fr": "Une cour navale siège quelques semaines en Haïti et ne trouve « aucun motif valable » à la formule. À Port-au-Prince, le poète et avocat Georges Sylvain relance l'Union patriotique ; en 1921, ses délégués déposent un mémoire devant le Sénat des États-Unis.",
+     "ht": "Yon tribinal lamarin chita kèk semèn ann Ayiti epi li pa jwenn « okenn rezon valab » pou fraz la. Pòtoprens, powèt ak avoka Jòj Silven remete Inyon Patriyotik sou pye; an 1921, delege li yo depoze yon memwa devan Sena Etazini."
+    },
+    {
+     "en": "A Senate committee hears witnesses for ten months, in Washington and in Haiti. Its report of 1922 blames individual abuses, praises the Marines, and recommends that the occupation continue under a single chief.",
+     "fr": "Une commission du Sénat entend des témoins pendant dix mois, à Washington et en Haïti. Son rapport de 1922 blâme des abus individuels, loue les Marines et recommande que l'occupation continue sous un chef unique.",
+     "ht": "Yon komisyon Sena a tande temwen pandan dis mwa, Wachintonn ak ann Ayiti. Rapò li an 1922 blame kèk abi moun fè poukont yo, li fè lwanj Marin yo, epi li rekòmande pou okipasyon an kontinye anba yon sèl chèf."
+    }
+   ],
+   "more": [
+    {
+     "en": "The delegates of the Union Patriotique in Washington were Pauléus Sannon, Sténio Vincent and Perceval Thoby. Almost everything quoted in this chapter from American officers was said under oath before that committee. The capsule “The pen against the occupation” follows Johnson, Sylvain and the Union.",
+     "fr": "Les délégués de l'Union patriotique à Washington sont Pauléus Sannon, Sténio Vincent et Perceval Thoby. Presque tout ce que ce chapitre cite des officiers américains a été dit sous serment devant cette commission. La capsule « La plume contre l'occupation » suit Johnson, Sylvain et l'Union.",
+     "ht": "Delege Inyon Patriyotik yo Wachintonn se te Pauléus Sannon, Sténio Vincent ak Perceval Thoby. Prèske tout sa chapit sa a site nan bouch ofisye ameriken yo, yo te di l anba sèman devan komisyon sa a. Kapsil « Plim kont okipasyon an » suiv Johnson, Silven ak Inyon an."
+    }
+   ],
+   "hero": "sylvain",
+   "disputed": [
+    1
+   ],
+   "archive": [
+    "sylvain-rol-1909"
+   ],
+   "src": [
+    "johnson",
+    "hearings",
+    "schmidt",
+    "renda"
+   ]
+  },
+  {
+   "art": "ch8-11-russell-borno",
+   "motif": "bank",
+   "mood": "day",
+   "date": {
+    "en": "1922–1930",
+    "fr": "1922-1930",
+    "ht": "1922-1930"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "Russell and Borno: the High Commissioner's republic",
+    "fr": "Russell et Borno : la république du haut-commissaire",
+    "ht": "Russell ak Bòno: repiblik o komisè a"
+   },
+   "lines": [
+    {
+     "en": "In February 1922 the Marine general John H. Russell becomes High Commissioner, above the treaty officials and the legation alike. In April the Council of State, whose members the president names, elects a new president: Louis Borno, a jurist and poet who believes in the treaty.",
+     "fr": "En février 1922, le général des Marines John H. Russell devient haut-commissaire, au-dessus des fonctionnaires du traité comme de la légation. En avril, le Conseil d'État, dont le président nomme les membres, élit un nouveau président : Louis Borno, juriste et poète, qui croit au traité.",
+     "ht": "An fevriye 1922, jeneral Marin John H. Russell vin o komisè, pi wo pase fonksyonè trete a ak legasyon an. An avril, Konsèy Deta a, se prezidan an ki nonmen manm li yo, eli yon nouvo prezidan: Lwi Bòno, yon jiris ak powèt ki kwè nan trete a."
+    },
+    {
+     "en": "Borno signs what Dartiguenave would not: the loan of 1922, sold in New York, which gathers Haiti's debts into American hands. The capsule “The Debt of Independence” follows it to 1947.",
+     "fr": "Borno signe ce que Dartiguenave refusait : l'emprunt de 1922, placé à New York, qui rassemble les dettes d'Haïti entre des mains américaines. La capsule « La dette de l'indépendance » le suit jusqu'en 1947.",
+     "ht": "Bòno siyen sa Datigenav te refize: prè 1922 a, yo vann Nouyòk, ki rasanble dèt Ayiti nan men Ameriken. Kapsil « Dèt endepandans lan » suiv li jouk 1947."
+    },
+    {
+     "en": "For eight years the two men govern together. No legislative election is held: an article of the constitution of 1918 leaves the date to the president, and he never finds the year ready. In 1926 the Council re-elects him.",
+     "fr": "Pendant huit ans, les deux hommes gouvernent ensemble. Aucune élection législative n'a lieu : un article de la constitution de 1918 en laisse la date au président, qui ne trouve jamais l'année propice. En 1926, le Conseil le réélit.",
+     "ht": "Pandan uit an, de mesye yo gouvène ansanm. Pa gen okenn eleksyon lejislatif: yon atik konstitisyon 1918 la kite dat la nan men prezidan an, e li pa janm jwenn ane a bon. An 1926, Konsèy la reyeli l."
+    },
+    {
+     "en": "“Little by little,” an American commission will write in 1930, “the American Occupation has extended its intervention in the financial operation of Haiti, until 60 per cent of the revenues are now expended under American supervision.” Editors who say so in print go to prison under the press laws.",
+     "fr": "« Peu à peu, écrira une commission américaine en 1930, l'Occupation américaine a étendu son intervention dans la gestion financière d'Haïti, au point que 60 pour cent des revenus sont aujourd'hui dépensés sous supervision américaine. » Les directeurs de journaux qui l'impriment vont en prison en vertu des lois sur la presse.",
+     "ht": "« Piti piti, yon komisyon ameriken pral ekri an 1930, Okipasyon ameriken an lonje men l nan jesyon lajan Ayiti, jouk 60 pou san revni yo depanse jodi a anba sipèvizyon ameriken. » Direktè jounal ki enprime sa al nan prizon poutèt lwa sou laprès yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The same commission, Forbes's: “Under the American Occupation, and with its consent, the legislative chambers were dissolved… and by an interpretation of a new constitution, adopted under its egis, they have not since been reassembled. The country has been ruled by a President and a Council of State.” Among the journalists jailed again and again is Joseph Jolibois fils, of the Courrier haïtien.",
+     "fr": "La même commission, celle de Forbes : « Sous l'Occupation américaine, et avec son consentement, les chambres législatives ont été dissoutes… et, par une interprétation d'une nouvelle constitution adoptée sous son égide, elles n'ont plus été réunies depuis. Le pays a été gouverné par un président et un Conseil d'État. » Parmi les journalistes emprisonnés à plusieurs reprises figure Joseph Jolibois fils, du Courrier haïtien.",
+     "ht": "Menm komisyon an, pa Forbes la: « Anba Okipasyon ameriken an, e ak konsantman l, yo te kraze chanm lejislatif yo… epi, grasa yon fason yo entèprete yon nouvo konstitisyon ki pase anba zèl li, yo pa janm reyini yo ankò. Se yon prezidan ak yon Konsèy Deta ki gouvène peyi a. » Pami jounalis yo mete nan prizon plizyè fwa gen Jozèf Jolibwa fis, nan Courrier haïtien."
+    }
+   ],
+   "hero": "borno",
+   "archive": [
+    "borno-rol-1923",
+    "russell-1922"
+   ],
+   "src": [
+    "forbes",
+    "schmidt",
+    "millspaugh"
+   ]
+  },
+  {
+   "art": "ch8-12-works",
+   "motif": "dawn",
+   "mood": "day",
+   "date": {
+    "en": "1922–1929",
+    "fr": "1922-1929",
+    "ht": "1922-1929"
+   },
+   "place": {
+    "en": "Haiti",
+    "fr": "Haïti",
+    "ht": "Ayiti"
+   },
+   "title": {
+    "en": "Roads, clinics, and who decides",
+    "fr": "Des routes, des dispensaires, et qui décide",
+    "ht": "Wout, dispansè, ak ki moun ki deside"
+   },
+   "lines": [
+    {
+     "en": "The occupation builds, and counts what it builds. “Eight hundred miles of highways have been built,” says the Forbes report. The journey from Port-au-Prince to Cap-Haïtien “took three days. Now it is done in six hours by automobile.” Motor cars registered go from 400 to 2,800 in seven years.",
+     "fr": "L'occupation construit, et compte ce qu'elle construit. « Huit cents milles de routes ont été construits », dit le rapport Forbes. Le trajet de Port-au-Prince au Cap-Haïtien « prenait trois jours. Il se fait maintenant en six heures en automobile ». Les automobiles immatriculées passent de 400 à 2 800 en sept ans.",
+     "ht": "Okipasyon an bati, epi li konte sa l bati. « Yo bati uit san mil wout », rapò Forbes la di. Vwayaj Pòtoprens–Okap la « te konn pran twa jou. Kounye a li fèt nan sis èdtan nan otomobil ». Kantite machin ki anrejistre soti 400 rive 2 800 nan sèt an."
+    },
+    {
+     "en": "Navy doctors run the health service: “153 rural clinics to which 1,341,596 visits were made in 1929”, and eleven hospitals “with a capacity of over a thousand beds”. There are lighthouses, a telephone network, a coast guard.",
+     "fr": "Des médecins de la Marine dirigent le service de santé : « 153 dispensaires ruraux, qui ont reçu 1 341 596 visites en 1929 », et onze hôpitaux « d'une capacité de plus de mille lits ». Il y a des phares, un réseau téléphonique, des garde-côtes.",
+     "ht": "Se doktè Lamarin ki dirije sèvis sante a: « 153 dispansè andeyò, ki resevwa 1 341 596 vizit an 1929 », ak onz lopital « ki ka pran plis pase mil kabann ». Gen fa, yon rezo telefòn, gad kòt."
+    },
+    {
+     "en": "The accounts balance and the debt is paid ahead of schedule, from the export tax on the peasants' coffee. The commission itself doubts “the wisdom of this course”: it “might have been better to have reduced the taxation, especially the export tax”.",
+     "fr": "Les comptes sont en équilibre et la dette est remboursée en avance, grâce à la taxe d'exportation sur le café des paysans. La commission elle-même doute de « la sagesse de ce choix » : il « aurait peut-être mieux valu réduire les impôts, surtout la taxe à l'exportation ».",
+     "ht": "Kont yo ekilibre e y ap peye dèt la anvan lè, ak taks sou ekspòtasyon kafe peyizan yo. Komisyon an menm doute sou « sajès chwa sa a »: « petèt li ta pi bon si yo te desann taks yo, sitou taks sou ekspòtasyon an »."
+    },
+    {
+     "en": "Schools are the quarrel. The occupation leaves the Haitian schools poor and opens its own farm and trade schools under the Service technique, run by Americans at American salaries. The High Commissioner's reason, as Hans Schmidt reports it: Haiti needs farmers and craftsmen more than lawyers. The families who learned Latin from the Brothers hear it as a verdict on themselves.",
+     "fr": "L'école est la querelle. L'occupation laisse pauvres les écoles haïtiennes et ouvre ses propres fermes-écoles et écoles professionnelles sous le Service technique, dirigé par des Américains aux salaires américains. La raison du haut-commissaire, telle que la rapporte Hans Schmidt : Haïti a plus besoin de cultivateurs et d'artisans que d'avocats. Les familles qui ont appris le latin chez les Frères y entendent un jugement sur elles-mêmes.",
+     "ht": "Lekòl se la kont lan ye. Okipasyon an kite lekòl ayisyen yo pòv epi li louvri pwòp fèm-lekòl ak lekòl metye pa l anba Sèvis teknik la, se Ameriken ki dirije l ak salè ameriken. Rezon o komisè a, jan Hans Schmidt rapòte l: Ayiti bezwen kiltivatè ak bòs metye plis pase avoka. Fanmi ki te aprann laten lakay Frè yo tande sa tankou yon jijman sou tèt yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The Forbes report again, on the rural priests' schools: their teachers “receive a salary of about $6 United States currency per month. They are the foundation of the educational system of Haiti and deserve more generous support.” And on the method: “its brusque attempt to plant democracy there by drill and harrow”.",
+     "fr": "Le rapport Forbes encore, sur les écoles presbytérales des campagnes : leurs maîtresses « reçoivent un salaire d'environ 6 dollars américains par mois. Elles sont le fondement du système d'enseignement d'Haïti et méritent un soutien plus généreux ». Et sur la méthode : « sa tentative brusque d'y planter la démocratie à coups d'exercice militaire et de herse ».",
+     "ht": "Rapò Forbes la ankò, sou lekòl presbiteral andeyò yo: metrès yo « touche yon salè anviwon 6 dola ameriken pa mwa. Se yo ki fondasyon sistèm edikasyon Ayiti a e yo merite plis sipò ». Epi sou metòd la: « jan l eseye plante demokrasi la bridsoukou, ak egzèsis militè ak èrs »."
+    }
+   ],
+   "disputed": [
+    5
+   ],
+   "src": [
+    "forbes",
+    "balch",
+    "schmidt"
+   ]
+  },
+  {
+   "art": "ch8-13-land",
+   "motif": "coin",
+   "mood": "dusk",
+   "date": {
+    "en": "1915–1931",
+    "fr": "1915-1931",
+    "ht": "1915-1931"
+   },
+   "place": {
+    "en": "The plains · Santiago de Cuba",
+    "fr": "Les plaines · Santiago de Cuba",
+    "ht": "Plèn yo · Santiago de Kiba"
+   },
+   "title": {
+    "en": "Land, sugar, and the boats for Cuba",
+    "fr": "La terre, le sucre et les bateaux pour Cuba",
+    "ht": "Tè, sik, ak bato pou Kiba"
+   },
+   "lines": [
+    {
+     "en": "With article 5, American companies lease and buy in the plains: sugar around Port-au-Prince for the Haitian American Sugar Company, HASCO; sisal and pineapple in the North. Most Haitian peasants hold their plots by inheritance and custom, with no paper a court will read.",
+     "fr": "Avec l'article 5, des compagnies américaines louent et achètent dans les plaines : le sucre autour de Port-au-Prince pour la Haitian American Sugar Company, la HASCO ; le sisal et l'ananas dans le Nord. La plupart des paysans haïtiens tiennent leur terre de l'héritage et de la coutume, sans papier qu'un tribunal veuille lire.",
+     "ht": "Ak atik 5 la, konpayi ameriken lwe ak achte tè nan plèn yo: sik bò Pòtoprens pou Haitian American Sugar Company, HASCO; pit ak anana nan Nò. Pifò peyizan ayisyen kenbe tè yo pa eritaj ak koutim, san okenn papye yon tribinal ta vle li."
+    },
+    {
+     "en": "How much land changed hands is disputed. The Forbes Commission “found no instance of undue advantage having been taken by Americans”. Haitian historians, Suzy Castor first, describe families put off land they had worked for generations.",
+     "fr": "Combien de terres ont changé de mains, on en discute. La commission Forbes n'a « trouvé aucun cas où des Américains auraient tiré un avantage indu ». Les historiens haïtiens, Suzy Castor la première, décrivent des familles chassées de terres qu'elles travaillaient depuis des générations.",
+     "ht": "Konbyen tè ki chanje mèt, gen diskisyon sou sa. Komisyon Forbes « pa jwenn okenn ka kote Ameriken ta pran yon avantaj ki pa kòrèk ». Istoryen ayisyen yo, Suzy Castor an premye, dekri fanmi yo mete deyò sou tè yo t ap travay depi plizyè jenerasyon."
+    },
+    {
+     "en": "What is not disputed is the leaving. From 1913 Cuba lets its sugar companies, most of them American, recruit in Haiti; about 200,000 Haitians go to cut cane and pick coffee there between the 1910s and the 1930s. Others cross to the cane fields of the Dominican Republic, itself occupied by the Marines from 1916 to 1924.",
+     "fr": "Ce qui ne se discute pas, ce sont les départs. À partir de 1913, Cuba laisse ses compagnies sucrières, américaines pour la plupart, recruter en Haïti ; environ 200 000 Haïtiens y partent couper la canne et cueillir le café entre les années 1910 et les années 1930. D'autres passent dans les champs de canne de la République dominicaine, elle-même occupée par les Marines de 1916 à 1924.",
+     "ht": "Sa ki pa gen diskisyon ladan l, se moun k ap pati yo. Apati 1913, Kiba kite konpayi sik li yo, pifò se Ameriken, rekrite ann Ayiti; anviwon 200 000 Ayisyen al koupe kann ak keyi kafe la ant ane 1910 yo ak ane 1930 yo. Gen lòt ki travèse al nan chan kann Repiblik Dominikèn, Marin yo okipe li menm tou soti 1916 rive 1924."
+    },
+    {
+     "en": "In 1931 Cuba closes the door, and in the years that follow deports nearly 40,000 of them. The road out of the Haitian countryside has been opened; it will not close.",
+     "fr": "En 1931, Cuba ferme la porte et, dans les années qui suivent, en expulse près de 40 000. Le chemin qui sort des campagnes haïtiennes est ouvert ; il ne se refermera pas.",
+     "ht": "An 1931, Kiba fèmen pòt la, epi nan ane ki vin apre yo li depòte prèske 40 000 ladan yo. Chemen pou moun kite andeyò Ayiti a louvri; li p ap fèmen ankò."
+    }
+   ],
+   "more": [
+    {
+     "en": "The figures for Cuba are Matthew Casey's, who counts some 10,000 women among the migrants. Emily Balch's committee of 1927 already gave the land question a place of its own in its report. HASCO was founded in 1912, before the occupation, and ground its first cane at the end of the 1910s.",
+     "fr": "Les chiffres pour Cuba sont ceux de Matthew Casey, qui compte quelque 10 000 femmes parmi les migrants. Le comité d'Emily Balch, en 1927, faisait déjà à la question de la terre une place à part dans son rapport. La HASCO a été fondée en 1912, avant l'occupation, et a broyé ses premières cannes à la fin des années 1910.",
+     "ht": "Chif pou Kiba yo se pa Matthew Casey, ki konte anviwon 10 000 fanm pami migran yo. Komite Emily Balch la, an 1927, te deja bay kesyon tè a yon plas apa nan rapò li. Yo te fonde HASCO an 1912, anvan okipasyon an, e li moulen premye kann li nan fen ane 1910 yo."
+    }
+   ],
+   "disputed": [
+    5
+   ],
+   "src": [
+    "forbes",
+    "casey",
+    "balch",
+    "dubois",
+    "belleau"
+   ]
+  },
+  {
+   "art": "ch8-14-oncle",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "1927–1928",
+    "fr": "1927-1928",
+    "ht": "1927-1928"
+   },
+   "place": {
+    "en": "Port-au-Prince · Pétionville",
+    "fr": "Port-au-Prince · Pétionville",
+    "ht": "Pòtoprens · Petyonvil"
+   },
+   "title": {
+    "en": "1928: Ainsi parla l'Oncle",
+    "fr": "1928 : Ainsi parla l'Oncle",
+    "ht": "1928: Ainsi parla l'Oncle"
+   },
+   "lines": [
+    {
+     "en": "To the occupier, Haitian writers of those years observe, the lawyer who quotes Racine and the peasant who serves the lwa are the same: both are Black. For the educated families of the towns the insult is also a question. What have they been looking away from?",
+     "fr": "Pour l'occupant, observent les écrivains haïtiens de ces années-là, l'avocat qui cite Racine et le paysan qui sert les lwa sont pareils : tous deux sont noirs. Pour les familles instruites des villes, l'insulte est aussi une question. De quoi détournaient-elles les yeux ?",
+     "ht": "Pou moun k ap okipe a, ekriven ayisyen ane sa yo remake, avoka ki site Racine ak peyizan k ap sèvi lwa se menm bagay: tou de se Nwa. Pou fanmi lavil ki fè lekòl yo, jouman sa a se yon kesyon tou. Ki sa yo t ap vire do ba li?"
+    },
+    {
+     "en": "In 1928 Jean Price-Mars, a physician and diplomat from Grande-Rivière-du-Nord, publishes Ainsi parla l'Oncle. He charges the elite with a “bovarysme collectif”, the habit of seeing itself as other than it is, as “coloured Frenchmen”.",
+     "fr": "En 1928, Jean Price-Mars, médecin et diplomate né à la Grande-Rivière-du-Nord, publie Ainsi parla l'Oncle. Il reproche à l'élite un « bovarysme collectif », l'habitude de se concevoir autre qu'elle n'est, en « Français colorés ».",
+     "ht": "An 1928, Jan Prismas, yon doktè ak diplomat ki fèt Grann Rivyè di Nò, pibliye Ainsi parla l'Oncle. Li repwoche elit la yon « bovarysme collectif », abitid pou l wè tèt li lòt jan pase sa l ye, tankou « Fransè ki gen koulè »."
+    },
+    {
+     "en": "And he does what no Haitian scholar had done at such length: he describes the tales, the proverbs, the songs and the Vodou of the countryside as a culture, with its roots in Africa, and asks his readers to be proud of it.",
+     "fr": "Et il fait ce qu'aucun savant haïtien n'avait fait aussi longuement : il décrit les contes, les proverbes, les chansons et le vodou des campagnes comme une culture, avec ses racines en Afrique, et demande à ses lecteurs d'en être fiers.",
+     "ht": "Epi li fè sa okenn save ayisyen pa t fè konsa an longè: li dekri kont, pwovèb, chante ak vodou andeyò yo kòm yon kilti, ak rasin li ann Afrik, epi li mande lektè l yo fyè de sa."
+    },
+    {
+     "en": "The year before, a group of young writers, Jacques Roumain among them, founded La Revue indigène. In a country whose press is censored and whose parliament is closed, the answer to the occupation is first written as poetry and ethnography.",
+     "fr": "L'année précédente, un groupe de jeunes écrivains, dont Jacques Roumain, a fondé La Revue indigène. Dans un pays dont la presse est censurée et le parlement fermé, la réponse à l'occupation s'écrit d'abord en poésie et en ethnographie.",
+     "ht": "Ane anvan an, yon gwoup jèn ekriven, Jak Woumen ladan yo, te fonde La Revue indigène. Nan yon peyi kote laprès anba sansi e palman an fèmen, repons a okipasyon an ekri dabò an pwezi ak an etnografi."
+    }
+   ],
+   "more": [
+    {
+     "en": "Among the founders of La Revue indigène (July 1927) were Émile Roumer, Normil Sylvain, son of Georges, Jacques Roumain, Philippe Thoby-Marcelin, Carl Brouard and Antonio Vieux. The words “bovarysme collectif” and “Français colorés” are Price-Mars's own. The capsule “The pen against the occupation” reads the book more closely.",
+     "fr": "Parmi les fondateurs de La Revue indigène (juillet 1927) : Émile Roumer, Normil Sylvain, fils de Georges, Jacques Roumain, Philippe Thoby-Marcelin, Carl Brouard et Antonio Vieux. Les mots « bovarysme collectif » et « Français colorés » sont de Price-Mars lui-même. La capsule « La plume contre l'occupation » lit le livre de plus près.",
+     "ht": "Pami moun ki fonde La Revue indigène (jiyè 1927): Émile Roumer, Normil Sylvain, pitit Jòj, Jacques Roumain, Philippe Thoby-Marcelin, Carl Brouard ak Antonio Vieux. Mo « bovarysme collectif » ak « Français colorés » yo se pawòl Prismas menm. Kapsil « Plim kont okipasyon an » li liv la pi pre."
+    }
+   ],
+   "hero": "pricemars",
+   "src": [
+    "dubois",
+    "renda",
+    "forbes"
+   ]
+  },
+  {
+   "art": "ch8-15-damien",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "31 October – 4 December 1929",
+    "fr": "31 octobre – 4 décembre 1929",
+    "ht": "31 oktòb – 4 desanm 1929"
+   },
+   "place": {
+    "en": "Damien · Port-au-Prince",
+    "fr": "Damien · Port-au-Prince",
+    "ht": "Damyen · Pòtoprens"
+   },
+   "title": {
+    "en": "The strike of Damien",
+    "fr": "La grève de Damien",
+    "ht": "Grèv Damyen an"
+   },
+   "lines": [
+    {
+     "en": "It begins with scholarships. At the Central School of Agriculture at Damien, run by the Service technique, the state had allotted “$10,000 per annum… for scholarships, but this year it withheld $2,000”. On 31 October 1929 the students walk out, and walk the road back to Port-au-Prince.",
+     "fr": "Tout commence par des bourses. À l'École centrale d'agriculture de Damien, tenue par le Service technique, l'État allouait « 10 000 dollars par an… aux bourses, mais cette année il en a retenu 2 000 ». Le 31 octobre 1929, les étudiants quittent l'école et rentrent à pied à Port-au-Prince.",
+     "ht": "Tout bagay kòmanse ak bous. Nan Lekòl santral agrikilti Damyen an, Sèvis teknik la ap dirije, Leta te konn bay « 10 000 dola pa ane… pou bous, men ane sa a li kenbe 2 000 ». 31 oktòb 1929, etidyan yo kite lekòl la epi yo tounen Pòtoprens apye."
+    },
+    {
+     "en": "The schools of medicine and law strike with them, then the secondary schools, then the towns of the provinces. President Borno's term ends in May, and many believe he means to stay. The slogan moves from the scholarships to the regime: “Down with Borno, down with Freeman”, the American director of the Service technique.",
+     "fr": "Les écoles de médecine et de droit font grève avec eux, puis les lycées, puis les villes de province. Le mandat du président Borno finit en mai, et beaucoup croient qu'il compte rester. Le mot d'ordre passe des bourses au régime : « À bas Borno, à bas Freeman », le directeur américain du Service technique.",
+     "ht": "Lekòl medsin ak lekòl dwa fè grèv ak yo, apre sa lise yo, apre sa vil pwovens yo. Manda prezidan Bòno ap fini an me, e anpil moun kwè li vle rete. Modòd la soti sou bous yo pou l tonbe sou rejim nan: « Aba Bòno, aba Freeman », direktè ameriken Sèvis teknik la."
+    },
+    {
+     "en": "On 4 December the employees of the customs house of Port-au-Prince, the heart of the treaty, leave their desks, and crowds gather. That afternoon Russell proclaims martial law and asks for more Marines.",
+     "fr": "Le 4 décembre, les employés de la douane de Port-au-Prince, le cœur du traité, quittent leurs bureaux, et des foules se rassemblent. Dans l'après-midi, Russell proclame la loi martiale et demande des Marines en renfort.",
+     "ht": "4 desanm, anplwaye ladwann Pòtoprens yo, kè trete a, kite biwo yo, epi foul moun rasanble. Nan apremidi a, Russell pwoklame lwa masyal epi li mande plis Marin."
+    },
+    {
+     "en": "Washington answers with a caution. “Please withhold proclamation,” cables the Secretary of State, Henry Stimson, on 5 December; the next day he forbids trying Haitians before military courts without his leave. It is too late for the first, and events in the South are moving faster than the cables.",
+     "fr": "Washington répond par une mise en garde. « Veuillez suspendre la proclamation », câble le secrétaire d'État Henry Stimson le 5 décembre ; le lendemain, il interdit de traduire des Haïtiens devant des tribunaux militaires sans son accord. Il est trop tard pour la première, et dans le Sud les événements vont plus vite que les câbles.",
+     "ht": "Wachintonn reponn ak yon avètisman. « Tanpri kenbe pwoklamasyon an », sekretè Deta Henry Stimson voye nan kab 5 desanm; nan demen li defann jije Ayisyen devan tribinal militè san pèmisyon l. Li twò ta pou premye a, e nan Sid bagay yo ap mache pi vit pase kab yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The figures on the scholarships are President Hoover's, in his message to Congress of 7 December 1929; the shouts are reported by Russell himself in his telegram of the same day. Russell answered Stimson: “Events forced me to have proclamation issued afternoon December 4th. Effect excellent on Haitians and Americans.”",
+     "fr": "Les chiffres sur les bourses sont ceux du président Hoover, dans son message au Congrès du 7 décembre 1929 ; les cris sont rapportés par Russell lui-même dans son télégramme du même jour. Russell répond à Stimson : « Les événements m'ont forcé à faire publier la proclamation dans l'après-midi du 4 décembre. Effet excellent sur les Haïtiens et les Américains. »",
+     "ht": "Chif sou bous yo se pa prezidan Hoover, nan mesaj li bay Kongrè a 7 desanm 1929; rèl yo, se Russell menm ki rapòte yo nan telegram li menm jou a. Russell reponn Stimson: « Sa k t ap pase fòse m fè pibliye pwoklamasyon an nan apremidi 4 desanm. Sa bay yon efè ekselan sou Ayisyen ak Ameriken. »"
+    }
+   ],
+   "src": [
+    "hoover",
+    "frus1929",
+    "schmidt"
+   ]
+  },
+  {
+   "art": "ch8-16-marchaterre",
+   "motif": "march",
+   "mood": "storm",
+   "date": {
+    "en": "6 December 1929",
+    "fr": "6 décembre 1929",
+    "ht": "6 desanm 1929"
+   },
+   "place": {
+    "en": "Marchaterre, outside Les Cayes",
+    "fr": "Marchaterre, aux portes des Cayes",
+    "ht": "Machatè, nan pòtay Okay"
+   },
+   "title": {
+    "en": "Marchaterre, 6 December 1929",
+    "fr": "Marchaterre, 6 décembre 1929",
+    "ht": "Machatè, 6 desanm 1929"
+   },
+   "lines": [
+    {
+     "en": "In the plain of Les Cayes the peasants have their own account to settle: new taxes on alcohol and tobacco. On 6 December about 1,500 of them march on the town, where a strike has begun.",
+     "fr": "Dans la plaine des Cayes, les paysans ont leur propre compte à régler : de nouvelles taxes sur l'alcool et le tabac. Le 6 décembre, ils sont environ 1 500 à marcher sur la ville, où une grève a commencé.",
+     "ht": "Nan plèn Okay, peyizan yo gen pwòp kont pa yo pou regle: nouvo taks sou alkòl ak tabak. 6 desanm, anviwon 1 500 ladan yo mache sou vil la, kote yon grèv fèk kòmanse."
+    },
+    {
+     "en": "At Marchaterre, at the entrance of the town, a patrol of twenty Marines bars the road. The leaders are let through to see for themselves; they come back and demand three prisoners. The Marines refuse.",
+     "fr": "À Marchaterre, à l'entrée de la ville, une patrouille de vingt Marines barre la route. On laisse passer les meneurs pour qu'ils voient par eux-mêmes ; ils reviennent et réclament trois prisonniers. Les Marines refusent.",
+     "ht": "Nan Machatè, nan antre vil la, yon patwouy ven Marin bare wout la. Yo kite chèf yo pase pou y al wè ak je yo; yo tounen epi yo mande twa prizonye. Marin yo refize."
+    },
+    {
+     "en": "Russell's telegram, sent at midnight, tells the rest: the patrol “fired over their heads… but when mob closed in a rush… the patrol fired into the mob killing 5 and wounding 20”. The count accepted later is 12 dead and 23 wounded; Haitian accounts give 22 dead and 51 wounded.",
+     "fr": "Le télégramme de Russell, envoyé à minuit, dit la suite : la patrouille « a tiré au-dessus des têtes… mais quand la foule s'est ruée… la patrouille a tiré dans la foule, tuant 5 personnes et en blessant 20 ». Le compte admis plus tard est de 12 morts et 23 blessés ; les récits haïtiens donnent 22 morts et 51 blessés.",
+     "ht": "Telegram Russell la, li voye a minwi, rakonte rès la: patwouy la « tire anlè tèt yo… men lè foul la kouri fonse… patwouy la tire nan foul la, li touye 5 moun e li blese 20 ». Kont yo aksepte pita se 12 mò ak 23 blese; sa Ayisyen yo rakonte bay 22 mò ak 51 blese."
+    },
+    {
+     "en": "The next day, 7 December, President Hoover asks Congress for a commission. He has, he says, “about 700 marines” in Haiti and “a difficult problem, the solution of which is still obscure”.",
+     "fr": "Le lendemain, 7 décembre, le président Hoover demande au Congrès une commission. Il a, dit-il, « environ 700 Marines » en Haïti et « un problème difficile, dont la solution reste obscure ».",
+     "ht": "Nan demen, 7 desanm, prezidan Hoover mande Kongrè a yon komisyon. Li di li gen « anviwon 700 Marin » ann Ayiti ak « yon pwoblèm difisil, ki poko gen solisyon ki klè »."
+    }
+   ],
+   "more": [
+    {
+     "en": "Russell adds: “Effective fire was not employed until necessary in self-defense.” The commander at Les Cayes reported that the townspeople believed the Marines had “saved the city from loot”. Jean-Philippe Belleau, after Roger Gaillard, notes that aeroplanes had dropped bombs in the harbour of Les Cayes the day before, to frighten.",
+     "fr": "Russell ajoute : « Le tir réel n'a été employé que lorsqu'il est devenu nécessaire en légitime défense. » Le commandant des Cayes rapporte que les notables de la ville estimaient que les Marines avaient « sauvé la ville du pillage ». Jean-Philippe Belleau, d'après Roger Gaillard, note que des avions avaient lâché des bombes dans le port des Cayes la veille, pour intimider.",
+     "ht": "Russell ajoute: « Yo pa t tire sou moun toutotan sa pa t nesesè pou defann tèt yo. » Kòmandan Okay la rapòte notab vil la te kwè Marin yo te « sove vil la anba piyay ». Jean-Philippe Belleau, dapre Roger Gaillard, note avyon te lage bonm nan pò Okay lavèy, pou fè moun pè."
+    }
+   ],
+   "disputed": [
+    4
+   ],
+   "src": [
+    "russell-cayes",
+    "hoover",
+    "frus1929",
+    "belleau",
+    "cayes-wp"
+   ]
+  },
+  {
+   "art": "ch8-17-forbes",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "28 February – 18 November 1930",
+    "fr": "28 février – 18 novembre 1930",
+    "ht": "28 fevriye – 18 novanm 1930"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "1930: the Forbes Commission, and elections again",
+    "fr": "1930 : la commission Forbes, et de nouveau des élections",
+    "ht": "1930: komisyon Forbes, epi eleksyon ankò"
+   },
+   "lines": [
+    {
+     "en": "Hoover's five commissioners, led by W. Cameron Forbes, a former governor of the Philippines, land at Port-au-Prince on 28 February 1930. The night before, crowds fill the Champ de Mars. For sixteen days they hear witnesses, in the capital and in the provinces, met at the docks by people carrying banners.",
+     "fr": "Les cinq commissaires de Hoover, conduits par W. Cameron Forbes, ancien gouverneur des Philippines, débarquent à Port-au-Prince le 28 février 1930. La veille au soir, la foule emplit le Champ de Mars. Pendant seize jours, ils entendent des témoins, dans la capitale et en province, accueillis sur les quais par des gens portant des banderoles.",
+     "ht": "Senk komisè Hoover yo, ak W. Cameron Forbes alatèt, yon ansyen gouvènè Filipin, debake Pòtoprens 28 fevriye 1930. Lavèy oswa, foul la plen Channmas. Pandan sèz jou, yo tande temwen, nan kapital la ak nan pwovens, e sou waf yo moun vin resevwa yo ak bandwòl."
+    },
+    {
+     "en": "Their report, dated 26 March, praises the roads and the clinics and then says what no American body had said: “The failure of the Occupation to understand the social problems of Haiti, its brusque attempt to plant democracy there by drill and harrow… explain why, in part, the high hopes of our good works in this land have not been realized.”",
+     "fr": "Leur rapport, daté du 26 mars, loue les routes et les dispensaires, puis dit ce qu'aucune instance américaine n'avait dit : « L'échec de l'Occupation à comprendre les problèmes sociaux d'Haïti, sa tentative brusque d'y planter la démocratie à coups d'exercice militaire et de herse… expliquent, en partie, pourquoi les grands espoirs placés dans nos bonnes œuvres en ce pays ne se sont pas réalisés. »",
+     "ht": "Rapò yo a, ki gen dat 26 mas, fè lwanj wout ak dispansè yo, epi li di sa okenn enstans ameriken pa t janm di: « Echèk Okipasyon an pou l konprann pwoblèm sosyal Ayiti, jan l eseye plante demokrasi la bridsoukou ak egzèsis militè ak èrs… esplike, an pati, poukisa gwo espwa nou te mete nan bon travay nou nan peyi sa a pa reyalize. »"
+    },
+    {
+     "en": "And on the Garde: “There is not now and there never has been a Haitian officer of the Garde above the grade of captain.” It recommends that Haitians take over the services quickly and that no successor be named to the High Commissioner.",
+     "fr": "Et sur la Garde : « Il n'y a pas et il n'y a jamais eu d'officier haïtien de la Garde au-dessus du grade de capitaine. » Il recommande que les Haïtiens reprennent rapidement les services et qu'aucun successeur ne soit donné au haut-commissaire.",
+     "ht": "Epi sou Gad la: « Pa gen kounye a, e pa janm te genyen, yon ofisye ayisyen nan Gad la ki pi wo pase grad kapitèn. » Li rekòmande pou Ayisyen pran sèvis yo an men byen vit e pou yo pa nonmen okenn moun pou ranplase o komisè a."
+    },
+    {
+     "en": "Borno steps down in May. A provisional president, the banker Eugène Roy, holds the first legislative elections since 1917, on 14 October 1930; the nationalists win almost every seat. On 18 November the new Assembly elects Sténio Vincent, a delegate of the Union Patriotique in 1921.",
+     "fr": "Borno se retire en mai. Un président provisoire, le banquier Eugène Roy, organise le 14 octobre 1930 les premières élections législatives depuis 1917 ; les nationalistes emportent presque tous les sièges. Le 18 novembre, la nouvelle Assemblée élit Sténio Vincent, délégué de l'Union patriotique en 1921.",
+     "ht": "Bòno rale kò l an me. Yon prezidan pwovizwa, bankye Ejèn Wa, òganize 14 oktòb 1930 premye eleksyon lejislatif depi 1917; nasyonalis yo pran prèske tout plas yo. 18 novanm, nouvo Asanble a eli Stenyo Vensan, ki te delege Inyon Patriyotik an 1921."
+    }
+   ],
+   "more": [
+    {
+     "en": "The commission had no Black member; Hoover sent a separate commission on education under Robert Moton, of Tuskegee. The Forbes report also writes, of what lay behind the trouble: “Race antipathies lie behind many of the difficulties which the United States military and civil forces have met in Haiti.” Russell left in November 1930 and was replaced by a civilian minister.",
+     "fr": "La commission ne comptait aucun membre noir ; Hoover envoie une commission distincte sur l'enseignement, sous Robert Moton, de Tuskegee. Le rapport Forbes écrit aussi, sur ce qu'il y avait derrière les troubles : « Les antipathies de race sont à l'origine de beaucoup des difficultés que les forces militaires et civiles des États-Unis ont rencontrées en Haïti. » Russell part en novembre 1930 et est remplacé par un ministre civil.",
+     "ht": "Komisyon an pa t gen okenn manm nwa; Hoover voye yon lòt komisyon sou edikasyon, ak Robert Moton, moun Tuskegee, alatèt. Rapò Forbes la ekri tou, sou sa k te dèyè twoub yo: « Se antipati ant ras ki dèyè anpil nan difikilte fòs militè ak sivil Etazini yo jwenn ann Ayiti. » Russell pati an novanm 1930 e yon minis sivil ranplase l."
+    }
+   ],
+   "disputed": [
+    5
+   ],
+   "src": [
+    "forbes",
+    "schmidt",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch8-18-withdrawal",
+   "motif": "fleet",
+   "mood": "dawn",
+   "date": {
+    "en": "5 July – 21 August 1934",
+    "fr": "5 juillet – 21 août 1934",
+    "ht": "5 jiyè – 21 out 1934"
+   },
+   "place": {
+    "en": "Cap-Haïtien · Port-au-Prince",
+    "fr": "Cap-Haïtien · Port-au-Prince",
+    "ht": "Okap · Pòtoprens"
+   },
+   "title": {
+    "en": "15 August 1934: the Marines leave",
+    "fr": "15 août 1934 : les Marines s'en vont",
+    "ht": "15 out 1934: Marin yo ale"
+   },
+   "lines": [
+    {
+     "en": "The services pass to Haitians one by one from 1931. An agreement of August 1933 sets the departure of the Marines for October 1934. Vincent goes to Washington in the spring of 1934 and asks for sooner.",
+     "fr": "Les services passent aux Haïtiens un à un à partir de 1931. Un accord d'août 1933 fixe le départ des Marines à octobre 1934. Vincent va à Washington au printemps 1934 et demande que ce soit plus tôt.",
+     "ht": "Sèvis yo pase nan men Ayisyen youn apre lòt apati 1931. Yon akò out 1933 fikse depa Marin yo pou oktòb 1934. Vensan al Wachintonn nan prentan 1934 epi l mande pou sa fèt pi bonè."
+    },
+    {
+     "en": "On 5 July 1934, at half past nine in the morning, the President of the United States lands at Cap-Haïtien. It is Franklin Roosevelt, who in 1920 boasted of having written Haiti's constitution. “Very soon, I think within a month or six weeks,” he says, “the last Americans who have served here with the Garde d'Haïti and with the Marines will leave.”",
+     "fr": "Le 5 juillet 1934, à neuf heures et demie du matin, le président des États-Unis débarque au Cap-Haïtien. C'est Franklin Roosevelt, qui se vantait en 1920 d'avoir écrit la constitution d'Haïti. « Très bientôt, je pense d'ici un mois ou six semaines, dit-il, les derniers Américains qui ont servi ici dans la Garde d'Haïti et dans les Marines partiront. »",
+     "ht": "5 jiyè 1934, a nevè edmi nan maten, prezidan Etazini debake Okap. Se Franklin Roosevelt, ki an 1920 t ap fè gwo gòj li te ekri konstitisyon Ayiti a. « Talè konsa, mwen kwè nan yon mwa oswa sis semèn, li di, dènye Ameriken ki te sèvi isit la nan Gad d Ayiti ak nan Marin yo pral pati. »"
+    },
+    {
+     "en": "On 1 August the Garde receives its first Haitian commander, Colonel Démosthènes Calixte. On 15 August the last Marines sail from Port-au-Prince. On 21 August the government holds the official celebration of what Haitians call the désoccupation.",
+     "fr": "Le 1er août, la Garde reçoit son premier commandant haïtien, le colonel Démosthènes Calixte. Le 15 août, les derniers Marines quittent Port-au-Prince. Le 21 août, le gouvernement célèbre officiellement ce que les Haïtiens appellent la désoccupation.",
+     "ht": "1ye out, Gad la resevwa premye kòmandan ayisyen l, kolonèl Demostèn Kaliks. 15 out, dènye Marin yo kite Pòtoprens. 21 out, gouvènman an fè selebrasyon ofisyèl sa Ayisyen yo rele dezokipasyon an."
+    },
+    {
+     "en": "The soldiers go; the bondholders' man stays. An American fiscal representative keeps his hand on the customs until 1941, and American control of Haiti's finances ends only when the bonds of 1922 are redeemed, in 1947.",
+     "fr": "Les soldats partent ; l'homme des créanciers reste. Un représentant fiscal américain garde la main sur les douanes jusqu'en 1941, et le contrôle américain des finances d'Haïti ne prend fin qu'au rachat des obligations de 1922, en 1947.",
+     "ht": "Sòlda yo ale; moun kreyansye yo rete. Yon reprezantan fiskal ameriken kenbe men l sou ladwann jouk 1941, e kontwòl ameriken sou finans Ayiti fini sèlman lè yo fin peye obligasyon 1922 yo, an 1947."
+    }
+   ],
+   "more": [
+    {
+     "en": "The hour of the landing is in the telegram of the American minister, Norman Armour, sent that evening from the destroyer Jacob Jones. Roosevelt wrote to Vincent on 13 August: “I understand that August 21 next has been set aside as the day to celebrate the beginning of a new era in Haiti.” He added, at Le Cap, that Haitians would remember that the departing Americans “tried to help the people of Haiti”.",
+     "fr": "L'heure du débarquement est dans le télégramme du ministre américain, Norman Armour, envoyé le soir même du destroyer Jacob Jones. Roosevelt écrit à Vincent le 13 août : « Je crois comprendre que le 21 août prochain a été choisi pour célébrer le début d'une ère nouvelle en Haïti. » Il ajoute, au Cap, que les Haïtiens se souviendront que les Américains qui partent « ont essayé d'aider le peuple d'Haïti ».",
+     "ht": "Lè debakman an nan telegram minis ameriken an, Norman Armour, li voye menm aswè a soti sou destwayè Jacob Jones. Roosevelt ekri Vensan 13 out: « Mwen konprann yo chwazi 21 out k ap vini an pou selebre kòmansman yon nouvo epòk ann Ayiti. » Okap, li ajoute Ayisyen ap sonje Ameriken k ap pati yo « te eseye ede pèp Ayiti »."
+    }
+   ],
+   "archive": [
+    "roosevelt-cap-haitien-remarks-1934",
+    "cap-haitien-flag-1934"
+   ],
+   "src": [
+    "frus1934",
+    "fdr1934",
+    "frus1947",
+    "schmidt"
+   ]
+  },
+  {
+   "art": "ch8-19-remains",
+   "motif": "dawn",
+   "mood": "dusk",
+   "date": {
+    "en": "After 1934",
+    "fr": "Après 1934",
+    "ht": "Apre 1934"
+   },
+   "place": {
+    "en": "Haiti",
+    "fr": "Haïti",
+    "ht": "Ayiti"
+   },
+   "title": {
+    "en": "What the occupation left",
+    "fr": "Ce que l'occupation a laissé",
+    "ht": "Sa okipasyon an kite"
+   },
+   "lines": [
+    {
+     "en": "It leaves roads, hospitals, a telephone exchange, and accounts in order. It leaves the dead of the Caco wars, whom nobody has finished counting, and the memory of the rope.",
+     "fr": "Elle laisse des routes, des hôpitaux, un central téléphonique et des comptes en ordre. Elle laisse les morts des guerres des Cacos, que personne n'a fini de compter, et le souvenir de la corde.",
+     "ht": "Li kite wout, lopital, yon santral telefòn ak kont ki ann òd. Li kite mò lagè Kako yo, pèsonn poko fin konte, ak souvni kòd la."
+    },
+    {
+     "en": "It leaves one army where there had been many. Before 1915 a president could be unmade by the generals of the provinces and their cacos; the peasants are now disarmed, and the Garde, trained to keep order inside the country, answers to its commander in Port-au-Prince. Historians from Michel-Rolph Trouillot to Laurent Dubois see there the tool of the governments to come.",
+     "fr": "Elle laisse une seule armée là où il y en avait plusieurs. Avant 1915, un président pouvait être défait par les généraux des provinces et leurs cacos ; les paysans sont désormais désarmés, et la Garde, formée pour maintenir l'ordre à l'intérieur du pays, répond à son commandant à Port-au-Prince. Des historiens, de Michel-Rolph Trouillot à Laurent Dubois, y voient l'outil des gouvernements à venir.",
+     "ht": "Li kite yon sèl lame kote te gen plizyè. Anvan 1915, jeneral pwovens yo ak kako yo te ka defèt yon prezidan; kounye a peyizan yo san zam, e Gad la, yo fòme pou kenbe lòd anndan peyi a, reponn bay kòmandan l Pòtoprens. Istoryen, soti nan Michel-Rolph Trouillot rive nan Laurent Dubois, wè la zouti gouvènman ki pral vini yo."
+    },
+    {
+     "en": "It leaves, the same historians add, a capital that holds everything. The customs, the budget, the telephone lines and the roads all run to Port-au-Prince; the ports of the provinces, which had made presidents, decline.",
+     "fr": "Elle laisse, ajoutent les mêmes historiens, une capitale qui tient tout. Les douanes, le budget, les lignes téléphoniques et les routes mènent tous à Port-au-Prince ; les ports de province, qui faisaient les présidents, déclinent.",
+     "ht": "Menm istoryen yo ajoute: li kite yon kapital ki kenbe tout bagay. Ladwann, bidjè, liy telefòn ak wout, tout mennen Pòtoprens; pò pwovens yo, ki te konn fè prezidan, ap desann."
+    },
+    {
+     "en": "And it leaves a generation that has looked at itself. The country of Price-Mars and Roumain will argue for the rest of the century about what it found: the countryside, Creole, Vodou, Africa, and a name: Charlemagne Péralte, to whom the state gives a national funeral once the Marines have gone.",
+     "fr": "Et elle laisse une génération qui s'est regardée. Le pays de Price-Mars et de Roumain débattra tout le reste du siècle de ce qu'elle a trouvé : les campagnes, le créole, le vodou, l'Afrique, et un nom : Charlemagne Péralte, à qui l'État fait des funérailles nationales une fois les Marines partis.",
+     "ht": "Epi li kite yon jenerasyon ki gade tèt li. Peyi Prismas ak Woumen an pral diskite tout rès syèk la sou sa l te jwenn: andeyò a, kreyòl la, vodou, Afrik, ak yon non: Chalmay Peral, Leta fè fineray nasyonal pou li lè Marin yo fin ale."
+    }
+   ],
+   "more": [
+    {
+     "en": "This chapter closes the eight. The debt that began in 1825 is told to its end, in 1947, in the capsule “The Debt of Independence”.",
+     "fr": "Ce chapitre clôt les huit. La dette commencée en 1825 est racontée jusqu'à son terme, en 1947, dans la capsule « La dette de l'indépendance ».",
+     "ht": "Chapit sa a fèmen uit yo. Dèt ki kòmanse an 1825 la rakonte jouk nan bout li, an 1947, nan kapsil « Dèt endepandans lan »."
+    }
+   ],
+   "hero": "peralte",
+   "disputed": [
+    5
+   ],
+   "src": [
+    "dubois",
+    "schmidt",
+    "forbes",
+    "frus1947"
+   ]
+  }
+ ]
+}

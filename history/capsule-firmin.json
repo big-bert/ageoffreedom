@@ -1,0 +1,868 @@
+{
+ "id": "firmin",
+ "years": "1884–1911",
+ "from": 1884,
+ "to": 1911,
+ "icon": "quill",
+ "chapter": "7",
+ "title": {
+  "en": "Firmin: the equality of the human races",
+  "fr": "Firmin : l'égalité des races humaines",
+  "ht": "Firmin: egalite ras moun yo"
+ },
+ "teaser": {
+  "en": "In Paris, in 1885, a lawyer from Cap-Haïtien answers the science that measures skulls with 662 pages and his own country as the proof. Six years later, as minister, he refuses the United States a naval station. He dies in exile; his book waits a century to be read.",
+  "fr": "À Paris, en 1885, un avocat du Cap-Haïtien répond à la science qui mesure les crânes par 662 pages et son propre pays pour preuve. Six ans plus tard, ministre, il refuse aux États-Unis une station navale. Il meurt en exil ; son livre attend un siècle d'être lu.",
+  "ht": "Nan Pari, an 1885, yon avoka Okap reponn syans k ap mezire zo tèt la ak 662 paj e ak pwòp peyi l kòm prèv. Sis an apre, li minis, li refize bay Etazini yon baz naval. Li mouri ann egzil; liv li a tann yon syèk anvan yo li l."
+ },
+ "heroes": [
+  "firmin",
+  "janvier",
+  "douglass",
+  "coicou",
+  "nordalexis"
+ ],
+ "slides": [
+  {
+   "art": "fir-01-paris",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "17 July 1884",
+    "fr": "17 juillet 1884",
+    "ht": "17 jiyè 1884"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Paris"
+   },
+   "title": {
+    "en": "Paris, 1884: a Haitian enters the Société d'anthropologie",
+    "fr": "Paris, 1884 : un Haïtien entre à la Société d'anthropologie",
+    "ht": "Pari, 1884: yon Ayisyen antre nan Société d'anthropologie"
+   },
+   "lines": [
+    {
+     "en": "Joseph Anténor Firmin is born at Cap-Haïtien on 18 October 1850. The title page of his book gives his career so far: sub-inspector of the schools of Le Cap, commissioner of the Republic of Haiti at Caracas, lawyer. In 1884 he is in Paris, with what he calls “loisirs involontaires”, involuntary leisure.",
+     "fr": "Joseph Anténor Firmin naît au Cap-Haïtien le 18 octobre 1850. La page de titre de son livre résume sa carrière : sous-inspecteur des écoles de la circonscription du Cap-Haïtien, commissaire de la République d'Haïti à Caracas, avocat. En 1884, il est à Paris, avec ce qu'il appelle des « loisirs involontaires ».",
+     "ht": "Joseph Anténor Firmin fèt Okap 18 oktòb 1850. Paj tit liv li a rezime karyè l: sou-enspektè lekòl nan sikonskripsyon Okap, komisè Repiblik d Ayiti nan Karakas, avoka. An 1884, li Pari, ak sa li rele « loisirs involontaires », tan lib li pa t chwazi."
+    },
+    {
+     "en": "The science of man is then made in Paris. Arthur de Gobineau's Essai sur l'inégalité des races humaines has been in print since 1853–1855. The Société d'anthropologie, founded in 1859 around Paul Broca, measures skulls and weighs brains, and ranks peoples by the result.",
+     "fr": "La science de l'homme se fait alors à Paris. L'Essai sur l'inégalité des races humaines d'Arthur de Gobineau est imprimé depuis 1853-1855. La Société d'anthropologie, fondée en 1859 autour de Paul Broca, mesure les crânes, pèse les cerveaux et classe les peuples d'après le résultat.",
+     "ht": "Lè sa a, se Pari yo fè syans sou lòm. Essai sur l'inégalité des races humaines Arthur de Gobineau a enprime depi 1853-1855. Société d'anthropologie, ki fonde an 1859 otou Paul Broca, ap mezire zo tèt, peze sèvo, epi li klase pèp yo dapre rezilta a."
+    },
+    {
+     "en": "On 17 July 1884 the Société elects Firmin a full member. Three members present him: Dr Auburtin, de Mortillet, and Louis-Joseph Janvier, a Haitian physician who sits there already.",
+     "fr": "Le 17 juillet 1884, la Société élit Firmin membre titulaire. Trois membres le présentent : le docteur Auburtin, de Mortillet et Louis-Joseph Janvier, médecin haïtien qui y siège déjà.",
+     "ht": "17 jiyè 1884, Société a eli Firmin manm titilè. Twa manm prezante l: doktè Auburtin, de Mortillet ak Louis-Joseph Janvier, yon doktè ayisyen ki chita la deja."
+    },
+    {
+     "en": "He asks himself the question in his preface: “Est-il naturel de voir siéger dans une même société et au même titre des hommes que la science même qu'on est censé représenter semble déclarer inégaux ?” Is it natural for men whom that very science declares unequal to sit in one society with the same rank? He fears to be taken for “un intrus” if he raises it at a sitting. He writes a book instead.",
+     "fr": "Il se pose la question dans sa préface : « Est-il naturel de voir siéger dans une même société et au même titre des hommes que la science même qu'on est censé représenter semble déclarer inégaux ? » Il craint d'être pris pour « un intrus » s'il la soulève en séance. Il écrit un livre.",
+     "ht": "Li poze tèt li kesyon an nan prefas li: « Est-il naturel de voir siéger dans une même société et au même titre des hommes que la science même qu'on est censé représenter semble déclarer inégaux ? » Èske sa nòmal pou moun syans sa a menm di ki pa egal chita nan menm sosyete, ak menm ran? Li pè pou yo pa pran l pou « un intrus », yon moun ki pa nan plas li, si l leve kesyon an nan seyans. Li ekri yon liv pito."
+    }
+   ],
+   "more": [
+    {
+     "en": "The election, its date and the three sponsors are in the preface, pp. viii–ix. Carolyn Fluehr-Lobban, who searched the Society's Mémoires, found that Firmin was one of three Haitian members, that his name stayed on the roster until after his death, and that he is recorded speaking only twice. On one of those occasions Clémence Royer, the translator of Darwin, asked him whether his ability did not come from some white ancestor.",
+     "fr": "L'élection, sa date et les trois parrains sont dans la préface, p. VIII-IX. Carolyn Fluehr-Lobban, qui a dépouillé les Mémoires de la Société, a établi que Firmin était l'un de ses trois membres haïtiens, que son nom est resté sur la liste jusqu'après sa mort, et qu'on ne l'y voit prendre la parole que deux fois. L'une de ces fois, Clémence Royer, la traductrice de Darwin, lui demande si ses capacités ne lui viennent pas de quelque ancêtre blanc.",
+     "ht": "Eleksyon an, dat li ak twa parenn yo nan prefas la, p. VIII-IX. Carolyn Fluehr-Lobban, ki fouye Mémoires Société a, jwenn Firmin te youn nan twa manm ayisyen li yo, non l rete sou lis la jis apre lanmò l, e yo wè l pran lapawòl de fwa sèlman. Youn nan fwa sa yo, Clémence Royer, ki te tradui Darwin, mande l si kapasite l pa soti nan kèk zansèt blan."
+    },
+    {
+     "en": "His schooling at Le Cap, his first posts as a teacher at seventeen, the newspaper Le Messager du Nord that he founded and the reason for his stay in France (a refusal to serve President Salomon, by the usual account) are given here after the reference works; the preface itself says only that he had family duties and no wish to become a student again.",
+     "fr": "Ses études au Cap, ses débuts d'enseignant à dix-sept ans, le journal Le Messager du Nord qu'il fonde et la raison de son séjour en France (un refus de servir le président Salomon, selon le récit habituel) sont donnés ici d'après les ouvrages de référence ; la préface dit seulement qu'il a des devoirs de famille et aucune envie de redevenir étudiant.",
+     "ht": "Etid li Okap, premye travay li kòm pwofesè a disetan, jounal Le Messager du Nord li fonde a ak rezon ki fè l an Frans (li te refize sèvi prezidan Salomon, dapre sa yo konn rakonte) soti nan liv referans yo; prefas la di sèlman li gen devwa fanmi e li pa anvi tounen etidyan ankò."
+    }
+   ],
+   "hero": "firmin",
+   "archive": [
+    "fir-firmin-frontispiece-1905"
+   ],
+   "src": [
+    "egalite",
+    "fluehr",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "fir-02-janvier",
+   "motif": "ledger",
+   "mood": "dusk",
+   "date": {
+    "en": "1882–1884",
+    "fr": "1882–1884",
+    "ht": "1882–1884"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Paris"
+   },
+   "title": {
+    "en": "Janvier and the Haitians who answered first",
+    "fr": "Janvier et les Haïtiens qui ont répondu les premiers",
+    "ht": "Janvier ak Ayisyen ki te reponn anvan yo"
+   },
+   "lines": [
+    {
+     "en": "Firmin does not begin the argument. Louis-Joseph Janvier, born at Port-au-Prince on 7 May 1855, is sent to Paris to finish his medical studies and takes his doctorate there in 1881; he then enrols at the École libre des sciences politiques.",
+     "fr": "Firmin n'ouvre pas le débat. Louis-Joseph Janvier, né à Port-au-Prince le 7 mai 1855, est envoyé à Paris pour achever sa médecine et y est reçu docteur en 1881 ; il s'inscrit ensuite à l'École libre des sciences politiques.",
+     "ht": "Se pa Firmin ki louvri deba a. Louis-Joseph Janvier, ki fèt Pòtoprens 7 me 1855, yo voye l Pari pou l fini etid medsin li e li resevwa doktora l la an 1881; apre sa li enskri nan École libre des sciences politiques."
+    },
+    {
+     "en": "In 1882, with four other Haitians in Paris, he signs Les Détracteurs de la race noire et de la République d'Haïti. In 1883 comes La République d'Haïti et ses visiteurs (1840–1882), more than six hundred pages in reply to Victor Cochinat, a journalist of La Petite Presse; its subtitle is “Un peuple noir devant les peuples blancs”. In 1884 he publishes L'Égalité des races and Haïti aux Haïtiens.",
+     "fr": "En 1882, avec quatre autres Haïtiens de Paris, il signe Les Détracteurs de la race noire et de la République d'Haïti. En 1883 paraît La République d'Haïti et ses visiteurs (1840-1882), plus de six cents pages en réponse à Victor Cochinat, journaliste de La Petite Presse ; le sous-titre en est « Un peuple noir devant les peuples blancs ». En 1884, il publie L'Égalité des races et Haïti aux Haïtiens.",
+     "ht": "An 1882, ansanm ak kat lòt Ayisyen ki Pari, li siyen Les Détracteurs de la race noire et de la République d'Haïti. An 1883, La République d'Haïti et ses visiteurs (1840-1882) parèt: plis pase sis san paj pou reponn Victor Cochinat, yon jounalis La Petite Presse; soutit li se « Un peuple noir devant les peuples blancs », yon pèp nwa devan pèp blan yo. An 1884, li pibliye L'Égalité des races ak Haïti aux Haïtiens."
+    },
+    {
+     "en": "Firmin makes his friend an exhibit. Janvier, he writes, “suffirait, à lui seul, pour prouver à quel point l'intelligence de l'homme noir peut s'élever dans les hautes régions de l'esprit”: he alone would be enough to prove how high the intelligence of the black man can rise.",
+     "fr": "Firmin fait de son ami une pièce du dossier. Janvier, écrit-il, « suffirait, à lui seul, pour prouver à quel point l'intelligence de l'homme noir peut s'élever dans les hautes régions de l'esprit ».",
+     "ht": "Firmin fè zanmi l lan tounen yon prèv nan dosye a. Li ekri Janvier « suffirait, à lui seul, pour prouver à quel point l'intelligence de l'homme noir peut s'élever dans les hautes régions de l'esprit »: li menm sèl ta ase pou pwouve jis ki wotè lespri nonm nwa ka monte."
+    },
+    {
+     "en": "A third Haitian takes up the same task at Washington: Hannibal Price, born at Jacmel in 1841, Haiti's minister to the United States from 1890. His De la réhabilitation de la race noire par la République d'Haïti is printed at Port-au-Prince in 1900, seven years after his death.",
+     "fr": "Un troisième Haïtien entreprend la même tâche à Washington : Hannibal Price, né à Jacmel en 1841, ministre d'Haïti aux États-Unis à partir de 1890. Son livre De la réhabilitation de la race noire par la République d'Haïti est imprimé à Port-au-Prince en 1900, sept ans après sa mort.",
+     "ht": "Yon twazyèm Ayisyen pran menm travay la nan Washington: Hannibal Price, ki fèt Jakmèl an 1841, minis Ayiti Ozetazini apati 1890. Liv li a, De la réhabilitation de la race noire par la République d'Haïti, enprime Pòtoprens an 1900, sèt an apre lanmò l."
+    }
+   ],
+   "more": [
+    {
+     "en": "Firmin's portrait of Janvier is on pp. 464–465 of De l'égalité des races humaines. On pp. 155–156 he quotes an article in which Janvier reports that Broca could tell Black Haitians “du premier coup d'œil” by their “front bombé”, their rounded forehead; Firmin sets this beside the textbooks' “front déprimé du nègre” and concludes: “Vérité en deçà des Pyrénées, erreur au-delà.”",
+     "fr": "Le portrait de Janvier par Firmin est aux p. 464-465 de De l'égalité des races humaines. Aux p. 155-156, il cite un article où Janvier rapporte que Broca distinguait « du premier coup d'œil » les Noirs haïtiens à leur « front bombé » ; Firmin rapproche cela du « front déprimé du nègre » des manuels et conclut : « Vérité en deçà des Pyrénées, erreur au-delà. »",
+     "ht": "Pòtrè Firmin fè de Janvier a nan p. 464-465 De l'égalité des races humaines. Nan p. 155-156, li site yon atik kote Janvier rapòte Broca te rekonèt Nwa ayisyen yo « du premier coup d'œil », depi premye kout je, ak « front bombé » yo, fwon bonbe yo; Firmin mete sa bò kote « front déprimé du nègre » ki nan liv lekòl yo, epi li konkli: « Vérité en deçà des Pyrénées, erreur au-delà. » Verite yon bò mòn nan, erè lòt bò a."
+    },
+    {
+     "en": "We read La République d'Haïti et ses visiteurs in the edition of 1883 (Paris, Marpon et Flammarion). Janvier's dates and the list of his other books, and Hannibal Price's dates and post, are from the reference works; the place and year of Price's book are those of the copy in the New York Public Library.",
+     "fr": "Nous avons lu La République d'Haïti et ses visiteurs dans l'édition de 1883 (Paris, Marpon et Flammarion). Les dates de Janvier et la liste de ses autres livres, les dates et le poste d'Hannibal Price viennent des ouvrages de référence ; le lieu et l'année du livre de Price sont ceux de l'exemplaire de la New York Public Library.",
+     "ht": "Nou li La République d'Haïti et ses visiteurs nan edisyon 1883 la (Pari, Marpon et Flammarion). Dat Janvier yo ak lis lòt liv li yo, dat ak pòs Hannibal Price, soti nan liv referans yo; kote ak ane liv Price la se sa ki sou egzanplè New York Public Library a."
+    }
+   ],
+   "hero": "janvier",
+   "archive": [
+    "fir-janvier-1886"
+   ],
+   "src": [
+    "janvier",
+    "egalite",
+    "nypl",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "fir-03-book",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "1885",
+    "fr": "1885",
+    "ht": "1885"
+   },
+   "place": {
+    "en": "Paris, 24 rue Soufflot",
+    "fr": "Paris, 24, rue Soufflot",
+    "ht": "Pari, 24 rue Soufflot"
+   },
+   "title": {
+    "en": "1885: “De l'égalité des races humaines”, 662 pages",
+    "fr": "1885 : « De l'égalité des races humaines », 662 pages",
+    "ht": "1885: « De l'égalité des races humaines », 662 paj"
+   },
+   "lines": [
+    {
+     "en": "The book comes out in 1885 at the Librairie Cotillon, F. Pichon successor, 24 rue Soufflot: De l'égalité des races humaines (anthropologie positive), “par A. Firmin, membre de la Société d'anthropologie de Paris”. The title answers Gobineau's word for word. The text ends on page 662.",
+     "fr": "Le livre paraît en 1885 à la Librairie Cotillon, F. Pichon successeur, 24, rue Soufflot : De l'égalité des races humaines (anthropologie positive), « par A. Firmin, membre de la Société d'anthropologie de Paris ». Le titre répond mot pour mot à celui de Gobineau. Le texte s'achève à la page 662.",
+     "ht": "Liv la parèt an 1885 nan Librairie Cotillon, F. Pichon successeur, 24 rue Soufflot: De l'égalité des races humaines (anthropologie positive), « par A. Firmin, membre de la Société d'anthropologie de Paris ». Tit la reponn tit Gobineau a mo pou mo. Tèks la fini nan paj 662."
+    },
+    {
+     "en": "He states where he stands: “Je suis noir.” And what he holds to: “le culte de la science”, which is for him “le seul vrai”. The method is the positive one of Auguste Comte: to rest every induction on facts already established by the sciences.",
+     "fr": "Il dit d'où il parle : « Je suis noir. » Et à quoi il tient : « le culte de la science », pour lui « le seul vrai ». La méthode est la méthode positive d'Auguste Comte : appuyer chaque induction sur des faits déjà établis par les sciences.",
+     "ht": "Li di ki kote l kanpe: « Je suis noir. » Mwen nwa. E sa l kenbe: « le culte de la science », respè pou lasyans, ki pou li « le seul vrai », sèl sa ki vre. Metòd la se metòd pozitif Auguste Comte la: chita chak konklizyon sou fè syans yo deja etabli."
+    },
+    {
+     "en": "He takes the anthropologists' tables one by one: skull indices, brain weights, hair, skin, languages. Gobineau gets a few lines: “les conceptions fantaisistes et les paradoxes équivoques”. The measurers get whole chapters: to give the doctrine a scientific dress, he writes, “ils ont imaginé des expériences” which “confirment à leur avis” the inferiority of the black and the yellow.",
+     "fr": "Il reprend un à un les tableaux des anthropologistes : indices crâniens, poids des cerveaux, chevelure, peau, langues. Gobineau a droit à quelques lignes : « les conceptions fantaisistes et les paradoxes équivoques ». Les mesureurs ont droit à des chapitres entiers : pour revêtir la doctrine d'un caractère scientifique, écrit-il, « ils ont imaginé des expériences » qui « confirment à leur avis » l'infériorité des noirs et des jaunes.",
+     "ht": "Li reprann tablo antwopolojis yo youn apre lòt: endis zo tèt, pwa sèvo, cheve, po, lang. Gobineau jwenn kèk liy: « les conceptions fantaisistes et les paradoxes équivoques », lide fantezi ak paradòks ki pa klè. Moun k ap mezire yo jwenn chapit antye: pou yo abiye doktrin nan ak rad lasyans, li ekri, « ils ont imaginé des expériences », yo envante eksperyans ki « confirment à leur avis », ki dapre yo menm konfime, nwa ak jòn pi ba."
+    },
+    {
+     "en": "The last page concludes: “les hommes sont partout doués des mêmes qualités et des mêmes défauts, sans distinction de couleur ni de forme anatomique. Les races sont égales.” Men are everywhere endowed with the same qualities and the same faults; the races are equal.",
+     "fr": "La dernière page conclut : « les hommes sont partout doués des mêmes qualités et des mêmes défauts, sans distinction de couleur ni de forme anatomique. Les races sont égales. »",
+     "ht": "Dènye paj la konkli: « les hommes sont partout doués des mêmes qualités et des mêmes défauts, sans distinction de couleur ni de forme anatomique. Les races sont égales. » Toupatou, moun gen menm kalite ak menm defo, kèlkeswa koulè yo oswa fòm kò yo. Ras yo egal."
+    }
+   ],
+   "more": [
+    {
+     "en": "“Je suis noir” and the “culte de la science” are in the preface, p. xii; the judgment on Gobineau and on the experiments, in chapter VI, “Hiérarchisation factice des races humaines”, p. 213; the conclusion, p. 662. The chapter on Gobineau opens with his claim, quoted from the Essai, that “l'idée d'une inégalité native, originelle, tranchée et permanente entre les races” is one of the oldest opinions in the world; Firmin answers that no one who has studied history can admit it (p. 203).",
+     "fr": "« Je suis noir » et le « culte de la science » sont dans la préface, p. XII ; le jugement sur Gobineau et sur les expériences, au chapitre VI, « Hiérarchisation factice des races humaines », p. 213 ; la conclusion, p. 662. Le chapitre s'ouvre sur l'affirmation de Gobineau, citée d'après l'Essai, que « l'idée d'une inégalité native, originelle, tranchée et permanente entre les races » est l'une des opinions les plus anciennes du monde ; Firmin répond que nul de ceux qui ont étudié l'histoire ne saurait l'admettre (p. 203).",
+     "ht": "« Je suis noir » ak « culte de la science » nan prefas la, p. XII; jijman sou Gobineau ak sou eksperyans yo nan chapit VI, « Hiérarchisation factice des races humaines », p. 213; konklizyon an, p. 662. Chapit la kòmanse ak sa Gobineau di nan Essai a: « l'idée d'une inégalité native, originelle, tranchée et permanente entre les races » (lide ras yo pa egal depi nan nesans, pou tout tan) se youn nan pi ansyen opinyon sou latè; Firmin reponn pèsonn ki etidye listwa pa ka aksepte sa (p. 203)."
+    },
+    {
+     "en": "The book has twenty chapters. Among them: monogenism and polygenism (IV), the bases of classification, with the skull measurements (V), the “artificial ranking” (VI), Egypt and civilisation (IX), where he holds that the ancient Egyptians were of Ethiopian origin, Darwinism and the equality of the races (XI). Fluehr-Lobban notes that he works through the craniometric tables of his colleagues and shows that the figures do not divide mankind into the groups claimed.",
+     "fr": "Le livre compte vingt chapitres. Parmi eux : monogénisme et polygénisme (IV), les bases de classification, avec les mesures du crâne (V), la « hiérarchisation factice » (VI), l'Égypte et la civilisation (IX), où il soutient que les anciens Égyptiens étaient d'origine éthiopienne, le darwinisme et l'égalité des races (XI). Fluehr-Lobban relève qu'il reprend les tableaux craniométriques de ses collègues et montre que les chiffres ne divisent pas l'humanité selon les groupes annoncés.",
+     "ht": "Liv la gen ven chapit. Pami yo: monojenis ak polijenis (IV), baz klasifikasyon yo, ak mezi zo tèt yo (V), « hiérarchisation factice » la, klasman atifisyèl la (VI), Ejip ak sivilizasyon (IX), kote li soutni ansyen Ejipsyen yo te soti nan Etyopi, darwinis ak egalite ras yo (XI). Fluehr-Lobban remake li reprann tablo mezi zo tèt kòlèg li yo epi li montre chif yo pa separe limanite nan gwoup yo te anonse yo."
+    }
+   ],
+   "hero": "firmin",
+   "archive": [
+    "fir-egalite-races-title-1885"
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "egalite",
+    "fluehr"
+   ]
+  },
+  {
+   "art": "fir-04-proof",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "1885",
+    "fr": "1885",
+    "ht": "1885"
+   },
+   "place": {
+    "en": "Paris and Haiti",
+    "fr": "Paris et Haïti",
+    "ht": "Pari ak Ayiti"
+   },
+   "title": {
+    "en": "Haiti as the proof",
+    "fr": "Haïti comme preuve",
+    "ht": "Ayiti kòm prèv"
+   },
+   "lines": [
+    {
+     "en": "The book is dedicated “À Haïti”, and through Haiti to “tous les enfants de la race noire”, whom he calls “les déshérités du présent et les géants de l'avenir”: the disinherited of the present and the giants of the future.",
+     "fr": "Le livre est dédié « À Haïti », et à travers Haïti à « tous les enfants de la race noire », qu'il appelle « les déshérités du présent et les géants de l'avenir ».",
+     "ht": "Liv la dedye « À Haïti », e atravè Ayiti bay « tous les enfants de la race noire », tout pitit ras nwa a, li rele « les déshérités du présent et les géants de l'avenir »: sa ki pa gen anyen jodi a, jeyan demen yo."
+    },
+    {
+     "en": "He refuses to be counted an exception: “Il n'y a aucune différence fondamentale entre le noir d'Afrique et celui d'Haïti.” One sentence of the preface gives the plan: “Haïti doit servir à la réhabilitation de l'Afrique.”",
+     "fr": "Il refuse de passer pour une exception : « Il n'y a aucune différence fondamentale entre le noir d'Afrique et celui d'Haïti. » Une phrase de la préface donne le plan : « Haïti doit servir à la réhabilitation de l'Afrique. »",
+     "ht": "Li refize pase pou yon eksepsyon: « Il n'y a aucune différence fondamentale entre le noir d'Afrique et celui d'Haïti. » Pa gen okenn diferans fondamantal ant nwa Afrik ak nwa Ayiti. Yon fraz nan prefas la bay plan an: « Haïti doit servir à la réhabilitation de l'Afrique. » Ayiti dwe sèvi pou remete Afrik nan plas li."
+    },
+    {
+     "en": "So he takes his examples from one country only. “Cette seule petite République haïtienne, placée comme une épave brillante dans l'archipel des Antilles, aura suffi pour résoudre la question de l'égalité des races.” He names its poets, physicians, jurists and statesmen, and gives a chapter to the men of independence and to Toussaint Louverture.",
+     "fr": "Il ne prend donc ses exemples que dans un seul pays. « Cette seule petite République haïtienne, placée comme une épave brillante dans l'archipel des Antilles, aura suffi pour résoudre la question de l'égalité des races. » Il nomme ses poètes, ses médecins, ses juristes et ses hommes d'État, et consacre un chapitre aux acteurs de l'indépendance et à Toussaint Louverture.",
+     "ht": "Se poutèt sa li pran egzanp li yo nan yon sèl peyi. « Cette seule petite République haïtienne, placée comme une épave brillante dans l'archipel des Antilles, aura suffi pour résoudre la question de l'égalité des races. » Ti Repiblik ayisyen sa a pou kont li ap ase pou rezoud kesyon egalite ras yo. Li nonmen powèt li yo, doktè li yo, jiris li yo ak òm deta li yo, e li bay yon chapit pou moun ki fè endepandans lan ak pou Tousen Louvèti."
+    },
+    {
+     "en": "The proof binds the country that gives it. He asks that his race “rompe avec les usages arbitraires, avec le mépris systématique des lois et de la liberté”, and adds: “C'est surtout d'Haïti que doit partir l'exemple.”",
+     "fr": "La preuve oblige le pays qui la donne. Il demande que sa race « rompe avec les usages arbitraires, avec le mépris systématique des lois et de la liberté », et ajoute : « C'est surtout d'Haïti que doit partir l'exemple. »",
+     "ht": "Prèv la mare peyi ki bay li a. Li mande pou ras li « rompe avec les usages arbitraires, avec le mépris systématique des lois et de la liberté », pou l kase ak abitrè, ak mepri pou lalwa ak libète, epi li ajoute: « C'est surtout d'Haïti que doit partir l'exemple. » Se sitou Ayiti ki dwe bay egzanp lan."
+    }
+   ],
+   "more": [
+    {
+     "en": "The dedication is on the page after the title; the two sentences on Africa are in the preface, pp. xii–xiii; the “épave brillante” opens chapter XII, “Évolution intellectuelle de la race noire en Haïti”, p. 436; the wish for his race is in the preface, p. xviii. Chapter XV, “Rapidité de l'évolution dans la race noire”, holds the pages on the makers of independence (p. 538) and on Toussaint Louverture (p. 545).",
+     "fr": "La dédicace est à la page qui suit le titre ; les deux phrases sur l'Afrique sont dans la préface, p. XII-XIII ; l'« épave brillante » ouvre le chapitre XII, « Évolution intellectuelle de la race noire en Haïti », p. 436 ; le vœu pour sa race est dans la préface, p. XVIII. Le chapitre XV, « Rapidité de l'évolution dans la race noire », contient les pages sur les acteurs de l'indépendance (p. 538) et sur Toussaint Louverture (p. 545).",
+     "ht": "Dedikas la nan paj ki vin apre tit la; de fraz sou Afrik yo nan prefas la, p. XII-XIII; « épave brillante » la louvri chapit XII, « Évolution intellectuelle de la race noire en Haïti », p. 436; ve li fè pou ras li a nan prefas la, p. XVIII. Chapit XV, « Rapidité de l'évolution dans la race noire », gen paj sou moun ki fè endepandans lan (p. 538) ak sou Tousen Louvèti (p. 545)."
+    },
+    {
+     "en": "He knows the objection in advance, and states it: educated Black men are called “des cas exceptionnels” who prove nothing about their race (p. 437). That is why he wants a whole nation as his evidence, and why, he says, the refutation had to come from those who claim the equality themselves.",
+     "fr": "Il connaît l'objection d'avance, et la formule : les Noirs instruits seraient « des cas exceptionnels » qui ne prouvent rien pour leur race (p. 437). C'est pourquoi il veut une nation entière comme pièce à conviction, et pourquoi, dit-il, la réfutation devait venir de ceux-là mêmes qui réclament l'égalité.",
+     "ht": "Li konnen objeksyon an davans, e li di l: Nwa ki enstwi yo ta « des cas exceptionnels », ka eksepsyonèl ki pa pwouve anyen pou ras yo (p. 437). Se poutèt sa li vle yon nasyon antye kòm prèv, e se poutèt sa, li di, repons lan te dwe soti nan bouch moun k ap reklame egalite a yo menm."
+    }
+   ],
+   "hero": "firmin",
+   "disputed": [
+    0
+   ],
+   "src": [
+    "egalite",
+    "fluehr"
+   ]
+  },
+  {
+   "art": "fir-05-mole",
+   "motif": "fleet",
+   "mood": "storm",
+   "date": {
+    "en": "28 January – 22 April 1891",
+    "fr": "28 janvier – 22 avril 1891",
+    "ht": "28 janvye – 22 avril 1891"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "1891: the minister refuses the Môle Saint-Nicolas",
+    "fr": "1891 : le ministre refuse le Môle Saint-Nicolas",
+    "ht": "1891: minis la refize bay Mòl Sen Nikola"
+   },
+   "lines": [
+    {
+     "en": "In 1889 Florvil Hyppolite takes power and makes Firmin his secretary of state for finance, commerce and foreign relations. The United States minister at Port-au-Prince, appointed the same year, is Frederick Douglass, the abolitionist orator, born a slave in Maryland.",
+     "fr": "En 1889, Florvil Hyppolite prend le pouvoir et fait de Firmin son secrétaire d'État des Finances, du Commerce et des Relations extérieures. Le ministre des États-Unis à Port-au-Prince, nommé la même année, est Frederick Douglass, l'orateur abolitionniste, né esclave dans le Maryland.",
+     "ht": "An 1889, Florvil Hyppolite pran pouvwa a epi li fè Firmin sekretè deta Finans, Komès ak Relasyon eksteryè. Minis Etazini nan Pòtoprens, yo nonmen menm ane a, se Frederick Douglass, oratè abolisyonis la, ki fèt esklav nan Maryland."
+    },
+    {
+     "en": "On 28 January 1891 Rear-Admiral Bancroft Gherardi, with Douglass beside him, asks Hyppolite and Firmin at the palace for a lease of the Môle Saint-Nicolas as a coaling station for the US Navy. He claims it as the price of American help to Hyppolite's revolution. Firmin denies any pledge, asks for the request in writing, then asks to see the admiral's powers and finds them insufficient.",
+     "fr": "Le 28 janvier 1891, le contre-amiral Bancroft Gherardi, Douglass à ses côtés, demande au palais à Hyppolite et à Firmin le bail du Môle Saint-Nicolas comme dépôt de charbon pour la marine des États-Unis. Il le réclame comme prix de l'aide américaine à la révolution d'Hyppolite. Firmin nie tout engagement, exige la demande par écrit, puis demande à voir les pouvoirs de l'amiral et les juge insuffisants.",
+     "ht": "28 janvye 1891, kont-amiral Bancroft Gherardi, ak Douglass bò kote l, mande Hyppolite ak Firmin nan palè a pou yo lwe Etazini Mòl Sen Nikola kòm depo chabon pou marin ameriken an. Li reklame l kòm pri èd Ameriken te bay revolisyon Hyppolite la. Firmin di pa t gen okenn angajman, li egzije demann lan alekri, apre sa li mande wè pouvwa amiral la epi li jwenn yo pa ase."
+    },
+    {
+     "en": "Two months pass. Two American squadrons anchor off Port-au-Prince. On 21 April Gherardi and Douglass present full powers signed by President Harrison. On 22 April Firmin answers in writing: to accept, with the clause forbidding Haiti to lease any port to any other power, would be “un outrage à la souveraineté nationale de la République et une violation flagrante de l'article 1er de notre Constitution”.",
+     "fr": "Deux mois passent. Deux escadres américaines mouillent devant Port-au-Prince. Le 21 avril, Gherardi et Douglass présentent des pleins pouvoirs signés du président Harrison. Le 22 avril, Firmin répond par écrit : accepter, avec la clause qui interdit à Haïti d'affermer un port à toute autre puissance, serait « un outrage à la souveraineté nationale de la République et une violation flagrante de l'article 1er de notre Constitution ».",
+     "ht": "De mwa pase. De eskad ameriken jete lank devan Pòtoprens. 21 avril, Gherardi ak Douglass prezante plen pouvwa prezidan Harrison siyen. 22 avril, Firmin reponn alekri: aksepte, ak kloz ki defann Ayiti lwe okenn pò bay okenn lòt pisans, ta « un outrage à la souveraineté nationale de la République et une violation flagrante de l'article 1er de notre Constitution », yon outraj pou souvrènte nasyonal Repiblik la ak yon vyolasyon klè premye atik Konstitisyon nou an."
+    },
+    {
+     "en": "He adds the political reason: with those warships in the harbour, his government could not negotiate “sans paraître céder à une pression étrangère et compromettre, ipso facto, notre existence de peuple indépendant”. The refusal, he writes, is not an act of ill will towards “la plus glorieuse et la plus généreuse république du Nouveau Monde”. He signs it on the order of the president and the council of secretaries of state.",
+     "fr": "Il ajoute la raison politique : avec ces vaisseaux dans la rade, son gouvernement ne pourrait négocier « sans paraître céder à une pression étrangère et compromettre, ipso facto, notre existence de peuple indépendant ». Le refus, écrit-il, n'est pas un acte de mauvaise volonté envers « la plus glorieuse et la plus généreuse république du Nouveau Monde ». Il le signe sur l'ordre du président et du conseil des secrétaires d'État.",
+     "ht": "Li ajoute rezon politik la: ak bato lagè sa yo nan rad la, gouvènman l pa ta ka negosye « sans paraître céder à une pression étrangère et compromettre, ipso facto, notre existence de peuple indépendant », san l pa sanble l ap sede devan presyon etranje e san l pa mete egzistans nou kòm pèp endepandan an danje. Refi a, li ekri, se pa yon zak move volonte anvè « la plus glorieuse et la plus généreuse république du Nouveau Monde », repiblik ki gen plis glwa ak plis kè nan Nouvo Monn nan. Li siyen l sou lòd prezidan an ak konsèy sekretè deta yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "Firmin printed the correspondence himself in 1905, as the appendix of M. Roosevelt, président des États-Unis, et la République d'Haïti, pp. 497–501: the note of 21 April, Harrison's full powers dated 9 March 1891, his own answer of 22 April and the Americans' reply of 24 April. The clause he quotes from the admiral's instructions is the one Douglass also quotes, in English, in the North American Review. The dates of the first conference and the dispute over the admiral's papers are from Douglass.",
+     "fr": "Firmin a publié lui-même la correspondance en 1905, en appendice de M. Roosevelt, président des États-Unis, et la République d'Haïti, p. 497-501 : la note du 21 avril, les pleins pouvoirs de Harrison datés du 9 mars 1891, sa propre réponse du 22 avril et la réplique des Américains du 24 avril. La clause qu'il cite d'après les instructions de l'amiral est celle que Douglass cite aussi, en anglais, dans la North American Review. Les dates de la première conférence et la dispute sur les papiers de l'amiral viennent de Douglass.",
+     "ht": "Firmin li menm pibliye korespondans lan an 1905, nan apendis M. Roosevelt, président des États-Unis, et la République d'Haïti, p. 497-501: nòt 21 avril la, plen pouvwa Harrison ki gen dat 9 mas 1891, repons pa l 22 avril la ak repons Ameriken yo 24 avril. Kloz li site nan enstriksyon amiral la se menm kloz Douglass site, an angle, nan North American Review. Dat premye konferans lan ak diskisyon sou papye amiral la soti nan Douglass."
+    },
+    {
+     "en": "His letter recalls the earlier steps: the admiral's request of 7 February, the ministry's letter of 10 February asking for the terms and for a copy of his full powers, the admiral's reply of 12 February. Firmin left the ministry on 3 May 1891, eleven days after the refusal, by the date the reference works give.",
+     "fr": "Sa lettre rappelle les étapes précédentes : la demande de l'amiral du 7 février, la lettre du département du 10 février réclamant les conditions et une copie de ses pleins pouvoirs, la réponse de l'amiral du 12 février. Firmin quitte le ministère le 3 mai 1891, onze jours après le refus, selon la date que donnent les ouvrages de référence.",
+     "ht": "Lèt li a raple etap anvan yo: demann amiral la 7 fevriye, lèt depatman an 10 fevriye ki mande kondisyon yo ak yon kopi plen pouvwa l, repons amiral la 12 fevriye. Firmin kite ministè a 3 me 1891, onz jou apre refi a, dapre dat liv referans yo bay."
+    }
+   ],
+   "hero": "firmin",
+   "archive": [
+    "fir-mole-saint-nicolas-salles-1888"
+   ],
+   "disputed": [
+    1
+   ],
+   "src": [
+    "roosevelt",
+    "douglass-nar",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "fir-06-douglass",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "1891–1893",
+    "fr": "1891–1893",
+    "ht": "1891–1893"
+   },
+   "place": {
+    "en": "Washington and Chicago",
+    "fr": "Washington et Chicago",
+    "ht": "Washington ak Chicago"
+   },
+   "title": {
+    "en": "Douglass's account: “Haiti has the same right to refuse”",
+    "fr": "Le récit de Douglass : « Haïti a le même droit de refuser »",
+    "ht": "Sa Douglass rakonte: « Ayiti gen menm dwa pou l refize »"
+   },
+   "lines": [
+    {
+     "en": "The American press blames the failure on Douglass; he sees himself described in the newspapers as “more a Haitien than an American”. He resigns in 1891 and answers in the North American Review of September and October, under the title “Haïti and the United States: Inside History of the Negotiations for the Môle St. Nicolas”.",
+     "fr": "La presse américaine attribue l'échec à Douglass ; il se voit dépeint dans les journaux comme « plus haïtien qu'américain ». Il démissionne en 1891 et répond dans la North American Review de septembre et d'octobre, sous le titre « Haïti and the United States: Inside History of the Negotiations for the Môle St. Nicolas ».",
+     "ht": "Laprès ameriken mete echèk la sou do Douglass; li wè jounal yo ap dekri l tankou yon moun ki « plis ayisyen pase ameriken ». Li bay demisyon l an 1891 epi li reponn nan North American Review septanm ak oktòb, anba tit « Haïti and the United States: Inside History of the Negotiations for the Môle St. Nicolas »."
+    },
+    {
+     "en": "He says he wanted the lease and argued for it. But the admiral, not he, conducted the negotiation, and based it on a debt he could not defend. Of his opponent he writes: “the Haitien Minister, who is an able man and well skilled in the technicalities of diplomacy”.",
+     "fr": "Il dit qu'il voulait le bail et qu'il l'a plaidé. Mais c'est l'amiral, non lui, qui a conduit la négociation, et qui l'a fondée sur une dette qu'il ne pouvait défendre. De son adversaire, il écrit : « le ministre haïtien, qui est un homme capable et fort versé dans les subtilités de la diplomatie ».",
+     "ht": "Li di li te vle kontra a e li te plede pou li. Men se amiral la, pa li menm, ki mennen negosyasyon an, e ki chita l sou yon dèt li pa t ka defann. Sou advèsè l la, li ekri: « minis ayisyen an, ki se yon nonm kapab e ki konn tout ti detay diplomasi a byen »."
+    },
+    {
+     "en": "He gives the true cause as he sees it: nothing, he writes, is more repugnant to Haitians than “the alienation of a single rood of their territory to a foreign power”, a feeling born when “the whole Christian world” was slaveholding and against them. And he tells of a New York shipping agent who asked him to trade away other Americans' claims for a subsidy: “The proposition shocked me.”",
+     "fr": "Il donne la vraie cause telle qu'il la voit : rien, écrit-il, ne répugne plus aux Haïtiens que « l'aliénation d'une seule parcelle de leur territoire à une puissance étrangère », sentiment né quand « tout le monde chrétien » était esclavagiste et contre eux. Et il raconte qu'un agent d'une maison d'armement de New York lui a demandé de sacrifier les créances d'autres Américains en échange d'une subvention : « La proposition m'a choqué. »",
+     "ht": "Li bay vrè kòz la jan l wè l: pa gen anyen, li ekri, Ayisyen rayi plis pase « bay yon pisans etranje yon sèl ti moso nan teritwa yo », yon santiman ki fèt lè « tout monn kretyen an » te gen esklav e te kont yo. E li rakonte yon ajan yon konpayi bato New York te mande l pou l lage reklamasyon lòt Ameriken an echanj yon sibvansyon: « Pwopozisyon an te choke m. »"
+    },
+    {
+     "en": "On 2 January 1893, in Chicago, where Haiti has built a pavilion for the World's Fair and made him its commissioner, he lectures on Haiti: “Haiti has the same right to refuse that we had to ask, and there was insult neither in the asking nor in the refusal.” And: “Haiti is black, and we have not yet forgiven Haiti for being black.”",
+     "fr": "Le 2 janvier 1893, à Chicago, où Haïti a bâti un pavillon pour l'Exposition universelle et l'a pris pour commissaire, il donne une conférence sur Haïti : « Haïti a le même droit de refuser que nous avions de demander, et il n'y a eu d'insulte ni dans la demande ni dans le refus. » Et : « Haïti est noire, et nous n'avons pas encore pardonné à Haïti d'être noire. »",
+     "ht": "2 janvye 1893, nan Chicago, kote Ayiti bati yon pavyon pou Ekspozisyon inivèsèl la e pran l kòm komisè, li fè yon konferans sou Ayiti: « Ayiti gen menm dwa pou l refize ke nou te genyen pou n mande, e pa t gen ensilt ni nan mande a ni nan refi a. » Epi: « Ayiti nwa, e nou poko padone Ayiti dèske li nwa. »"
+    }
+   ],
+   "more": [
+    {
+     "en": "The two articles are in volume 153 of the North American Review, pp. 337–345 and 450–459. Douglass writes that his own part was “very humble, secondary, and subordinate”, that the instructions reached him through the admiral, and that he thought of resigning at once but “did not propose to be pushed out of office in this way”. The agent was that of William P. Clyde & Co., who sought a subsidy for a line of steamers.",
+     "fr": "Les deux articles sont au volume 153 de la North American Review, p. 337-345 et 450-459. Douglass écrit que son propre rôle fut « très humble, secondaire et subordonné », que les instructions lui parvenaient par l'amiral, et qu'il a songé à démissionner aussitôt mais « n'entendait pas être poussé hors de son poste de cette façon ». L'agent était celui de William P. Clyde & Co., qui cherchait une subvention pour une ligne de vapeurs.",
+     "ht": "De atik yo nan volim 153 North American Review, p. 337-345 ak 450-459. Douglass ekri wòl pa l te « trè piti, segondè e sibòdone », enstriksyon yo te rive jwenn li pa mwayen amiral la, e li te panse bay demisyon l lamenm men li « pa t gen entansyon kite yo pouse l deyò konsa ». Ajan an te travay pou William P. Clyde & Co., ki t ap chache yon sibvansyon pou yon liy bato vapè."
+    },
+    {
+     "en": "The lecture was given at Quinn Chapel, Chicago, on the day the Haitian pavilion was dedicated, and printed the same year. Douglass says there that until he tried to obtain the Môle he “did not know the strength and vigor of the sentiment by which it would be withheld”. Twelve years later Firmin quotes the lecture at length, in French, in M. Roosevelt (pp. 473–474), and calls its author a man “dont la sincérité et la véracité sont hors de doute”.",
+     "fr": "La conférence est donnée à Quinn Chapel, à Chicago, le jour de l'inauguration du pavillon haïtien, et imprimée la même année. Douglass y dit qu'avant d'avoir tenté d'obtenir le Môle, il « ne connaissait pas la force et la vigueur du sentiment » qui le lui refuserait. Douze ans plus tard, Firmin cite longuement la conférence, en français, dans M. Roosevelt (p. 473-474), et dit de son auteur que sa « sincérité » et sa « véracité sont hors de doute ».",
+     "ht": "Konferans lan fèt nan Quinn Chapel, Chicago, jou yo inogire pavyon ayisyen an, e li enprime menm ane a. Douglass di ladan anvan l te eseye jwenn Mòl la, li « pa t konnen fòs ak vigè santiman » ki t ap refize l la. Douz an apre, Firmin site konferans lan anpil, an franse, nan M. Roosevelt (p. 473-474), e li di sou otè a « sincérité » li ak « véracité » li « sont hors de doute »: pèsonn pa ka doute li sensè e li di laverite."
+    }
+   ],
+   "hero": "douglass",
+   "archive": [
+    "fir-douglass-battey-c1895"
+   ],
+   "disputed": [
+    1
+   ],
+   "src": [
+    "douglass-nar",
+    "douglass-lecture",
+    "roosevelt"
+   ]
+  },
+  {
+   "art": "fir-07-candidate",
+   "motif": "march",
+   "mood": "storm",
+   "date": {
+    "en": "May – October 1902",
+    "fr": "Mai – octobre 1902",
+    "ht": "Me – oktòb 1902"
+   },
+   "place": {
+    "en": "Cap-Haïtien and Gonaïves",
+    "fr": "Le Cap-Haïtien et les Gonaïves",
+    "ht": "Okap ak Gonayiv"
+   },
+   "title": {
+    "en": "1902: the candidate against Nord Alexis",
+    "fr": "1902 : le candidat contre Nord Alexis",
+    "ht": "1902: kandida a kont Nord Alexis"
+   },
+   "lines": [
+    {
+     "en": "In 1900 President Tirésias Simon Sam sends Firmin to Paris as minister: a way, writes the historian Joshua Clough, to rid the country of a rival. On 12 May 1902 Sam resigns. Firmin lands at the end of May, a candidate for the presidency, with the young and the reformers behind him.",
+     "fr": "En 1900, le président Tirésias Simon Sam envoie Firmin à Paris comme ministre : une manière, écrit l'historien Joshua Clough, d'éloigner un rival. Le 12 mai 1902, Sam démissionne. Firmin débarque à la fin de mai, candidat à la présidence, avec la jeunesse et les réformateurs derrière lui.",
+     "ht": "An 1900, prezidan Tirésias Simon Sam voye Firmin Pari kòm minis: yon fason, istoryen Joshua Clough ekri, pou l wete yon rival nan peyi a. 12 me 1902, Sam bay demisyon l. Firmin debake nan fen me, kandida pou prezidans, ak jèn yo ak refòmatè yo dèyè l."
+    },
+    {
+     "en": "His rival is General Pierre Nord Alexis, past eighty, minister of war of the provisional government, with the army in his hand. On 28 June, election day, their partisans fight in the streets of Cap-Haïtien. After two days Firmin withdraws to Gonaïves, declares the elections fraudulent and forms a government there.",
+     "fr": "Son rival est le général Pierre Nord Alexis, plus de quatre-vingts ans, ministre de la Guerre du gouvernement provisoire, l'armée dans la main. Le 28 juin, jour du vote, leurs partisans se battent dans les rues du Cap-Haïtien. Au bout de deux jours, Firmin se replie sur les Gonaïves, déclare les élections frauduleuses et y forme un gouvernement.",
+     "ht": "Rival li se jeneral Pierre Nord Alexis, ki gen plis pase katreven an, minis Lagè gouvènman pwovizwa a, ak lame a nan men l. 28 jen, jou vòt la, patizan yo goumen nan lari Okap. Apre de jou, Firmin fè bak sou Gonayiv, li deklare eleksyon yo se fwod epi li fòme yon gouvènman la."
+    },
+    {
+     "en": "The American minister, William Powell, reports in August on “the Firmin government”, which calls itself the “Provisional government of the Artibonite” and has one warship, the Crête-à-Pierrot of Admiral Hammerton Killick, its secretary of war and marine. On 6 September 1902, at Gonaïves, Killick blows the ship up rather than give it to the German gunboat Panther. The chapter tells it.",
+     "fr": "Le ministre américain, William Powell, rend compte en août du « gouvernement Firmin », qui se nomme « gouvernement provisoire de l'Artibonite » et dispose d'un navire de guerre, la Crête-à-Pierrot de l'amiral Hammerton Killick, son secrétaire d'État de la Guerre et de la Marine. Le 6 septembre 1902, aux Gonaïves, Killick fait sauter le navire plutôt que de le livrer à la canonnière allemande Panther. Le chapitre le raconte.",
+     "ht": "Minis ameriken an, William Powell, rapòte nan mwa out sou « gouvènman Firmin an », ki rele tèt li « gouvènman pwovizwa Latibonit » e ki gen yon bato lagè, Crête-à-Pierrot amiral Hammerton Killick la, sekretè deta Lagè ak Lamarin li. 6 septanm 1902, Gonayiv, Killick fè bato a sote olye l lage l bay kanonyè alman Panther la. Chapit la rakonte sa."
+    },
+    {
+     "en": "Without the ship the Firminists cannot hold. In October Firmin sails into exile and settles at Saint-Thomas, in the Danish West Indies. On 17 December 1902 Nord Alexis is declared president at Port-au-Prince.",
+     "fr": "Sans le navire, les firministes ne peuvent tenir. En octobre, Firmin part pour l'exil et s'établit à Saint-Thomas, dans les Antilles danoises. Le 17 décembre 1902, Nord Alexis est déclaré président à Port-au-Prince.",
+     "ht": "San bato a, fimenis yo pa ka kenbe. Nan mwa oktòb, Firmin pati ann egzil e li al rete Sen Toma, nan Antiy danwa yo. 17 desanm 1902, yo deklare Nord Alexis prezidan nan Pòtoprens."
+    }
+   ],
+   "more": [
+    {
+     "en": "Powell's despatch of 15 August 1902 lists “the attempt to declare the port of Haiti in a state of blockade by the Firmin government” and “the total destruction of Petit Goave”; a later one reports a steamer bringing Firmin paper money printed in New York, rifles and 800,000 cartridges. Jean-Philippe Belleau, after Roger Gaillard, counts 450 civilians dead in the burning of Petit-Goâve on 8 August, and ten wounded government prisoners killed on the order of a Firminist general at Limbé on 17 September: the war had its dead on both sides.",
+     "fr": "La dépêche de Powell du 15 août 1902 énumère « la tentative du gouvernement Firmin de déclarer le port en état de blocus » et « la destruction totale de Petit-Goâve » ; une autre signale un vapeur qui apporte à Firmin du papier-monnaie imprimé à New York, des fusils et 800 000 cartouches. Jean-Philippe Belleau, d'après Roger Gaillard, compte 450 civils morts dans l'incendie de Petit-Goâve le 8 août, et dix prisonniers gouvernementaux blessés tués sur l'ordre d'un général firministe au Limbé le 17 septembre : la guerre a fait ses morts des deux côtés.",
+     "ht": "Depèch Powell 15 out 1902 a site « tantativ gouvènman Firmin an pou l deklare pò a anba blokis » ak « Tigwav ki detwi nèt »; yon lòt siyale yon bato vapè ki pote pou Firmin lajan papye ki enprime New York, fizi ak 800 000 katouch. Jean-Philippe Belleau, dapre Roger Gaillard, konte 450 sivil ki mouri nan dife Tigwav la 8 out, ak dis prizonye gouvènman an ki te blese, yon jeneral fimenis bay lòd touye Lenbe 17 septanm: lagè a fè mò de bò yo."
+    },
+    {
+     "en": "The American embassy in Berlin wrote on 10 September of “the subsequent sinking of the Haitian insurgent (Firminist) gunboat Crête-à-Pierrot by the German cruiser Panther”; Haitian memory keeps the admiral's own hand on the fuse. The date of 6 September is the one the reference works give.",
+     "fr": "L'ambassade américaine à Berlin parle, le 10 septembre, de la canonnière « insurgée (firministe) » Crête-à-Pierrot « coulée par le croiseur allemand Panther » ; la mémoire haïtienne garde la main de l'amiral sur la mèche. La date du 6 septembre est celle des ouvrages de référence.",
+     "ht": "Anbasad ameriken nan Bèlen pale, 10 septanm, de kanonyè « ensije (fimenis) » Crête-à-Pierrot la « kwazè alman Panther la koule »; memwa ayisyen an kenbe men amiral la sou mèch la. Dat 6 septanm nan se sa liv referans yo bay."
+    }
+   ],
+   "hero": "firmin",
+   "src": [
+    "clough",
+    "frus1902",
+    "belleau",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "fir-08-roosevelt",
+   "motif": "ledger",
+   "mood": "dusk",
+   "date": {
+    "en": "1905",
+    "fr": "1905",
+    "ht": "1905"
+   },
+   "place": {
+    "en": "Saint-Thomas, Danish West Indies",
+    "fr": "Saint-Thomas, Antilles danoises",
+    "ht": "Sen Toma, Antiy danwa"
+   },
+   "title": {
+    "en": "1905: “M. Roosevelt, président des États-Unis, et la République d'Haïti”",
+    "fr": "1905 : « M. Roosevelt, président des États-Unis, et la République d'Haïti »",
+    "ht": "1905: « M. Roosevelt, président des États-Unis, et la République d'Haïti »"
+   },
+   "lines": [
+    {
+     "en": "At Saint-Thomas, where, he says, a good library is not to be looked for, the exile writes some five hundred pages, printed in New York in 1905 and sold in Paris. Their occasion: Haitians have come to see in Theodore Roosevelt “une menace pour notre autonomie nationale”.",
+     "fr": "À Saint-Thomas, où, dit-il, il ne faut pas chercher une bonne bibliothèque, l'exilé écrit quelque cinq cents pages, imprimées à New York en 1905 et vendues à Paris. L'occasion : les Haïtiens se sont mis à voir en Theodore Roosevelt « une menace pour notre autonomie nationale ».",
+     "ht": "Sen Toma, kote, li di, pa gen bon bibliyotèk pou moun chache, egzile a ekri anviwon senk san paj, ki enprime New York an 1905 e ki vann Pari. Okazyon an: Ayisyen yo kòmanse wè nan Theodore Roosevelt « une menace pour notre autonomie nationale », yon menas pou otonomi nasyonal nou."
+    },
+    {
+     "en": "He does not write against the Americans. “Les Haïtiens ne connaissent pas assez les Américains”, and half the book tells them the history of the United States, to show “comment un peuple se rend digne de la liberté et de l'égalité”. Of the whole he says: “Écrit ainsi, un livre devient une action : le mien en est une.”",
+     "fr": "Il n'écrit pas contre les Américains. « Les Haïtiens ne connaissent pas assez les Américains », et la moitié du livre leur raconte l'histoire des États-Unis, pour montrer « comment un peuple se rend digne de la liberté et de l'égalité ». De l'ensemble, il dit : « Écrit ainsi, un livre devient une action : le mien en est une. »",
+     "ht": "Li pa ekri kont Ameriken yo. « Les Haïtiens ne connaissent pas assez les Américains », Ayisyen pa konnen Ameriken ase, e mwatye liv la rakonte yo istwa Etazini, pou montre « comment un peuple se rend digne de la liberté et de l'égalité », kijan yon pèp fè tèt li merite libète ak egalite. Sou tout liv la, li di: « Écrit ainsi, un livre devient une action : le mien en est une. » Lè l ekri konsa, yon liv tounen yon aksyon: pa m nan se youn."
+    },
+    {
+     "en": "The danger he names is the old one. “La question de race domine fatalement le problème de la destinée d'Haïti”: as long as Black people are despised, Haiti will not be taken seriously, and respected writers such as Pierre Leroy-Beaulieu feel free to urge the Americans “de nous effacer de la carte des états indépendants, ou à l'amiable ou par la force”.",
+     "fr": "Le danger qu'il nomme est l'ancien. « La question de race domine fatalement le problème de la destinée d'Haïti » : tant que les Noirs seront méprisés, Haïti ne sera pas prise au sérieux, et des auteurs respectés comme Pierre Leroy-Beaulieu se croient permis de pousser les Américains à « nous effacer de la carte des états indépendants, ou à l'amiable ou par la force ».",
+     "ht": "Danje li nonmen an se ansyen an. « La question de race domine fatalement le problème de la destinée d'Haïti », kesyon ras la kòmande desten Ayiti: toutotan yo meprize Nwa, yo p ap pran Ayiti oserye, e otè yo respekte tankou Pierre Leroy-Beaulieu santi yo lib pou pouse Ameriken yo « nous effacer de la carte des états indépendants, ou à l'amiable ou par la force », efase nou sou kat Eta endepandan yo, alamyab oswa pa fòs."
+    },
+    {
+     "en": "The remedy is at home. “Notre destinée, en dernière analyse, doit être notre propre ouvrage.” If Haitians only cry danger and do nothing, “nous en serons accablés et terrassés, au milieu même de nos protestations retentissantes”. The foreigner, he writes, “n'est pas toujours l'ennemi, mais il est toujours l'intrus”.",
+     "fr": "Le remède est chez soi. « Notre destinée, en dernière analyse, doit être notre propre ouvrage. » Si les Haïtiens se bornent à crier au danger sans rien faire, « nous en serons accablés et terrassés, au milieu même de nos protestations retentissantes ». L'étranger, écrit-il, « n'est pas toujours l'ennemi, mais il est toujours l'intrus ».",
+     "ht": "Remèd la lakay. « Notre destinée, en dernière analyse, doit être notre propre ouvrage. » Desten nou, alafen, dwe travay pwòp men nou. Si Ayisyen ap rele danje sèlman san yo pa fè anyen, « nous en serons accablés et terrassés, au milieu même de nos protestations retentissantes »: danje a ap kraze nou nan mitan gwo pwotestasyon nou yo menm. Etranje a, li ekri, « n'est pas toujours l'ennemi, mais il est toujours l'intrus »: li pa toujou lènmi, men li toujou yon moun ki pa lakay li."
+    }
+   ],
+   "more": [
+    {
+     "en": "The preface is pp. iii–x: the library, p. iv; the book as an act and the Haitians' ignorance of the Americans, p. iv; the question of race and Leroy-Beaulieu, p. vii. The conclusion is pp. 493–496, and ends on a call: “serrons nos rangs !”, “sans distinction de couleur ou d'origine, de profession ou de naissance”. The title page names two publishers: the Hamilton Bank Note Engraving and Printing Company, New York, and F. Pichon et Durand-Auzias, Paris.",
+     "fr": "La préface occupe les p. III-X : la bibliothèque, p. IV ; le livre comme action et l'ignorance des Haïtiens sur les Américains, p. IV ; la question de race et Leroy-Beaulieu, p. VII. La conclusion est aux p. 493-496 et s'achève sur un appel : « serrons nos rangs ! », « sans distinction de couleur ou d'origine, de profession ou de naissance ». La page de titre nomme deux éditeurs : la Hamilton Bank Note Engraving and Printing Company, à New York, et F. Pichon et Durand-Auzias, à Paris.",
+     "ht": "Prefas la nan p. III-X: bibliyotèk la, p. IV; liv la kòm aksyon ak Ayisyen ki pa konnen Ameriken, p. IV; kesyon ras la ak Leroy-Beaulieu, p. VII. Konklizyon an nan p. 493-496 e li fini sou yon apèl: « serrons nos rangs ! », ann sere ran nou, « sans distinction de couleur ou d'origine, de profession ou de naissance », san gade koulè ni orijin, metye ni nesans. Paj tit la nonmen de editè: Hamilton Bank Note Engraving and Printing Company, New York, ak F. Pichon et Durand-Auzias, Pari."
+    },
+    {
+     "en": "A sentence is very often quoted as Firmin's prophecy of 1915: “Homme, je puis disparaître…”, with the alternative that Haiti will change its ways or pass under foreign rule. It is usually referred to the preface of his last book, L'Effort dans le mal (Port-au-Prince, 1911). We could not read that book, and it is not in M. Roosevelt; we therefore do not quote it. What the pages of 1905 say is quoted above.",
+     "fr": "Une phrase est très souvent citée comme la prophétie de 1915 : « Homme, je puis disparaître… », avec l'alternative : Haïti changera ses pratiques ou passera sous une domination étrangère. On la rapporte d'ordinaire à la préface de son dernier livre, L'Effort dans le mal (Port-au-Prince, 1911). Nous n'avons pas pu lire ce livre, et elle n'est pas dans M. Roosevelt ; nous ne la citons donc pas. Ce que disent les pages de 1905 est cité plus haut.",
+     "ht": "Gen yon fraz yo site trè souvan tankou pwofesi Firmin pou 1915: « Homme, je puis disparaître… », ak de chemen: Ayiti ap chanje fason l oswa l ap pase anba dominasyon etranje. Yo konn di li soti nan prefas dènye liv li, L'Effort dans le mal (Pòtoprens, 1911). Nou pa t ka li liv sa a, e fraz la pa nan M. Roosevelt; se poutèt sa nou pa site l. Sa paj 1905 yo di a, nou site l anwo a."
+    }
+   ],
+   "hero": "firmin",
+   "archive": [
+    "fir-roosevelt-haiti-title-1905"
+   ],
+   "disputed": [
+    2
+   ],
+   "src": [
+    "roosevelt"
+   ]
+  },
+  {
+   "art": "fir-09-1908",
+   "motif": "cell",
+   "mood": "night",
+   "date": {
+    "en": "15 January – 15 March 1908",
+    "fr": "15 janvier – 15 mars 1908",
+    "ht": "15 janvye – 15 mas 1908"
+   },
+   "place": {
+    "en": "Gonaïves and Port-au-Prince",
+    "fr": "Les Gonaïves et Port-au-Prince",
+    "ht": "Gonayiv ak Pòtoprens"
+   },
+   "title": {
+    "en": "1908: the rising of Gonaïves and the night of 15 March",
+    "fr": "1908 : le soulèvement des Gonaïves et la nuit du 15 mars",
+    "ht": "1908: soulèvman Gonayiv la ak nuit 15 mas la"
+   },
+   "lines": [
+    {
+     "en": "In January 1908 the Firminists try again. On the 16th the American minister, Henry Furniss, telegraphs that a revolution has broken out, led by General Jean Jumeau, “who came as emissary of Firmin in a sailing vessel from St. Thomas and landed near Gonaives”; Gonaïves and Saint-Marc are in the insurgents' hands.",
+     "fr": "En janvier 1908, les firministes recommencent. Le 16, le ministre américain, Henry Furniss, télégraphie qu'une révolution a éclaté, conduite par le général Jean Jumeau, « venu comme émissaire de Firmin sur un voilier de Saint-Thomas et débarqué près des Gonaïves » ; les Gonaïves et Saint-Marc sont aux mains des insurgés.",
+     "ht": "Nan janvye 1908, fimenis yo rekòmanse. Jou 16 la, minis ameriken an, Henry Furniss, voye telegram pou l di yon revolisyon pete, ak jeneral Jean Jumeau alatèt, ki « vini kòm emisè Firmin sou yon vwalye ki soti Sen Toma e ki debake toupre Gonayiv »; Gonayiv ak Sen Mak nan men ensije yo."
+    },
+    {
+     "en": "Nord Alexis answers within days. Saint-Marc is retaken by 20 January; Gonaïves surrenders by the 28th. Jumeau is caught and, writes the historian Gérard Jolibois, “shot within the hour”. Firmin and the other leaders take refuge in the French consulate at Gonaïves; he will dedicate a book to the French who sheltered him, to whom, he writes, “je dois de vivre encore”.",
+     "fr": "Nord Alexis répond en quelques jours. Saint-Marc est repris le 20 janvier ; les Gonaïves se rendent le 28. Jumeau est pris et, écrit l'historien Gérard Jolibois, « fusillé dans l'heure ». Firmin et les autres chefs se réfugient au consulat de France aux Gonaïves ; il dédiera un livre aux Français qui l'ont abrité, à qui, écrit-il, « je dois de vivre encore ».",
+     "ht": "Nord Alexis reponn nan kèk jou. Yo reprann Sen Mak 20 janvye; Gonayiv rann tèt li 28. Yo kenbe Jumeau e, istoryen Gérard Jolibois ekri, yo « fizye l nan menm lè a ». Firmin ak lòt chèf yo al kache nan konsila Lafrans nan Gonayiv; li pral dedye yon liv bay Fransè ki te ba l azil yo, li ekri se gras a yo « je dois de vivre encore », mwen vivan toujou."
+    },
+    {
+     "en": "In the night of 14 to 15 March 1908, at Port-au-Prince, the poet Massillon Coicou, who teaches philosophy at the Lycée Pétion, and his brothers Horace and Pierre-Louis are arrested and shot without trial outside the wall of the cemetery. Others die with them: “a dozen”, says Jolibois; eight, says one reference work; at least twenty-seven in all, says another count.",
+     "fr": "Dans la nuit du 14 au 15 mars 1908, à Port-au-Prince, le poète Massillon Coicou, professeur de philosophie au lycée Pétion, et ses frères Horace et Pierre-Louis sont arrêtés et fusillés sans jugement hors du mur du cimetière. D'autres meurent avec eux : « une douzaine », dit Jolibois ; huit, dit un ouvrage de référence ; au moins vingt-sept en tout, dit un autre compte.",
+     "ht": "Nan nuit 14 pou 15 mas 1908, Pòtoprens, powèt Massillon Coicou, ki pwofesè filozofi nan lise Petyon, ak frè l yo Horace ak Pierre-Louis, yo arete yo epi yo fizye yo san jijman deyò mi simityè a. Gen lòt ki mouri ak yo: « yon douzèn », Jolibois di; uit, yon liv referans di; omwen venn-sèt antou, yon lòt kont di."
+    },
+    {
+     "en": "Nearly a thousand people then seek asylum in the legations and consulates of the capital. In December 1908 Nord Alexis falls in his turn. General Antoine Simon, elected on 17 December, names Firmin minister to Cuba, then to London: an honour, and a distance.",
+     "fr": "Près de mille personnes cherchent alors asile dans les légations et les consulats de la capitale. En décembre 1908, Nord Alexis tombe à son tour. Le général Antoine Simon, élu le 17 décembre, nomme Firmin ministre à Cuba, puis à Londres : un honneur, et une distance.",
+     "ht": "Prèske mil moun al chache azil lè sa a nan legasyon ak konsila kapital la. Nan desanm 1908, Nord Alexis tonbe nan tou pa l. Jeneral Antoine Simon, yo eli 17 desanm, nonmen Firmin minis nan Kiba, apre sa nan Lonn: yon onè, e yon distans."
+    }
+   ],
+   "more": [
+    {
+     "en": "Furniss's telegrams are printed in the Foreign Relations of the United States for 1908; in them the general's name is spelt “Gumau” and Firmin's “Firman”. On 1 February he reports from Saint-Marc that five men who had taken refuge with the American consular agent were shot “within 20 minutes after being seized”. The quarrel over asylum that followed fills the rest of the file: in May the Haitian government announced the end of the custom.",
+     "fr": "Les télégrammes de Furniss sont imprimés dans les Foreign Relations of the United States de 1908 ; le nom du général y est écrit « Gumau » et celui de Firmin « Firman ». Le 1er février, il rapporte de Saint-Marc que cinq hommes réfugiés chez l'agent consulaire américain ont été fusillés « dans les vingt minutes qui ont suivi leur capture ». La querelle sur l'asile qui s'ensuit remplit le reste du dossier : en mai, le gouvernement haïtien annonce la fin de cet usage.",
+     "ht": "Telegram Furniss yo enprime nan Foreign Relations of the United States 1908 la; ladan yo ekri non jeneral la « Gumau » e non Firmin « Firman ». 1ye fevriye, li rapòte depi Sen Mak yo fizye senk gason ki te pran azil kay ajan konsilè ameriken an « nan ven minit apre yo te kenbe yo ». Kont sou azil ki vin apre a plen rès dosye a: nan mwa me, gouvènman ayisyen an anonse koutim sa a fini."
+    },
+    {
+     "en": "Massillon Coicou, born on 9 October 1867, had been secretary of the Haitian legation in Paris from 1900 to 1903, where Firmin was minister until 1902. Jean-Philippe Belleau, after Jolibois and Roger Gaillard, writes that he was the first to be killed and that those responsible were tried and pardoned after the fall of Nord Alexis. Jolibois's book is L'Exécution des frères Coicou (1986); we read an excerpt of it in translation.",
+     "fr": "Massillon Coicou, né le 9 octobre 1867, avait été secrétaire de la légation d'Haïti à Paris de 1900 à 1903, où Firmin fut ministre jusqu'en 1902. Jean-Philippe Belleau, d'après Jolibois et Roger Gaillard, écrit qu'il fut tué le premier et que les responsables furent jugés puis graciés après la chute de Nord Alexis. Le livre de Jolibois est L'Exécution des frères Coicou (1986) ; nous en avons lu un extrait en traduction.",
+     "ht": "Massillon Coicou, ki fèt 9 oktòb 1867, te sekretè legasyon Ayiti nan Pari soti 1900 rive 1903, kote Firmin te minis jis 1902. Jean-Philippe Belleau, dapre Jolibois ak Roger Gaillard, ekri se li yo te touye anvan e yo te jije moun ki responsab yo epi yo te fè yo gras apre Nord Alexis tonbe. Liv Jolibois la se L'Exécution des frères Coicou (1986); nou li yon moso ladan an tradiksyon."
+    }
+   ],
+   "hero": "coicou",
+   "disputed": [
+    3
+   ],
+   "src": [
+    "frus1908",
+    "jolibois",
+    "belleau",
+    "coates",
+    "lettres"
+   ]
+  },
+  {
+   "art": "fir-10-antilles",
+   "motif": "fleet",
+   "mood": "dawn",
+   "date": {
+    "en": "1893–1910",
+    "fr": "1893–1910",
+    "ht": "1893–1910"
+   },
+   "place": {
+    "en": "Cap-Haïtien, Havana, Paris",
+    "fr": "Le Cap-Haïtien, La Havane, Paris",
+    "ht": "Okap, Lavàn, Pari"
+   },
+   "title": {
+    "en": "1910: “Lettres de Saint-Thomas” and the Antillean confederation",
+    "fr": "1910 : les « Lettres de Saint-Thomas » et la Confédération antillienne",
+    "ht": "1910: « Lettres de Saint-Thomas » ak Konfederasyon antiyèz la"
+   },
+   "lines": [
+    {
+     "en": "In 1910 Firmin, now minister in London, publishes in Paris the Lettres de Saint-Thomas. The name of the island, he writes, “évoque invinciblement, pour l'Haïtien, la vie de l'exil”: a place where one occupies “ses loisirs involontaires” in thinking about the fate of one's nation.",
+     "fr": "En 1910, Firmin, désormais ministre à Londres, publie à Paris les Lettres de Saint-Thomas. Le nom de l'île, écrit-il, « évoque invinciblement, pour l'Haïtien, la vie de l'exil » : un lieu où l'on occupe « ses loisirs involontaires » à méditer sur le sort de sa nation.",
+     "ht": "An 1910, Firmin, ki minis nan Lonn kounye a, pibliye Lettres de Saint-Thomas nan Pari. Non zile a, li ekri, « évoque invinciblement, pour l'Haïtien, la vie de l'exil », li fè Ayisyen sonje lavi egzil san l pa ka anpeche sa: yon kote moun pase « ses loisirs involontaires » ap reflechi sou sò nasyon l."
+    },
+    {
+     "en": "One of its studies is called “Haïti et la Confédération antillienne”. It goes back to the Paris of the 1880s and to Dr Ramón Emeterio Betances, the Puerto Rican physician who worked for the independence of his island and of Cuba: “un Voltaire sous les traits et dans la posture d'un Vincent de Paul”.",
+     "fr": "L'une de ses études s'intitule « Haïti et la Confédération antillienne ». Elle remonte au Paris des années 1880 et au docteur Ramón Emeterio Betances, le médecin portoricain qui travaillait à l'indépendance de son île et de Cuba : « un Voltaire sous les traits et dans la posture d'un Vincent de Paul ».",
+     "ht": "Youn nan etid ki ladan yo rele « Haïti et la Confédération antillienne ». Li tounen nan Pari ane 1880 yo ak doktè Ramón Emeterio Betances, doktè pòtoriken ki t ap travay pou endepandans zile l ak Kiba: « un Voltaire sous les traits et dans la posture d'un Vincent de Paul », yon Voltaire ak figi e ak jès yon Vensan de Pòl."
+    },
+    {
+     "en": "“En 1893, j'eus l'occasion de conférer, au Cap-Haïtien, avec l'incomparable José Marti”, who came in Betances's name. They spoke of the independence of Cuba and of “la possibilité d'une Confédération antillienne. Sauf des réserves pratiques, nous fûmes absolument d'accord sur les principes.”",
+     "fr": "« En 1893, j'eus l'occasion de conférer, au Cap-Haïtien, avec l'incomparable José Marti », venu au nom de Betances. Ils parlent de l'indépendance de Cuba et de « la possibilité d'une Confédération antillienne. Sauf des réserves pratiques, nous fûmes absolument d'accord sur les principes. »",
+     "ht": "« En 1893, j'eus l'occasion de conférer, au Cap-Haïtien, avec l'incomparable José Marti »: an 1893, Okap, li chita pale ak José Martí, ki vini nan non Betances. Yo pale sou endepandans Kiba ak « la possibilité d'une Confédération antillienne. Sauf des réserves pratiques, nous fûmes absolument d'accord sur les principes. » Sof kèk rezèv pratik, yo dakò nèt sou prensip yo."
+    },
+    {
+     "en": "He keeps his reserve: he had, he says, “moins d'enthousiasme et moins d'illusions” than Betances, whose ideas needed “une longue incubation”. But at Havana, where he arrives as minister of Haiti, the veterans of Cuban independence receive him as the man Martí admired. “Je suis absolument noir, et, pourtant, je reçus dans la capitale de Cuba une bienvenue enthousiaste.”",
+     "fr": "Il garde sa réserve : il avait, dit-il, « moins d'enthousiasme et moins d'illusions » que Betances, dont les idées demandaient « une longue incubation ». Mais à La Havane, où il arrive comme ministre d'Haïti, les vétérans de l'indépendance cubaine le reçoivent comme l'homme que Martí admirait. « Je suis absolument noir, et, pourtant, je reçus dans la capitale de Cuba une bienvenue enthousiaste. »",
+     "ht": "Li kenbe rezèv li: li te gen, li di, « moins d'enthousiasme et moins d'illusions », mwens antouzyas ak mwens ilizyon pase Betances, ki te gen lide ki te bezwen « une longue incubation », anpil tan pou yo mi. Men Lavàn, kote l rive kòm minis Ayiti, ansyen konbatan endepandans kiben an resevwa l tankou nonm Martí te admire a. « Je suis absolument noir, et, pourtant, je reçus dans la capitale de Cuba une bienvenue enthousiaste. » Mwen nwa nèt, e poutan kapital Kiba a resevwa m ak kè kontan."
+    }
+   ],
+   "more": [
+    {
+     "en": "The study is on pp. 110–125 of the Lettres de Saint-Thomas (Paris, V. Giard et E. Brière, 1910). Firmin quotes there, in French, a letter of Martí printed in the Havana newspaper El Triunfo on 7 March 1909: “Hier, j'ai parlé de vous avec un Haïtien extraordinaire que j'ai connu par Betancès et Patria, avec Anténor Firmin.” We give it as he gives it; we did not see the Spanish original.",
+     "fr": "L'étude occupe les p. 110-125 des Lettres de Saint-Thomas (Paris, V. Giard et E. Brière, 1910). Firmin y cite, en français, une lettre de Martí publiée par le journal havanais El Triunfo le 7 mars 1909 : « Hier, j'ai parlé de vous avec un Haïtien extraordinaire que j'ai connu par Betancès et Patria, avec Anténor Firmin. » Nous la donnons telle qu'il la donne ; nous n'avons pas vu l'original espagnol.",
+     "ht": "Etid la nan p. 110-125 Lettres de Saint-Thomas (Pari, V. Giard et E. Brière, 1910). Firmin site ladan, an franse, yon lèt Martí jounal El Triunfo nan Lavàn te pibliye 7 mas 1909: « Hier, j'ai parlé de vous avec un Haïtien extraordinaire que j'ai connu par Betancès et Patria, avec Anténor Firmin. » Yè, mwen pale de ou ak yon Ayisyen ekstraòdinè. Nou bay li jan Firmin bay li; nou pa wè orijinal panyòl la."
+    },
+    {
+     "en": "He also records that in 1895 the Paris writer Paul Vibert named him as the man to lead a confederation of the small republics of the region “pour s'opposer et échapper à l'absorption menaçante de la grande république étoilée”, and adds that Vibert was moved by friendship. The book is dedicated to Pierre Carteron, former minister of France in Haiti, and to the French consular agent at Gonaïves and his family.",
+     "fr": "Il note aussi qu'en 1895 le publiciste parisien Paul Vibert l'a désigné comme l'homme capable de diriger une confédération des petites républiques de la région « pour s'opposer et échapper à l'absorption menaçante de la grande république étoilée », et ajoute que Vibert parlait en ami. Le livre est dédié à Pierre Carteron, ancien ministre de France en Haïti, et à l'agent consulaire de France aux Gonaïves et à sa famille.",
+     "ht": "Li note tou an 1895 ekriven parizyen Paul Vibert te nonmen l kòm nonm ki ta ka dirije yon konfederasyon ti repiblik nan zòn nan « pour s'opposer et échapper à l'absorption menaçante de la grande république étoilée », pou yo pa kite gwo repiblik ki gen zetwal la vale yo, e li ajoute se zanmitay ki t ap fè Vibert pale. Liv la dedye bay Pierre Carteron, ansyen minis Lafrans ann Ayiti, ak ajan konsilè Lafrans nan Gonayiv ansanm ak fanmi l."
+    }
+   ],
+   "hero": "firmin",
+   "src": [
+    "lettres"
+   ]
+  },
+  {
+   "art": "fir-11-silence",
+   "motif": "dawn",
+   "mood": "dusk",
+   "date": {
+    "en": "19 September 1911 – 2000",
+    "fr": "19 septembre 1911 – 2000",
+    "ht": "19 septanm 1911 – 2000"
+   },
+   "place": {
+    "en": "Saint-Thomas, Port-au-Prince, New York",
+    "fr": "Saint-Thomas, Port-au-Prince, New York",
+    "ht": "Sen Toma, Pòtoprens, New York"
+   },
+   "title": {
+    "en": "1911: death at Saint-Thomas; the silence, then the return",
+    "fr": "1911 : la mort à Saint-Thomas ; le silence, puis le retour",
+    "ht": "1911: lanmò Sen Toma; silans lan, apre sa retou a"
+   },
+   "lines": [
+    {
+     "en": "Anténor Firmin dies at Saint-Thomas on 19 September 1911, a month before his sixty-first birthday. Louis-Joseph Janvier, who had presented him to the Société in 1884, died near Paris on 23 March of the same year.",
+     "fr": "Anténor Firmin meurt à Saint-Thomas le 19 septembre 1911, un mois avant ses soixante et un ans. Louis-Joseph Janvier, qui l'avait présenté à la Société en 1884, est mort près de Paris le 23 mars de la même année.",
+     "ht": "Anténor Firmin mouri Sen Toma 19 septanm 1911, yon mwa anvan l gen swasanteyen an. Louis-Joseph Janvier, ki te prezante l nan Société a an 1884, mouri toupre Pari 23 mas menm ane a."
+    },
+    {
+     "en": "In Paris his book met silence. A copy inscribed “Hommage respectueux à la Société d'anthropologie de Paris, A. Firmin” was received in 1885; the Society's journal never reviewed it. Carolyn Fluehr-Lobban concludes that its members “never opened” it, and that it was “lost to francophone anthropology and only remembered in Haiti”.",
+     "fr": "À Paris, son livre a rencontré le silence. Un exemplaire portant « Hommage respectueux à la Société d'anthropologie de Paris, A. Firmin » est reçu en 1885 ; la revue de la Société n'en rend jamais compte. Carolyn Fluehr-Lobban conclut que ses membres ne l'ont « jamais ouvert » et qu'il fut « perdu pour l'anthropologie francophone, et gardé en mémoire en Haïti seulement ».",
+     "ht": "Nan Pari, liv li a jwenn silans. Yon egzanplè ki pote « Hommage respectueux à la Société d'anthropologie de Paris, A. Firmin » rive nan Société a an 1885; revi Société a pa janm pale de li. Carolyn Fluehr-Lobban konkli manm yo « pa janm louvri l », e li te « pèdi pou antwopoloji frankofòn nan, se ann Ayiti sèlman yo te sonje l »."
+    },
+    {
+     "en": "Haiti remembered. Jean Price-Mars, a schoolboy when the book appeared, acknowledged his debt to Firmin in his own writings and gave his last years to a biography of him, printed at Port-au-Prince after his own death. The capsule “The pen against the occupation” tells of Price-Mars; we do not repeat it here.",
+     "fr": "Haïti s'est souvenue. Jean Price-Mars, écolier quand le livre paraît, reconnaît dans ses propres écrits ce qu'il doit à Firmin et consacre ses dernières années à sa biographie, imprimée à Port-au-Prince après sa propre mort. La capsule « La plume contre l'occupation » parle de Price-Mars ; nous ne le répétons pas ici.",
+     "ht": "Ayiti te sonje. Jean Price-Mars, ki te lekòl lè liv la parèt, rekonèt nan pwòp ekri pa l sa l dwe Firmin e li bay dènye ane l yo pou ekri biyografi li, ki enprime Pòtoprens apre pwòp lanmò pa l. Kapsil « Plim kont okipasyon an » pale de Price-Mars; nou pa repete l isit la."
+    },
+    {
+     "en": "In 2000, one hundred and fifteen years after the first edition, the book appears in English in New York: The Equality of the Human Races, translated by Asselin Charles and introduced by Fluehr-Lobban. A new French edition follows in Paris in 2004. The landing Firmin's readers feared came on 28 July 1915, less than four years after his death: chapter VIII tells it.",
+     "fr": "En 2000, cent quinze ans après la première édition, le livre paraît en anglais à New York : The Equality of the Human Races, traduit par Asselin Charles et présenté par Fluehr-Lobban. Une nouvelle édition française suit à Paris en 2004. Le débarquement que craignaient les lecteurs de Firmin a lieu le 28 juillet 1915, moins de quatre ans après sa mort : le chapitre VIII le raconte.",
+     "ht": "An 2000, san kenz an apre premye edisyon an, liv la parèt ann angle nan New York: The Equality of the Human Races, Asselin Charles tradui l e Fluehr-Lobban prezante l. Yon nouvo edisyon an franse vin apre nan Pari an 2004. Debakman lektè Firmin yo te pè a rive 28 jiyè 1915, mwens pase kat an apre lanmò l: chapit VIII rakonte l."
+    }
+   ],
+   "more": [
+    {
+     "en": "Fluehr-Lobban dates Price-Mars's Joseph Anténor Firmin to 1978, published posthumously (Price-Mars died in 1969); some lists give 1964, the year it was written or announced. We could not open the book. The translation of 2000 was published by Garland; the French edition of 2004 by L'Harmattan.",
+     "fr": "Fluehr-Lobban date le Joseph Anténor Firmin de Price-Mars de 1978, publication posthume (Price-Mars meurt en 1969) ; certaines listes donnent 1964, l'année où il fut écrit ou annoncé. Nous n'avons pas pu ouvrir le livre. La traduction de 2000 est publiée par Garland ; l'édition française de 2004 par L'Harmattan.",
+     "ht": "Fluehr-Lobban mete Joseph Anténor Firmin Price-Mars la an 1978, yon piblikasyon apre lanmò l (Price-Mars mouri an 1969); gen lis ki bay 1964, ane li te ekri oswa anonse. Nou pa t ka louvri liv la. Tradiksyon 2000 la soti kay Garland; edisyon fransè 2004 la kay L'Harmattan."
+    },
+    {
+     "en": "His birthplace at Cap-Haïtien has carried a plaque since the centenary of 1950, and a lycée has borne his name since 1952, according to the reference works. The same works say that he took part in the Pan-African Conference held in London in 1900; we found no document of the time for it.",
+     "fr": "Sa maison natale du Cap-Haïtien porte une plaque depuis le centenaire de 1950, et un lycée porte son nom depuis 1952, selon les ouvrages de référence. Les mêmes ouvrages disent qu'il a pris part à la Conférence panafricaine tenue à Londres en 1900 ; nous n'en avons pas trouvé de document d'époque.",
+     "ht": "Kay kote l fèt Okap la gen yon plak depi santnè 1950 la, e yon lise pote non l depi 1952, dapre liv referans yo. Menm liv sa yo di li te patisipe nan Konferans panafriken ki te fèt Lonn an 1900; nou pa jwenn dokiman epòk la pou sa."
+    }
+   ],
+   "hero": "firmin",
+   "archive": [
+    "fir-firmin-liebert-c1900"
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "fluehr",
+    "wikipedia"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "An answer to Gobineau, or to the anthropology of Paris?",
+    "fr": "Une réponse à Gobineau, ou à l'anthropologie de Paris ?",
+    "ht": "Yon repons pou Gobineau, oswa pou antwopoloji Pari a?"
+   },
+   "note": {
+    "en": "The title mirrors Gobineau's, and the book is usually presented as his refutation. But Firmin gives Gobineau few pages: he calls him a scholar without scientific training, and spends his chapters on Broca, Topinard, Quatrefages and the tables of the Société d'anthropologie, whose members, he writes, treat Gobineau's conclusions “comme des paroles d'évangile” without ever saying so. Carolyn Fluehr-Lobban reads the book as a founding work of anthropology in its own right, ignored because of its thesis and its author's colour; she found no review of it in the Society's journal. Whether the silence was hostility or indifference, the minutes do not say.",
+    "fr": "Le titre renverse celui de Gobineau, et le livre est d'ordinaire présenté comme sa réfutation. Mais Firmin accorde peu de pages à Gobineau : il le dit érudit sans éducation scientifique, et consacre ses chapitres à Broca, à Topinard, à Quatrefages et aux tableaux de la Société d'anthropologie, dont les membres, écrit-il, acceptent les conclusions de Gobineau « comme des paroles d'évangile » sans jamais le dire. Carolyn Fluehr-Lobban lit le livre comme un ouvrage fondateur de l'anthropologie à part entière, ignoré à cause de sa thèse et de la couleur de son auteur ; elle n'en a trouvé aucun compte rendu dans la revue de la Société. Hostilité ou indifférence : les procès-verbaux ne le disent pas.",
+    "ht": "Tit la vire tit Gobineau a lanvè, e yo konn prezante liv la tankou repons pou li. Men Firmin bay Gobineau kèk paj sèlman: li di se yon nonm ki li anpil men ki pa gen fòmasyon syantifik, e li pase chapit li yo sou Broca, Topinard, Quatrefages ak tablo Société d'anthropologie a, kote manm yo, li ekri, pran konklizyon Gobineau yo « comme des paroles d'évangile », tankou pawòl levanjil, san yo pa janm di sa. Carolyn Fluehr-Lobban li liv la tankou yon zèv ki fonde antwopoloji pou kont li, yo te inyore akòz tèz li ak koulè otè a; li pa jwenn okenn kontrandi sou li nan revi Société a. Èske silans lan se te rayisman oswa endiferans: pwosèvèbal yo pa di."
+   }
+  },
+  {
+   "claim": {
+    "en": "Why did the United States not get the Môle Saint-Nicolas?",
+    "fr": "Pourquoi les États-Unis n'ont-ils pas obtenu le Môle Saint-Nicolas ?",
+    "ht": "Poukisa Etazini pa t jwenn Mòl Sen Nikola?"
+   },
+   "note": {
+    "en": "The American press of 1891 blamed Douglass. Douglass blamed the admiral's manner, the clause that forbade Haiti to lease any port to another power, the New York newspapers and, above all, the Haitians' attachment to every inch of their soil. Firmin's letter gives two reasons: the Constitution, and the two squadrons in the harbour. Behind this lies a question the documents we read do not settle: Admiral Gherardi claimed that Hyppolite's agents had promised the Môle in 1889 in exchange for American help against President Légitime; Firmin answered that an offer had been made and never accepted by Washington, and that the letter produced was only a copy.",
+    "fr": "La presse américaine de 1891 accuse Douglass. Douglass accuse les manières de l'amiral, la clause qui interdisait à Haïti d'affermer un port à une autre puissance, les journaux de New York et, par-dessus tout, l'attachement des Haïtiens à chaque pouce de leur sol. La lettre de Firmin donne deux raisons : la Constitution, et les deux escadres dans la rade. Derrière cela, une question que les documents que nous avons lus ne tranchent pas : l'amiral Gherardi soutenait que les agents d'Hyppolite avaient promis le Môle en 1889 contre l'aide américaine face au président Légitime ; Firmin répondait qu'une offre avait été faite et jamais acceptée par Washington, et que la lettre produite n'était qu'une copie.",
+    "ht": "Laprès ameriken 1891 la akize Douglass. Douglass akize fason amiral la te aji, kloz ki te defann Ayiti lwe yon pò bay yon lòt pisans, jounal New York yo e, pi plis pase tout, jan Ayisyen kenbe chak pous tè yo. Lèt Firmin nan bay de rezon: Konstitisyon an, ak de eskad ki te nan rad la. Dèyè sa, gen yon kesyon dokiman nou li yo pa regle: amiral Gherardi te di ajan Hyppolite yo te pwomèt Mòl la an 1889 an echanj èd ameriken kont prezidan Légitime; Firmin te reponn yo te fè yon òf, Washington pa t janm aksepte l, e lèt yo te montre a se te yon kopi sèlman."
+   }
+  },
+  {
+   "claim": {
+    "en": "“Homme, je puis disparaître…”: did Firmin foretell 1915?",
+    "fr": "« Homme, je puis disparaître… » : Firmin a-t-il annoncé 1915 ?",
+    "ht": "« Homme, je puis disparaître… »: èske Firmin te anonse 1915?"
+   },
+   "note": {
+    "en": "The sentence that makes Firmin say that Haiti would either adopt the principles he fought for or pass under foreign domination is one of the most quoted in Haitian political writing. It is generally referred to the preface of L'Effort dans le mal (1911). We could not read that book in any public edition and so do not quote the sentence or vouch for its wording. The book of 1905 says something close and different: that the danger from outside is real only if Haitians do nothing at home, and that then “nous en serons accablés et terrassés”. Readers after 1915 took both as prophecy; in 1905 Firmin still wrote of Roosevelt's peace “de la justice” with hope.",
+    "fr": "La phrase qui fait dire à Firmin qu'Haïti adoptera les principes pour lesquels il a lutté ou passera sous une domination étrangère est l'une des plus citées de la littérature politique haïtienne. On la rapporte généralement à la préface de L'Effort dans le mal (1911). Nous n'avons pu lire ce livre dans aucune édition publique : nous ne citons donc pas la phrase et ne garantissons pas sa lettre. Le livre de 1905 dit quelque chose de proche et de différent : que le danger du dehors n'est réel que si les Haïtiens ne font rien chez eux, et qu'alors « nous en serons accablés et terrassés ». Les lecteurs d'après 1915 ont lu l'un et l'autre comme une prophétie ; en 1905, Firmin parlait encore avec espoir de « la paix de la justice » de Roosevelt.",
+    "ht": "Fraz ki fè Firmin di Ayiti ap swa adopte prensip li te goumen pou yo a, swa pase anba dominasyon etranje, se youn nan fraz yo plis site nan ekriti politik ayisyen. Yo konn di li soti nan prefas L'Effort dans le mal (1911). Nou pa t ka li liv sa a nan okenn edisyon piblik: se poutèt sa nou pa site fraz la e nou pa garanti mo li yo. Liv 1905 la di yon bagay ki pre e ki diferan: danje deyò a reyèl sèlman si Ayisyen pa fè anyen lakay yo, e lè sa a « nous en serons accablés et terrassés », l ap kraze nou. Lektè apre 1915 li toude tankou pwofesi; an 1905, Firmin te pale ankò ak espwa sou « la paix de la justice » Roosevelt la, lapè ki chita sou jistis."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many were shot in the night of 14–15 March 1908?",
+    "fr": "Combien de fusillés dans la nuit du 14 au 15 mars 1908 ?",
+    "ht": "Konbyen moun yo fizye nan nuit 14 pou 15 mas 1908?"
+   },
+   "note": {
+    "en": "Gérard Jolibois, who wrote the book on the execution, says that “a dozen shared their fate” with the three Coicou brothers. The Encyclopedia of Latin American History and Culture says Massillon Coicou was executed “with his two brothers and eight other persons”: eleven in all. Jean-Philippe Belleau's chronology of massacres, citing Jolibois and Roger Gaillard, gives “at least 27 political opponents or alleged opponents” arrested and executed that evening. The counts may not cover the same hours or the same places; no official list was published by the government that gave the order.",
+    "fr": "Gérard Jolibois, auteur du livre sur l'exécution, dit qu'« une douzaine » ont partagé le sort des trois frères Coicou. L'Encyclopedia of Latin American History and Culture dit que Massillon Coicou fut exécuté « avec ses deux frères et huit autres personnes » : onze en tout. La chronologie des massacres de Jean-Philippe Belleau, qui cite Jolibois et Roger Gaillard, donne « au moins 27 opposants ou supposés tels » arrêtés et exécutés ce soir-là. Les comptes ne couvrent peut-être ni les mêmes heures ni les mêmes lieux ; le gouvernement qui a donné l'ordre n'a publié aucune liste.",
+    "ht": "Gérard Jolibois, ki ekri liv sou egzekisyon an, di « yon douzèn » te sibi menm sò ak twa frè Coicou yo. Encyclopedia of Latin American History and Culture di yo egzekite Massillon Coicou « ak de frè l yo ak uit lòt moun »: onz antou. Kwonoloji masak Jean-Philippe Belleau a, ki site Jolibois ak Roger Gaillard, bay « omwen 27 opozan oswa moun yo te pran pou opozan » yo arete e egzekite aswè sa a. Kont yo petèt pa kouvri menm lè yo ni menm kote yo; gouvènman ki te bay lòd la pa t pibliye okenn lis."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "egalite",
+   "short": "Firmin, 1885",
+   "label": "Anténor Firmin, De l'égalité des races humaines (anthropologie positive) (Paris, Librairie Cotillon, F. Pichon, 1885), 662 pp., digitised by the Bibliothèque nationale de France: title page and dedication; preface, pp. vii–xix (the election of 17 July 1884, “Je suis noir”, “Haïti doit servir à la réhabilitation de l'Afrique”); pp. 155–156 (Broca and Janvier); pp. 203, 213 (Gobineau, the experiments); p. 436 (Haiti as the proof); pp. 464–465 (Janvier); p. 662 (the conclusion); table of contents",
+   "url": "https://archive.org/details/Antnor1885Bnf30437548r"
+  },
+  {
+   "id": "roosevelt",
+   "short": "Firmin, 1905",
+   "label": "Anténor Firmin, M. Roosevelt, président des États-Unis, et la République d'Haïti (New York, Hamilton Bank Note Engraving and Printing Company; Paris, F. Pichon et Durand-Auzias, 1905): preface, pp. iii–x; pp. 473–474 (Douglass's lecture quoted); conclusion, pp. 493–496; appendix, pp. 497–501: the correspondence of 21–24 April 1891 on the Môle Saint-Nicolas, with Firmin's letter of 22 April",
+   "url": "https://archive.org/details/mrooseveltprsi00firm"
+  },
+  {
+   "id": "lettres",
+   "short": "Firmin, 1910",
+   "label": "Anténor Firmin, Lettres de Saint-Thomas: études sociologiques, historiques et littéraires (Paris, V. Giard et E. Brière, 1910), copy digitised by Manioc: title page and dedication; preface; “Haïti et la Confédération antillienne”, pp. 110–125 (Betances, the meeting with José Martí at Cap-Haïtien in 1893, Havana)",
+   "url": "https://archive.org/details/lettres-de-saint-thomas-etudes-sociologiques-historiques-et-litteraires-par-antenor-firmin"
+  },
+  {
+   "id": "douglass-nar",
+   "short": "Douglass, 1891",
+   "label": "Frederick Douglass, “Haïti and the United States: Inside History of the Negotiations for the Môle St. Nicolas”, The North American Review, vol. 153 (September and October 1891), pp. 337–345 and 450–459",
+   "url": "https://archive.org/details/northamericanrev1531webs"
+  },
+  {
+   "id": "douglass-lecture",
+   "short": "Douglass, 1893",
+   "label": "Frederick Douglass, Lecture on Haiti, delivered at Quinn Chapel, Chicago, 2 January 1893, with his address at the dedication of the Haitian pavilion of the World's Columbian Exposition the same day (Chicago, 1893); text published by the Louverture Project",
+   "url": "https://thelouvertureproject.org/index.php?title=Frederick_Douglass_lecture_on_Haiti_(1893)"
+  },
+  {
+   "id": "janvier",
+   "short": "Janvier, 1883",
+   "label": "Louis-Joseph Janvier, La République d'Haïti et ses visiteurs (1840–1882): un peuple noir devant les peuples blancs (Paris, Marpon et Flammarion, 1883): title page and table of contents",
+   "url": "https://archive.org/details/larpubliquedhat00janvgoog"
+  },
+  {
+   "id": "fluehr",
+   "short": "Fluehr-Lobban, 2005",
+   "label": "Carolyn Fluehr-Lobban, “Anténor Firmin and Haiti's contribution to anthropology”, Gradhiva, no. 1 (2005), pp. 95–108: Firmin at the Société d'anthropologie de Paris, the reception of the book, Price-Mars, the translation of 2000 (The Equality of the Human Races, trans. Asselin Charles, New York, Garland). Her first study is “Anténor Firmin: Haitian Pioneer of Anthropology”, American Anthropologist 102 (2000), pp. 449–466, which we could not open",
+   "url": "https://journals.openedition.org/gradhiva/302"
+  },
+  {
+   "id": "frus1902",
+   "short": "US diplomatic papers, 1902",
+   "label": "Papers Relating to the Foreign Relations of the United States, 1902 (Washington, 1903), “Revolution in Haiti”: despatches of the minister William F. Powell, especially no. 1137 of 15 August 1902; and the despatch of the embassy in Berlin, 10 September 1902, on the Crête-à-Pierrot (text published by the Office of the Historian, Department of State)",
+   "url": "https://history.state.gov/historicaldocuments/frus1902/ch191"
+  },
+  {
+   "id": "frus1908",
+   "short": "US diplomatic papers, 1908",
+   "label": "Papers Relating to the Foreign Relations of the United States, 1908 (Washington, 1912), “Revolution in Haiti”, documents 361–406: the telegrams of the minister Henry W. Furniss, 16 January – 1 February 1908, and the decree of 17 December 1908 electing Antoine Simon",
+   "url": "https://history.state.gov/historicaldocuments/frus1908/ch78"
+  },
+  {
+   "id": "clough",
+   "short": "Clough, Island Luminous",
+   "label": "Joshua Clough, “The Firminist War”, in An Island Luminous (Digital Library of the Caribbean), part 7, slide 2: the candidacy of 1902, 28 June at Cap-Haïtien, the Crête-à-Pierrot, the exile",
+   "url": "https://islandluminous.fiu.edu/part07-slide02.html"
+  },
+  {
+   "id": "jolibois",
+   "short": "Jolibois, 1986",
+   "label": "Gérard Jolibois, L'Exécution des frères Coicou (Port-au-Prince, 1986), excerpt translated as “Alexis's War” in An Island Luminous, part 7, slide 9: January 1908, the death of Jean Jumeau, the night of 14–15 March 1908. We could not open the book itself",
+   "url": "https://islandluminous.fiu.edu/part07-slide09.html"
+  },
+  {
+   "id": "belleau",
+   "short": "Belleau, 2008",
+   "label": "Jean-Philippe Belleau, “Massacres perpetrated in the 20th Century in Haiti”, Mass Violence and Resistance (Sciences Po, 2 April 2008), sections 1902 and 1902–1908, after Roger Gaillard (La République exterminatrice, 1993–1998) and Gérard Jolibois",
+   "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/massacres-perpetrated-20th-century-haiti.html"
+  },
+  {
+   "id": "coates",
+   "short": "Coates, Encyclopedia",
+   "label": "Carrol F. Coates, “Coicou, Massillon (1867–1908)”, Encyclopedia of Latin American History and Culture (Gale; online at Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/coicou-massillon-1867-1908"
+  },
+  {
+   "id": "nypl",
+   "short": "NYPL, Schomburg Center",
+   "label": "Hannibal Price, De la réhabilitation de la race noire par la République d'Haïti (Port-au-Prince, Imprimerie J. Verrollot, 1900): catalogue record and digitised copy of the Schomburg Center, New York Public Library; cited for the place and date of printing",
+   "url": "https://digitalcollections.nypl.org/items/930f1e68-f41d-b26a-e040-e00a18062747"
+  },
+  {
+   "id": "wikipedia",
+   "short": "Wikipédia",
+   "label": "Wikipédia, « Joseph Anténor Firmin » and « Louis-Joseph Janvier » (French), “Philippe Hannibal Price” and “Hammerton Killick” (English): used only for dates of birth, death and office, lists of works, and the date of 6 September 1902",
+   "url": "https://fr.wikipedia.org/wiki/Ant%C3%A9nor_Firmin"
+  }
+ ]
+}

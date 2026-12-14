@@ -1,0 +1,830 @@
+{
+ "id": "constitution1801",
+ "years": "1801–1805",
+ "from": 1801,
+ "to": 1805,
+ "icon": "scales",
+ "chapter": "4",
+ "title": {
+  "en": "The Constitution of 1801",
+  "fr": "La Constitution de 1801",
+  "ht": "Konstitisyon 1801 an"
+ },
+ "teaser": {
+  "en": "In 1801 Toussaint Louverture has nine men, none of them a former slave, write a constitution for a French colony. It abolishes slavery for ever, binds the cultivator to the plantation and makes Toussaint governor for life. Paris answers with a fleet.",
+  "fr": "En 1801, Toussaint Louverture fait écrire par neuf hommes, dont aucun n'est un ancien esclave, une constitution pour une colonie française. Elle abolit l'esclavage à jamais, attache le cultivateur à l'habitation et fait de Toussaint un gouverneur à vie. Paris répond par une flotte.",
+  "ht": "An 1801, Tousen Louvèti fè nèf moun, ki pa gen yon ansyen esklav ladan yo, ekri yon konstitisyon pou yon koloni fransè. Li aboli esklavaj pou tout tan, li mare kiltivatè a ak bitasyon an e li fè Tousen gouvènè pou lavi. Pari reponn ak yon flòt."
+ },
+ "heroes": [
+  "toussaint",
+  "borgella",
+  "raimond",
+  "vincent",
+  "dessalines"
+ ],
+ "slides": [
+  {
+   "art": "con-01-convocation",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "5 February 1801",
+    "fr": "5 février 1801",
+    "ht": "5 fevriye 1801"
+   },
+   "place": {
+    "en": "Santo Domingo",
+    "fr": "Santo Domingo",
+    "ht": "Santo Domingo"
+   },
+   "title": {
+    "en": "5 February 1801: Toussaint convenes a Central Assembly",
+    "fr": "5 février 1801 : Toussaint convoque une Assemblée centrale",
+    "ht": "5 fevriye 1801: Tousen konvoke yon Asanble santral"
+   },
+   "lines": [
+    {
+     "en": "In January 1801 Toussaint Louverture, general-in-chief of the army of Saint-Domingue, takes possession of the Spanish part of the island in the name of France. He now commands from one end of the island to the other.",
+     "fr": "En janvier 1801, Toussaint Louverture, général en chef de l'armée de Saint-Domingue, prend possession de la partie espagnole de l'île au nom de la France. Il commande désormais d'un bout à l'autre de l'île.",
+     "ht": "An janvye 1801, Tousen Louvèti, jeneral an chèf lame Sendomeng, pran pati espayòl zile a nan non Lafrans. Kounye a se li ki kòmande depi yon bout zile a rive nan lòt la."
+    },
+    {
+     "en": "On 5 February, at Santo Domingo, he signs a proclamation to the municipalities of the colony. The date is 16 Pluviôse Year IX: seven years to the day since the Convention's decree abolishing slavery.",
+     "fr": "Le 5 février, à Santo Domingo, il signe une proclamation aux municipalités de la colonie. La date est le 16 pluviôse an IX : sept ans jour pour jour après le décret de la Convention qui abolit l'esclavage.",
+     "ht": "5 fevriye, nan Santo Domingo, li siyen yon pwoklamasyon pou minisipalite koloni an. Dat la se 16 plivyoz ane IX: sèt an jou pou jou apre dekrè Konvansyon an ki aboli esklavaj."
+    },
+    {
+     "en": "Each municipality is to name a deputy on 1 March. On 11 March these deputies meet in the chief town of each of the five departments and choose two men. The ten will sit at Port-Républicain, as Port-au-Prince is then called, from 22 March: an “assemblée centrale”.",
+     "fr": "Chaque municipalité nommera un député le 1er mars. Le 11 mars, ces députés se réunissent au chef-lieu de chacun des cinq départements et choisissent deux hommes. Les dix siégeront au Port-Républicain, nom que porte alors Port-au-Prince, à partir du 22 mars : une « assemblée centrale ».",
+     "ht": "Chak minisipalite ap nonmen yon depite 1ye mas. 11 mas, depite sa yo reyini nan chèf-lye chak nan senk depatman yo epi yo chwazi de moun. Dis moun sa yo pral chita Pòrepibliken, non Pòtoprens pote lè sa a, apati 22 mas: yon « assemblée centrale »."
+    },
+    {
+     "en": "Paris has left the door open. The French constitution of December 1799 says in its article 91: “Le régime des colonies françaises est déterminé par des lois spéciales.” The regime of the colonies is fixed by special laws. No such law has come. Toussaint has them written on the spot, and promises to send the result “au gouvernement français, pour obtenir sa sanction”.",
+     "fr": "Paris a laissé la porte ouverte. La constitution française de décembre 1799 dit en son article 91 : « Le régime des colonies françaises est déterminé par des lois spéciales. » Aucune loi n'est venue. Toussaint les fait écrire sur place, et promet d'adresser le résultat « au gouvernement français, pour obtenir sa sanction ».",
+     "ht": "Pari kite pòt la ouvè. Konstitisyon fransè desanm 1799 la di nan atik 91 li: « Le régime des colonies françaises est déterminé par des lois spéciales. » Se lwa espesyal ki pou regle rejim koloni yo. Okenn lwa pa janm rive. Tousen fè ekri yo sou plas, e li pwomèt l ap voye rezilta a « au gouvernement français, pour obtenir sa sanction », bay gouvènman fransè a pou l apwouve l."
+    }
+   ],
+   "more": [
+    {
+     "en": "Beaubrun Ardouin prints the proclamation and its nine articles (vol. 4, pp. 313–316) and is the one who points out the anniversary. Article 7 invites every citizen to send his views to the assembly; article 9 forbids the assembly to take up anything outside its summons. The five departments are those the French legislature had drawn for the whole island: Nord, Ouest, Sud, Samana and Engaño.",
+     "fr": "Beaubrun Ardouin reproduit la proclamation et ses neuf articles (t. 4, p. 313-316) ; c'est lui qui relève l'anniversaire. L'article 7 invite tous les citoyens à adresser leurs vues à l'assemblée ; l'article 9 interdit à celle-ci de s'occuper d'objets étrangers à sa convocation. Les cinq départements sont ceux que le corps législatif de France avait tracés pour l'île entière : Nord, Ouest, Sud, Samana et Engaño.",
+     "ht": "Beaubrun Ardouin repwodui pwoklamasyon an ak nèf atik li yo (t. 4, p. 313-316); se li ki remake anivèsè a. Atik 7 envite tout sitwayen voye lide yo bay asanble a; atik 9 defann asanble a okipe l de lòt bagay pase sa yo konvoke l pou li a. Senk depatman yo se sa kò lejislatif Lafrans te trase pou tout zile a: Nò, Lwès, Sid, Samana ak Engaño."
+    },
+    {
+     "en": "How Toussaint came to command the whole island (the war of the South, the march on Santo Domingo) is told in chapter IV; we do not repeat it here.",
+     "fr": "Comment Toussaint en est venu à commander toute l'île (la guerre du Sud, la marche sur Santo Domingo) est raconté au chapitre IV ; nous ne le répétons pas ici.",
+     "ht": "Ki jan Tousen rive kòmande tout zile a (lagè Sid la, mach sou Santo Domingo a), chapit IV rakonte sa; nou pa repete l isit la."
+    }
+   ],
+   "hero": "toussaint",
+   "src": [
+    "ardouin4",
+    "an8",
+    "const1801"
+   ]
+  },
+  {
+   "art": "con-02-assembly",
+   "motif": "ledger",
+   "mood": "dusk",
+   "date": {
+    "en": "March – May 1801",
+    "fr": "Mars – mai 1801",
+    "ht": "Mas – me 1801"
+   },
+   "place": {
+    "en": "Port-Républicain (Port-au-Prince)",
+    "fr": "Port-Républicain (Port-au-Prince)",
+    "ht": "Pòrepibliken (Pòtoprens)"
+   },
+   "title": {
+    "en": "The ten deputies: planters and men of colour, not one former slave",
+    "fr": "Les dix députés : des planteurs et des hommes de couleur, pas un ancien esclave",
+    "ht": "Dis depite yo: plantè ak moun koulè, pa menm yon ansyen esklav"
+   },
+   "lines": [
+    {
+     "en": "The ten are Bernard Borgella and Lacour for the West; Étienne Viart and Julien Raimond for the North; Collet and Gaston Nogérée for the South; Juan Mancebo and Francisco Morillas for Engaño; Carlos Roxas and Andrés Muñoz for Samana.",
+     "fr": "Les dix sont Bernard Borgella et Lacour pour l'Ouest ; Étienne Viart et Julien Raimond pour le Nord ; Collet et Gaston Nogérée pour le Sud ; Juan Mancebo et Francisco Morillas pour l'Engaño ; Carlos Roxas et Andrés Muñoz pour Samana.",
+     "ht": "Dis moun yo se Bernard Borgella ak Lacour pou Lwès; Étienne Viart ak Julien Raimond pou Nò; Collet ak Gaston Nogérée pou Sid; Juan Mancebo ak Francisco Morillas pou Engaño; Carlos Roxas ak Andrés Muñoz pou Samana."
+    },
+    {
+     "en": "None of them was enslaved before 1793. Thomas Madiou, in 1847, writes that they were all white except Raimond; Ardouin, in 1853, marks three as men of colour: Lacour, Viart and Raimond. The others are planters and lawyers; Nogérée is a colonist of Jérémie, “jadis uni aux Anglais”.",
+     "fr": "Aucun n'était esclave avant 1793. Thomas Madiou, en 1847, écrit qu'ils étaient tous blancs, excepté Raimond ; Ardouin, en 1853, en désigne trois comme hommes de couleur : Lacour, Viart et Raimond. Les autres sont des planteurs et des hommes de loi ; Nogérée est un colon de Jérémie, « jadis uni aux Anglais ».",
+     "ht": "Pa gen youn ladan yo ki te esklav anvan 1793. Thomas Madiou, an 1847, ekri yo tout te blan, eksepte Raimond; Ardouin, an 1853, make twa kòm moun koulè: Lacour, Viart ak Raimond. Lòt yo se plantè ak moun lalwa; Nogérée se yon kolon Jeremi, « jadis uni aux Anglais », ki te mete tèt ak Anglè yo nan tan lontan."
+    },
+    {
+     "en": "Morillas dies before the assembly meets: nine men sign. Madiou adds that General Moyse, Toussaint's nephew, was named for the North and “n'avait pas accepté cette charge”.",
+     "fr": "Morillas meurt avant la réunion de l'assemblée : neuf hommes signent. Madiou ajoute que le général Moyse, neveu de Toussaint, avait été nommé pour le Nord et « n'avait pas accepté cette charge ».",
+     "ht": "Morillas mouri anvan asanble a reyini: se nèf moun ki siyen. Madiou ajoute jeneral Moyiz, neve Tousen, te nonmen pou Nò e li « n'avait pas accepté cette charge », li pa t aksepte chay sa a."
+    },
+    {
+     "en": "The president is Borgella: a great planter, a lawyer, mayor of Port-au-Prince under the Revolution. Ardouin calls him “l'âme de cette assemblée” and says all was agreed beforehand between him and Toussaint. On 9 May 1801, 19 Floréal Year IX, the assembly signs a text of 77 articles.",
+     "fr": "Le président est Borgella : grand planteur, avocat, maire de Port-au-Prince sous la Révolution. Ardouin l'appelle « l'âme de cette assemblée » et dit que tout était concerté d'avance entre lui et Toussaint. Le 9 mai 1801, 19 floréal an IX, l'assemblée signe un texte de 77 articles.",
+     "ht": "Prezidan an se Borgella: gwo plantè, avoka, majistra Pòtoprens sou Revolisyon an. Ardouin rele l « l'âme de cette assemblée », nanm asanble a, e li di tout bagay te ranje davans ant li menm ak Tousen. 9 me 1801, 19 floreyal ane IX, asanble a siyen yon tèks 77 atik."
+    }
+   ],
+   "more": [
+    {
+     "en": "Ardouin has the members “nommés par le choix préalable de T. Louverture” and elected “pour la forme” (vol. 4, p. 341). He reports that Toussaint, a prisoner at the Fort de Joux in 1802, told General Caffarelli that all of them were devoted to him but had been free in their opinions, and that Morillas had died before the meeting. Madiou says Toussaint attended several sittings.",
+     "fr": "Ardouin dit les membres « nommés par le choix préalable de T. Louverture » et élus « pour la forme » (t. 4, p. 341). Il rapporte que Toussaint, prisonnier au fort de Joux en 1802, déclara au général Caffarelli qu'ils étaient tous à sa dévotion mais qu'ils avaient eu la liberté de leurs opinions, et que Morillas était mort avant la réunion. Madiou dit que Toussaint assista à plusieurs séances.",
+     "ht": "Ardouin di manm yo te « nommés par le choix préalable de T. Louverture » (se Tousen ki te chwazi yo davans) e yo te eli yo « pour la forme » (t. 4, p. 341). Li rapòte Tousen, lè l te prizonye nan fò Joux an 1802, te di jeneral Caffarelli yo tout te devwe pou li men yo te lib nan opinyon yo, e Morillas te mouri anvan reyinyon an. Madiou di Tousen te asiste plizyè seyans."
+    },
+    {
+     "en": "Julien Raimond, born at Bainet in 1744, an indigo planter of Aquin, had been the spokesman of the free people of colour in Paris from 1789 and a commissioner of the Republic in the colony in 1796. Borgella's natural son, Jérôme-Maximilien, a man of colour, had fought in André Rigaud's army against Toussaint the year before: Ardouin, who wrote his life, says the father protected him afterwards.",
+     "fr": "Julien Raimond, né à Bainet en 1744, planteur d'indigo à Aquin, a été le porte-parole des libres de couleur à Paris à partir de 1789, puis commissaire de la République dans la colonie en 1796. Le fils naturel de Borgella, Jérôme-Maximilien, homme de couleur, s'était battu l'année précédente dans l'armée d'André Rigaud contre Toussaint : Ardouin, qui a écrit sa vie, dit que le père le protégea ensuite.",
+     "ht": "Julien Raimond, ki fèt Benè an 1744, plantè digo nan Aken, te pòtpawòl moun koulè lib yo nan Pari depi 1789, apre sa komisè Repiblik la nan koloni an an 1796. Pitit natirèl Borgella a, Jérôme-Maximilien, yon moun koulè, te goumen ane anvan an nan lame Andre Rigo kont Tousen: Ardouin, ki ekri lavi l, di papa a te pwoteje l apre sa."
+    }
+   ],
+   "hero": "borgella",
+   "disputed": [
+    3
+   ],
+   "src": [
+    "ardouin4",
+    "madiou2",
+    "const1801",
+    "ardouin1",
+    "kaisary",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "con-03-article3",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "9 May 1801: articles 1 to 5",
+    "fr": "9 mai 1801 : articles 1 à 5",
+    "ht": "9 me 1801: atik 1 rive 5"
+   },
+   "place": {
+    "en": "Port-Républicain",
+    "fr": "Port-Républicain",
+    "ht": "Pòrepibliken"
+   },
+   "title": {
+    "en": "Article 3: slavery “cannot exist”; all men are “free and French”",
+    "fr": "Article 3 : « Il ne peut exister d'esclaves » ; tous « libres et Français »",
+    "ht": "Atik 3: esklav « pa ka egziste »; tout moun « lib e Fransè »"
+   },
+   "lines": [
+    {
+     "en": "Article 1 defines the country: the whole island and its adjacent islands form “une seule colonie, qui fait partie de l'Empire français, mais qui est soumis à des lois particulières”. One colony, part of the French empire, but under laws of its own.",
+     "fr": "L'article premier définit le pays : toute l'île et les îles adjacentes forment « une seule colonie, qui fait partie de l'Empire français, mais qui est soumis à des lois particulières ».",
+     "ht": "Atik premye a defini peyi a: tout zile a ak ti zile ki bò kote l yo fòme « une seule colonie, qui fait partie de l'Empire français, mais qui est soumis à des lois particulières ». Yon sèl koloni, ki fè pati anpi fransè a, men ki anba lwa pa l."
+    },
+    {
+     "en": "Article 3: “Il ne peut exister d'esclaves sur ce territoire, la servitude y est à jamais abolie. Tous les hommes y naissent, vivent et meurent libres et Français.” There can be no slaves on this territory; servitude is abolished for ever. All men are born, live and die there free and French.",
+     "fr": "Article 3 : « Il ne peut exister d'esclaves sur ce territoire, la servitude y est à jamais abolie. Tous les hommes y naissent, vivent et meurent libres et Français. »",
+     "ht": "Atik 3: « Il ne peut exister d'esclaves sur ce territoire, la servitude y est à jamais abolie. Tous les hommes y naissent, vivent et meurent libres et Français. » Pa ka gen esklav sou tè sa a; esklavaj aboli pou tout tan. Tout moun fèt, viv e mouri la lib e Fransè."
+    },
+    {
+     "en": "Article 4: “Tout homme, quelle que soit sa couleur, y est admissible à tous les emplois.” Article 5 allows no distinction but “celle des vertus et des talents”, and one law for all, “soit qu'elle punisse, soit qu'elle protège”.",
+     "fr": "Article 4 : « Tout homme, quelle que soit sa couleur, y est admissible à tous les emplois. » L'article 5 n'admet d'autre distinction que « celle des vertus et des talents », et une même loi pour tous, « soit qu'elle punisse, soit qu'elle protège ».",
+     "ht": "Atik 4: « Tout homme, quelle que soit sa couleur, y est admissible à tous les emplois. » Tout moun, kèlkeswa koulè l, ka jwenn tout anplwa. Atik 5 pa admèt lòt diferans pase « celle des vertus et des talents » (vèti ak talan), ak yon sèl lwa pou tout moun, « soit qu'elle punisse, soit qu'elle protège », kit l ap pini, kit l ap pwoteje."
+    },
+    {
+     "en": "Until then general liberty in Saint-Domingue rests on a proclamation of 1793 and a decree of 1794, which another law could undo. Here it is written into the founding text, “à jamais”. Philip Kaisary calls it “the first constitution in Western modernity to affirm the universal human right to freedom from enslavement”.",
+     "fr": "Jusque-là, la liberté générale à Saint-Domingue repose sur une proclamation de 1793 et un décret de 1794, qu'une autre loi pourrait défaire. Ici elle est inscrite dans le texte fondateur, « à jamais ». Philip Kaisary y voit la première constitution de la modernité occidentale à affirmer le droit universel de ne pas être réduit en esclavage.",
+     "ht": "Jis lè sa a, libète jeneral nan Sendomeng chita sou yon pwoklamasyon 1793 ak yon dekrè 1794, yon lòt lwa ta ka defèt. Isit la li ekri nan tèks fondasyon an, « à jamais », pou tout tan. Philip Kaisary wè ladan premye konstitisyon nan modènite oksidantal la ki afime dwa inivèsèl tout moun genyen pou yo pa fè yo esklav."
+    }
+   ],
+   "more": [
+    {
+     "en": "The word “Empire” is of 1801: France is a republic, and the Empire of Napoleon is three years away. It means here the whole of the French dominions. The text is dated by the republican calendar and signed in the name of “la République française une et indivisible”.",
+     "fr": "Le mot « Empire » est de 1801 : la France est une république, et l'Empire de Napoléon est à trois ans de là. Il désigne ici l'ensemble des possessions françaises. Le texte est daté selon le calendrier républicain et signé au nom de « la République française une et indivisible ».",
+     "ht": "Mo « Empire » la se mo 1801: Lafrans se yon repiblik, e Anpi Napoleyon an ap vini twazan pita. Isit la li vle di tout tè Lafrans genyen. Tèks la gen dat kalandriye repibliken an e li siyen nan non « la République française une et indivisible »."
+    },
+    {
+     "en": "We quote the articles from the text published by Louis-Joseph Janvier in 1886 and put online by the Digithèque MJP of the University of Perpignan, which notes that it differs slightly, “sans que le sens soit déformé”, from the pamphlet printed in Paris in 1801. That pamphlet's title promises “la liberté des nègres, des gens de couleurs, et de tous genres”.",
+     "fr": "Nous citons les articles d'après le texte publié par Louis-Joseph Janvier en 1886 et mis en ligne par la Digithèque MJP de l'université de Perpignan, qui note qu'il diffère légèrement, « sans que le sens soit déformé », de la brochure imprimée à Paris en 1801. Le titre de cette brochure promet « la liberté des nègres, des gens de couleurs, et de tous genres ».",
+     "ht": "Nou site atik yo dapre tèks Louis-Joseph Janvier te pibliye an 1886 e Digithèque MJP inivèsite Perpignan mete sou entènèt; li fè remake tèks la yon ti jan diferan, « sans que le sens soit déformé » (san sans lan pa chanje), ak bwochi ki te enprime Pari an 1801. Tit bwochi sa a pwomèt « la liberté des nègres, des gens de couleurs, et de tous genres »."
+    }
+   ],
+   "archive": [
+    "constitution-1801-paris-print"
+   ],
+   "src": [
+    "const1801",
+    "kaisary",
+    "brochure"
+   ]
+  },
+  {
+   "art": "con-04-habitation",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "Articles 14 to 17",
+    "fr": "Articles 14 à 17",
+    "ht": "Atik 14 rive 17"
+   },
+   "place": {
+    "en": "The plantations",
+    "fr": "Les habitations",
+    "ht": "Bitasyon yo"
+   },
+   "title": {
+    "en": "Articles 14–17: the plantation as a “family”, and the “introduction of cultivators”",
+    "fr": "Articles 14-17 : l'habitation, une « famille » ; et l'« introduction des cultivateurs »",
+    "ht": "Atik 14-17: bitasyon an, yon « fanmi »; ak « introduction des cultivateurs »"
+   },
+   "lines": [
+    {
+     "en": "Article 14: “La colonie étant essentiellement agricole, ne peut souffrir la moindre interruption dans les travaux de ses cultures.” The colony, being essentially agricultural, cannot bear the least interruption in the work of its fields.",
+     "fr": "Article 14 : « La colonie étant essentiellement agricole, ne peut souffrir la moindre interruption dans les travaux de ses cultures. »",
+     "ht": "Atik 14: « La colonie étant essentiellement agricole, ne peut souffrir la moindre interruption dans les travaux de ses cultures. » Koloni an se yon koloni agrikòl anvan tout bagay; travay jaden l pa ka sibi pi piti kanpe."
+    },
+    {
+     "en": "Article 15 makes each plantation “l'asile tranquille d'une active et constante famille, dont le propriétaire du sol ou son représentant est nécessairement le père”: a family, of which the owner of the soil or his agent is “necessarily the father”.",
+     "fr": "L'article 15 fait de chaque habitation « l'asile tranquille d'une active et constante famille, dont le propriétaire du sol ou son représentant est nécessairement le père ».",
+     "ht": "Atik 15 fè chak bitasyon tounen « l'asile tranquille d'une active et constante famille, dont le propriétaire du sol ou son représentant est nécessairement le père »: yon fanmi, kote mèt tè a oswa reprezantan l se papa a « nesesèman »."
+    },
+    {
+     "en": "Article 16: every cultivator is “membre de la famille et portionnaire dans les revenus”, a member with a share of the income. But “Tout changement de domicile de la part des cultivateurs entraîne la ruine des cultures”, and the governor is to repress this “vice” by police regulations built on his own of 12 October 1800.",
+     "fr": "Article 16 : chaque cultivateur est « membre de la famille et portionnaire dans les revenus ». Mais « Tout changement de domicile de la part des cultivateurs entraîne la ruine des cultures », et le gouverneur réprimera ce « vice » par des règlements de police fondés sur le sien, du 20 vendémiaire an IX (12 octobre 1800).",
+     "ht": "Atik 16: chak kiltivatè se « membre de la famille et portionnaire dans les revenus », manm fanmi an ki gen pòsyon pa l nan revni yo. Men « Tout changement de domicile de la part des cultivateurs entraîne la ruine des cultures » (lè kiltivatè chanje kote yo rete, jaden yo kraze), e gouvènè a ap kraze « vis » sa a ak règleman polis ki chita sou pa l la, 12 oktòb 1800."
+    },
+    {
+     "en": "Article 17: “L'introduction des cultivateurs indispensables au rétablissement et à l'accroissement des cultures aura lieu à Saint-Domingue.” It does not say from where. Madiou sums it up in 1847: “des africains seront introduits dans la colonie”. Ardouin asks in 1853: “Où les prendre, sinon à la côte d'Afrique ?”",
+     "fr": "Article 17 : « L'introduction des cultivateurs indispensables au rétablissement et à l'accroissement des cultures aura lieu à Saint-Domingue. » Il ne dit pas d'où. Madiou le résume ainsi en 1847 : « des africains seront introduits dans la colonie ». Ardouin demande en 1853 : « Où les prendre, sinon à la côte d'Afrique ? »",
+     "ht": "Atik 17: « L'introduction des cultivateurs indispensables au rétablissement et à l'accroissement des cultures aura lieu à Saint-Domingue. » Y ap fè kiltivatè koloni an bezwen pou remonte jaden yo antre Sendomeng. Li pa di kote y ap soti. Madiou rezime l konsa an 1847: « des africains seront introduits dans la colonie », y ap fè Afriken antre nan koloni an. Ardouin mande an 1853: « Où les prendre, sinon à la côte d'Afrique ? » Ki kote pou pran yo, si se pa sou kòt Afrik?"
+    }
+   ],
+   "more": [
+    {
+     "en": "The article charges the governor to “encourager et favoriser cette augmentation de bras” and to guarantee “l'exécution des engagements respectifs résultant de cette introduction”: contracts, then, between those who bring the labourers and those who receive them. Under article 3 anyone landed would be free and French; under article 16 he would be fixed to a plantation. Ardouin reads it as the slave trade reopened by another name and adds, with an “a-t-on dit”, that the English had promised Toussaint facilities for it.",
+     "fr": "L'article charge le gouverneur d'« encourager et favoriser cette augmentation de bras » et de garantir « l'exécution des engagements respectifs résultant de cette introduction » : des contrats, donc, entre ceux qui amènent les travailleurs et ceux qui les reçoivent. Selon l'article 3, quiconque débarque serait libre et Français ; selon l'article 16, il serait fixé à une habitation. Ardouin y lit la traite rouverte sous un autre nom et ajoute, avec un « a-t-on dit », que les Anglais avaient promis à Toussaint des facilités pour cela.",
+     "ht": "Atik la mande gouvènè a « encourager et favoriser cette augmentation de bras » (ankouraje ogmantasyon bra sa a) e garanti « l'exécution des engagements respectifs résultant de cette introduction »: sa vle di kontra ant moun k ap mennen travayè yo ak moun k ap resevwa yo. Dapre atik 3, nenpòt moun ki debake ta lib e Fransè; dapre atik 16, li ta mare ak yon bitasyon. Ardouin li ladan lavant moun sou kòt Afrik la ki rekòmanse anba yon lòt non, e li ajoute, ak yon « a-t-on dit » (yo di), Anglè yo te pwomèt Tousen fasilite pou sa."
+    },
+    {
+     "en": "The plantation régime itself (the regulation of October 1800, the army as its police, the quarter-share of the crop) belongs to chapter IV, which tells it.",
+     "fr": "Le régime des habitations lui-même (le règlement d'octobre 1800, l'armée chargée de sa police, le quart du revenu) relève du chapitre IV, qui le raconte.",
+     "ht": "Rejim bitasyon yo li menm (règleman oktòb 1800 la, lame a ki fè polis li, ka revni an) se zafè chapit IV, ki rakonte l."
+    }
+   ],
+   "disputed": [
+    1
+   ],
+   "src": [
+    "const1801",
+    "madiou2",
+    "ardouin4"
+   ]
+  },
+  {
+   "art": "con-05-governor",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "Articles 19 to 41",
+    "fr": "Articles 19 à 41",
+    "ht": "Atik 19 rive 41"
+   },
+   "place": {
+    "en": "The government",
+    "fr": "Le gouvernement",
+    "ht": "Gouvènman an"
+   },
+   "title": {
+    "en": "Articles 27–41: a governor for life, who names his successor",
+    "fr": "Articles 27-41 : un gouverneur à vie, qui nomme son successeur",
+    "ht": "Atik 27-41: yon gouvènè pou lavi, ki chwazi moun k ap ranplase l"
+   },
+   "lines": [
+    {
+     "en": "Article 28: “La Constitution nomme gouverneur le citoyen Toussaint-Louverture, général en chef de l'armée de Saint-Domingue”, and entrusts him with the reins “pendant le reste de sa glorieuse vie”: for the rest of his glorious life.",
+     "fr": "Article 28 : « La Constitution nomme gouverneur le citoyen Toussaint-Louverture, général en chef de l'armée de Saint-Domingue », et lui confie les rênes « pendant le reste de sa glorieuse vie ».",
+     "ht": "Atik 28: « La Constitution nomme gouverneur le citoyen Toussaint-Louverture, général en chef de l'armée de Saint-Domingue », e li ba li gid yo « pendant le reste de sa glorieuse vie »: pou tout rès lavi l, ki plen laglwa."
+    },
+    {
+     "en": "Article 30 gives him alone the right to choose “le citoyen qui, au malheureux événement de sa mort, devra immédiatement le remplacer”. The choice is secret, kept “dans un paquet cacheté” that the Assembly opens before the generals. After him, governors serve five years.",
+     "fr": "L'article 30 lui attribue exclusivement le droit de choisir « le citoyen qui, au malheureux événement de sa mort, devra immédiatement le remplacer ». Le choix est secret, consigné « dans un paquet cacheté » que l'Assemblée ouvre en présence des généraux. Après lui, les gouverneurs sont nommés pour cinq ans.",
+     "ht": "Atik 30 ba li, li sèl, dwa pou l chwazi « le citoyen qui, au malheureux événement de sa mort, devra immédiatement le remplacer »: sitwayen ki pou ranplase l touswit jou malè lanmò l rive. Chwa a sekrè, li fèmen « dans un paquet cacheté » (nan yon pake ki sele) Asanble a ap louvri devan jeneral yo. Apre li, gouvènè yo nonmen pou senk an."
+    },
+    {
+     "en": "He proposes the laws; the Assembly can only adopt or reject them, and its sittings “ne sont pas publiques”. He seals and promulgates, names “à tous les emplois civils et militaires”, commands the army; the ships of the French state in the colony's ports “reçoivent ses ordres”.",
+     "fr": "Il propose les lois ; l'Assemblée ne peut que les adopter ou les rejeter, et ses séances « ne sont pas publiques ». Il scelle et promulgue, nomme « à tous les emplois civils et militaires », commande l'armée ; les bâtiments de l'État en station dans les ports de la colonie « reçoivent ses ordres ».",
+     "ht": "Se li ki pwopoze lwa yo; Asanble a ka sèlman aksepte yo oswa rejte yo, e seyans li yo « ne sont pas publiques », yo pa fèt an piblik. Li sele e li pibliye lwa yo, li nonmen « à tous les emplois civils et militaires » (nan tout anplwa sivil ak militè), li kòmande lame a; batiman Leta fransè ki nan pò koloni an « reçoivent ses ordres », se lòd pa l yo resevwa."
+    },
+    {
+     "en": "Article 39: “Il surveille et censure, par la voie de ses commissaires, tout écrit destiné à l'impression dans l'île.” His salary is 300,000 francs. France keeps two things: the governor “correspond directement avec le gouvernement de la métropole”, and his successor will swear “de rester attaché au gouvernement français”. No article lets Paris name anyone.",
+     "fr": "Article 39 : « Il surveille et censure, par la voie de ses commissaires, tout écrit destiné à l'impression dans l'île. » Son traitement est de 300 000 francs. La France garde deux choses : le gouverneur « correspond directement avec le gouvernement de la métropole », et son successeur jurera « de rester attaché au gouvernement français ». Aucun article ne laisse Paris nommer qui que ce soit.",
+     "ht": "Atik 39: « Il surveille et censure, par la voie de ses commissaires, tout écrit destiné à l'impression dans l'île. » Li siveye e li sansire, atravè komisè l yo, tout sa ki pral enprime nan zile a. Salè l se 300 000 fran. Lafrans kenbe de bagay: gouvènè a « correspond directement avec le gouvernement de la métropole » (li ekri dirèkteman bay gouvènman metwopòl la), e moun k ap ranplase l la ap fè sèman « de rester attaché au gouvernement français », pou l rete atache ak gouvènman fransè a. Pa gen yon atik ki kite Pari nonmen pèsonn."
+    }
+   ],
+   "more": [
+    {
+     "en": "The circle closes on itself. The Assembly's deputies are chosen by the municipal administrations (article 23); the members of those administrations are named by the government from lists (article 49); if a deputy dies or resigns, “le gouverneur pourvoit à leur remplacement”. Article 40 lets the governor arrest the presumed authors of any conspiracy and question them himself before sending them, “s'il y a lieu”, to a court. Article 52: “La force armée est essentiellement obéissante, elle ne peut jamais délibérer.”",
+     "fr": "Le cercle se referme sur lui-même. Les députés de l'Assemblée sont choisis par les administrations municipales (article 23) ; les membres de ces administrations sont nommés par le gouvernement sur des listes (article 49) ; si un député meurt ou démissionne, « le gouverneur pourvoit à leur remplacement ». L'article 40 permet au gouverneur de faire arrêter les auteurs présumés de toute conspiration et de les interroger lui-même avant de les traduire, « s'il y a lieu », devant un tribunal. Article 52 : « La force armée est essentiellement obéissante, elle ne peut jamais délibérer. »",
+     "ht": "Wonn nan fèmen sou tèt li. Depite Asanble a, se administrasyon minisipal yo ki chwazi yo (atik 23); manm administrasyon sa yo, se gouvènman an ki nonmen yo sou lis (atik 49); si yon depite mouri oswa demisyone, « le gouverneur pourvoit à leur remplacement », se gouvènè a ki ranplase l. Atik 40 pèmèt gouvènè a fè arete moun yo sipoze ki dèyè nenpòt konplo e poze yo kesyon li menm anvan l voye yo, « s'il y a lieu » (si sa nesesè), devan yon tribinal. Atik 52: « La force armée est essentiellement obéissante, elle ne peut jamais délibérer. » Fòs ame a la pou l obeyi; li pa janm ka delibere."
+    }
+   ],
+   "hero": "toussaint",
+   "src": [
+    "const1801"
+   ]
+  },
+  {
+   "art": "con-06-church",
+   "motif": "dawn",
+   "mood": "day",
+   "date": {
+    "en": "Articles 6 to 13, 63 to 73",
+    "fr": "Articles 6 à 13, 63 à 73",
+    "ht": "Atik 6 rive 13, 63 rive 73"
+   },
+   "place": {
+    "en": "The parishes",
+    "fr": "Les paroisses",
+    "ht": "Pawas yo"
+   },
+   "title": {
+    "en": "One public religion, no divorce, property “sacred and inviolable”",
+    "fr": "Une seule religion publique, pas de divorce, la propriété « sacrée et inviolable »",
+    "ht": "Yon sèl relijyon piblik, pa gen divòs, pwopriyete « sakre e envyolab »"
+   },
+   "lines": [
+    {
+     "en": "Article 6: “La religion catholique, apostolique et romaine y est la seule publiquement professée.” The governor assigns each priest his territory, and the clergy may never “former un corps dans la colonie”: the Church is public, and under him.",
+     "fr": "Article 6 : « La religion catholique, apostolique et romaine y est la seule publiquement professée. » Le gouverneur assigne à chaque prêtre son territoire, et le clergé ne peut jamais « former un corps dans la colonie » : l'Église est publique, et sous sa main.",
+     "ht": "Atik 6: « La religion catholique, apostolique et romaine y est la seule publiquement professée. » Relijyon katolik se sèl relijyon moun ka pratike an piblik. Gouvènè a bay chak pè teritwa pa l, e klèje a pa janm ka « former un corps dans la colonie » (fòme yon kò nan koloni an): Legliz la piblik, e li anba men l."
+    },
+    {
+     "en": "Article 10: “Le divorce n'aura pas lieu dans la colonie.” The pamphlet that reprints the text in Paris puts it in its title: “Abolition de la loi du divorce, qui assure la prospérité des familles”. Married couples are to be “toujours distingués et spécialement protégés par le gouvernement”.",
+     "fr": "Article 10 : « Le divorce n'aura pas lieu dans la colonie. » La brochure qui réimprime le texte à Paris le met dans son titre : « Abolition de la loi du divorce, qui assure la prospérité des familles ». Les époux seront « toujours distingués et spécialement protégés par le gouvernement ».",
+     "ht": "Atik 10: « Le divorce n'aura pas lieu dans la colonie. » P ap gen divòs nan koloni an. Bwochi ki reenprime tèks la Pari mete sa nan tit li: « Abolition de la loi du divorce, qui assure la prospérité des familles ». Moun ki marye ap « toujours distingués et spécialement protégés par le gouvernement », gouvènman an ap toujou onore yo e pwoteje yo."
+    },
+    {
+     "en": "Article 13: “La propriété est sacrée et inviolable.” Article 73 keeps the rights of absent owners over their estates, whatever the cause of their absence, except those on the list of émigrés of France. The planters who left may come back to their land.",
+     "fr": "Article 13 : « La propriété est sacrée et inviolable. » L'article 73 conserve aux propriétaires absents, pour quelque cause que ce soit, tous leurs droits sur leurs biens, sauf à ceux qui sont inscrits sur la liste des émigrés de France. Les planteurs partis peuvent revenir sur leurs terres.",
+     "ht": "Atik 13: « La propriété est sacrée et inviolable. » Pwopriyete sakre, pèsonn pa ka manyen l. Atik 73 kenbe tout dwa pwopriyetè ki absan yo sou byen yo, kèlkeswa rezon ki fè yo pa la, eksepte sa ki sou lis emigre Lafrans yo. Plantè ki te pati yo ka tounen sou tè yo."
+    },
+    {
+     "en": "The text also guarantees that no one is arrested without a written order and that the home is “un asile inviolable”; it forbids any gathering to call itself a “société populaire”. Madiou, who had spoken with men of that time, judges in 1847: “Tout n'était que mensonge dans la Constitution : la liberté individuelle n'était pas respectée.”",
+     "fr": "Le texte garantit aussi que nul n'est arrêté sans ordre écrit et que la maison est « un asile inviolable » ; il interdit à toute assemblée de se qualifier de « société populaire ». Madiou, qui avait interrogé des hommes de ce temps, juge en 1847 : « Tout n'était que mensonge dans la Constitution : la liberté individuelle n'était pas respectée. »",
+     "ht": "Tèks la garanti tou yo pa ka arete pèsonn san lòd ekri e kay moun se « un asile inviolable »; li defann nenpòt asanble rele tèt li « société populaire ». Madiou, ki te pale ak moun tan sa a, jije an 1847: « Tout n'était que mensonge dans la Constitution : la liberté individuelle n'était pas respectée. » Tout sa ki nan Konstitisyon an se te manti: yo pa t respekte libète moun."
+    }
+   ],
+   "more": [
+    {
+     "en": "Article 6 names one religion as the only one “publicly professed”. It names no other worship and forbids none in so many words. Article 68 lets anyone open a school, “sous l'autorisation et la surveillance des administrations municipales”; Madiou says no school opened without the governor's leave. Article 60 lets foreigners inherit and buy land in the colony as Frenchmen do.",
+     "fr": "L'article 6 désigne une religion comme la seule « publiquement professée ». Il ne nomme aucun autre culte et n'en interdit aucun en toutes lettres. L'article 68 permet à chacun d'ouvrir une école, « sous l'autorisation et la surveillance des administrations municipales » ; Madiou dit qu'aucune école ne s'ouvrait sans l'autorisation du gouverneur. L'article 60 permet aux étrangers d'hériter et d'acquérir des biens dans la colonie comme les Français.",
+     "ht": "Atik 6 nonmen yon sèl relijyon kòm sèl ki « publiquement professée », ki pratike an piblik. Li pa nonmen okenn lòt kilt e li pa defann okenn ak mo klè. Atik 68 pèmèt nenpòt moun louvri yon lekòl, « sous l'autorisation et la surveillance des administrations municipales » (ak otorizasyon administrasyon minisipal yo, anba siveyans yo); Madiou di okenn lekòl pa t louvri san otorizasyon gouvènè a. Atik 60 pèmèt etranje eritye e achte byen nan koloni an menm jan ak Fransè."
+    }
+   ],
+   "archive": [
+    "constitution-1801-paris-print"
+   ],
+   "src": [
+    "const1801",
+    "brochure",
+    "madiou2"
+   ]
+  },
+  {
+   "art": "con-07-proclamation",
+   "motif": "flag",
+   "mood": "dawn",
+   "date": {
+    "en": "3–8 July 1801",
+    "fr": "3-8 juillet 1801",
+    "ht": "3-8 jiyè 1801"
+   },
+   "place": {
+    "en": "Le Cap, place d'armes",
+    "fr": "Le Cap, place d'armes",
+    "ht": "Okap, plas dam"
+   },
+   "title": {
+    "en": "July 1801: the text is proclaimed at Le Cap before Paris has read it",
+    "fr": "Juillet 1801 : le texte est proclamé au Cap avant que Paris l'ait lu",
+    "ht": "Jiyè 1801: yo pwoklame tèks la Okap anvan Pari li l"
+   },
+   "lines": [
+    {
+     "en": "Article 77 charges Toussaint to send the constitution “à la sanction du gouvernement français”. But, given “l'absence des lois” and the urgency, it invites him “à la faire mettre à exécution” at once. On 3 July, at Le Cap, he gives his approval: “L'invitation de l'Assemblée centrale est un ordre pour moi.”",
+     "fr": "L'article 77 charge Toussaint d'envoyer la constitution « à la sanction du gouvernement français ». Mais, vu « l'absence des lois » et l'urgence, il l'invite « à la faire mettre à exécution » sans attendre. Le 3 juillet, au Cap, il donne son approbation : « L'invitation de l'Assemblée centrale est un ordre pour moi. »",
+     "ht": "Atik 77 mande Tousen voye konstitisyon an « à la sanction du gouvernement français », pou gouvènman fransè a apwouve l. Men, akoz « l'absence des lois » (pa gen lwa) e bagay la prese, li envite l « à la faire mettre à exécution », pou l fè aplike l touswit. 3 jiyè, Okap, li bay apwobasyon l: « L'invitation de l'Assemblée centrale est un ordre pour moi. » Envitasyon Asanble santral la se yon lòd pou mwen."
+    },
+    {
+     "en": "Madiou dates the ceremony to 7 July: the drums beat the générale at three in the morning, and by five the troops and the national guard stand in order on the place d'armes. Ardouin gives 8 July.",
+     "fr": "Madiou date la cérémonie du 7 juillet : on bat la générale à trois heures du matin, et à cinq heures la troupe et la garde nationale sont rangées sur la place d'armes. Ardouin donne le 8 juillet.",
+     "ht": "Madiou mete seremoni an 7 jiyè: tanbou yo bat jeneral la a twazè nan maten, e a senkè twoup yo ak gad nasyonal la kanpe an liy sou plas dam nan. Ardouin li menm bay 8 jiyè."
+    },
+    {
+     "en": "Borgella speaks from the “autel de la patrie”, then reads the 77 articles, heard, Madiou writes, “au milieu d'un morne silence”. Ardouin notes that his speech is addressed to the French colonists: it opens “Colons français, et vous braves soldats”.",
+     "fr": "Borgella parle du haut de l'« autel de la patrie », puis lit les 77 articles, écoutés, écrit Madiou, « au milieu d'un morne silence ». Ardouin relève que son discours s'adresse aux colons français : il s'ouvre par « Colons français, et vous braves soldats ».",
+     "ht": "Borgella pale sou « autel de la patrie » a, apre sa li li 77 atik yo; moun yo koute yo, Madiou ekri, « au milieu d'un morne silence », nan yon silans lou. Ardouin fè remake diskou l la pale ak kolon fransè yo: li kòmanse ak « Colons français, et vous braves soldats »."
+    },
+    {
+     "en": "Toussaint answers, in the words Madiou prints: “O vous, mes concitoyens, de tout âge, de tout état et de toutes couleurs, vous êtes libres, et la Constitution qui m'est remise aujourd'hui doit éterniser votre liberté.” You are free, and this constitution must make your liberty eternal. He has it printed at once.",
+     "fr": "Toussaint répond, dans les termes que publie Madiou : « O vous, mes concitoyens, de tout âge, de tout état et de toutes couleurs, vous êtes libres, et la Constitution qui m'est remise aujourd'hui doit éterniser votre liberté. » Il la fait aussitôt imprimer.",
+     "ht": "Tousen reponn, ak mo Madiou pibliye yo: « O vous, mes concitoyens, de tout âge, de tout état et de toutes couleurs, vous êtes libres, et la Constitution qui m'est remise aujourd'hui doit éterniser votre liberté. » Nou menm, konsitwayen m yo, tout laj, tout kondisyon, tout koulè, nou lib, e Konstitisyon yo renmèt mwen jodi a dwe fè libète nou dire pou tout tan. Li fè enprime l touswit."
+    }
+   ],
+   "more": [
+    {
+     "en": "The first printing is made at Le Cap by P. Roux, printer to the government; a copy of its title page is in the archive. Madiou says the text was then published in every town of the colony “au son des fanfares, des tambours et de la musique guerrière”. The Paris pamphlet dates Toussaint's approval 13 Messidor, the text published by Janvier 14 Messidor (3 July).",
+     "fr": "La première impression est faite au Cap par P. Roux, imprimeur du gouvernement ; une reproduction de sa page de titre est dans les archives. Madiou dit que le texte fut ensuite publié dans toutes les villes de la colonie « au son des fanfares, des tambours et de la musique guerrière ». La brochure de Paris date l'approbation de Toussaint du 13 messidor, le texte publié par Janvier du 14 messidor (3 juillet).",
+     "ht": "Premye enpresyon an fèt Okap kay P. Roux, enprimè gouvènman an; yon kopi paj tit li nan achiv yo. Madiou di apre sa yo pibliye tèks la nan tout vil koloni an « au son des fanfares, des tambours et de la musique guerrière », ak fanfa, tanbou ak mizik lagè. Bwochi Pari a mete apwobasyon Tousen an 13 mesidò, tèks Janvier pibliye a 14 mesidò (3 jiyè)."
+    },
+    {
+     "en": "Neither Madiou (born 1814) nor Ardouin (born 1796, a child at Port-au-Prince in 1801) saw the ceremony. Both write from printed pieces and from what older men told them.",
+     "fr": "Ni Madiou (né en 1814) ni Ardouin (né en 1796, enfant à Port-au-Prince en 1801) n'ont vu la cérémonie. Tous deux écrivent d'après des pièces imprimées et d'après ce que des anciens leur ont dit.",
+     "ht": "Ni Madiou (ki fèt an 1814) ni Ardouin (ki fèt an 1796, yon timoun Pòtoprens an 1801) pa t wè seremoni an. Toulède ekri dapre papye enprime ak sa granmoun te rakonte yo."
+    }
+   ],
+   "hero": "borgella",
+   "archive": [
+    "constitution-1801-title"
+   ],
+   "disputed": [
+    4
+   ],
+   "src": [
+    "const1801",
+    "madiou2",
+    "ardouin4",
+    "brochure"
+   ]
+  },
+  {
+   "art": "con-08-vincent",
+   "motif": "fleet",
+   "mood": "dusk",
+   "date": {
+    "en": "July – October 1801",
+    "fr": "Juillet – octobre 1801",
+    "ht": "Jiyè – oktòb 1801"
+   },
+   "place": {
+    "en": "Le Cap, then Paris",
+    "fr": "Le Cap, puis Paris",
+    "ht": "Okap, apre sa Pari"
+   },
+   "title": {
+    "en": "Colonel Vincent carries it to Paris: “a manifesto against France”",
+    "fr": "Le colonel Vincent le porte à Paris : « un manifeste contre la France »",
+    "ht": "Kolonèl Vincent pote l Pari: « yon manifès kont Lafrans »"
+   },
+   "lines": [
+    {
+     "en": "To carry the text Toussaint chooses Charles Vincent, a French colonel of engineers, director of fortifications of the colony. What passes between them is known from Vincent's own report, of which General Pamphile de Lacroix prints extracts in 1819.",
+     "fr": "Pour porter le texte, Toussaint choisit Charles Vincent, colonel français du génie, directeur des fortifications de la colonie. Ce qui se dit entre eux est connu par le rapport de Vincent lui-même, dont le général Pamphile de Lacroix publie des extraits en 1819.",
+     "ht": "Pou pote tèks la, Tousen chwazi Charles Vincent, yon kolonèl jeni fransè, direktè fòtifikasyon koloni an. Sa ki di ant yo de a, se nan rapò Vincent li menm nou konnen l; jeneral Pamphile de Lacroix pibliye moso ladan an 1819."
+    },
+    {
+     "en": "Vincent asks what the French government has left to do, now that “il n'aurait plus personne à nommer ni à envoyer dans la colonie”. Toussaint answers that it will send commissioners to talk with him. Vincent: “Dites plutôt que l'on veut qu'il vous envoie des chargés d'affaires, des ambassadeurs.” Say rather that it is to send you envoys and ambassadors.",
+     "fr": "Vincent demande ce qui reste à faire au gouvernement français, puisqu'« il n'aurait plus personne à nommer ni à envoyer dans la colonie ». Toussaint répond qu'il enverra des commissaires pour parler avec lui. Vincent : « Dites plutôt que l'on veut qu'il vous envoie des chargés d'affaires, des ambassadeurs. »",
+     "ht": "Vincent mande sa ki rete pou gouvènman fransè a fè, piske « il n'aurait plus personne à nommer ni à envoyer dans la colonie », li pa gen pèsonn ankò pou l nonmen ni pou l voye nan koloni an. Tousen reponn l ap voye komisè pou pale avè l. Vincent: « Dites plutôt que l'on veut qu'il vous envoie des chargés d'affaires, des ambassadeurs. » Di pito yo vle l voye chaje dafè ak anbasadè ba ou."
+    },
+    {
+     "en": "He tells him the text should go to France in manuscript, not printed, and that it is “un manifeste contre la France”. Toussaint, he reports, admits that he can no longer slow “l'allure gigantesque qu'il avait prise”. General Christophe tells Vincent: “Le projet de constitution a été rédigé par nos ennemis les plus dangereux.”",
+     "fr": "Il lui dit que le texte devrait partir pour la France manuscrit, non imprimé, et qu'il est « un manifeste contre la France ». Toussaint, rapporte-t-il, avoue qu'il ne peut plus ralentir « l'allure gigantesque qu'il avait prise ». Le général Christophe dit à Vincent : « Le projet de constitution a été rédigé par nos ennemis les plus dangereux. »",
+     "ht": "Li di l tèks la ta dwe pati pou Lafrans ekri alamen, pa enprime, e se « un manifeste contre la France », yon manifès kont Lafrans. Tousen, dapre li, rekonèt li pa ka ralanti ankò « l'allure gigantesque qu'il avait prise », gwo vitès li te pran an. Jeneral Kristòf di Vincent: « Le projet de constitution a été rédigé par nos ennemis les plus dangereux. » Se pi gwo lènmi nou yo ki ekri pwojè konstitisyon an."
+    },
+    {
+     "en": "Vincent sails with a letter of 16 July to the First Consul: the constitution “promet le bonheur aux habitans de cette colonie si longtemps infortunée. Je m'empresse de vous l'adresser pour avoir votre approbation et la sanction de mon gouvernement.” He reaches France in early October 1801.",
+     "fr": "Vincent s'embarque avec une lettre du 16 juillet au Premier Consul : la constitution « promet le bonheur aux habitans de cette colonie si longtemps infortunée. Je m'empresse de vous l'adresser pour avoir votre approbation et la sanction de mon gouvernement. » Il arrive en France au début d'octobre 1801.",
+     "ht": "Vincent anbake ak yon lèt 16 jiyè pou Premye Konsil la: konstitisyon an « promet le bonheur aux habitans de cette colonie si longtemps infortunée. Je m'empresse de vous l'adresser pour avoir votre approbation et la sanction de mon gouvernement. » Li pwomèt kè kontan pou moun koloni sa a ki soufri lontan; m prese voye l ba ou pou m jwenn apwobasyon w ak sanksyon gouvènman m. Li rive an Frans nan kòmansman oktòb 1801."
+    }
+   ],
+   "more": [
+    {
+     "en": "In Paris, Lacroix writes, Vincent tells the First Consul that the climate of Saint-Domingue would destroy a French army. Bonaparte sends him away to the island of Elba. Madiou, in 1847 and without naming a source, has Toussaint say to Vincent: “Je suis le restaurateur de la colonie, le Bonaparte de St. Domingue.”",
+     "fr": "À Paris, écrit Lacroix, Vincent dit au Premier Consul que le climat de Saint-Domingue détruirait une armée française. Bonaparte le relègue à l'île d'Elbe. Madiou, en 1847 et sans nommer de source, fait dire à Toussaint devant Vincent : « Je suis le restaurateur de la colonie, le Bonaparte de St. Domingue. »",
+     "ht": "Nan Pari, Lacroix ekri, Vincent di Premye Konsil la klima Sendomeng ta detwi yon lame fransè. Bonaparte voye l al rete lwen, sou zile Elb. Madiou, an 1847 e san l pa nonmen sous li, fè Tousen di Vincent: « Je suis le restaurateur de la colonie, le Bonaparte de St. Domingue. » Se mwen ki remete koloni an kanpe, mwen se Bonaparte Sendomeng."
+    },
+    {
+     "en": "Everything on this slide but the letter of 16 July rests on one witness, Vincent, who had every reason in 1801 to show Paris that he had warned Toussaint. The letter is printed by Ardouin (vol. 4, pp. 383–384).",
+     "fr": "Tout ce que dit cette diapositive, sauf la lettre du 16 juillet, repose sur un seul témoin, Vincent, qui avait en 1801 toutes les raisons de montrer à Paris qu'il avait averti Toussaint. La lettre est publiée par Ardouin (t. 4, p. 383-384).",
+     "ht": "Tout sa ki nan dyapozitiv sa a, eksepte lèt 16 jiyè a, chita sou yon sèl temwen, Vincent, ki te gen tout rezon an 1801 pou l montre Pari li te avèti Tousen. Se Ardouin ki pibliye lèt la (t. 4, p. 383-384)."
+    }
+   ],
+   "hero": "vincent",
+   "src": [
+    "lacroix2",
+    "ardouin4",
+    "madiou2"
+   ]
+  },
+  {
+   "art": "con-09-reply",
+   "motif": "fleet",
+   "mood": "storm",
+   "date": {
+    "en": "18 November 1801",
+    "fr": "18 novembre 1801",
+    "ht": "18 novanm 1801"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Pari"
+   },
+   "title": {
+    "en": "18 November 1801: Bonaparte answers with a letter and a fleet",
+    "fr": "18 novembre 1801 : Bonaparte répond par une lettre et une flotte",
+    "ht": "18 novanm 1801: Bonaparte reponn ak yon lèt ak yon flòt"
+   },
+   "lines": [
+    {
+     "en": "On 27 Brumaire Year X the First Consul writes to Toussaint: “La Constitution que vous avez faite, en renfermant beaucoup de bonnes choses, en contient qui sont contraires à la dignité et à la souveraineté du peuple français, dont Saint-Domingue ne forme qu'une portion.” It holds many good things, and some contrary to the sovereignty of the French people, of which Saint-Domingue is only a portion.",
+     "fr": "Le 27 brumaire an X, le Premier Consul écrit à Toussaint : « La Constitution que vous avez faite, en renfermant beaucoup de bonnes choses, en contient qui sont contraires à la dignité et à la souveraineté du peuple français, dont Saint-Domingue ne forme qu'une portion. »",
+     "ht": "27 brimè ane X, Premye Konsil la ekri Tousen: « La Constitution que vous avez faite, en renfermant beaucoup de bonnes choses, en contient qui sont contraires à la dignité et à la souveraineté du peuple français, dont Saint-Domingue ne forme qu'une portion. » Konstitisyon ou fè a gen anpil bon bagay, men li gen ladan sa ki kont diyite ak souvrènte pèp fransè a; Sendomeng se yon moso ladan sèlman."
+    },
+    {
+     "en": "The same letter announces the answer: “Nous y envoyons le citoyen Leclerc, notre beau-frère, en qualité de capitaine général.” And it asks: “Que pouvez-vous désirer ? La liberté des noirs ? Vous savez que, dans tous les pays où nous avons été, nous l'avons donnée aux peuples qui ne l'avaient pas.”",
+     "fr": "La même lettre annonce la réponse : « Nous y envoyons le citoyen Leclerc, notre beau-frère, en qualité de capitaine général. » Et elle demande : « Que pouvez-vous désirer ? La liberté des noirs ? Vous savez que, dans tous les pays où nous avons été, nous l'avons donnée aux peuples qui ne l'avaient pas. »",
+     "ht": "Menm lèt la anonse repons lan: « Nous y envoyons le citoyen Leclerc, notre beau-frère, en qualité de capitaine général. » N ap voye sitwayen Leclerc, bòfrè nou, kòm kapitèn jeneral. Epi li mande: « Que pouvez-vous désirer ? La liberté des noirs ? Vous savez que, dans tous les pays où nous avons été, nous l'avons donnée aux peuples qui ne l'avaient pas. » Kisa ou ka vle? Libète Nwa yo? Ou konnen, nan tout peyi nou pase, nou bay pèp ki pa t genyen l libète."
+    },
+    {
+     "en": "The letter does not go by the post. It crosses with Leclerc's army, which sails in December 1801, and reaches Toussaint in February 1802, when the landing has begun. Chapter V tells that war.",
+     "fr": "La lettre ne part pas par le courrier. Elle traverse avec l'armée de Leclerc, qui appareille en décembre 1801, et parvient à Toussaint en février 1802, quand le débarquement a commencé. Le chapitre V raconte cette guerre.",
+     "ht": "Lèt la pa pati pa lapòs. Li travèse lanmè ak lame Leclerc la, ki leve lank an desanm 1801, e li rive jwenn Tousen an fevriye 1802, lè debakman an gentan kòmanse. Chapit V rakonte lagè sa a."
+    },
+    {
+     "en": "A famous phrase belongs here. Madiou writes in 1847 that Toussaint had sent the First Consul a letter headed “le premier des noirs au premier des blancs” and, receiving no answer, believed he had offended him. Madiou cites no document. We found none in the sources we read.",
+     "fr": "Une phrase célèbre a sa place ici. Madiou écrit en 1847 que Toussaint avait adressé au Premier Consul une lettre dont la suscription portait « le premier des noirs au premier des blancs » et que, n'en recevant aucune réponse, il crut l'avoir offensé. Madiou ne cite aucune pièce. Nous n'en avons trouvé aucune dans les sources que nous avons lues.",
+     "ht": "Gen yon fraz tout moun konnen ki gen plas li isit la. Madiou ekri an 1847 Tousen te voye bay Premye Konsil la yon lèt ki te gen sou li « le premier des noirs au premier des blancs » (premye Nwa a bay premye Blan an) e, kòm li pa t resevwa repons, li te kwè li te ofanse l. Madiou pa site okenn papye. Nou pa jwenn youn nan sous nou li yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "Bonaparte's letter adds: “si vous êtes le premier de votre couleur qui soit arrivé à une si grande puissance”, you are also “devant Dieu et nous, le principal responsable de leur conduite”. The words “the first of your colour” are his, in a letter that exists. They may be the root of the other phrase, or its echo; nothing we read settles it.",
+     "fr": "La lettre de Bonaparte ajoute : « si vous êtes le premier de votre couleur qui soit arrivé à une si grande puissance », vous êtes aussi « devant Dieu et nous, le principal responsable de leur conduite ». Les mots « le premier de votre couleur » sont de lui, dans une lettre qui existe. Ils sont peut-être la racine de l'autre formule, ou son écho ; rien de ce que nous avons lu ne permet de trancher.",
+     "ht": "Lèt Bonaparte la ajoute: « si vous êtes le premier de votre couleur qui soit arrivé à une si grande puissance » (si ou se premye moun koulè w ki rive gen yon si gwo pouvwa), ou se tou « devant Dieu et nous, le principal responsable de leur conduite », premye responsab konduit yo devan Bondye ak devan nou. Mo « le premier de votre couleur » yo se pa l, nan yon lèt ki egziste. Petèt se rasin lòt fraz la, petèt se eko l; anyen nan sa nou li pa pèmèt nou di."
+    },
+    {
+     "en": "Lacroix has Bonaparte tell Vincent how he answered British objections to the expedition during the peace talks of 1801: “Je lui ai fait notifier que, s'il n'y consentait pas, j'allais envoyer à Toussaint des pouvoirs illimités, et le reconnaître indépendant.” The official Correspondance also prints a letter of 4 March 1801 naming Toussaint captain-general of the French part; we could not establish whether it was ever sent.",
+     "fr": "Lacroix fait dire à Bonaparte, devant Vincent, comment il répondit aux objections britanniques contre l'expédition pendant les négociations de paix de 1801 : « Je lui ai fait notifier que, s'il n'y consentait pas, j'allais envoyer à Toussaint des pouvoirs illimités, et le reconnaître indépendant. » La Correspondance officielle publie aussi une lettre du 4 mars 1801 nommant Toussaint capitaine général de la partie française ; nous n'avons pas pu établir si elle fut jamais envoyée.",
+     "ht": "Lacroix fè Bonaparte di Vincent ki jan li te reponn lè Anglè yo te kont ekspedisyon an pandan negosyasyon lapè 1801 yo: « Je lui ai fait notifier que, s'il n'y consentait pas, j'allais envoyer à Toussaint des pouvoirs illimités, et le reconnaître indépendant. » Mwen fè l konnen, si l pa dakò, m ap voye bay Tousen pouvwa san limit e m ap rekonèt li endepandan. Correspondance ofisyèl la pibliye tou yon lèt 4 mas 1801 ki nonmen Tousen kapitèn jeneral pati fransè a; nou pa rive konnen si yo te janm voye l."
+    }
+   ],
+   "disputed": [
+    2
+   ],
+   "src": [
+    "corr7",
+    "madiou2",
+    "lacroix2"
+   ]
+  },
+  {
+   "art": "con-10-readings",
+   "motif": "ledger",
+   "mood": "dusk",
+   "date": {
+    "en": "1801 to today",
+    "fr": "De 1801 à aujourd'hui",
+    "ht": "Depi 1801 rive jodi a"
+   },
+   "place": {
+    "en": "Le Cap, Paris, the libraries",
+    "fr": "Le Cap, Paris, les bibliothèques",
+    "ht": "Okap, Pari, bibliyotèk yo"
+   },
+   "title": {
+    "en": "Autonomy or independence: a text read two ways from the first day",
+    "fr": "Autonomie ou indépendance : un texte lu de deux façons dès le premier jour",
+    "ht": "Otonomi oswa endepandans: yon tèks yo li de jan depi premye jou a"
+   },
+   "lines": [
+    {
+     "en": "The text never says independence. It calls the country a French colony in its first line, makes its people “Français”, has the next governor swear attachment to the French government, and asks for France's sanction.",
+     "fr": "Le texte ne dit jamais indépendance. Il appelle le pays colonie française dès sa première ligne, fait de ses habitants des « Français », fait jurer au prochain gouverneur de rester attaché au gouvernement français, et demande la sanction de la France.",
+     "ht": "Tèks la pa janm di endepandans. Depi premye liy li, li rele peyi a koloni fransè, li fè moun li yo « Français », li fè pwochen gouvènè a sèmante l ap rete atache ak gouvènman fransè a, e li mande sanksyon Lafrans."
+    },
+    {
+     "en": "But it gives France nothing to do. Paris names no governor, no officer, no judge; it makes no law for the island and commands no soldier there. The text is in force before the sanction is asked.",
+     "fr": "Mais il ne laisse rien à faire à la France. Paris ne nomme ni gouverneur, ni officier, ni juge ; il ne fait aucune loi pour l'île et n'y commande aucun soldat. Le texte est en vigueur avant que la sanction soit demandée.",
+     "ht": "Men li pa kite anyen pou Lafrans fè. Pari pa nonmen ni gouvènè, ni ofisye, ni jij; li pa fè okenn lwa pou zile a e li pa kòmande okenn sòlda la. Tèks la deja an vigè anvan yo mande sanksyon an."
+    },
+    {
+     "en": "Bonaparte reads it as an attack on French sovereignty. Madiou, in 1847, writes that the constitution “n'était de fait qu'un acte d'indépendance”: in fact, an act of independence. For Ardouin it is the work of the colonists around Toussaint, who lose nothing by it.",
+     "fr": "Bonaparte y lit une atteinte à la souveraineté française. Madiou, en 1847, écrit que la constitution « n'était de fait qu'un acte d'indépendance ». Pour Ardouin, elle est l'œuvre des colons qui entourent Toussaint, et qui n'y perdent rien.",
+     "ht": "Bonaparte li ladan yon atak kont souvrènte Lafrans. Madiou, an 1847, ekri konstitisyon an « n'était de fait qu'un acte d'indépendance »: an reyalite, se te yon ak endepandans. Pou Ardouin, se travay kolon ki antoure Tousen yo, e yo pa pèdi anyen ladan."
+    },
+    {
+     "en": "Later readers divide on what matters most in it: the article that makes slavery impossible, or the articles that fix the cultivator to the plantation and put all power in one man for life. The same text carries both.",
+     "fr": "Les lecteurs venus ensuite se partagent sur ce qui compte le plus : l'article qui rend l'esclavage impossible, ou ceux qui fixent le cultivateur à l'habitation et remettent tout le pouvoir à un seul homme, à vie. Le même texte porte les deux.",
+     "ht": "Moun ki li l apre yo pa dakò sou sa ki pi konte ladan: atik ki fè esklavaj enposib la, oswa atik ki mare kiltivatè a ak bitasyon an e ki mete tout pouvwa nan men yon sèl moun, pou lavi. Se menm tèks la ki pote toulède."
+    }
+   ],
+   "more": [
+    {
+     "en": "The literary scholar Philip Kaisary, in 2015, holds both ends: he notes that “not a single former slave would be included” in the Assembly, and sees in article 3 a first in constitutional history. He quotes C. L. R. James, for whom “too much importance has been attached” to a text that set up a “despotism”. We give James through Kaisary; we did not have The Black Jacobins open.",
+     "fr": "Le chercheur Philip Kaisary, en 2015, tient les deux bouts : il note que pas un seul ancien esclave n'est admis dans l'Assemblée, et voit dans l'article 3 une première dans l'histoire des constitutions. Il cite C. L. R. James, pour qui on a attaché trop d'importance à un texte qui instituait un despotisme. Nous donnons James d'après Kaisary ; nous n'avions pas Les Jacobins noirs sous les yeux.",
+     "ht": "Chèchè Philip Kaisary, an 2015, kenbe de bout yo: li fè remake pa gen yon sèl ansyen esklav yo mete nan Asanble a, e li wè atik 3 kòm yon premye fwa nan istwa konstitisyon yo. Li site C. L. R. James, ki panse yo bay twòp enpòtans a yon tèks ki te tabli yon despotis. Nou bay James dapre Kaisary; nou pa t gen liv The Black Jacobins la devan nou."
+    },
+    {
+     "en": "One reading comes from inside the colony, within four months. In October 1801 cultivators of the Northern Plain rise against the plantation régime, and Toussaint has his nephew, General Moyse, shot. Chapter IV tells it.",
+     "fr": "Une lecture vient de l'intérieur de la colonie, moins de quatre mois plus tard. En octobre 1801, des cultivateurs de la plaine du Nord se soulèvent contre le régime des habitations, et Toussaint fait fusiller son neveu, le général Moyse. Le chapitre IV le raconte.",
+     "ht": "Gen yon lekti ki soti anndan koloni an, mwens pase kat mwa apre. An oktòb 1801, kiltivatè nan plèn Nò a leve kont rejim bitasyon yo, e Tousen fè fizye neve l, jeneral Moyiz. Chapit IV rakonte sa."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "const1801",
+    "corr7",
+    "madiou2",
+    "ardouin4",
+    "kaisary"
+   ]
+  },
+  {
+   "art": "con-11-1805",
+   "motif": "flag",
+   "mood": "dawn",
+   "date": {
+    "en": "20 May 1805",
+    "fr": "20 mai 1805",
+    "ht": "20 me 1805"
+   },
+   "place": {
+    "en": "Dessalines (Marchand)",
+    "fr": "Dessalines (Marchand)",
+    "ht": "Desalin (Machan)"
+   },
+   "title": {
+    "en": "1805: what the constitution of Dessalines keeps, and what it reverses",
+    "fr": "1805 : ce que la constitution de Dessalines garde, et ce qu'elle renverse",
+    "ht": "1805: sa konstitisyon Desalin nan kenbe, ak sa li ranvèse"
+   },
+   "lines": [
+    {
+     "en": "Four years later the country is independent and has a second constitution. It is made in the name of twenty-two generals, among them Christophe and Pétion. No planter of 1801 signs it.",
+     "fr": "Quatre ans plus tard, le pays est indépendant et a une deuxième constitution. Elle est faite au nom de vingt-deux généraux, parmi lesquels Christophe et Pétion. Aucun planteur de 1801 ne la signe.",
+     "ht": "Kat an pita, peyi a endepandan e li gen yon dezyèm konstitisyon. Li fèt nan non vennde jeneral, Kristòf ak Petyon ladan yo. Pa gen yon plantè 1801 ki siyen l."
+    },
+    {
+     "en": "It keeps the core. Article 2: “L'esclavage est à jamais aboli.” It keeps the single ruler who chooses his heir: “L'Empereur désigne son successeur.” And it repeats 1801 almost word for word on the army: “La force armée est essentiellement obéissante, nul corps armé ne peut délibérer.”",
+     "fr": "Elle garde le cœur. Article 2 : « L'esclavage est à jamais aboli. » Elle garde le chef unique qui choisit son héritier : « L'Empereur désigne son successeur. » Et elle reprend 1801 presque mot pour mot sur l'armée : « La force armée est essentiellement obéissante, nul corps armé ne peut délibérer. »",
+     "ht": "Li kenbe sa ki nan kè a. Atik 2: « L'esclavage est à jamais aboli. » Esklavaj aboli pou tout tan. Li kenbe yon sèl chèf ki chwazi eritye l: « L'Empereur désigne son successeur. » E li repete 1801 prèske mo pou mo sou lame a: « La force armée est essentiellement obéissante, nul corps armé ne peut délibérer. »"
+    },
+    {
+     "en": "It reverses the tie to France. Article 1 makes a state “libre, souverain et indépendant de toute autre puissance de l'univers, sous le nom d'Empire d'Haïti”. Article 12: “Aucun blanc, quelle que soit sa nation, ne mettra le pied sur ce territoire, à titre de maître ou de propriétaire.” Property is no longer sacred when it is a French colonist's: it is confiscated.",
+     "fr": "Elle renverse le lien avec la France. L'article premier fait un État « libre, souverain et indépendant de toute autre puissance de l'univers, sous le nom d'Empire d'Haïti ». Article 12 : « Aucun blanc, quelle que soit sa nation, ne mettra le pied sur ce territoire, à titre de maître ou de propriétaire. » La propriété n'est plus sacrée quand elle est celle d'un colon français : elle est confisquée.",
+     "ht": "Li ranvèse lyen ak Lafrans lan. Atik premye a fè yon Leta « libre, souverain et indépendant de toute autre puissance de l'univers, sous le nom d'Empire d'Haïti »: lib, souvren, endepandan de tout lòt pisans sou latè, sou non Anpi Ayiti. Atik 12: « Aucun blanc, quelle que soit sa nation, ne mettra le pied sur ce territoire, à titre de maître ou de propriétaire. » Okenn Blan, kèlkeswa nasyon l, p ap mete pye sou tè sa a kòm mèt oswa pwopriyetè. Pwopriyete pa sakre ankò lè se pa yon kolon fransè: yo konfiske l."
+    },
+    {
+     "en": "It reverses the Church and the family of 1801: “La loi n'admet pas de religion dominante”; “Le mariage est un acte purement civil”; “La loi autorise le divorce.” And where 1801 knew no distinction of colour, 1805 gives all Haitians one name: they will be known only “sous la dénomination génériques de Noirs”.",
+     "fr": "Elle renverse l'Église et la famille de 1801 : « La loi n'admet pas de religion dominante » ; « Le mariage est un acte purement civil » ; « La loi autorise le divorce. » Et là où 1801 ne connaissait aucune distinction de couleur, 1805 donne à tous les Haïtiens un seul nom : ils ne seront connus que « sous la dénomination génériques de Noirs ».",
+     "ht": "Li ranvèse Legliz ak fanmi 1801 an: « La loi n'admet pas de religion dominante » (lalwa pa admèt relijyon ki dominan); « Le mariage est un acte purement civil » (maryaj se yon ak sivil sèlman); « La loi autorise le divorce » (lalwa pèmèt divòs). E kote 1801 pa t rekonèt okenn diferans koulè, 1805 bay tout Ayisyen yon sèl non: y ap konnen yo sèlman « sous la dénomination génériques de Noirs », sou non jeneral Nwa."
+    }
+   ],
+   "more": [
+    {
+     "en": "The 1805 text keeps the plantation economy in principle: agriculture is “le premier, le plus noble et le plus utile de tous les arts”. It says nothing of bringing in cultivators. Its last article reads: “Au premier coup de canon d'alarme, les villes disparaissent et la nation est debout.” How that constitution was made and what became of it belongs to chapter VI.",
+     "fr": "Le texte de 1805 garde en principe l'économie des habitations : l'agriculture est « le premier, le plus noble et le plus utile de tous les arts ». Il ne dit rien d'une introduction de cultivateurs. Son dernier article dit : « Au premier coup de canon d'alarme, les villes disparaissent et la nation est debout. » Comment cette constitution fut faite et ce qu'elle devint relève du chapitre VI.",
+     "ht": "Tèks 1805 la kenbe ekonomi bitasyon yo an prensip: agrikilti se « le premier, le plus noble et le plus utile de tous les arts », premye, pi nòb e pi itil nan tout metye. Li pa di anyen sou fè kiltivatè antre. Dènye atik li di: « Au premier coup de canon d'alarme, les villes disparaissent et la nation est debout. » Premye kout kanon alam nan, vil yo disparèt e nasyon an kanpe. Ki jan konstitisyon sa a te fèt ak sa l tounen, se zafè chapit VI."
+    },
+    {
+     "en": "Of the men of 1801, Julien Raimond dies at Le Cap within months of the proclamation. Toussaint is arrested in June 1802 and dies at the Fort de Joux on 7 April 1803. The sealed packet of article 30, naming his successor, is not known to have been opened.",
+     "fr": "Des hommes de 1801, Julien Raimond meurt au Cap quelques mois après la proclamation. Toussaint est arrêté en juin 1802 et meurt au fort de Joux le 7 avril 1803. Le paquet cacheté de l'article 30, qui nommait son successeur, n'a pas été ouvert, à notre connaissance.",
+     "ht": "Nan mesye 1801 yo, Julien Raimond mouri Okap kèk mwa apre pwoklamasyon an. Yo arete Tousen an jen 1802 e li mouri nan fò Joux 7 avril 1803. Pake sele atik 30 an, ki te nonmen moun ki pou ranplase l la, pèsonn pa konnen si yo te janm louvri l."
+    }
+   ],
+   "hero": "dessalines",
+   "src": [
+    "const1805",
+    "const1801",
+    "wikipedia"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "Autonomy inside the French empire, or independence without the word?",
+    "fr": "Autonomie dans l'empire français, ou indépendance sans le mot ?",
+    "ht": "Otonomi anndan anpi fransè a, oswa endepandans san mo a?"
+   },
+   "note": {
+    "en": "The text calls Saint-Domingue a French colony, its people French, and asks for France's sanction (articles 1, 3, 77). It also leaves France no power to name, legislate or command, and is put in force before Paris reads it. Vincent in 1801 calls it “un manifeste contre la France”; Bonaparte finds it contrary to French sovereignty; Madiou in 1847 calls it “de fait” an act of independence. Toussaint's letter of 16 July 1801 asks for “la sanction de mon gouvernement”. Both readings rest on the same articles; what Toussaint intended is not written anywhere we read.",
+    "fr": "Le texte appelle Saint-Domingue colonie française, ses habitants Français, et demande la sanction de la France (articles 1, 3, 77). Il ne laisse pourtant à la France aucun pouvoir de nommer, de légiférer ni de commander, et il est mis en vigueur avant que Paris l'ait lu. Vincent, en 1801, l'appelle « un manifeste contre la France » ; Bonaparte le juge contraire à la souveraineté française ; Madiou, en 1847, y voit « de fait » un acte d'indépendance. La lettre de Toussaint du 16 juillet 1801 demande « la sanction de mon gouvernement ». Les deux lectures s'appuient sur les mêmes articles ; ce que Toussaint voulait n'est écrit nulle part dans ce que nous avons lu.",
+    "ht": "Tèks la rele Sendomeng koloni fransè, moun li yo Fransè, e li mande sanksyon Lafrans (atik 1, 3, 77). Men li pa kite Lafrans okenn pouvwa pou l nonmen, fè lwa oswa kòmande, e yo mete l an vigè anvan Pari li l. Vincent, an 1801, rele l « un manifeste contre la France »; Bonaparte jije l kont souvrènte Lafrans; Madiou, an 1847, wè ladan « de fait » yon ak endepandans. Lèt Tousen 16 jiyè 1801 an mande « la sanction de mon gouvernement ». De lekti yo chita sou menm atik yo; sa Tousen te vle a pa ekri okenn kote nan sa nou li."
+   }
+  },
+  {
+   "claim": {
+    "en": "Does article 17 reopen the slave trade?",
+    "fr": "L'article 17 rouvre-t-il la traite ?",
+    "ht": "Èske atik 17 relouvri lavant moun sou kòt Afrik la?"
+   },
+   "note": {
+    "en": "The article orders the “introduction des cultivateurs” without saying from where or how. Madiou (1847) glosses it as Africans to be brought into the colony; Ardouin (1853) says they could only come from the coast of Africa, that is, be bought from slave traders, and reports as hearsay an English promise to help. Under article 3 no one landed could be a slave; under article 16 he would be bound to a plantation. We read no document showing that anyone was brought in under this article, and we did not open the modern studies that discuss it (Dubois, Girard, Hazareesingh).",
+    "fr": "L'article ordonne l'« introduction des cultivateurs » sans dire d'où ni comment. Madiou (1847) le glose ainsi : des Africains seront introduits dans la colonie ; Ardouin (1853) dit qu'on ne pouvait les prendre qu'à la côte d'Afrique, c'est-à-dire les acheter aux négriers, et rapporte comme un on-dit une promesse anglaise d'y aider. Selon l'article 3, nul débarqué ne pouvait être esclave ; selon l'article 16, il serait attaché à une habitation. Nous n'avons lu aucune pièce montrant que quiconque ait été introduit en vertu de cet article, et nous n'avons pas ouvert les études modernes qui en discutent (Dubois, Girard, Hazareesingh).",
+    "ht": "Atik la bay lòd pou « introduction des cultivateurs » san l pa di ki kote y ap soti ni ki jan. Madiou (1847) esplike l konsa: y ap fè Afriken antre nan koloni an; Ardouin (1853) di se sou kòt Afrik sèlman yo te ka pran yo, sa vle di achte yo nan men negriye, e li rapòte kòm yon bri yon pwomès Anglè yo pou ede. Dapre atik 3, okenn moun ki debake pa t ka esklav; dapre atik 16, li ta mare ak yon bitasyon. Nou pa li okenn papye ki montre yo te fè yon moun antre grasa atik sa a, e nou pa louvri etid modèn ki diskite l yo (Dubois, Girard, Hazareesingh)."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did Toussaint write “from the first of the Blacks to the first of the Whites”?",
+    "fr": "Toussaint a-t-il écrit « le premier des noirs au premier des blancs » ?",
+    "ht": "Èske Tousen te ekri « premye Nwa a bay premye Blan an »?"
+   },
+   "note": {
+    "en": "The oldest author in whom we found the phrase is Madiou, in 1847 (vol. 2, p. 128), forty-six years after the event and without a reference. It is not in the extracts of Vincent's report printed by Lacroix (1819), nor in Bonaparte's published correspondence for 1801, nor in the letter of 16 July 1801 printed by Ardouin, who uses the two epithets as his own. No letter with that heading has been produced in anything we read. We leave it as a tradition, possibly an echo of Bonaparte's own “le premier de votre couleur”.",
+    "fr": "Le plus ancien auteur chez qui nous ayons trouvé la formule est Madiou, en 1847 (t. 2, p. 128), quarante-six ans après les faits et sans référence. Elle n'est ni dans les extraits du rapport de Vincent publiés par Lacroix (1819), ni dans la correspondance publiée de Bonaparte pour 1801, ni dans la lettre du 16 juillet 1801 publiée par Ardouin, qui emploie les deux épithètes à son propre compte. Aucune lettre portant cette suscription n'est produite dans ce que nous avons lu. Nous la laissons comme une tradition, peut-être un écho du « premier de votre couleur » de Bonaparte lui-même.",
+    "ht": "Pi ansyen otè kote nou jwenn fraz la se Madiou, an 1847 (t. 2, p. 128), karannsis an apre evènman an e san referans. Li pa nan moso rapò Vincent Lacroix pibliye yo (1819), ni nan korespondans Bonaparte ki pibliye pou 1801, ni nan lèt 16 jiyè 1801 Ardouin pibliye a; Ardouin sèvi ak de non sa yo pou kont pa l. Pa gen okenn lèt ak antèt sa a ki parèt nan sa nou li. Nou kite l kòm yon tradisyon, petèt yon eko « le premier de votre couleur » Bonaparte li menm te ekri a."
+   }
+  },
+  {
+   "claim": {
+    "en": "Who sat in the Central Assembly, and were they elected?",
+    "fr": "Qui siégeait à l'Assemblée centrale, et furent-ils élus ?",
+    "ht": "Ki moun ki te chita nan Asanble santral la, e èske yo te eli yo?"
+   },
+   "note": {
+    "en": "Madiou says all the deputies were white except Raimond; Ardouin marks Lacour, Viart and Raimond as men of colour. The spellings of the Spanish names vary from one author to the other (Mancebo or Monceybo, Muñoz or Mugnos). The proclamation of 5 February provides a two-stage election; Ardouin holds that Toussaint chose the men beforehand and that the vote was a form. Ten were named, nine signed: Ardouin, after Toussaint's statement at Joux, says Morillas had died. Madiou alone says Moyse was named and declined.",
+    "fr": "Madiou dit que tous les députés étaient blancs, excepté Raimond ; Ardouin désigne Lacour, Viart et Raimond comme hommes de couleur. L'orthographe des noms espagnols varie d'un auteur à l'autre (Mancebo ou Monceybo, Muñoz ou Mugnos). La proclamation du 5 février prévoit une élection à deux degrés ; Ardouin soutient que Toussaint avait choisi les hommes d'avance et que le vote fut de pure forme. Dix furent nommés, neuf signèrent : Ardouin, d'après la déclaration de Toussaint à Joux, dit que Morillas était mort. Madiou seul dit que Moyse fut nommé et refusa.",
+    "ht": "Madiou di tout depite yo te blan, eksepte Raimond; Ardouin make Lacour, Viart ak Raimond kòm moun koulè. Jan yo ekri non espayòl yo chanje selon otè a (Mancebo oswa Monceybo, Muñoz oswa Mugnos). Pwoklamasyon 5 fevriye a prevwa yon eleksyon an de etap; Ardouin soutni Tousen te chwazi mesye yo davans e vòt la se te pou lafòm. Yo te nonmen dis, nèf siyen: Ardouin, dapre sa Tousen te deklare nan Joux, di Morillas te mouri. Se Madiou sèl ki di yo te nonmen Moyiz e li te refize."
+   }
+  },
+  {
+   "claim": {
+    "en": "7 July or 8 July; 13 Messidor or 14?",
+    "fr": "7 ou 8 juillet ; 13 ou 14 messidor ?",
+    "ht": "7 oswa 8 jiyè; 13 oswa 14 mesidò?"
+   },
+   "note": {
+    "en": "Madiou dates the ceremony at Le Cap 7 July 1801, Ardouin 8 July (19 Messidor). Toussaint's approval is dated 14 Messidor (3 July) in the text published by Janvier and 13 Messidor in the Paris pamphlet of 1801. The Assembly's own signature, 19 Floréal Year IX (9 May 1801), is the same everywhere.",
+    "fr": "Madiou date la cérémonie du Cap du 7 juillet 1801, Ardouin du 8 juillet (19 messidor). L'approbation de Toussaint est datée du 14 messidor (3 juillet) dans le texte publié par Janvier et du 13 messidor dans la brochure parisienne de 1801. La signature de l'Assemblée elle-même, 19 floréal an IX (9 mai 1801), est partout la même.",
+    "ht": "Madiou mete seremoni Okap la 7 jiyè 1801, Ardouin 8 jiyè (19 mesidò). Apwobasyon Tousen an gen dat 14 mesidò (3 jiyè) nan tèks Janvier pibliye a e 13 mesidò nan bwochi Pari 1801 an. Siyati Asanble a li menm, 19 floreyal ane IX (9 me 1801), se menm bagay toupatou."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "const1801",
+   "short": "Constitution of 1801 (MJP)",
+   "label": "Constitution du 19 floréal an IX (9 May 1801), with Toussaint Louverture's approval of 14 messidor (3 July 1801): text after Louis-Joseph Janvier, Les Constitutions d'Haïti (Paris, 1886), Digithèque de matériaux juridiques et politiques, Université de Perpignan. Articles 1, 3–6, 10, 13–17, 19–30, 34, 39–41, 49, 52, 60, 67–68, 73, 76–77 and the signatures",
+   "url": "https://mjp.univ-perp.fr/constit/ht1801.htm"
+  },
+  {
+   "id": "brochure",
+   "short": "Paris pamphlet, 1801",
+   "label": "Constitution française des colonies de Saint-Domingue, en soixante-dix-sept articles (Paris, imprimerie de la veuve Leroux, 1801): the title page (John Carter Brown Library copy)",
+   "url": "https://archive.org/details/constitutionfran00sain"
+  },
+  {
+   "id": "an8",
+   "short": "French constitution, Year VIII",
+   "label": "Constitution du 22 frimaire an VIII (13 December 1799), article 91, Digithèque MJP",
+   "url": "https://mjp.univ-perp.fr/france/co1799.htm"
+  },
+  {
+   "id": "ardouin4",
+   "short": "Ardouin, Études, vol. 4",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 4 (Paris, 1853): pp. 313–316 (the proclamation of 5 February 1801), pp. 341–342 (the members of the Central Assembly), pp. 360–361 (article 17), pp. 374–378 (the ceremony at Le Cap, Borgella's speech), pp. 383–384 (Toussaint's letter of 16 July 1801 to the First Consul)",
+   "url": "https://archive.org/details/etudessurlhistoi04ardo"
+  },
+  {
+   "id": "ardouin1",
+   "short": "Ardouin, Études, vol. 1",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 1 (Paris, 1853), pp. 181–182: Bernard Borgella and his son",
+   "url": "https://archive.org/details/etudessurlhistoi01ardo"
+  },
+  {
+   "id": "madiou2",
+   "short": "Madiou, Histoire, vol. 2",
+   "label": "Thomas Madiou, Histoire d'Haïti, vol. 2 (Port-au-Prince, 1847): pp. 96–98 (the Central Assembly, Moyse, the summary and judgement of the constitution), pp. 99–103 (the ceremony of 7 July 1801, Toussaint's speech), p. 128 (the letter “le premier des noirs au premier des blancs”)",
+   "url": "https://archive.org/details/histoiredhaiti02madi"
+  },
+  {
+   "id": "lacroix2",
+   "short": "Lacroix, Mémoires, vol. 2",
+   "label": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 2 (Paris, 1819), pp. 24–32: extracts of Colonel Vincent's report; Vincent before the First Consul",
+   "url": "https://archive.org/details/mmoirespourser02lacr"
+  },
+  {
+   "id": "corr7",
+   "short": "Correspondance de Napoléon, vol. 7",
+   "label": "Correspondance de Napoléon Ier, vol. 7 (Paris, 1861): n° 5867, to General Toussaint Louverture, 27 brumaire an X (18 November 1801), pp. 320–321; n° 5439, 13 ventôse an IX (4 March 1801)",
+   "url": "https://archive.org/details/correspondancede07napouoft"
+  },
+  {
+   "id": "const1805",
+   "short": "Constitution of 1805 (MJP)",
+   "label": "Constitution impériale d'Haïti, 20 May 1805, Digithèque MJP: articles 1, 2, 12, 14, 26, 50–51 and the general dispositions",
+   "url": "https://mjp.univ-perp.fr/constit/ht1805.htm"
+  },
+  {
+   "id": "kaisary",
+   "short": "Kaisary, 2015",
+   "label": "Philip Kaisary, “Hercules, the Hydra, and the 1801 Constitution of Toussaint Louverture”, Atlantic Studies 12:4 (2015), read in the author's preprint",
+   "url": "https://doi.org/10.1080/14788810.2015.1072678"
+  },
+  {
+   "id": "wikipedia",
+   "short": "Wikipédia (dates)",
+   "label": "Wikipédia (French): “Julien Raimond”, “Charles Humbert Marie Vincent”, “Constitution de Saint-Domingue de 1801”, for dates of birth and death only",
+   "url": "https://fr.wikipedia.org/wiki/Julien_Raimond"
+  }
+ ]
+}

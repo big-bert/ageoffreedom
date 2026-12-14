@@ -1,0 +1,986 @@
+{
+ "id": "debt",
+ "years": "1825–1947",
+ "from": 1825,
+ "to": 1947,
+ "chapter": "7",
+ "at": [
+  -72.62,
+  18.68
+ ],
+ "title": {
+  "en": "The Debt of Independence",
+  "fr": "La dette de l'indépendance",
+  "ht": "Dèt endepandans lan"
+ },
+ "teaser": {
+  "en": "In 1825 France made Haiti pay for its freedom. Haitians paid for more than sixty years, then paid the loans that paid it off.",
+  "fr": "En 1825, la France fait payer à Haïti sa liberté. Les Haïtiens paient pendant plus de soixante ans, puis paient les emprunts qui ont servi à la solder.",
+  "ht": "An 1825, Lafrans fè Ayiti peye libète l. Ayisyen peye pandan plis pase swasant an, epi apre sa yo peye prè ki te sèvi pou fini peye l."
+ },
+ "heroes": [
+  "boyer",
+  "charlesx",
+  "mackau"
+ ],
+ "slides": [
+  {
+   "art": "debt-01-ordinance",
+   "motif": "ledger",
+   "mood": "day",
+   "hero": "charlesx",
+   "date": {
+    "en": "17 April 1825",
+    "fr": "17 avril 1825",
+    "ht": "17 avril 1825"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Pari"
+   },
+   "title": {
+    "en": "The ordinance",
+    "fr": "L'ordonnance",
+    "ht": "Òdonans lan"
+   },
+   "lines": [
+    {
+     "en": "Haiti has been free for twenty-one years. France has never accepted it.",
+     "fr": "Haïti est libre depuis vingt et un ans. La France ne l'a jamais accepté.",
+     "ht": "Ayiti gen venteyen an depi li lib. Lafrans pa janm aksepte sa."
+    },
+    {
+     "en": "On 17 April 1825 King Charles X signs an ordinance. He “grants” independence to “the inhabitants of the French part of Saint-Domingue”, on conditions.",
+     "fr": "Le 17 avril 1825, le roi Charles X signe une ordonnance. Il « concède » l'indépendance « aux habitants actuels de la partie française de Saint-Domingue », à conditions.",
+     "ht": "17 avril 1825, wa Chal X siyen yon òdonans. Li « bay » endepandans « bay abitan pati fransè Sendomeng nan », men ak kondisyon."
+    },
+    {
+     "en": "Haiti must pay 150 million francs to compensate the former colonists, in five yearly instalments, and halve its customs duties for French ships.",
+     "fr": "Haïti doit verser 150 millions de francs pour dédommager les anciens colons, en cinq annuités, et réduire de moitié ses droits de douane pour les navires français.",
+     "ht": "Ayiti dwe peye 150 milyon fran pou dedomaje ansyen kolon yo, an senk vèsman chak ane, epi bese dwa ladwàn li yo de mwatye pou bato fransè yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The sum was reached from the colony's revenues of 1789, about 144.7 million francs, plus 5 million for town property, rounded up. The first instalment was due on 31 December 1825, payable to the Caisse des dépôts et consignations in Paris.",
+     "fr": "La somme part des revenus de la colonie en 1789, environ 144,7 millions de francs, plus 5 millions pour les propriétés urbaines, arrondis. La première annuité est due le 31 décembre 1825, à verser à la Caisse des dépôts et consignations à Paris.",
+     "ht": "Yo kalkile sòm nan sou revni koloni an an 1789, anviwon 144,7 milyon fran, plis 5 milyon pou kay nan vil yo, epi yo awondi l. Premye vèsman an te dwe peye 31 desanm 1825, nan Caisse des dépôts et consignations nan Pari."
+    },
+    {
+     "en": "The verb matters. The king does not recognise a nation: he “concedes” independence to the residents of a former colony. Unconditional recognition only came in 1838.",
+     "fr": "Le verbe compte. Le roi ne reconnaît pas une nation : il « concède » l'indépendance aux habitants d'une ancienne colonie. La reconnaissance sans condition ne viendra qu'en 1838.",
+     "ht": "Mo a enpòtan. Wa a pa rekonèt yon nasyon: li « konsede » endepandans bay moun ki rete nan yon ansyen koloni. Rekonesans san kondisyon an rive sèlman an 1838."
+    }
+   ],
+   "src": [
+    "ordinance",
+    "bnf",
+    "bu"
+   ],
+   "archive": [
+    "ordonnance-1825-archives-nationales-p1",
+    "charles-x-independance-haiti-allegory-1825"
+   ],
+   "credit": {
+    "en": "Image: “S.M. Charles X le Bien-Aimé reconnaissant l'indépendance de St Domingue”, royalist print, 1825 (BnF). Propaganda of the time.",
+    "fr": "Image : « S.M. Charles X le Bien-Aimé reconnaissant l'indépendance de St Domingue », estampe royaliste, 1825 (BnF). Propagande de l'époque.",
+    "ht": "Imaj: « S.M. Charles X le Bien-Aimé reconnaissant l'indépendance de St Domingue », gravi wayalis, 1825 (BnF). Pwopagann epòk la."
+   },
+   "disputed": [
+    3
+   ]
+  },
+  {
+   "art": "debt-02-squadron",
+   "motif": "fleet",
+   "mood": "dawn",
+   "hero": "boyer",
+   "date": {
+    "en": "3–11 July 1825",
+    "fr": "3–11 juillet 1825",
+    "ht": "3–11 jiyè 1825"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "The warships",
+    "fr": "Les vaisseaux de guerre",
+    "ht": "Bato lagè yo"
+   },
+   "lines": [
+    {
+     "en": "On 3 July 1825 Baron de Mackau sails into Port-au-Prince with the ordinance. A French squadron follows: 14 ships and some 500 cannon.",
+     "fr": "Le 3 juillet 1825, le baron de Mackau entre à Port-au-Prince avec l'ordonnance. Une escadre française suit : 14 navires et quelque 500 canons.",
+     "ht": "3 jiyè 1825, baron Mako antre Pòtoprens ak òdonans lan. Yon eskad fransè dèyè l: 14 bato ak anviwon 500 kanon."
+    },
+    {
+     "en": "Refusing means war and blockade. President Jean-Pierre Boyer accepts on 8 July; the Senate registers the ordinance on 11 July.",
+     "fr": "Refuser, c'est la guerre et le blocus. Le président Jean-Pierre Boyer accepte le 8 juillet ; le Sénat enregistre l'ordonnance le 11 juillet.",
+     "ht": "Refize vle di lagè ak blokis. Prezidan Jan-Pyè Boyè aksepte 8 jiyè; Sena a anrejistre òdonans lan 11 jiyè."
+    }
+   ],
+   "more": [
+    {
+     "en": "Sources give 500 to 528 cannon for the squadron of admirals Jurien de La Gravière and Grivel. Mackau first came with a frigate and two warships; the rest of the fleet waited off the coast.",
+     "fr": "Les sources donnent 500 à 528 canons pour l'escadre des amiraux Jurien de La Gravière et Grivel. Mackau arrive d'abord avec une frégate et deux bâtiments ; le reste de la flotte attend au large.",
+     "ht": "Sous yo bay 500 a 528 kanon pou eskad amiral Jurien de La Gravière ak Grivel yo. Mako te vini anvan ak yon fregat ak de bato lagè; rès flòt la t ap tann nan lanmè."
+    },
+    {
+     "en": "Boyer hoped recognition would end the threat of reconquest and open trade. The bill would be paid by the peasants whose coffee filled the treasury.",
+     "fr": "Boyer espère que la reconnaissance écartera la menace d'une reconquête et ouvrira le commerce. La note sera payée par les paysans dont le café remplit le Trésor.",
+     "ht": "Boyè te espere rekonesans lan t ap fini ak menas yon rekonkèt epi l t ap louvri komès. Se peyizan yo, ak kafe yo ki te plen kès Leta a, ki t ap peye bòdwo a."
+    }
+   ],
+   "src": [
+    "bnf",
+    "bu"
+   ],
+   "archive": [
+    "mackau-boyer-ordonnance-develly-1825",
+    "ordonnance-1825-archives-nationales-p2"
+   ],
+   "credit": {
+    "en": "Image: Mackau presents the ordinance to Boyer, lithograph after Develly, Paris, 1825 (BnF).",
+    "fr": "Image : Mackau présente l'ordonnance à Boyer, lithographie d'après Develly, Paris, 1825 (BnF).",
+    "ht": "Imaj: Mako prezante Boyè òdonans lan, litografi apre Develly, Pari, 1825 (BnF)."
+   },
+   "disputed": [
+    4
+   ]
+  },
+  {
+   "art": "debt-03-coffers",
+   "motif": "coin",
+   "mood": "dusk",
+   "date": {
+    "en": "1825–1826",
+    "fr": "1825–1826",
+    "ht": "1825–1826"
+   },
+   "place": {
+    "en": "Paris · Port-au-Prince",
+    "fr": "Paris · Port-au-Prince",
+    "ht": "Pari · Pòtoprens"
+   },
+   "title": {
+    "en": "The double debt",
+    "fr": "La double dette",
+    "ht": "Doub dèt la"
+   },
+   "lines": [
+    {
+     "en": "Haiti cannot pay the first instalment of 30 million francs. So it borrows 30 million in Paris.",
+     "fr": "Haïti ne peut pas payer la première annuité de 30 millions de francs. Elle emprunte donc 30 millions à Paris.",
+     "ht": "Ayiti pa ka peye premye vèsman 30 milyon fran an. Kidonk li prete 30 milyon nan Pari."
+    },
+    {
+     "en": "The bankers keep 6 million. Haiti receives 24 million, yet owes the full 30, at 6% interest.",
+     "fr": "Les banquiers en gardent 6 millions. Haïti reçoit 24 millions, mais doit les 30, à 6 % d'intérêt.",
+     "ht": "Bankye yo kenbe 6 milyon. Ayiti resevwa 24 milyon, men li dwe tout 30 milyon yo, ak 6 % enterè."
+    },
+    {
+     "en": "This is the “double debt”: the indemnity, and the loan taken to pay it. In 1826 a French ship carries the emptied coffers of the Haitian treasury to France.",
+     "fr": "C'est la « double dette » : l'indemnité, et l'emprunt contracté pour la payer. En 1826, un navire français emporte en France les caisses vidées du Trésor haïtien.",
+     "ht": "Se sa yo rele « doub dèt la »: endemnite a, ak prè yo pran pou peye l. An 1826, yon bato fransè pote kès Trezò ayisyen an, ki vide, al an Frans."
+    }
+   ],
+   "more": [
+    {
+     "en": "The loan was placed by Ternaux, Gandolphe et Cie and underwritten by a syndicate led by Jacques Laffitte that included the Rothschilds: 30,000 bonds of 1,000 francs, sold to them at 80% of their value.",
+     "fr": "L'emprunt est placé par Ternaux, Gandolphe et Cie et pris ferme par un syndicat mené par Jacques Laffitte, avec les Rothschild : 30 000 obligations de 1 000 francs, cédées à 80 % de leur valeur.",
+     "ht": "Se Ternaux, Gandolphe et Cie ki plase prè a, epi yon gwoup bank Jacques Laffitte t ap dirije, ak Rothschild yo ladan, ki garanti l: 30 000 obligasyon 1 000 fran, yo vann yo 80 % valè yo."
+    },
+    {
+     "en": "From 1827 to 1830 Haiti paid nothing at all, and France threatened war. Bonds issued at 1,000 francs fell to 200 on the Paris exchange by 1833.",
+     "fr": "De 1827 à 1830, Haïti ne paie rien du tout, et la France menace de guerre. Les obligations émises à 1 000 francs tombent à 200 à la Bourse de Paris en 1833.",
+     "ht": "Soti 1827 rive 1830, Ayiti pa peye anyen ditou, epi Lafrans menase fè lagè. Obligasyon yo te vann 1 000 fran yo tonbe a 200 fran nan Bous Pari an 1833."
+    }
+   ],
+   "src": [
+    "nytdata",
+    "bu",
+    "bnf",
+    "briere"
+   ],
+   "archive": [
+    "laffitte-maurin-1831"
+   ]
+  },
+  {
+   "register": true,
+   "art": "debt-04-ledger",
+   "motif": "ledger",
+   "mood": "night",
+   "date": {
+    "en": "1826–1833",
+    "fr": "1826–1833",
+    "ht": "1826–1833"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Pari"
+   },
+   "title": {
+    "en": "The price of a person",
+    "fr": "Le prix d'une personne",
+    "ht": "Pri yon moun"
+   },
+   "lines": [
+    {
+     "en": "In Paris a commission shares out the money among some 8,000 former colonists, their heirs and their creditors.",
+     "fr": "À Paris, une commission répartit l'argent entre quelque 8 000 anciens colons, leurs héritiers et leurs créanciers.",
+     "ht": "Nan Pari, yon komisyon separe lajan an bay anviwon 8 000 ansyen kolon, eritye yo ak moun yo te dwe yo."
+    },
+    {
+     "en": "Officially it pays for lost land and buildings. But in the valuations, the people they had enslaved count as property, often 30 to 60% of a plantation's worth.",
+     "fr": "Officiellement, elle indemnise des terres et des bâtiments perdus. Mais dans les évaluations, les personnes qu'ils avaient réduites en esclavage comptent comme des biens : souvent 30 à 60 % de la valeur d'une habitation.",
+     "ht": "Ofisyèlman, se tè ak batiman yo pèdi y ap peye. Men nan kalkil yo, moun yo te mete nan esklavaj yo konte tankou byen: souvan 30 a 60 % valè yon abitasyon."
+    },
+    {
+     "en": "Haitians were paying, in part, for the price once put on themselves and their parents.",
+     "fr": "Les Haïtiens payaient, en partie, le prix autrefois fixé sur eux-mêmes et sur leurs parents.",
+     "ht": "Ayisyen yo t ap peye, an pati, pri yo te konn mete sou tèt yo menm ak sou paran yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The law of 30 April 1826 set the rules: each claimant received about one tenth of the property's value in 1789. A scale used for the claims valued an enslaved person at 2,000 to 4,500 francs.",
+     "fr": "La loi du 30 avril 1826 fixe les règles : chaque ayant droit reçoit environ un dixième de la valeur de son bien en 1789. Un barème utilisé pour les dossiers évalue une personne esclavisée de 2 000 à 4 500 francs.",
+     "ht": "Lwa 30 avril 1826 la fikse règ yo: chak moun ki fè reklamasyon resevwa anviwon yon dizyèm valè byen l an 1789. Yon grid yo te itilize pou dosye yo te bay yon moun ki te nan esklavaj yon valè 2 000 a 4 500 fran."
+    },
+    {
+     "en": "Pétion had set one condition in earlier talks: no payment for the freed slaves. It was ignored. The names of those paid are printed in the États détaillés des liquidations (1828–1833).",
+     "fr": "Pétion avait posé une condition lors de négociations antérieures : aucun paiement pour les esclaves libérés. Elle a été ignorée. Les noms des bénéficiaires sont imprimés dans les États détaillés des liquidations (1828–1833).",
+     "ht": "Petyon te mete yon kondisyon nan negosyasyon anvan yo: pa peye anyen pou esklav ki te libere yo. Yo pa t okipe l. Non moun yo te peye yo enprime nan États détaillés des liquidations (1828–1833)."
+    }
+   ],
+   "src": [
+    "bnf",
+    "beauvois",
+    "etats"
+   ],
+   "archive": [
+    "esmangart-verite-affaires-haiti-1833-title"
+   ]
+  },
+  {
+   "art": "debt-05-treaty",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "12 February 1838",
+    "fr": "12 février 1838",
+    "ht": "12 fevriye 1838"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "Reduced, not cancelled",
+    "fr": "Réduite, pas annulée",
+    "ht": "Yo bese l, yo pa anile l"
+   },
+   "lines": [
+    {
+     "en": "Haiti falls behind again and again. In 1838 two new treaties are signed.",
+     "fr": "Haïti prend du retard, encore et encore. En 1838, deux nouveaux traités sont signés.",
+     "ht": "Ayiti pran reta, plizyè fwa. An 1838, yo siyen de nouvo trete."
+    },
+    {
+     "en": "France at last recognises Haiti without conditions. The indemnity is cut to 90 million francs: 60 million still to pay, over 30 years.",
+     "fr": "La France reconnaît enfin Haïti sans condition. L'indemnité est ramenée à 90 millions de francs : 60 millions restent à payer, sur 30 ans.",
+     "ht": "Lafrans finalman rekonèt Ayiti san kondisyon. Yo bese endemnite a a 90 milyon fran: 60 milyon rete pou peye, sou 30 an."
+    },
+    {
+     "en": "The pressure does not stop. When Boyer is overthrown in 1843 and payments stop, the French consul threatens to seize Haitian ports.",
+     "fr": "La pression continue. Quand Boyer est renversé en 1843 et que les paiements s'arrêtent, le consul de France menace de saisir des ports haïtiens.",
+     "ht": "Presyon an pa sispann. Lè yo ranvèse Boyè an 1843 epi peman yo kanpe, konsil Lafrans menase pran pò ayisyen yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The colonists' payouts fell by 40% with the cut. In 1839 the bondholders of the 1825 loan agreed to lower its interest to 3%, against one million francs a year.",
+     "fr": "Avec la réduction, les versements aux colons baissent de 40 %. En 1839, les porteurs de l'emprunt de 1825 acceptent d'en abaisser l'intérêt à 3 %, contre un million de francs par an.",
+     "ht": "Ak rediksyon an, sa kolon yo t ap resevwa bese 40 %. An 1839, moun ki te gen obligasyon prè 1825 la aksepte bese enterè a a 3 %, pou yon milyon fran chak ane."
+    },
+    {
+     "en": "New schedules followed in 1847, 1848, 1854 and 1870. The last one added late fees on arrears.",
+     "fr": "De nouveaux échéanciers suivent en 1847, 1848, 1854 et 1870. Le dernier ajoute des pénalités sur les arriérés.",
+     "ht": "Lòt kalandriye peman vini an 1847, 1848, 1854 ak 1870. Dènye a ajoute penalite sou reta yo."
+    }
+   ],
+   "src": [
+    "bnf",
+    "nytdata",
+    "blancpain"
+   ],
+   "archive": [
+    "boyer-david-dangers-medallion-1845"
+   ]
+  },
+  {
+   "art": "debt-06-paid",
+   "motif": "coin",
+   "mood": "dawn",
+   "date": {
+    "en": "1878–1888",
+    "fr": "1878–1888",
+    "ht": "1878–1888"
+   },
+   "place": {
+    "en": "Port-au-Prince · Paris",
+    "fr": "Port-au-Prince · Paris",
+    "ht": "Pòtoprens · Pari"
+   },
+   "title": {
+    "en": "Paid",
+    "fr": "Payé",
+    "ht": "Peye"
+   },
+   "lines": [
+    {
+     "en": "Haiti makes its last payment on the indemnity in 1878, and its last on the 1825 loan in 1888.",
+     "fr": "Haïti effectue son dernier paiement sur l'indemnité en 1878, et son dernier sur l'emprunt de 1825 en 1888.",
+     "ht": "Ayiti fè dènye peman l sou endemnite a an 1878, ak dènye peman l sou prè 1825 la an 1888."
+    },
+    {
+     "en": "In all, Haitians paid about 112 million francs on the double debt: some 560 million dollars in today's money.",
+     "fr": "Au total, les Haïtiens ont payé environ 112 millions de francs sur la double dette : quelque 560 millions de dollars d'aujourd'hui.",
+     "ht": "An total, Ayisyen yo peye anviwon 112 milyon fran sou doub dèt la: anviwon 560 milyon dola jodi a."
+    },
+    {
+     "en": "Most of it was raised by taxing coffee, the crop of Haiti's small farmers.",
+     "fr": "L'essentiel a été prélevé en taxant le café, la récolte des petits paysans d'Haïti.",
+     "ht": "Pi fò lajan an soti nan taks sou kafe, rekòt ti peyizan Ayiti yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The New York Times data: 66 million francs on the indemnity, 41.1 million on the loan's principal and interest, 5.2 million in late fees. In ten of those years Haiti could pay nothing. The dollar figure is in 2021 dollars.",
+     "fr": "Les données du New York Times : 66 millions de francs sur l'indemnité, 41,1 millions sur le capital et les intérêts de l'emprunt, 5,2 millions de pénalités. Dix de ces années, Haïti n'a rien pu payer. Le montant en dollars est en dollars de 2021.",
+     "ht": "Done New York Times yo: 66 milyon fran sou endemnite a, 41,1 milyon sou kapital ak enterè prè a, 5,2 milyon penalite. Pandan dis ane ladan yo, Ayiti pa t ka peye anyen. Kantite dola a se an dola 2021."
+    },
+    {
+     "en": "The Caisse des dépôts first claimed that 1,124 bonds were still outstanding. It acknowledged its error only in 1893.",
+     "fr": "La Caisse des dépôts soutient d'abord que 1 124 obligations restent à rembourser. Elle ne reconnaît son erreur qu'en 1893.",
+     "ht": "Caisse des dépôts la te di anvan 1 124 obligasyon te rete pou peye. Se sèlman an 1893 li rekonèt li te fè erè."
+    }
+   ],
+   "src": [
+    "nytdata",
+    "nyt",
+    "bnf"
+   ],
+   "disputed": [
+    0,
+    1
+   ]
+  },
+  {
+   "art": "debt-07-gold",
+   "motif": "bank",
+   "mood": "storm",
+   "date": {
+    "en": "1875–1947",
+    "fr": "1875–1947",
+    "ht": "1875–1947"
+   },
+   "place": {
+    "en": "Paris · New York · Port-au-Prince",
+    "fr": "Paris · New York · Port-au-Prince",
+    "ht": "Pari · Nouyòk · Pòtoprens"
+   },
+   "title": {
+    "en": "The second debt",
+    "fr": "La seconde dette",
+    "ht": "Dezyèm dèt la"
+   },
+   "lines": [
+    {
+     "en": "The double debt was paid off partly with new debt: a loan raised in Paris in 1875 finished the indemnity.",
+     "fr": "La double dette a été soldée en partie avec une nouvelle dette : un emprunt levé à Paris en 1875 a fini de payer l'indemnité.",
+     "ht": "Yo fini peye doub dèt la an pati ak yon lòt dèt: yon prè yo pran nan Pari an 1875 fini peye endemnite a."
+    },
+    {
+     "en": "In 1881 Paris banks found Haiti's national bank. It runs the treasury and takes a fee on almost every payment. In 1910 it is refounded with French, German and American banks.",
+     "fr": "En 1881, des banques parisiennes fondent la banque nationale d'Haïti. Elle tient le Trésor et prélève une commission sur presque chaque paiement. En 1910, elle est refondée avec des banques françaises, allemandes et américaines.",
+     "ht": "An 1881, bank nan Pari fonde bank nasyonal Ayiti a. Se li ki jere Trezò a epi li pran yon komisyon sou prèske chak peman. An 1910, yo refonde l ak bank fransè, alman ak ameriken."
+    },
+    {
+     "en": "On 17 December 1914 US Marines carry $500,000 in gold from the bank to New York. In July 1915 the United States occupies Haiti.",
+     "fr": "Le 17 décembre 1914, des Marines américains emportent 500 000 dollars en or de la banque vers New York. En juillet 1915, les États-Unis occupent Haïti.",
+     "ht": "17 desanm 1914, Marin ameriken pran 500 000 dola an lò nan bank lan pote Nouyòk. An jiyè 1915, Etazini okipe Ayiti."
+    },
+    {
+     "en": "A loan of 1922, held in New York, is paid off only in 1947. Then US control of Haiti's finances ends.",
+     "fr": "Un emprunt de 1922, détenu à New York, n'est soldé qu'en 1947. Le contrôle américain sur les finances d'Haïti prend alors fin.",
+     "ht": "Yon prè 1922, Nouyòk ki te genyen l, fini peye sèlman an 1947. Se lè sa a kontwòl ameriken sou finans Ayiti fini."
+    }
+   ],
+   "more": [
+    {
+     "en": "The New York Times puts the 1875 loan at 36 million francs and says the French bank CIC was behind it and behind the national bank, which earned its French shareholders at least $136 million in today's money. The historian Nicolas Stoskopf (2023) disputes CIC's role: see Sources.",
+     "fr": "Le New York Times chiffre l'emprunt de 1875 à 36 millions de francs et affirme que la banque française CIC était derrière lui comme derrière la banque nationale, qui aurait rapporté à ses actionnaires français au moins 136 millions de dollars d'aujourd'hui. L'historien Nicolas Stoskopf (2023) conteste le rôle du CIC : voir les Sources.",
+     "ht": "New York Times di prè 1875 la te 36 milyon fran epi bank fransè CIC te dèyè l, menm jan li te dèyè bank nasyonal la, ki ta fè aksyonè fransè l yo touche omwen 136 milyon dola jodi a. Istoryen Nicolas Stoskopf (2023) pa dakò sou wòl CIC a: gade Sous yo."
+    },
+    {
+     "en": "The gold was moved on the gunboat Machias, at the bank managers' request. The 1922 loan: $16 million of 30-year bonds sold to the National City Company, out of a $40 million authorisation. American officials collected Haiti's customs until 1947.",
+     "fr": "L'or part sur la canonnière Machias, à la demande des dirigeants de la banque. L'emprunt de 1922 : 16 millions de dollars d'obligations à 30 ans vendues à la National City Company, sur 40 millions autorisés. Des fonctionnaires américains perçoivent les douanes d'Haïti jusqu'en 1947.",
+     "ht": "Lò a pati sou kannonnyè Machias la, sou demann dirijan bank lan. Prè 1922 la: 16 milyon dola obligasyon 30 an yo vann bay National City Company, sou 40 milyon yo te otorize. Fonksyonè ameriken te kolekte ladwàn Ayiti jiska 1947."
+    }
+   ],
+   "src": [
+    "bnf",
+    "nytcic",
+    "stoskopf",
+    "frus1914",
+    "us1915",
+    "frus1922",
+    "frus1947"
+   ],
+   "archive": [
+    "banque-nationale-haiti-leger-1907",
+    "uss-machias-1901",
+    "marines-port-au-prince-artillery-c1917"
+   ],
+   "credit": {
+    "en": "Image: the Banque Nationale d'Haïti, Port-au-Prince, photograph published in 1907 (J. N. Léger).",
+    "fr": "Image : la Banque nationale d'Haïti, Port-au-Prince, photographie publiée en 1907 (J. N. Léger).",
+    "ht": "Imaj: Bank nasyonal Ayiti, Pòtoprens, foto pibliye an 1907 (J. N. Léger)."
+   },
+   "disputed": [
+    2
+   ]
+  },
+  {
+   "art": "debt-08-today",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "2003 – 2026",
+    "fr": "2003 – 2026",
+    "ht": "2003 – 2026"
+   },
+   "place": {
+    "en": "Port-au-Prince · Paris",
+    "fr": "Port-au-Prince · Paris",
+    "ht": "Pòtoprens · Pari"
+   },
+   "title": {
+    "en": "What is owed?",
+    "fr": "Que doit-on ?",
+    "ht": "Kisa yo dwe?"
+   },
+   "lines": [
+    {
+     "en": "On 7 April 2003 President Jean-Bertrand Aristide asks France to repay $21,685,135,571.48. France rejects the claim. He is overthrown in February 2004.",
+     "fr": "Le 7 avril 2003, le président Jean-Bertrand Aristide demande à la France de rembourser 21 685 135 571,48 dollars. La France rejette la demande. Il est renversé en février 2004.",
+     "ht": "7 avril 2003, prezidan Jan-Bètran Aristid mande Lafrans remèt 21 685 135 571,48 dola. Lafrans rejte demann lan. Yo ranvèse l an fevriye 2004."
+    },
+    {
+     "en": "In 2022 The New York Times estimates that the debt cost Haiti's economy between $21 billion and $115 billion in lost growth.",
+     "fr": "En 2022, le New York Times estime que la dette a coûté à l'économie haïtienne entre 21 et 115 milliards de dollars de croissance perdue.",
+     "ht": "An 2022, New York Times estime dèt la koute ekonomi Ayiti ant 21 e 115 milya dola nan kwasans li pèdi."
+    },
+    {
+     "en": "On 17 April 2025, two hundred years after the ordinance, President Macron speaks of “the unjust force of History” and sets up a joint commission of Haitian and French historians. Its report is expected in December 2026.",
+     "fr": "Le 17 avril 2025, deux cents ans après l'ordonnance, le président Macron parle de « la force injuste de l'Histoire » et crée une commission mixte d'historiens haïtiens et français. Son rapport est attendu pour décembre 2026.",
+     "ht": "17 avril 2025, desan an apre òdonans lan, prezidan Makwon pale de « fòs enjis Istwa a » epi li kreye yon komisyon istoryen ayisyen ak fransè ansanm. Yo tann rapò li an desanm 2026."
+    }
+   ],
+   "more": [
+    {
+     "en": "Aristide's figure is the sum paid, with 5% interest a year. Some, Aristide among them, link his overthrow to the claim; that link is contested.",
+     "fr": "Le chiffre d'Aristide correspond aux sommes payées, avec 5 % d'intérêt par an. Certains, dont Aristide, lient son renversement à cette demande ; ce lien est contesté.",
+     "ht": "Chif Aristid la se sòm ki te peye yo, ak 5 % enterè chak ane. Gen moun, Aristid ladan yo, ki fè lyen ant ranvèsman l ak demann sa a; lòt moun pa dakò ak lyen sa a."
+    },
+    {
+     "en": "The Times' figures are not sums paid. They model what the money would have produced had it stayed in Haiti: growing at Haiti's own historical rate ($21 billion) or like its neighbours ($115 billion). Fifteen economists and historians reviewed the method.",
+     "fr": "Les chiffres du Times ne sont pas des sommes payées. Ils modélisent ce que l'argent aurait produit s'il était resté en Haïti : au rythme historique de la croissance haïtienne (21 milliards) ou à celui de ses voisins (115 milliards). Quinze économistes et historiens ont relu la méthode.",
+     "ht": "Chif Times yo se pa sòm ki te peye. Yo kalkile sa lajan an ta pwodui si l te rete Ayiti: si l te grandi menm jan ak Ayiti nan listwa (21 milya) oswa menm jan ak vwazen l yo (115 milya). Kenz ekonomis ak istoryen revize metòd la."
+    },
+    {
+     "en": "The commission is co-chaired by Yves Saint-Geours and the Haitian historian Gusti-Klara Gaillard Pourchet, whose work this capsule draws on. It was installed on 5 December 2025; France has said no interim report will be published.",
+     "fr": "La commission est coprésidée par Yves Saint-Geours et l'historienne haïtienne Gusti-Klara Gaillard Pourchet, dont les travaux nourrissent cette capsule. Installée le 5 décembre 2025, elle ne publiera pas de rapport d'étape, selon le gouvernement français.",
+     "ht": "Se Yves Saint-Geours ak istoryen ayisyen Gusti-Klara Gaillard Pourchet, ki gen travay li nan kapsil sa a, ki prezide komisyon an ansanm. Yo enstale l 5 desanm 2025; gouvènman fransè a di p ap gen rapò pwovizwa."
+    }
+   ],
+   "src": [
+    "nouvelliste",
+    "nytaristide",
+    "nytmethod",
+    "elysee",
+    "an2026"
+   ],
+   "disputed": [
+    5
+   ]
+  }
+ ],
+ "ledger": {
+  "after": 4,
+  "date": {
+   "en": "1825–1947",
+   "fr": "1825–1947",
+   "ht": "1825–1947"
+  },
+  "title": {
+   "en": "The ledger, year by year",
+   "fr": "Le registre, année par année",
+   "ht": "Rejis la, ane pa ane"
+  },
+  "lead": {
+   "en": "Every payment Haiti made on the double debt, as rebuilt by The New York Times from French archives. Drag across the page or press play; the marks along the foot are dated events.",
+   "fr": "Chaque paiement d'Haïti sur la double dette, reconstitué par le New York Times à partir des archives françaises. Glissez sur la page ou lancez la lecture ; les repères en bas sont des événements datés.",
+   "ht": "Chak peman Ayiti fè sou doub dèt la, jan New York Times rekonstitye yo nan achiv fransè yo. Glise sou paj la oswa peze jwe; mak ki anba yo se evènman ki gen dat."
+  },
+  "credit": {
+   "en": "Figures: The New York Times, “Historical data on Haiti's debt” (github.com/nytimes/haiti-debt, 2022), used under its non-commercial licence. GDP estimates: Henochsberg (2016); exchange rates: Bulmer-Thomas; both via the Times.",
+   "fr": "Chiffres : The New York Times, « Historical data on Haiti's debt » (github.com/nytimes/haiti-debt, 2022), utilisés selon sa licence non commerciale. PIB : Henochsberg (2016) ; taux de change : Bulmer-Thomas ; tous deux via le Times.",
+   "ht": "Chif yo: The New York Times, « Historical data on Haiti's debt » (github.com/nytimes/haiti-debt, 2022), nou itilize yo dapre lisans ki pa komèsyal li a. PIB: Henochsberg (2016); to chanj: Bulmer-Thomas; toude atravè Times la."
+  },
+  "method": {
+   "en": "“Still owed” is the Times' remaining balance of the indemnity and the 1825 loan after each year's payments, not counting future interest. Payments are in francs of the time; the dollar values convert them at the period's exchange rate and adjust for US inflation to 2021. Some years (1831–1838, 1855–1865) are averages the Times computed from lump sums. The share of GDP is our own division of each year's payment by Henochsberg's broad GDP estimate: an order of magnitude, not a precise figure. After 1888 the data set stops: the second debt is shown by dated events only.",
+   "fr": "« Reste dû » est le solde calculé par le Times de l'indemnité et de l'emprunt de 1825 après les paiements de l'année, sans les intérêts futurs. Les paiements sont en francs de l'époque ; les valeurs en dollars les convertissent au taux de change de l'année, corrigés de l'inflation américaine jusqu'en 2021. Certaines années (1831–1838, 1855–1865) sont des moyennes calculées par le Times à partir de versements globaux. La part du PIB est notre propre division du paiement annuel par l'estimation large du PIB d'Henochsberg : un ordre de grandeur, pas un chiffre précis. Après 1888, les données s'arrêtent : la seconde dette n'est montrée que par des événements datés.",
+   "ht": "« Sa ki rete pou peye » se balans Times la kalkile pou endemnite a ak prè 1825 la apre peman chak ane, san enterè ki pral vini yo. Peman yo an fran epòk la; valè an dola yo konvèti yo ak to chanj ane a epi yo korije enflasyon ameriken jiska 2021. Kèk ane (1831–1838, 1855–1865) se mwayèn Times la kalkile apati gwo vèsman. Pati nan PIB la se pwòp divizyon pa nou: peman ane a divize pa estimasyon laj PIB Henochsberg la: yon lòd grandè, se pa yon chif egzat. Apre 1888, done yo kanpe: dezyèm dèt la parèt sèlman ak evènman ki gen dat."
+  },
+  "src": [
+   "nytdata",
+   "henochsberg"
+  ],
+  "notes": [
+   {
+    "year": 1826,
+    "label": {
+     "en": "First instalment: 5.3 million francs, paid with the borrowed money. It is about a tenth of Haiti's estimated GDP that year.",
+     "fr": "Première annuité : 5,3 millions de francs, payés avec l'argent emprunté. Environ un dixième du PIB estimé d'Haïti cette année-là.",
+     "ht": "Premye vèsman: 5,3 milyon fran, yo peye l ak lajan yo te prete a. Anviwon yon dizyèm PIB Ayiti an estimasyon ane sa a."
+    },
+    "src": [
+     "nytdata",
+     "henochsberg"
+    ]
+   },
+   {
+    "year": 1827,
+    "to": 1830,
+    "label": {
+     "en": "Haiti cannot pay. France threatens war. In 1828 the banker Laffitte advances money on the loan, backed by a French government guarantee.",
+     "fr": "Haïti ne peut pas payer. La France menace de guerre. En 1828, le banquier Laffitte avance des fonds sur l'emprunt, garanti par l'État français.",
+     "ht": "Ayiti pa ka peye. Lafrans menase fè lagè. An 1828, bankye Laffitte avanse lajan sou prè a, ak garanti Leta fransè."
+    },
+    "src": [
+     "nytdata"
+    ]
+   },
+   {
+    "year": 1838,
+    "label": {
+     "en": "The treaties of 12 February: unconditional recognition, the indemnity cut to 90 million.",
+     "fr": "Les traités du 12 février : reconnaissance sans condition, indemnité ramenée à 90 millions.",
+     "ht": "Trete 12 fevriye yo: rekonesans san kondisyon, endemnite a bese a 90 milyon."
+    },
+    "src": [
+     "bnf",
+     "nytdata"
+    ]
+   },
+   {
+    "year": 1843,
+    "label": {
+     "en": "Boyer is overthrown. Haiti defaults; the French consul threatens to seize ports.",
+     "fr": "Boyer est renversé. Haïti fait défaut ; le consul de France menace de saisir des ports.",
+     "ht": "Yo ranvèse Boyè. Ayiti pa peye; konsil Lafrans menase pran pò yo."
+    },
+    "src": [
+     "nytdata"
+    ]
+   },
+   {
+    "year": 1845,
+    "to": 1850,
+    "label": {
+     "en": "Payments stop almost entirely for six years.",
+     "fr": "Les paiements s'arrêtent presque entièrement pendant six ans.",
+     "ht": "Peman yo prèske kanpe nèt pandan sis an."
+    },
+    "src": [
+     "nytdata"
+    ]
+   },
+   {
+    "year": 1854,
+    "label": {
+     "en": "A new agreement: 800,000 francs a year on the 1825 loan.",
+     "fr": "Un nouvel accord : 800 000 francs par an sur l'emprunt de 1825.",
+     "ht": "Yon nouvo akò: 800 000 fran chak ane sou prè 1825 la."
+    },
+    "src": [
+     "nytdata"
+    ]
+   },
+   {
+    "year": 1870,
+    "label": {
+     "en": "December: the two debts are merged and late fees are added on arrears.",
+     "fr": "Décembre : les deux dettes sont fusionnées et des pénalités s'ajoutent sur les arriérés.",
+     "ht": "Desanm: yo mete de dèt yo ansanm epi yo ajoute penalite sou reta yo."
+    },
+    "src": [
+     "nytdata"
+    ]
+   },
+   {
+    "year": 1878,
+    "label": {
+     "en": "Last payment on the indemnity.",
+     "fr": "Dernier paiement sur l'indemnité.",
+     "ht": "Dènye peman sou endemnite a."
+    },
+    "src": [
+     "nytdata",
+     "bnf"
+    ]
+   },
+   {
+    "year": 1888,
+    "label": {
+     "en": "Last payment on the 1825 loan: the double debt is paid. Total: about 112 million francs.",
+     "fr": "Dernier paiement sur l'emprunt de 1825 : la double dette est payée. Total : environ 112 millions de francs.",
+     "ht": "Dènye peman sou prè 1825 la: doub dèt la fin peye. Total: anviwon 112 milyon fran."
+    },
+    "src": [
+     "nytdata"
+    ]
+   }
+  ],
+  "later": [
+   {
+    "year": 1875,
+    "to": 1877,
+    "label": {
+     "en": "A new loan is raised in Paris (36 million francs according to the Times; the bank behind it is disputed). It pays off the indemnity, and is itself repaid only in 1921–1922.",
+     "fr": "Un nouvel emprunt est levé à Paris (36 millions de francs selon le Times ; la banque qui le porte est discutée). Il solde l'indemnité, et n'est lui-même remboursé qu'en 1921–1922.",
+     "ht": "Yo pran yon nouvo prè nan Pari (36 milyon fran dapre Times la; gen diskisyon sou ki bank ki te dèyè l). Li fini peye endemnite a, epi yo fin peye l limenm sèlman an 1921–1922."
+    },
+    "src": [
+     "nytcic",
+     "stoskopf",
+     "bnf"
+    ]
+   },
+   {
+    "year": 1881,
+    "to": 1909,
+    "label": {
+     "en": "The Banque Nationale d'Haïti is founded in Paris. It holds the treasury and takes fees on government payments.",
+     "fr": "La Banque nationale d'Haïti est fondée à Paris. Elle tient le Trésor et prélève des commissions sur les paiements de l'État.",
+     "ht": "Yo fonde Bank nasyonal Ayiti nan Pari. Se li ki kenbe Trezò a epi li pran komisyon sou peman Leta."
+    },
+    "src": [
+     "nytcic",
+     "stoskopf"
+    ]
+   },
+   {
+    "year": 1910,
+    "to": 1913,
+    "label": {
+     "en": "The Banque Nationale de la République d'Haïti replaces it: Paris banks hold most of it, National City Bank of New York a minority stake.",
+     "fr": "La Banque nationale de la République d'Haïti la remplace : des banques parisiennes en détiennent l'essentiel, la National City Bank de New York une part minoritaire.",
+     "ht": "Bank nasyonal Repiblik Ayiti a ranplase l: bank Pari yo gen pi gwo pati a, National City Bank Nouyòk gen yon ti pati."
+    },
+    "src": [
+     "nytus"
+    ]
+   },
+   {
+    "year": 1914,
+    "label": {
+     "en": "17 December: US Marines carry $500,000 in gold from the bank to New York on the gunboat Machias.",
+     "fr": "17 décembre : des Marines américains emportent 500 000 dollars en or de la banque vers New York, sur la canonnière Machias.",
+     "ht": "17 desanm: Marin ameriken pote 500 000 dola an lò soti nan bank lan al Nouyòk, sou kannonnyè Machias la."
+    },
+    "src": [
+     "frus1914"
+    ]
+   },
+   {
+    "year": 1915,
+    "to": 1921,
+    "label": {
+     "en": "28 July: the United States occupies Haiti, until 1934. American officials take over the customs.",
+     "fr": "28 juillet : les États-Unis occupent Haïti, jusqu'en 1934. Des fonctionnaires américains prennent les douanes.",
+     "ht": "28 jiyè: Etazini okipe Ayiti, jiska 1934. Fonksyonè ameriken pran ladwàn."
+    },
+    "src": [
+     "us1915"
+    ]
+   },
+   {
+    "year": 1922,
+    "to": 1946,
+    "label": {
+     "en": "A $16 million loan sold in New York to the National City Company refinances Haiti's debts, the last French ones included.",
+     "fr": "Un emprunt de 16 millions de dollars vendu à New York à la National City Company refinance les dettes d'Haïti, dont les dernières dettes françaises.",
+     "ht": "Yon prè 16 milyon dola yo vann Nouyòk bay National City Company refinanse dèt Ayiti yo, ak dènye dèt fransè yo ladan."
+    },
+    "src": [
+     "frus1922",
+     "bnf"
+    ]
+   },
+   {
+    "year": 1947,
+    "label": {
+     "en": "The 1922 bonds are paid off and American control of Haiti's finances ends.",
+     "fr": "Les obligations de 1922 sont soldées et le contrôle américain sur les finances d'Haïti prend fin.",
+     "ht": "Yo fin peye obligasyon 1922 yo epi kontwòl ameriken sou finans Ayiti fini."
+    },
+    "src": [
+     "frus1947",
+     "fiu"
+    ]
+   }
+  ]
+ },
+ "disputed": [
+  {
+   "claim": {
+    "en": "How much did Haiti pay?",
+    "fr": "Combien Haïti a-t-elle payé ?",
+    "ht": "Konbyen Ayiti peye?"
+   },
+   "note": {
+    "en": "On the double debt alone, about 112 million francs from 1826 to 1888, some $560 million in 2021 dollars (NYT data). Aristide's $21.7 billion (2003) adds 5% interest a year to the sums paid; the Times' $21–115 billion is lost growth, not money paid. The three figures answer different questions.",
+    "fr": "Sur la seule double dette, environ 112 millions de francs de 1826 à 1888, quelque 560 millions de dollars de 2021 (données du NYT). Les 21,7 milliards d'Aristide (2003) ajoutent 5 % d'intérêt par an aux sommes payées ; les 21 à 115 milliards du Times sont une croissance perdue, pas de l'argent versé. Les trois chiffres répondent à des questions différentes.",
+    "ht": "Sou doub dèt la sèlman, anviwon 112 milyon fran soti 1826 rive 1888, anviwon 560 milyon dola 2021 (done NYT). 21,7 milya Aristid la (2003) ajoute 5 % enterè chak ane sou sòm ki te peye yo; 21 a 115 milya Times la se kwasans ki pèdi, se pa lajan ki te peye. Twa chif yo reponn twa kesyon diferan."
+   }
+  },
+  {
+   "claim": {
+    "en": "When did the debt end?",
+    "fr": "Quand la dette a-t-elle pris fin ?",
+    "ht": "Ki lè dèt la fini?"
+   },
+   "note": {
+    "en": "It depends on what is counted: 1878 for the indemnity, 1888 for the 1825 loan (acknowledged in 1893), 1921–1922 for the 1875 loan that helped pay it, 1947 for the American loan of 1922 that refinanced the rest. Some sources say 1952.",
+    "fr": "Cela dépend de ce que l'on compte : 1878 pour l'indemnité, 1888 pour l'emprunt de 1825 (reconnu en 1893), 1921–1922 pour l'emprunt de 1875 qui a aidé à la payer, 1947 pour l'emprunt américain de 1922 qui a refinancé le reste. Certaines sources disent 1952.",
+    "ht": "Sa depann de sa w ap konte: 1878 pou endemnite a, 1888 pou prè 1825 la (yo rekonèt sa an 1893), 1921–1922 pou prè 1875 la ki te ede peye l, 1947 pou prè ameriken 1922 la ki te refinanse rès la. Gen sous ki di 1952."
+   }
+  },
+  {
+   "claim": {
+    "en": "The role of the bank CIC",
+    "fr": "Le rôle du CIC",
+    "ht": "Wòl bank CIC la"
+   },
+   "note": {
+    "en": "The New York Times (2022) says CIC organised the 1875 loan and controlled the Banque Nationale d'Haïti. The historian Nicolas Stoskopf (2023) answers that CIC signed none of Haiti's 19th-century Paris loans, that its 1875 issue was cancelled, and that it held only 4.6% of the bank's capital.",
+    "fr": "Le New York Times (2022) affirme que le CIC a organisé l'emprunt de 1875 et contrôlé la Banque nationale d'Haïti. L'historien Nicolas Stoskopf (2023) répond que le CIC n'a signé aucun des emprunts haïtiens à Paris au XIXe siècle, que son émission de 1875 a été annulée, et qu'il ne détenait que 4,6 % du capital de la banque.",
+    "ht": "New York Times (2022) di CIC te òganize prè 1875 la epi li te kontwole Bank nasyonal Ayiti. Istoryen Nicolas Stoskopf (2023) reponn CIC pa t siyen okenn prè ayisyen nan Pari nan 19yèm syèk la, yo te anile emisyon 1875 li a, epi li te gen sèlman 4,6 % kapital bank lan."
+   }
+  },
+  {
+   "claim": {
+    "en": "“Granted” or “recognised”?",
+    "fr": "« Concédée » ou « reconnue » ?",
+    "ht": "« Bay » oswa « rekonèt »?"
+   },
+   "note": {
+    "en": "Haiti declared its independence on 1 January 1804. The 1825 ordinance “concedes” it to the residents of a former colony, on conditions; France only recognised Haiti unconditionally in 1838.",
+    "fr": "Haïti a proclamé son indépendance le 1er janvier 1804. L'ordonnance de 1825 la « concède » aux habitants d'une ancienne colonie, sous conditions ; la France ne reconnaît Haïti sans condition qu'en 1838.",
+    "ht": "Ayiti pwoklame endepandans li 1ye janvye 1804. Òdonans 1825 la « konsede » l bay abitan yon ansyen koloni, ak kondisyon; Lafrans rekonèt Ayiti san kondisyon sèlman an 1838."
+   }
+  },
+  {
+   "claim": {
+    "en": "How big was the squadron?",
+    "fr": "Quelle était la taille de l'escadre ?",
+    "ht": "Ki gwosè eskad la te genyen?"
+   },
+   "note": {
+    "en": "14 vessels; 500 cannon according to the BnF, 528 according to Blancpain.",
+    "fr": "14 bâtiments ; 500 canons selon la BnF, 528 selon Blancpain.",
+    "ht": "14 bato; 500 kanon dapre BnF, 528 dapre Blancpain."
+   }
+  },
+  {
+   "claim": {
+    "en": "Who told this story first?",
+    "fr": "Qui a raconté cette histoire le premier ?",
+    "ht": "Kiyès ki te rakonte istwa sa a anvan?"
+   },
+   "note": {
+    "en": "Haitian writers from the 19th century on (Beaubrun Ardouin, Frédéric Marcelin in 1897), then historians such as Benoît Joachim, François Blancpain, Jean-François Brière, Gusti-Klara Gaillard-Pourchet, Frédérique Beauvois and Marlene Daut. The New York Times series of 2022 added a year-by-year accounting from the archives, and was criticised for crediting earlier scholarship too little. This capsule cites both.",
+    "fr": "Des auteurs haïtiens dès le XIXe siècle (Beaubrun Ardouin, Frédéric Marcelin en 1897), puis des historiens comme Benoît Joachim, François Blancpain, Jean-François Brière, Gusti-Klara Gaillard-Pourchet, Frédérique Beauvois et Marlene Daut. La série du New York Times (2022) a ajouté un décompte année par année tiré des archives, et a été critiquée pour avoir trop peu crédité les travaux antérieurs. Cette capsule cite les uns et les autres.",
+    "ht": "Ekriven ayisyen depi 19yèm syèk la (Beaubrun Ardouin, Frédéric Marcelin an 1897), apre sa istoryen tankou Benoît Joachim, François Blancpain, Jean-François Brière, Gusti-Klara Gaillard-Pourchet, Frédérique Beauvois ak Marlene Daut. Seri New York Times la (2022) ajoute yon kont ane pa ane yo pran nan achiv yo, epi yo kritike l paske li pa t bay ase kredi a travay ki te fèt anvan yo. Kapsil sa a site tout moun sa yo."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ordinance",
+   "short": "Ordinance of 1825",
+   "label": "Ordinance of Charles X, 17 April 1825 (text reproduced by the Fondation pour la mémoire de l'esclavage)",
+   "url": "https://memoire-esclavage.org/sites/default/files/2024-04/ordonnance%20charles%20X.pdf"
+  },
+  {
+   "id": "bnf",
+   "short": "Gaillard-Pourchet, BnF",
+   "label": "Gusti-Klara Gaillard-Pourchet, “Haiti's independence debt. The slave as a unit of account (1794–1922)”, Bibliothèque nationale de France, France–Amériques (2023)",
+   "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922"
+  },
+  {
+   "id": "bu",
+   "short": "Oosterlinck et al., 2022",
+   "label": "Kim Oosterlinck, Ugo Panizza, Mark Weidemaier, Mitu Gulati, “A Debt of Dishonor”, Boston University Law Review 102 (2022)",
+   "url": "https://www.bu.edu/bulawreview/files/2022/05/OOSTERLINCK-PANIZZA-WEIDEMAIER-GULATI.pdf"
+  },
+  {
+   "id": "nytdata",
+   "short": "NYT data, 2022",
+   "label": "The New York Times, “Historical data on Haiti's debt” (data set and method, 2022)",
+   "url": "https://github.com/nytimes/haiti-debt"
+  },
+  {
+   "id": "nyt",
+   "short": "NYT, 2022",
+   "label": "Catherine Porter, Constant Méheut, Matt Apuzzo, Selam Gebrekidan, “The Root of Haiti's Misery: Reparations to Enslavers”, The New York Times, 20 May 2022",
+   "url": "https://www.nytimes.com/2022/05/20/world/americas/haiti-history-colonized-france.html"
+  },
+  {
+   "id": "nytmethod",
+   "short": "NYT method",
+   "label": "The New York Times, “How We Calculated Haiti's Lost Billions” and bibliography of the series (2022)",
+   "url": "https://www.nytimes.com/2022/05/20/world/americas/haiti-bibliography.html"
+  },
+  {
+   "id": "nytcic",
+   "short": "NYT, 2022 (bank)",
+   "label": "The New York Times, “How a French Bank Captured Haiti”, 20 May 2022",
+   "url": "https://www.nytimes.com/2022/05/20/world/french-banks-haiti-cic.html"
+  },
+  {
+   "id": "nytus",
+   "short": "NYT, 2022 (Wall Street)",
+   "label": "The New York Times, “Invade Haiti, Wall Street Urged. The U.S. Obliged.”, 20 May 2022",
+   "url": "https://www.nytimes.com/2022/05/20/world/haiti-wall-street-us-banks.html"
+  },
+  {
+   "id": "nytaristide",
+   "short": "NYT, 2022 (Aristide)",
+   "label": "The New York Times, “Demanding Reparations, and Ending Up in Exile”, 20 May 2022",
+   "url": "https://www.nytimes.com/2022/05/20/world/americas/haiti-aristide-reparations-france.html"
+  },
+  {
+   "id": "stoskopf",
+   "short": "Stoskopf, 2023",
+   "label": "Nicolas Stoskopf, “Le CIC et Haïti (1875–1910)”, Histoire, économie & société 2023/3",
+   "url": "https://revues.armand-colin.com/histoire/histoire-economie-societe/histoire-economie-societe-32023/cic-haiti-1875-1910"
+  },
+  {
+   "id": "etats",
+   "short": "États détaillés",
+   "label": "État détaillé des liquidations opérées par la commission chargée de répartir l'indemnité attribuée aux anciens colons de Saint-Domingue (Paris, Imprimerie royale, 1828–1833): index of claimants transcribed by domingino.de",
+   "url": "https://www.domingino.de/stdomin/etat-det_introd_engl.html"
+  },
+  {
+   "id": "beauvois",
+   "short": "Beauvois, 2010",
+   "label": "Frédérique Beauvois, “Monnayer l'incalculable ? L'indemnité de Saint-Domingue, entre approximations et bricolage”, Revue historique 655 (2010)",
+   "url": "https://www.cairn.info/revue-historique-2010-3-page-609.htm"
+  },
+  {
+   "id": "briere",
+   "short": "Brière, 2006",
+   "label": "Jean-François Brière, “L'emprunt de 1825 dans la dette de l'indépendance haïtienne envers la France”, Journal of Haitian Studies 12/2 (2006)",
+   "url": "https://www.jstor.org/stable/41715332"
+  },
+  {
+   "id": "gaillard",
+   "short": "Gaillard",
+   "label": "Gusti-Klara Gaillard-Pourchet, “Haïti-France. Permanences, évolutions et incidences d'une pratique de relations inégales au XIXe siècle”, La Révolution française",
+   "url": "https://journals.openedition.org/lrf/2844"
+  },
+  {
+   "id": "blancpain",
+   "short": "Blancpain & Gainot",
+   "label": "François Blancpain and Bernard Gainot on the 1838 treaties, La Révolution française (2019)",
+   "url": "https://journals.openedition.org/lrf/2757"
+  },
+  {
+   "id": "henochsberg",
+   "short": "Henochsberg, 2016",
+   "label": "Simon Henochsberg, “Public Debt and Slavery: The Case of Haiti (1760–1915)”, master's thesis, Paris School of Economics (2016)",
+   "url": "http://piketty.pse.ens.fr/files/Henochsberg2016.pdf"
+  },
+  {
+   "id": "frus1914",
+   "short": "FRUS 1914",
+   "label": "Foreign Relations of the United States 1914, doc. 583: the Secretary of State to the Haitian Minister, 31 December 1914 (the $500,000 in gold)",
+   "url": "https://history.state.gov/historicaldocuments/frus1914/d583"
+  },
+  {
+   "id": "us1915",
+   "short": "US State Dept.",
+   "label": "US Department of State, Office of the Historian, “U.S. Invasion and Occupation of Haiti, 1915–34”",
+   "url": "https://history.state.gov/milestones/1914-1920/haiti"
+  },
+  {
+   "id": "frus1922",
+   "short": "FRUS 1922",
+   "label": "Foreign Relations of the United States 1922, vol. II, Haiti: the loan of 1922",
+   "url": "https://history.state.gov/historicaldocuments/frus1922v02/ch34"
+  },
+  {
+   "id": "frus1947",
+   "short": "FRUS 1947",
+   "label": "Foreign Relations of the United States 1947, vol. VIII, doc. 644 (end of the 1922 bonds and of US fiscal control)",
+   "url": "https://history.state.gov/historicaldocuments/frus1947v08/d644"
+  },
+  {
+   "id": "fiu",
+   "short": "FIU",
+   "label": "Florida International University, “Island Luminous”: the US receivership of Haiti's customs, to 1947",
+   "url": "https://islandluminous.fiu.edu/part07-slide12.html"
+  },
+  {
+   "id": "nouvelliste",
+   "short": "Le Nouvelliste",
+   "label": "Le Nouvelliste, “Aristide: the first voice demanding Haiti's restitution and reparations”",
+   "url": "https://lenouvelliste.com/en/article/255395/aristide-the-first-voice-demanding-haitis-restitution-and-reparations"
+  },
+  {
+   "id": "elysee",
+   "short": "Élysée, 2025",
+   "label": "Déclaration du Président de la République sur la relation entre la France et Haïti, 17 April 2025",
+   "url": "https://www.elysee.fr/emmanuel-macron/2025/04/17/declaration-du-president-de-la-republique-sur-la-relation-entre-la-france-et-haiti"
+  },
+  {
+   "id": "an2026",
+   "short": "Assemblée nationale, 2026",
+   "label": "Assemblée nationale, written question no. 16980 and the government's answer (15 September 2026) on the Franco-Haitian commission",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE16980"
+  },
+  {
+   "id": "daut",
+   "short": "Daut, 2020",
+   "label": "Marlene L. Daut, “When France extorted Haiti – the greatest heist in history”, The Conversation, 30 June 2020",
+   "url": "https://theconversation.com/when-france-extorted-haiti-the-greatest-heist-in-history-137949"
+  },
+  {
+   "id": "cjr",
+   "short": "CJR, 2022",
+   "label": "Columbia Journalism Review, “The Times, Haiti, and the treacherous bridge linking history and journalism” (2022), on the debate over credit to historians",
+   "url": "https://www.cjr.org/the_media_today/the-times-haiti-and-the-treacherous-bridge-linking-history-and-journalism.php"
+  }
+ ]
+}

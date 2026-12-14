@@ -1,0 +1,16 @@
+{
+  "id": "vertieres",
+  "years": "1803",
+  "from": 1803,
+  "to": 1804,
+ "chapter": "5",
+  "at": [-72.36, 19.73],
+  "title": { "en": "The Battle of Vertières", "fr": "La bataille de Vertières", "ht": "Batay Vètyè" },
+  "teaser": {
+    "en": "18 November 1803, outside Le Cap: the decisive battle of the war of independence, retraced step by step on the field.",
+    "fr": "18 novembre 1803, aux portes du Cap : la bataille décisive de la guerre de l'indépendance, retracée pas à pas sur le terrain.",
+    "ht": "18 novanm 1803, devan pòtay Okap: batay ki deside lagè endepandans lan, etap pa etap sou teren an."
+  },
+  "heroes": ["dessalines", "capois", "christophe", "rochambeau"],
+  "battle": { "chapter": "5", "intro": [6], "outro": [0, 1] }
+}

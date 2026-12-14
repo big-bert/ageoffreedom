@@ -1,0 +1,1827 @@
+{
+  "id": "5",
+  "heroes": [
+    "toussaint",
+    "dessalines",
+    "capois",
+    "sanite",
+    "mariejeanne",
+    "flon",
+    "christophe",
+    "petion",
+    "leclerc",
+    "rochambeau"
+  ],
+  "sources": [
+    {
+      "id": "madiou",
+      "label": "Thomas Madiou, « Capitulation du Cap (1803) », extract from Histoire d'Haïti (testimony of veterans collected in the 1840s)",
+      "url": "https://beta-omk.manioc.org/files/original/22107/BBX19098.pdf"
+    },
+    {
+      "id": "lacroix",
+      "label": "General Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 2 (1819)",
+      "url": "https://archive.org/download/mmoirespourser02lacr/mmoirespourser02lacr_djvu.txt"
+    },
+    {
+      "id": "bnf",
+      "label": "Bibliothèque nationale de France, “1802: the expedition to Saint-Domingue”",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/1802-expedition-saint-domingue-haiti-and-louisiana-purchase"
+    },
+    {
+      "id": "napoleon",
+      "label": "Fondation Napoléon, « L'expédition de Saint-Domingue : les opérations terrestres (février-juin 1802) »",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/articles/lexpedition-de-saint-domingue-les-operations-terrestres-fevrier-juin-1802"
+    },
+    {
+      "id": "sde",
+      "label": "Wikipedia, “Saint-Domingue expedition” (figures and their sources)",
+      "url": "https://en.wikipedia.org/wiki/Saint-Domingue_expedition"
+    },
+    {
+      "id": "sdefr",
+      "label": "Wikipédia, « Expédition de Saint-Domingue » (Auguste & Auguste; Gainot & Macé)",
+      "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_de_Saint-Domingue"
+    },
+    {
+      "id": "crete",
+      "label": "The Louverture Project, “Battle of Crête-à-Pierrot”",
+      "url": "https://thelouvertureproject.org/index.php?title=Battle_of_Cr%C3%AAte-%C3%A0-Pierrot"
+    },
+    {
+      "id": "toussaint",
+      "label": "Wikipedia, “Toussaint Louverture”",
+      "url": "https://en.wikipedia.org/wiki/Toussaint_Louverture"
+    },
+    {
+      "id": "law",
+      "label": "Wikipedia, “Law of 20 May 1802”",
+      "url": "https://en.wikipedia.org/wiki/Law_of_20_May_1802"
+    },
+    {
+      "id": "belair",
+      "label": "Wikipédia, « Sanité Belair » (after Madiou, Histoire d'Haïti, vol. 2, 1847)",
+      "url": "https://fr.wikipedia.org/wiki/Sanit%C3%A9_Belair"
+    },
+    {
+      "id": "rochambeau",
+      "label": "Wikipedia, “Donatien-Marie-Joseph de Vimeur, vicomte de Rochambeau” (after Philippe Girard, 2013)",
+      "url": "https://en.wikipedia.org/wiki/Donatien-Marie-Joseph_de_Vimeur,_vicomte_de_Rochambeau"
+    },
+    {
+      "id": "flag",
+      "label": "Nicole Willson, “Unmaking the tricolore: Catherine Flon, material testimony and occluded narratives of female-led resistance” (2019), quoting Philippe Girard, “Birth of a Nation” (2009)",
+      "url": "https://knowledge.lancashire.ac.uk/id/eprint/30592/1/30592%203.1%2520Willson%2520Article.pdf"
+    },
+    {
+      "id": "blockade",
+      "label": "Wikipedia, “Blockade of Saint-Domingue”",
+      "url": "https://en.wikipedia.org/wiki/Blockade_of_Saint-Domingue"
+    },
+    {
+      "id": "vertieres",
+      "label": "Wikipédia, « Bataille de Vertières » (French reports; Jean-Pierre Le Glaunec, L'armée indigène, 2014)",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verti%C3%A8res"
+    },
+    {
+      "id": "independence",
+      "label": "Wikipedia, “Haitian Declaration of Independence”",
+      "url": "https://en.wikipedia.org/wiki/Haitian_Declaration_of_Independence"
+    },
+    {
+      "id": "phelipeau",
+      "label": "René Phelipeau, « Plan de la plaine du Cap François en l'isle Saint Domingue » (1786), Library of Congress",
+      "url": "https://www.loc.gov/item/74690893/"
+    },
+    {
+      "id": "rainsford",
+      "label": "Marcus Rainsford, An Historical Account of the Black Empire of Hayti (London, 1805), plates; John Carter Brown Library",
+      "url": "https://archive.org/details/historicalaccoun00rain"
+    },
+    {
+      "id": "raffet",
+      "label": "Auguste Raffet, « Prise de la Crête-à-Pierrot », in Norvins, Histoire de Napoléon (1839)",
+      "url": "https://commons.wikimedia.org/wiki/File:Haitian_Revolution.jpg"
+    }
+  ],
+  "disputed": [
+    {
+      "claim": {
+        "en": "How many fought at Vertières?",
+        "fr": "Combien étaient-ils à Vertières ?",
+        "ht": "Konbyen moun ki te goumen Vètyè?"
+      },
+      "note": {
+        "en": "Madiou gives 27,000 for the Indigenous Army; French reports say 8,000 to 17,000. The French engaged 1,500 to 2,500 men. No figure is certain.",
+        "fr": "Madiou donne 27 000 hommes pour l'Armée indigène ; les rapports français parlent de 8 000 à 17 000. Les Français ont engagé 1 500 à 2 500 hommes. Aucun chiffre n'est certain.",
+        "ht": "Madyou bay 27 000 sòlda pou Lame endijèn nan; rapò fransè yo pale de 8 000 a 17 000. Fransè yo te angaje 1 500 a 2 500 sòlda. Pa gen okenn chif ki sèten."
+      }
+    },
+    {
+      "claim": {
+        "en": "Capois's charge and Rochambeau's compliment",
+        "fr": "La charge de Capois et le compliment de Rochambeau",
+        "ht": "Chaj Kapwa a ak konpliman Wochanbo a"
+      },
+      "note": {
+        "en": "The fallen horse, the hat, “En avant!” and the French salute come from Thomas Madiou, who questioned veterans about forty years later. French documents confirm the battle and its losses but do not mention the episode.",
+        "fr": "Le cheval abattu, le chapeau, « En avant ! » et le salut français viennent de Thomas Madiou, qui a interrogé des vétérans une quarantaine d'années plus tard. Les documents français confirment la bataille et ses pertes, mais ne mentionnent pas l'épisode.",
+        "ht": "Chwal ki tonbe a, chapo a, « En avant ! » ak salitasyon fransè a soti nan Toma Madyou, ki te kesyone ansyen sòlda anviwon karant an apre. Dokiman fransè yo konfime batay la ak pèt yo, men yo pa pale de epizòd sa a."
+      }
+    },
+    {
+      "claim": {
+        "en": "The flag of Arcahaie and Catherine Flon",
+        "fr": "Le drapeau de l'Arcahaie et Catherine Flon",
+        "ht": "Drapo Akayè a ak Katrin Flon"
+      },
+      "note": {
+        "en": "The generals' meeting of May 1803 and the blue-and-red flag are documented. The date of 18 May, the torn tricolour and the seamstress Catherine Flon belong to tradition: the historian Philippe Girard finds that archives support few of these details.",
+        "fr": "La réunion des généraux de mai 1803 et le drapeau bleu et rouge sont attestés. La date du 18 mai, le tricolore déchiré et la couturière Catherine Flon relèvent de la tradition : l'historien Philippe Girard constate que les archives confirment peu de ces détails.",
+        "ht": "Reyinyon jeneral yo an me 1803 ak drapo ble e wouj la gen prèv. Dat 18 me a, drapo twa koulè yo chire a ak koutiryèz Katrin Flon se tradisyon: istoryen Philippe Girard jwenn achiv yo konfime kèk grenn nan detay sa yo sèlman."
+      }
+    },
+    {
+      "claim": {
+        "en": "Was it yellow fever that beat the French?",
+        "fr": "Est-ce la fièvre jaune qui a vaincu les Français ?",
+        "ht": "Èske se lafyèv jòn ki bat Fransè yo?"
+      },
+      "note": {
+        "en": "The fever killed a large part of the army, perhaps most of it. But the historians Bernard Gainot and Mayeul Macé argue that its role has been overstated and that deaths in combat were high.",
+        "fr": "La fièvre a tué une grande partie de l'armée, peut-être la majorité. Mais les historiens Bernard Gainot et Mayeul Macé estiment que son rôle a été exagéré et que les morts au combat furent nombreux.",
+        "ht": "Lafyèv la touye yon gwo pati nan lame a, petèt pifò ladan l. Men istoryen Bernard Gainot ak Mayeul Macé di yo egzajere wòl li e anpil sòlda mouri nan konba."
+      }
+    },
+    {
+      "claim": {
+        "en": "Toussaint's “tree of liberty”",
+        "fr": "« L'arbre de la liberté » de Toussaint",
+        "ht": "« Pyebwa libète » Tousen an"
+      },
+      "note": {
+        "en": "The sentence was first printed in 1819 by General Pamphile de Lacroix, who says Toussaint spoke it aboard the Héros. It is second-hand, written seventeen years later.",
+        "fr": "La phrase a été imprimée pour la première fois en 1819 par le général Pamphile de Lacroix, selon qui Toussaint l'a prononcée à bord du Héros. C'est un témoignage indirect, écrit dix-sept ans plus tard.",
+        "ht": "Se jeneral Pamphile de Lacroix ki enprime fraz la premye fwa an 1819; li di Tousen te di l abò bato Héros la. Se yon temwayaj endirèk, ekri disetan apre."
+      }
+    },
+    {
+      "claim": {
+        "en": "Where exactly were the forts?",
+        "fr": "Où étaient exactement les forts ?",
+        "ht": "Ki kote egzak fò yo te ye?"
+      },
+      "note": {
+        "en": "No plan of the battle is known. Bréda is on the 1786 map of the plain and survives as a place name. Vertières and Champin are placed from Madiou's description and today's place names; the Charrier hill is placed from Madiou alone, and the site of Pierre-Michel is not known. The field shows the order of the positions along the road, not surveyed distances.",
+        "fr": "On ne connaît aucun plan de la bataille. Bréda figure sur la carte de la plaine de 1786 et subsiste comme nom de lieu. Vertières et Champin sont placés d'après la description de Madiou et les noms de lieux actuels ; la butte Charrier d'après Madiou seul, et l'emplacement de Pierre-Michel n'est pas connu. Le terrain montre l'ordre des positions le long de la route, pas des distances mesurées.",
+        "ht": "Yo pa konnen okenn plan batay la. Breda sou kat plèn nan ki fèt an 1786 e non an la toujou. Vètyè ak Chanpen plase dapre deskripsyon Madyou ak non kote yo jodi a; bit Charye a plase dapre Madyou sèlman, e yo pa konnen kote Pyè-Michèl te ye. Teren an montre lòd pozisyon yo sou wout la, se pa distans yo mezire."
+      }
+    }
+  ],
+  "intro": [
+    {
+      "art": "ch5-01-fleet",
+      "credit": {
+        "en": "Modern illustration, an artist's impression of the scene",
+        "fr": "Illustration moderne, une évocation de la scène",
+        "ht": "Ilistrasyon modèn, yon fason pou imajine sèn nan"
+      },
+      "archive": [
+        "leclerc-kinson-1804",
+        "map-saint-domingue-tardieu-1802"
+      ],
+      "motif": "fleet",
+      "mood": "dawn",
+      "date": {
+        "en": "February 1802",
+        "fr": "Février 1802",
+        "ht": "Fevriye 1802"
+      },
+      "place": {
+        "en": "Off Cap-Français",
+        "fr": "Au large du Cap-Français",
+        "ht": "Nan lanmè devan Okap"
+      },
+      "title": {
+        "en": "The fleet",
+        "fr": "La flotte",
+        "ht": "Flòt la"
+      },
+      "lines": [
+        {
+          "en": "Toussaint Louverture governs Saint-Domingue. Slavery was abolished here in 1793, and his constitution of 1801 says it is abolished for ever.",
+          "fr": "Toussaint Louverture gouverne Saint-Domingue. L'esclavage y a été aboli en 1793, et sa constitution de 1801 le déclare aboli à jamais.",
+          "ht": "Tousen Louvèti ap gouvène Sendomeng. Yo te aboli esklavaj isit la an 1793, epi konstitisyon li an 1801 di li aboli pou tout tan."
+        },
+        {
+          "en": "In Paris, Napoleon Bonaparte wants the colony back under his hand. He sends his brother-in-law, General Charles Leclerc. The fleet leaves Brest in December 1801 and appears off Cap-Français in the first days of February 1802.",
+          "fr": "À Paris, Napoléon Bonaparte veut reprendre la colonie en main. Il envoie son beau-frère, le général Charles Leclerc. La flotte quitte Brest en décembre 1801 et paraît devant le Cap-Français dans les premiers jours de février 1802.",
+          "ht": "Nan Pari, Napoleyon Bonapat vle reprann koloni an nan men l. Li voye bòfrè l, jeneral Chal Leklè. Flòt la kite Brès an desanm 1801 epi li parèt devan Okap nan premye jou fevriye 1802."
+        },
+        {
+          "en": "About 20,000 soldiers come in the first wave. With the reinforcements, more than 40,000 will be sent.",
+          "fr": "Environ 20 000 soldats arrivent dans la première vague. Avec les renforts, plus de 40 000 seront envoyés.",
+          "ht": "Anviwon 20 000 sòlda rive nan premye vag la. Ak ranfò yo, y ap voye plis pase 40 000."
+        }
+      ],
+      "src": [
+        "bnf",
+        "sde",
+        "sdefr"
+      ]
+    },
+    {
+      "art": "ch5-02-le-cap-burns",
+      "archive": [
+        "prise-du-cap-1802-naudet",
+        "rainsford-plan-cape-francois-1805",
+        "leclerc-arrete-reconstruction-cap-1802"
+      ],
+      "motif": "fire",
+      "mood": "fire",
+      "date": {
+        "en": "Night of 4–5 February 1802",
+        "fr": "Nuit du 4 au 5 février 1802",
+        "ht": "Nuit 4 pou 5 fevriye 1802"
+      },
+      "place": {
+        "en": "Cap-Français",
+        "fr": "Cap-Français",
+        "ht": "Okap"
+      },
+      "title": {
+        "en": "Le Cap in flames",
+        "fr": "Le Cap en flammes",
+        "ht": "Okap nan flanm"
+      },
+      "lines": [
+        {
+          "en": "General Henri Christophe commands the town. He refuses to let the French land without an order from Toussaint.",
+          "fr": "Le général Henri Christophe commande la ville. Il refuse de laisser débarquer les Français sans ordre de Toussaint.",
+          "ht": "Jeneral Anri Kristòf ap kòmande vil la. Li refize kite Fransè yo debake san lòd Tousen."
+        },
+        {
+          "en": "When they force their way in, he sets Le Cap on fire rather than hand it over. Toussaint and his generals fall back to the mountains. The war has begun.",
+          "fr": "Quand ils forcent le passage, il incendie Le Cap plutôt que de le livrer. Toussaint et ses généraux se replient dans les mornes. La guerre a commencé.",
+          "ht": "Lè yo fòse antre, li met dife nan Okap olye li renmèt li. Tousen ak jeneral li yo fè bak nan mòn yo. Lagè a kòmanse."
+        }
+      ],
+      "src": [
+        "sde",
+        "sdefr"
+      ],
+      "credit": {
+        "en": "“Prise du Cap Français”, print, Paris, 1802 · Bibliothèque nationale de France",
+        "fr": "« Prise du Cap Français », estampe, Paris, 1802 · Bibliothèque nationale de France",
+        "ht": "« Prise du Cap Français », gravi, Pari, 1802 · Bibliothèque nationale de France"
+      },
+      "hero": "christophe"
+    },
+    {
+      "art": "ch5-03-crete-a-pierrot",
+      "archive": [
+        "crete-a-pierrot-raffet-1839",
+        "crete-a-pierrot-plan-1802"
+      ],
+      "motif": "fort",
+      "mood": "dusk",
+      "date": {
+        "en": "4–24 March 1802",
+        "fr": "4-24 mars 1802",
+        "ht": "4-24 mas 1802"
+      },
+      "place": {
+        "en": "Crête-à-Pierrot, Artibonite",
+        "fr": "Crête-à-Pierrot, Artibonite",
+        "ht": "Lakrèt-a-Pyewo, Latibonit"
+      },
+      "title": {
+        "en": "The fort that would not fall",
+        "fr": "Le fort qui ne tombait pas",
+        "ht": "Fò ki pa t vle tonbe a"
+      },
+      "lines": [
+        {
+          "en": "A small fort above Petite-Rivière-de-l'Artibonite. Jean-Jacques Dessalines prepares its defence, then leaves to fight outside the walls. Louis Daure Lamartinière commands the last stand.",
+          "fr": "Un petit fort au-dessus de Petite-Rivière-de-l'Artibonite. Jean-Jacques Dessalines en prépare la défense, puis sort combattre hors des murs. Louis Daure Lamartinière commande la résistance finale.",
+          "ht": "Yon ti fò anlè Ti Rivyè Latibonit. Jan-Jak Desalin prepare defans li, apre sa li soti al goumen deyò mi yo. Lwi Dò Lamatinyè kòmande dènye rezistans lan."
+        },
+        {
+          "en": "For three weeks, between 1,000 and 1,500 defenders hold off more than 12,000 French soldiers, who lose over 1,500 men in their assaults.",
+          "fr": "Pendant trois semaines, entre 1 000 et 1 500 défenseurs tiennent tête à plus de 12 000 soldats français, qui perdent plus de 1 500 hommes dans leurs assauts.",
+          "ht": "Pandan twa semèn, ant 1 000 ak 1 500 defansè kenbe tèt ak plis pase 12 000 sòlda fransè, ki pèdi plis pase 1 500 gason nan atak yo."
+        },
+        {
+          "en": "On the night of 24 March the garrison cuts its way out through the French lines. General Pamphile de Lacroix, who fought against them, called it a remarkable feat of arms.",
+          "fr": "Dans la nuit du 24 mars, la garnison s'ouvre un passage à travers les lignes françaises. Le général Pamphile de Lacroix, qui les combattait, y a vu un remarquable fait d'armes.",
+          "ht": "Nan nuit 24 mas la, ganizon an louvri yon chemen nan mitan liy fransè yo. Jeneral Pamphile de Lacroix, ki t ap goumen kont yo, rele sa yon gwo aksyon militè."
+        },
+        {
+          "en": "Tradition, handed down by the historian Thomas Madiou, remembers Marie-Jeanne Lamartinière on the ramparts, carrying cartridges and firing beside the soldiers.",
+          "fr": "La tradition, transmise par l'historien Thomas Madiou, se souvient de Marie-Jeanne Lamartinière sur les remparts, portant les cartouches et faisant feu aux côtés des soldats.",
+          "ht": "Tradisyon an, jan istoryen Toma Madyou rakonte l, sonje Mari-Jàn Lamatinyè sou ranpa yo, k ap pote katouch epi k ap tire bò kote sòlda yo."
+        }
+      ],
+      "src": [
+        "lacroix",
+        "crete",
+        "napoleon"
+      ],
+      "credit": {
+        "en": "Auguste Raffet, 1839: drawn thirty-seven years after the siege",
+        "fr": "Auguste Raffet, 1839 : dessiné trente-sept ans après le siège",
+        "ht": "Auguste Raffet, 1839: desinen trannsèt an apre syèj la"
+      },
+      "hero": "dessalines"
+    },
+    {
+      "art": "ch5-04-fort-de-joux",
+      "archive": [
+        "toussaint-au-fort-de-joux-engraving",
+        "arrestation-toussaint-bordeaux-1802",
+        "joux-plan-1803",
+        "rainsford-toussaint-letter-facsimile-p1-1805"
+      ],
+      "motif": "cell",
+      "mood": "night",
+      "date": {
+        "en": "7 June 1802 – 7 April 1803",
+        "fr": "7 juin 1802 – 7 avril 1803",
+        "ht": "7 jen 1802 – 7 avril 1803"
+      },
+      "place": {
+        "en": "Gonaïves, then the Fort de Joux, France",
+        "fr": "Les Gonaïves, puis le fort de Joux, France",
+        "ht": "Gonayiv, apre sa Fò de Jou, Lafrans"
+      },
+      "title": {
+        "en": "The trunk and the roots",
+        "fr": "Le tronc et les racines",
+        "ht": "Twon an ak rasin yo"
+      },
+      "lines": [
+        {
+          "en": "By May 1802 Christophe, then Toussaint, have laid down their arms. On 7 June Toussaint is invited to a meeting by General Brunet, arrested, and put on a ship for France.",
+          "fr": "En mai 1802, Christophe, puis Toussaint, ont déposé les armes. Le 7 juin, Toussaint est invité à une rencontre par le général Brunet, arrêté, puis embarqué pour la France.",
+          "ht": "Nan mwa me 1802, Kristòf, apre sa Tousen, depoze zam. 7 jen, jeneral Brunet envite Tousen nan yon rankont, yo arete l, epi yo anbake l pou Lafrans."
+        },
+        {
+          "en": "Aboard the Héros he is reported to have said: “In overthrowing me, you have cut down in Saint-Domingue only the trunk of the tree of liberty of the blacks; it will grow back from the roots, because they are deep and many.”",
+          "fr": "À bord du Héros, il aurait dit : « En me renversant, on n'a abattu à Saint-Domingue que le tronc de l'arbre de la liberté des noirs ; il repoussera par les racines, parce qu'elles sont profondes et nombreuses. »",
+          "ht": "Abò bato Héros la, yo rapòte li te di: « Lè yo jete m, se sèlman twon pyebwa libète nwa yo yo koupe Sendomeng; l ap repouse nan rasin yo, paske yo fon e yo anpil. »"
+        },
+        {
+          "en": "He is locked in the Fort de Joux, in the cold of the Jura mountains. He dies there on 7 April 1803.",
+          "fr": "Il est enfermé au fort de Joux, dans le froid des montagnes du Jura. Il y meurt le 7 avril 1803.",
+          "ht": "Yo fèmen l nan Fò de Jou, nan fredi mòn Jura yo. Li mouri la 7 avril 1803."
+        }
+      ],
+      "src": [
+        "lacroix",
+        "toussaint"
+      ],
+      "credit": {
+        "en": "Wood engraving, 19th century: an imagined scene",
+        "fr": "Gravure sur bois, XIXe siècle : une scène imaginée",
+        "ht": "Gravi sou bwa, 19yèm syèk: yon sèn yo imajine"
+      },
+      "hero": "toussaint",
+      "disputed": [
+        4
+      ]
+    },
+    {
+      "art": "ch5-05-fever",
+      "archive": [
+        "suchodolski-legionaries-1854",
+        "loi-30-floreal-an-x-p1",
+        "gilbert-histoire-medicale-fievre-jaune-1803",
+        "rainsford-mode-of-exterminating-jcb-1805"
+      ],
+      "motif": "fever",
+      "mood": "storm",
+      "date": {
+        "en": "May – November 1802",
+        "fr": "Mai – novembre 1802",
+        "ht": "Me – novanm 1802"
+      },
+      "place": {
+        "en": "Saint-Domingue",
+        "fr": "Saint-Domingue",
+        "ht": "Sendomeng"
+      },
+      "title": {
+        "en": "Fever, terror, revolt",
+        "fr": "La fièvre, la terreur, la révolte",
+        "ht": "Lafyèv, laterè, revòlt"
+      },
+      "lines": [
+        {
+          "en": "In May 1802 France keeps slavery in the colonies where abolition was never applied and reopens the slave trade. That summer slavery is restored by force in Guadeloupe. When the news reaches Saint-Domingue, few doubt what the expedition has come to do.",
+          "fr": "En mai 1802, la France maintient l'esclavage dans les colonies où l'abolition n'avait jamais été appliquée et rouvre la traite. Cet été-là, l'esclavage est rétabli par la force en Guadeloupe. Quand la nouvelle atteint Saint-Domingue, peu de gens doutent de ce que l'expédition est venue faire.",
+          "ht": "An me 1802, Lafrans kenbe esklavaj nan koloni kote abolisyon an pa t janm aplike epi li relouvri lavant esklav. Ete sa a, yo remete esklavaj pa lafòs an Gwadloup. Lè nouvèl la rive Sendomeng, pa gen anpil moun ki doute sa ekspedisyon an vin fè."
+        },
+        {
+          "en": "Yellow fever is destroying the French army: about 15,000 dead in two months. On 5 October Sanité Bélair, an officer of Toussaint's army, and her husband Charles are executed at Le Cap.",
+          "fr": "La fièvre jaune décime l'armée française : environ 15 000 morts en deux mois. Le 5 octobre, Sanité Bélair, officier de l'armée de Toussaint, et son mari Charles sont exécutés au Cap.",
+          "ht": "Lafyèv jòn ap fini ak lame fransè a: anviwon 15 000 mò nan de mwa. 5 oktòb, yo egzekite Sanit Belè, ofisye nan lame Tousen an, ak mari l Chal, nan Okap."
+        },
+        {
+          "en": "On 13 October Alexandre Pétion turns his troops against the French. Before the month is out Clervaux, Christophe and Dessalines have joined the revolt.",
+          "fr": "Le 13 octobre, Alexandre Pétion retourne ses troupes contre les Français. Avant la fin du mois, Clervaux, Christophe et Dessalines ont rejoint la révolte.",
+          "ht": "13 oktòb, Aleksann Petyon vire twoup li yo kont Fransè yo. Anvan mwa a fini, Klèvo, Kristòf ak Desalin antre nan revòlt la."
+        },
+        {
+          "en": "Leclerc dies of the fever in the night of 1–2 November. General Rochambeau takes command and answers with terror: prisoners drowned in the bay of Le Cap, man-hunting dogs brought from Cuba.",
+          "fr": "Leclerc meurt de la fièvre dans la nuit du 1er au 2 novembre. Le général Rochambeau prend le commandement et répond par la terreur : prisonniers noyés dans la baie du Cap, chiens dressés à la chasse à l'homme amenés de Cuba.",
+          "ht": "Leklè mouri anba lafyèv la nan nuit 1ye pou 2 novanm. Jeneral Wochanbo pran kòmandman an epi li reponn ak laterè: prizonye yo neye nan bè Okap la, chen yo mennen soti Kiba pou chase moun."
+        }
+      ],
+      "src": [
+        "law",
+        "sde",
+        "belair",
+        "rochambeau"
+      ],
+      "credit": {
+        "en": "January Suchodolski, “Polish legionaries at San Domingo”, 1854 · National Museum in Warsaw",
+        "fr": "January Suchodolski, « Légionnaires polonais à Saint-Domingue », 1854 · Musée national de Varsovie",
+        "ht": "January Suchodolski, « Lejyonè polonè Sendomeng », 1854 · Mize nasyonal Vasovi"
+      },
+      "hero": "leclerc",
+      "disputed": [
+        3
+      ]
+    },
+    {
+      "art": "ch5-06-arcahaie",
+      "archive": [
+        "rainsford-frontispiece-1805"
+      ],
+      "motif": "flag",
+      "mood": "day",
+      "date": {
+        "en": "May 1803",
+        "fr": "Mai 1803",
+        "ht": "Me 1803"
+      },
+      "place": {
+        "en": "Arcahaie",
+        "fr": "L'Arcahaie",
+        "ht": "Akayè"
+      },
+      "title": {
+        "en": "One army, one flag",
+        "fr": "Une armée, un drapeau",
+        "ht": "Yon sèl lame, yon sèl drapo"
+      },
+      "lines": [
+        {
+          "en": "In May 1803 the generals meet at Arcahaie and place themselves under one commander: Jean-Jacques Dessalines. The Indigenous Army now fights as one.",
+          "fr": "En mai 1803, les généraux se réunissent à l'Arcahaie et se placent sous un seul chef : Jean-Jacques Dessalines. L'Armée indigène combat désormais unie.",
+          "ht": "An me 1803, jeneral yo reyini Akayè epi yo mete tèt yo anba yon sèl chèf: Jan-Jak Desalin. Depi lè sa a, Lame endijèn nan goumen ansanm."
+        },
+        {
+          "en": "It marches under a blue and red flag. Tradition says that on 18 May Dessalines tore the white from the French tricolour and that Catherine Flon sewed the two bands together. Archives confirm little of the story, but Haiti celebrates its flag every 18 May.",
+          "fr": "Elle marche sous un drapeau bleu et rouge. La tradition veut que, le 18 mai, Dessalines ait arraché le blanc du tricolore français et que Catherine Flon ait cousu les deux bandes. Les archives confirment peu ce récit, mais Haïti fête son drapeau chaque 18 mai.",
+          "ht": "Li mache anba yon drapo ble e wouj. Tradisyon an di 18 me Desalin rache blan an nan drapo fransè a epi Katrin Flon koud de bann yo ansanm. Achiv yo pa konfime anpil nan istwa sa a, men Ayiti fete drapo l chak 18 me."
+        },
+        {
+          "en": "That same month Britain goes back to war with France. From June British squadrons blockade Le Cap and the Môle. No more reinforcements will come.",
+          "fr": "Le même mois, l'Angleterre reprend la guerre contre la France. Dès juin, des escadres britanniques bloquent Le Cap et le Môle. Il n'y aura plus de renforts.",
+          "ht": "Menm mwa sa a, Angletè rekòmanse lagè ak Lafrans. Depi jen, eskad britanik bloke Okap ak Mòl la. P ap gen ranfò ankò."
+        }
+      ],
+      "src": [
+        "flag",
+        "blockade"
+      ],
+      "hero": "dessalines",
+      "disputed": [
+        2
+      ]
+    },
+    {
+      "art": "ch5-07-haut-du-cap",
+      "archive": [
+        "map-plaine-du-cap-phelipeau-1786-detail-cap-haut-du-cap"
+      ],
+      "motif": "march",
+      "mood": "dusk",
+      "date": {
+        "en": "November 1803",
+        "fr": "Novembre 1803",
+        "ht": "Novanm 1803"
+      },
+      "place": {
+        "en": "Haut-du-Cap",
+        "fr": "Haut-du-Cap",
+        "ht": "Odikap"
+      },
+      "title": {
+        "en": "The last stronghold",
+        "fr": "Le dernier bastion",
+        "ht": "Dènye fò a"
+      },
+      "lines": [
+        {
+          "en": "Through 1803 the French lose ground everywhere. By November Rochambeau is shut inside Cap-Français, with the British fleet at his back.",
+          "fr": "Tout au long de 1803, les Français reculent partout. En novembre, Rochambeau est enfermé dans le Cap-Français, la flotte britannique dans le dos.",
+          "ht": "Pandan tout ane 1803, Fransè yo ap pèdi teren toupatou. An novanm, Wochanbo fèmen anndan Okap, ak flòt britanik la nan do l."
+        },
+        {
+          "en": "The road into the town is guarded by a chain of forts: Bréda, Vertières, Champin, Pierre-Michel.",
+          "fr": "La route qui mène à la ville est gardée par une chaîne de forts : Bréda, Vertières, Champin, Pierre-Michel.",
+          "ht": "Wout ki antre nan vil la gen yon chenn fò k ap veye l: Breda, Vètyè, Chanpen, Pyè-Michèl."
+        },
+        {
+          "en": "At dawn on 18 November 1803, Dessalines attacks.",
+          "fr": "À l'aube du 18 novembre 1803, Dessalines attaque.",
+          "ht": "18 novanm 1803, depi douvanjou, Desalin atake."
+        }
+      ],
+      "src": [
+        "madiou",
+        "blockade"
+      ],
+      "hero": "rochambeau"
+    }
+  ],
+  "battle": {
+    "title": {
+      "en": "Battle of Vertières",
+      "fr": "Bataille de Vertières",
+      "ht": "Batay Vètyè"
+    },
+    "date": {
+      "en": "18 November 1803",
+      "fr": "18 novembre 1803",
+      "ht": "18 novanm 1803"
+    },
+    "place": {
+      "en": "Haut-du-Cap",
+      "fr": "Haut-du-Cap",
+      "ht": "Odikap"
+    },
+    "note": {
+      "en": "The account of the day follows Thomas Madiou, who questioned veterans in the 1840s. French documents confirm the battle, the numbers and the losses, but not every episode. We found no period drawing of these forts: their appearance is reconstructed from the kinds of works the French army built in the colony (timber blockhouses, earth batteries, fortified plantations). Uniforms follow Marcus Rainsford's eyewitness plate (1805) and Auguste Raffet's print of Crête-à-Pierrot (1839).",
+      "fr": "Le récit de la journée suit Thomas Madiou, qui a interrogé des vétérans dans les années 1840. Les documents français confirment la bataille, les effectifs et les pertes, mais pas chaque épisode. Nous n'avons trouvé aucun dessin d'époque de ces forts : leur aspect est reconstitué d'après les types d'ouvrages que l'armée française bâtissait dans la colonie (blockhaus en bois, batteries en terre, habitations fortifiées). Les uniformes suivent la planche de Marcus Rainsford, témoin oculaire (1805), et l'estampe de la Crête-à-Pierrot par Auguste Raffet (1839).",
+      "ht": "Istwa jounen an suiv Toma Madyou, ki te kesyone ansyen sòlda nan ane 1840 yo. Dokiman fransè yo konfime batay la, kantite sòlda yo ak pèt yo, men pa chak epizòd. Nou pa jwenn okenn desen epòk la ki montre fò sa yo: fòm yo rekonstitye dapre kalite travay lame fransè a te konn bati nan koloni an (blòkòs an bwa, batri an tè, bitasyon fòtifye). Inifòm yo suiv planch Marcus Rainsford, ki te wè ak je l (1805), ak gravi Lakrèt-a-Pyewo Auguste Raffet fè a (1839)."
+    },
+    "sides": [
+      {
+        "id": "ind",
+        "name": {
+          "en": "Indigenous Army",
+          "fr": "Armée indigène",
+          "ht": "Lame endijèn"
+        },
+        "commander": {
+          "en": "Jean-Jacques Dessalines, general-in-chief. With him: Capois, Clervaux, Gabart, Daut, Christophe, Romain, Vernet, Cangé",
+          "fr": "Jean-Jacques Dessalines, général en chef. Avec lui : Capois, Clervaux, Gabart, Daut, Christophe, Romain, Vernet, Cangé",
+          "ht": "Jan-Jak Desalin, jeneral an chèf. Avè l: Kapwa, Klèvo, Gaba, Do, Kristòf, Women, Vènè, Kanje"
+        },
+        "strength": {
+          "en": "27,000 according to Madiou; 8,000 to 17,000 according to French reports",
+          "fr": "27 000 selon Madiou ; 8 000 à 17 000 selon les rapports français",
+          "ht": "27 000 dapre Madyou; 8 000 a 17 000 dapre rapò fransè yo"
+        },
+        "losses": {
+          "en": "About 1,200 killed and 2,000 wounded (Madiou)",
+          "fr": "Environ 1 200 tués et 2 000 blessés (Madiou)",
+          "ht": "Anviwon 1 200 mò ak 2 000 blese (Madyou)"
+        }
+      },
+      {
+        "id": "fr",
+        "name": {
+          "en": "French army",
+          "fr": "Armée française",
+          "ht": "Lame fransè"
+        },
+        "commander": {
+          "en": "Donatien de Rochambeau, captain-general",
+          "fr": "Donatien de Rochambeau, capitaine général",
+          "ht": "Donasyen de Wochanbo, kapitèn jeneral"
+        },
+        "strength": {
+          "en": "1,500 to 2,500 engaged; 5,000 to 6,000 in the whole garrison of Le Cap (Madiou)",
+          "fr": "1 500 à 2 500 engagés ; 5 000 à 6 000 dans toute la garnison du Cap (Madiou)",
+          "ht": "1 500 a 2 500 nan konba a; 5 000 a 6 000 nan tout ganizon Okap la (Madyou)"
+        },
+        "losses": {
+          "en": "150 to 194 killed, about 300 wounded (French reports)",
+          "fr": "150 à 194 tués, environ 300 blessés (rapports français)",
+          "ht": "150 a 194 mò, anviwon 300 blese (rapò fransè)"
+        }
+      }
+    ],
+    "scene": {
+      "cols": 17,
+      "rows": 22,
+      "sea": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1.9,
+          7.5
+        ],
+        [
+          2.5,
+          4.4
+        ],
+        [
+          5,
+          2.5
+        ],
+        [
+          7.5,
+          0
+        ]
+      ],
+      "road": [
+        [
+          15.75,
+          20
+        ],
+        [
+          14.5,
+          17.75
+        ],
+        [
+          12.75,
+          15.5
+        ],
+        [
+          11.25,
+          13.5
+        ],
+        [
+          9.5,
+          11
+        ],
+        [
+          7.75,
+          9
+        ],
+        [
+          6.25,
+          7.25
+        ]
+      ],
+      "ravine": [
+        [
+          7,
+          21.25
+        ],
+        [
+          8.5,
+          18.25
+        ],
+        [
+          10,
+          15.75
+        ],
+        [
+          11.25,
+          13.5
+        ],
+        [
+          12.25,
+          10.75
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          15,
+          3
+        ]
+      ],
+      "fields": [
+        [
+          14,
+          16
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          11,
+          20
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          12,
+          21
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "woods": [
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          7,
+          20
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          2
+        ]
+      ]
+    },
+    "anchors": [
+      {
+        "id": "cap",
+        "gx": 5.25,
+        "gy": 6.25,
+        "kind": "town",
+        "side": "fr",
+        "hero": "rochambeau",
+        "name": {
+          "en": "Cap-Français",
+          "fr": "Cap-Français",
+          "ht": "Okap"
+        },
+        "text": {
+          "en": "The last French town in the north, burned in 1802 and partly rebuilt. The British squadron blockades its harbour. After independence it becomes Cap-Haïtien.",
+          "fr": "La dernière ville française du nord, incendiée en 1802 et en partie rebâtie. L'escadre britannique bloque son port. Après l'indépendance, elle devient le Cap-Haïtien.",
+          "ht": "Dènye vil fransè nan nò a, ki te boule an 1802 epi yo rebati yon pati ladan l. Eskad britanik la bloke pò li. Apre endepandans, li tounen Kap Ayisyen."
+        }
+      },
+      {
+        "id": "pierremichel",
+        "gx": 6.5,
+        "gy": 9.5,
+        "kind": "fort",
+        "height": 1.5,
+        "side": "fr",
+        "name": {
+          "en": "Fort Pierre-Michel",
+          "fr": "Fort Pierre-Michel",
+          "ht": "Fò Pyè-Michèl"
+        },
+        "text": {
+          "en": "Madiou says it stood on ground that overlooked all the other works and swept the main road. Its exact site is not known today. Its garrison slips back into Le Cap during the night.",
+          "fr": "Selon Madiou, il se dressait sur une hauteur qui dominait tous les autres ouvrages et balayait la grande route. Son emplacement exact n'est pas connu aujourd'hui. Sa garnison se replie dans Le Cap pendant la nuit.",
+          "ht": "Dapre Madyou, li te sou yon wotè ki domine tout lòt fò yo e ki kouvri gran wout la. Jodi a yo pa konnen kote egzak li te ye. Ganizon li antre nan Okap pandan nuit la."
+        },
+        "style": "stone"
+      },
+      {
+        "id": "champin",
+        "gx": 9.25,
+        "gy": 7,
+        "kind": "fort",
+        "height": 0.7,
+        "side": "fr",
+        "name": {
+          "en": "Fort Champin",
+          "fr": "Fort Champin",
+          "ht": "Fò Chanpen"
+        },
+        "text": {
+          "en": "On the flat between the road and the river, covering the gate of the town with Pierre-Michel. The French still hold it when the fighting stops.",
+          "fr": "Sur le plat entre la route et la rivière ; avec Pierre-Michel, il couvre la porte de la ville. Les Français le tiennent encore quand le combat cesse.",
+          "ht": "Sou plat ki ant wout la ak rivyè a; ansanm ak Pyè-Michèl, li kouvri pòtay vil la. Fransè yo toujou kenbe l lè konba a sispann."
+        },
+        "style": "earth"
+      },
+      {
+        "id": "vertieres",
+        "gx": 10,
+        "gy": 11.75,
+        "kind": "fort",
+        "height": 1,
+        "side": "fr",
+        "hero": "capois",
+        "name": {
+          "en": "Fort Vertières",
+          "fr": "Fort Vertières",
+          "ht": "Fò Vètyè"
+        },
+        "text": {
+          "en": "A small rise beside the road, with the Charrier ravine and its half-broken bridge at its foot: twelve guns, held by the 11th light infantry. Madiou writes the name “Verdière”. A 1786 map shows a hillock at this spot, a mile towards the town from Bréda.",
+          "fr": "Un mornet au bord de la route, avec à son pied la ravine Charrier et son petit pont à demi rompu : douze canons, tenus par la 11e légère. Madiou écrit « Verdière ». Une carte de 1786 montre une butte à cet endroit, à un mille de Bréda en allant vers la ville.",
+          "ht": "Yon ti mòn bò wout la, ak ravin Charye a ak ti pon mwatye kase a nan pye l: douz kanon, 11yèm lejè a ki kenbe l. Madyou ekri non an « Verdière ». Yon kat 1786 montre yon bit nan plas sa a, yon mil pi pre vil la pase Breda."
+        },
+        "style": "blockhouse"
+      },
+      {
+        "id": "charrier",
+        "gx": 7.75,
+        "gy": 14.5,
+        "kind": "hill",
+        "height": 2.1,
+        "name": {
+          "en": "Charrier hill",
+          "fr": "Butte Charrier",
+          "ht": "Bit Charye"
+        },
+        "text": {
+          "en": "The hill of the Charrier plantation looks down on Vertières, and the French have left it unfortified. Dessalines sees that whoever holds it holds the field.",
+          "fr": "La butte de l'habitation Charrier domine Vertières, et les Français ne l'ont pas fortifiée. Dessalines comprend que celui qui la tient tient le champ de bataille.",
+          "ht": "Bit bitasyon Charye a domine Vètyè, e Fransè yo pa t fòtifye l. Desalin konprann moun ki kenbe l la kenbe chan batay la."
+        }
+      },
+      {
+        "id": "bridge",
+        "gx": 11.25,
+        "gy": 13.5,
+        "kind": "bridge",
+        "name": {
+          "en": "The broken bridge",
+          "fr": "Le pont rompu",
+          "ht": "Pon kase a"
+        },
+        "text": {
+          "en": "A half-destroyed bridge over the ravine, directly under the guns of Vertières. It is the only way to the Charrier hill.",
+          "fr": "Un pont à demi détruit sur la ravine, directement sous les canons de Vertières. C'est le seul chemin vers la butte Charrier.",
+          "ht": "Yon pon mwatye kraze sou ravin nan, dirèkteman anba kanon Vètyè yo. Se sèl chemen pou rive sou bit Charye a."
+        }
+      },
+      {
+        "id": "breda",
+        "gx": 13.75,
+        "gy": 13.25,
+        "kind": "fort",
+        "height": 0.6,
+        "side": "fr",
+        "name": {
+          "en": "Fort Bréda",
+          "fr": "Fort Bréda",
+          "ht": "Fò Breda"
+        },
+        "text": {
+          "en": "Eight guns and 600 grenadiers on the Bréda plantation, a league from the town on a rise above the road. Toussaint Louverture was born here into slavery. The fort holds all day.",
+          "fr": "Huit canons et 600 grenadiers sur l'habitation Bréda, à une lieue de la ville, sur une hauteur qui commande la route. Toussaint Louverture y est né esclave. Le fort tient toute la journée.",
+          "ht": "Uit kanon ak 600 grenadye sou bitasyon Breda, yon lye lwen vil la, sou yon wotè ki kòmande wout la. Se la Tousen Louvèti te fèt nan esklavaj. Fò a kenbe tout jounen an."
+        },
+        "style": "plantation"
+      },
+      {
+        "id": "hq",
+        "gx": 15.5,
+        "gy": 19.6,
+        "kind": "camp",
+        "side": "ind",
+        "hero": "dessalines",
+        "name": {
+          "en": "Dessalines's headquarters",
+          "fr": "Quartier général de Dessalines",
+          "ht": "Katye jeneral Desalin"
+        },
+        "text": {
+          "en": "From here the general-in-chief directs the day and sends in his columns one after another.",
+          "fr": "D'ici, le général en chef dirige la journée et engage ses colonnes l'une après l'autre.",
+          "ht": "Se la jeneral an chèf la ap dirije jounen an epi l ap voye kolòn li yo youn apre lòt."
+        }
+      }
+    ],
+    "units": [
+      {
+        "id": "dess",
+        "side": "ind",
+        "kind": "hq",
+        "name": {
+          "en": "Dessalines",
+          "fr": "Dessalines",
+          "ht": "Desalin"
+        }
+      },
+      {
+        "id": "clerv",
+        "side": "ind",
+        "kind": "art",
+        "name": {
+          "en": "Clervaux",
+          "fr": "Clervaux",
+          "ht": "Klèvo"
+        }
+      },
+      {
+        "id": "capois",
+        "side": "ind",
+        "kind": "cav",
+        "name": {
+          "en": "Capois",
+          "fr": "Capois",
+          "ht": "Kapwa"
+        }
+      },
+      {
+        "id": "ninth",
+        "side": "ind",
+        "kind": "inf",
+        "name": {
+          "en": "9th demi-brigade",
+          "fr": "9e demi-brigade",
+          "ht": "9yèm demi-brigad"
+        }
+      },
+      {
+        "id": "gabart",
+        "side": "ind",
+        "kind": "inf",
+        "name": {
+          "en": "Gabart",
+          "fr": "Gabart",
+          "ht": "Gaba"
+        }
+      },
+      {
+        "id": "daut",
+        "side": "ind",
+        "kind": "inf",
+        "name": {
+          "en": "Daut",
+          "fr": "Daut",
+          "ht": "Do"
+        }
+      },
+      {
+        "id": "frbreda",
+        "side": "fr",
+        "kind": "art",
+        "name": {
+          "en": "Bréda garrison",
+          "fr": "Garnison de Bréda",
+          "ht": "Ganizon Breda"
+        }
+      },
+      {
+        "id": "frvert",
+        "side": "fr",
+        "kind": "art",
+        "name": {
+          "en": "11th light",
+          "fr": "11e légère",
+          "ht": "11yèm lejè"
+        }
+      },
+      {
+        "id": "frpm",
+        "side": "fr",
+        "kind": "inf",
+        "name": {
+          "en": "Pierre-Michel garrison",
+          "fr": "Garnison de Pierre-Michel",
+          "ht": "Ganizon Pyè-Michèl"
+        }
+      },
+      {
+        "id": "roch",
+        "side": "fr",
+        "kind": "hq",
+        "name": {
+          "en": "Rochambeau",
+          "fr": "Rochambeau",
+          "ht": "Wochanbo"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "date": {
+          "en": "18 November 1803, dawn",
+          "fr": "18 novembre 1803, à l'aube",
+          "ht": "18 novanm 1803, douvanjou"
+        },
+        "title": {
+          "en": "The guns open",
+          "fr": "Les canons ouvrent le feu",
+          "ht": "Kanon yo kòmanse tire"
+        },
+        "text": [
+          {
+            "en": "Clervaux's battery, set up close to Fort Bréda, opens fire. The fort's guns answer and soon knock it out.",
+            "fr": "La batterie de Clervaux, installée tout près du fort Bréda, ouvre le feu. Les canons du fort répondent et la démontent bientôt.",
+            "ht": "Batri Klèvo a, ki enstale toupre Fò Breda, kòmanse tire. Kanon fò a reponn epi yo demonte l byen vit."
+          },
+          {
+            "en": "On the other side of the town, Christophe and Romain take the d'Estaing position.",
+            "fr": "De l'autre côté de la ville, Christophe et Romain s'emparent de la position d'Estaing.",
+            "ht": "Lòt bò vil la, Kristòf ak Women pran pozisyon d'Estaing lan."
+          }
+        ],
+        "focus": "breda",
+        "fx": "smoke",
+        "src": [
+          "madiou"
+        ],
+        "units": {
+          "dess": {
+            "at": [
+              15,
+              20.5
+            ]
+          },
+          "clerv": {
+            "at": [
+              14.5,
+              15.75
+            ],
+            "state": "fire"
+          },
+          "capois": {
+            "at": [
+              12.3,
+              17
+            ]
+          },
+          "ninth": {
+            "at": [
+              13,
+              17.9
+            ]
+          },
+          "gabart": {
+            "at": [
+              10.6,
+              20.2
+            ]
+          },
+          "daut": {
+            "at": [
+              12.4,
+              20.9
+            ]
+          },
+          "frbreda": {
+            "at": [
+              14.12,
+              13.62
+            ],
+            "state": "fire"
+          },
+          "frvert": {
+            "at": [
+              10.38,
+              12.12
+            ]
+          },
+          "frpm": {
+            "at": [
+              6.2,
+              10.5
+            ]
+          },
+          "roch": {
+            "at": [
+              9.9,
+              9.4
+            ]
+          }
+        },
+        "disputed": [
+          0,
+          5
+        ]
+      },
+      {
+        "date": {
+          "en": "18 November 1803, morning",
+          "fr": "18 novembre 1803, le matin",
+          "ht": "18 novanm 1803, nan maten"
+        },
+        "title": {
+          "en": "“Take the hill”",
+          "fr": "« Prenez la butte »",
+          "ht": "« Pran bit la »"
+        },
+        "text": [
+          {
+            "en": "Dessalines orders Capois to seize the Charrier hill, which overlooks Vertières.",
+            "fr": "Dessalines ordonne à Capois de s'emparer de la butte Charrier, qui domine Vertières.",
+            "ht": "Desalin bay Kapwa lòd pou l pran bit Charye a, ki domine Vètyè."
+          },
+          {
+            "en": "There is one way up: a half-broken bridge over the ravine, right under the fort's battery. Capois leads the 9th demi-brigade towards it.",
+            "fr": "Il n'y a qu'un chemin : un pont à demi rompu sur la ravine, juste sous la batterie du fort. Capois y mène la 9e demi-brigade.",
+            "ht": "Gen yon sèl chemen: yon pon mwatye kase sou ravin nan, dirèkteman anba batri fò a. Kapwa mennen 9yèm demi-brigad la sou li."
+          }
+        ],
+        "focus": "charrier",
+        "src": [
+          "madiou"
+        ],
+        "units": {
+          "dess": {
+            "at": [
+              15,
+              20.5
+            ]
+          },
+          "clerv": {
+            "at": [
+              14.5,
+              15.75
+            ]
+          },
+          "capois": {
+            "at": [
+              12.25,
+              15
+            ],
+            "state": "advance"
+          },
+          "ninth": {
+            "at": [
+              12.88,
+              15.88
+            ],
+            "state": "advance"
+          },
+          "gabart": {
+            "at": [
+              10.6,
+              20.2
+            ]
+          },
+          "daut": {
+            "at": [
+              12.4,
+              20.9
+            ]
+          },
+          "frbreda": {
+            "at": [
+              14.12,
+              13.62
+            ],
+            "state": "fire"
+          },
+          "frvert": {
+            "at": [
+              10.38,
+              12.12
+            ],
+            "state": "fire"
+          },
+          "frpm": {
+            "at": [
+              6.2,
+              10.5
+            ]
+          },
+          "roch": {
+            "at": [
+              9.9,
+              9.4
+            ]
+          }
+        }
+      },
+      {
+        "date": {
+          "en": "18 November 1803, midday",
+          "fr": "18 novembre 1803, vers midi",
+          "ht": "18 novanm 1803, vè midi"
+        },
+        "title": {
+          "en": "“En avant! En avant!”",
+          "fr": "« En avant ! En avant ! »",
+          "ht": "« En avant ! En avant ! »"
+        },
+        "text": [
+          {
+            "en": "Charge after charge is thrown back at the bridge. In the last one a cannonball brings down Capois's horse. He gets up shouting “Forward! Forward!” A second shot carries off his plumed hat.",
+            "fr": "Charge après charge, l'assaut est repoussé au pont. À la dernière, un boulet abat le cheval de Capois. Il se relève en criant « En avant ! En avant ! » Un second coup emporte son chapeau à plumet.",
+            "ht": "Chaj apre chaj, yo repouse atak la sou pon an. Nan dènye a, yon boulèt kanon jete chwal Kapwa a atè. Li leve, l ap rele « Annavan! Annavan! » Yon dezyèm kou pote chapo plim li a ale."
+          },
+          {
+            "en": "Madiou tells what follows. Shouts of “Bravo!” rise from Rochambeau's guard, a drum rolls and the firing stops. A French horseman rides up: “Captain-General Rochambeau sends his admiration to the general officer who has just covered himself with so much glory.” Then the battle resumes.",
+            "fr": "Madiou raconte la suite. Des « Bravo ! » montent de la garde de Rochambeau, un roulement de tambour retentit, le feu cesse. Un cavalier français s'avance : « Le capitaine général Rochambeau envoie son admiration à l'officier général qui vient de se couvrir de tant de gloire. » Puis le combat reprend.",
+            "ht": "Madyou rakonte rès la. Gad Wochanbo a pran rele « Bravo! », yon tanbou woule, tire a sispann. Yon kavalye fransè vanse: « Kapitèn jeneral Wochanbo voye admirasyon li bay ofisye jeneral ki fèk kouvri tèt li ak tout glwa sa a. » Apre sa, batay la rekòmanse."
+          }
+        ],
+        "focus": "bridge",
+        "fx": "smoke",
+        "src": [
+          "madiou",
+          "vertieres"
+        ],
+        "units": {
+          "dess": {
+            "at": [
+              15,
+              20.5
+            ]
+          },
+          "clerv": {
+            "at": [
+              14.5,
+              15.75
+            ]
+          },
+          "capois": {
+            "at": [
+              11.62,
+              13.88
+            ],
+            "state": "charge"
+          },
+          "ninth": {
+            "at": [
+              12.25,
+              14.62
+            ],
+            "state": "charge"
+          },
+          "gabart": {
+            "at": [
+              11,
+              19
+            ],
+            "state": "advance"
+          },
+          "daut": {
+            "at": [
+              12.38,
+              19.5
+            ],
+            "state": "advance"
+          },
+          "frbreda": {
+            "at": [
+              14.12,
+              13.62
+            ],
+            "state": "fire"
+          },
+          "frvert": {
+            "at": [
+              10.38,
+              12.12
+            ],
+            "state": "fire"
+          },
+          "frpm": {
+            "at": [
+              6.2,
+              10.5
+            ]
+          },
+          "roch": {
+            "at": [
+              9.9,
+              9.4
+            ]
+          }
+        },
+        "disputed": [
+          1
+        ]
+      },
+      {
+        "date": {
+          "en": "18 November 1803, afternoon",
+          "fr": "18 novembre 1803, l'après-midi",
+          "ht": "18 novanm 1803, nan apremidi"
+        },
+        "title": {
+          "en": "Charrier is taken",
+          "fr": "La butte Charrier est prise",
+          "ht": "Yo pran bit Charye a"
+        },
+        "text": [
+          {
+            "en": "Gabart and Jean-Philippe Daut storm the Charrier hill. Clervaux brings up the 6th demi-brigade, and a cannon is hauled to the top.",
+            "fr": "Gabart et Jean-Philippe Daut emportent la butte Charrier. Clervaux amène la 6e demi-brigade en renfort, et un canon est hissé au sommet.",
+            "ht": "Gaba ak Jan-Filip Do pran bit Charye a daso. Klèvo mennen 6yèm demi-brigad la an ranfò, epi yo rale yon kanon monte sou tèt li."
+          },
+          {
+            "en": "From the height the Indigenous Army now fires down into Vertières.",
+            "fr": "Depuis la hauteur, l'Armée indigène tire désormais sur Vertières en contrebas.",
+            "ht": "Depi sou wotè a, Lame endijèn nan ap tire kounye a sou Vètyè ki anba."
+          }
+        ],
+        "focus": "charrier",
+        "fx": "smoke",
+        "src": [
+          "madiou"
+        ],
+        "units": {
+          "dess": {
+            "at": [
+              15,
+              20.5
+            ]
+          },
+          "clerv": {
+            "at": [
+              8.62,
+              15.38
+            ],
+            "state": "fire"
+          },
+          "capois": {
+            "at": [
+              11.88,
+              14.12
+            ]
+          },
+          "ninth": {
+            "at": [
+              12.5,
+              14.88
+            ]
+          },
+          "gabart": {
+            "at": [
+              7.38,
+              14.38
+            ],
+            "state": "advance"
+          },
+          "daut": {
+            "at": [
+              7.62,
+              15.5
+            ],
+            "state": "advance"
+          },
+          "frbreda": {
+            "at": [
+              14.12,
+              13.62
+            ],
+            "state": "fire"
+          },
+          "frvert": {
+            "at": [
+              10.38,
+              12.12
+            ],
+            "state": "fire"
+          },
+          "frpm": {
+            "at": [
+              6.2,
+              10.5
+            ]
+          },
+          "roch": {
+            "at": [
+              9.9,
+              9.4
+            ]
+          }
+        }
+      },
+      {
+        "date": {
+          "en": "18 November 1803, about 5 pm",
+          "fr": "18 novembre 1803, vers 17 h",
+          "ht": "18 novanm 1803, vè 5 è nan apremidi"
+        },
+        "title": {
+          "en": "The storm",
+          "fr": "L'orage",
+          "ht": "Loraj la"
+        },
+        "text": [
+          {
+            "en": "A thunderstorm breaks over the field. Violent rain soaks the powder and stops the firing until nightfall.",
+            "fr": "Un orage éclate sur le champ de bataille. Une pluie violente trempe la poudre et arrête le feu jusqu'à la nuit.",
+            "ht": "Yon loraj pete sou chan batay la. Yon gwo lapli mouye poud la epi li rete tire a jis lannuit rive."
+          }
+        ],
+        "fx": "rain",
+        "src": [
+          "madiou"
+        ],
+        "units": {
+          "dess": {
+            "at": [
+              15,
+              20.5
+            ]
+          },
+          "clerv": {
+            "at": [
+              8.62,
+              15.38
+            ]
+          },
+          "capois": {
+            "at": [
+              11.88,
+              14.12
+            ]
+          },
+          "ninth": {
+            "at": [
+              12.5,
+              14.88
+            ]
+          },
+          "gabart": {
+            "at": [
+              7.38,
+              14.38
+            ]
+          },
+          "daut": {
+            "at": [
+              7.62,
+              15.5
+            ]
+          },
+          "frbreda": {
+            "at": [
+              14.12,
+              13.62
+            ]
+          },
+          "frvert": {
+            "at": [
+              10.38,
+              12.12
+            ]
+          },
+          "frpm": {
+            "at": [
+              6.2,
+              10.5
+            ]
+          },
+          "roch": {
+            "at": [
+              8.6,
+              8.6
+            ],
+            "state": "retreat"
+          }
+        }
+      },
+      {
+        "date": {
+          "en": "Night of 18–19 November 1803",
+          "fr": "Nuit du 18 au 19 novembre 1803",
+          "ht": "Nuit 18 pou 19 novanm 1803"
+        },
+        "title": {
+          "en": "The fort is abandoned",
+          "fr": "Le fort est abandonné",
+          "ht": "Yo abandone fò a"
+        },
+        "text": [
+          {
+            "en": "In the dark the commander of Vertières sets fire to his fort and abandons it. The garrison of Pierre-Michel slips into the town. Bréda and Champin are still held, but the line is broken.",
+            "fr": "Dans l'obscurité, le commandant de Vertières incendie son fort et l'abandonne. La garnison de Pierre-Michel se glisse dans la ville. Bréda et Champin tiennent encore, mais la ligne est rompue.",
+            "ht": "Nan fènwa a, kòmandan Vètyè a mete dife nan fò li a epi li abandone l. Ganizon Pyè-Michèl la glise antre nan vil la. Breda ak Chanpen toujou kenbe, men liy lan kase."
+          },
+          {
+            "en": "At midnight a French officer comes to Dessalines to ask for an armistice.",
+            "fr": "À minuit, un officier français vient demander un armistice à Dessalines.",
+            "ht": "A minui, yon ofisye fransè vin mande Desalin yon amistis."
+          }
+        ],
+        "focus": "vertieres",
+        "fx": "night",
+        "src": [
+          "madiou"
+        ],
+        "units": {
+          "dess": {
+            "at": [
+              15,
+              20.5
+            ]
+          },
+          "clerv": {
+            "at": [
+              8.62,
+              15.38
+            ]
+          },
+          "capois": {
+            "at": [
+              10.75,
+              12.75
+            ],
+            "state": "advance"
+          },
+          "ninth": {
+            "at": [
+              11.5,
+              13.38
+            ],
+            "state": "advance"
+          },
+          "gabart": {
+            "at": [
+              7.38,
+              14.38
+            ]
+          },
+          "daut": {
+            "at": [
+              7.62,
+              15.5
+            ]
+          },
+          "frbreda": {
+            "at": [
+              14.12,
+              13.62
+            ]
+          },
+          "frvert": {
+            "at": [
+              6.75,
+              7.88
+            ],
+            "state": "retreat"
+          },
+          "frpm": {
+            "at": [
+              6.12,
+              7
+            ],
+            "state": "retreat"
+          },
+          "roch": {
+            "at": [
+              6.5,
+              6.5
+            ],
+            "state": "retreat"
+          }
+        },
+        "burn": "vertieres"
+      }
+    ],
+    "art": "vertieres"
+  },
+  "outro": [
+    {
+      "art": "ch5-08-capitulation",
+      "archive": [
+        "corsican-villainy-english-humanity-1804",
+        "rochambeau-fils"
+      ],
+      "motif": "fleet",
+      "mood": "day",
+      "date": {
+        "en": "19–30 November 1803",
+        "fr": "19-30 novembre 1803",
+        "ht": "19-30 novanm 1803"
+      },
+      "place": {
+        "en": "Cap-Français",
+        "fr": "Cap-Français",
+        "ht": "Okap"
+      },
+      "title": {
+        "en": "Ten days to leave",
+        "fr": "Dix jours pour partir",
+        "ht": "Dis jou pou yo pati"
+      },
+      "lines": [
+        {
+          "en": "On 19 November Rochambeau's envoy signs the capitulation with Dessalines: the French have ten days to hand over the town and its forts.",
+          "fr": "Le 19 novembre, l'envoyé de Rochambeau signe la capitulation avec Dessalines : les Français ont dix jours pour remettre la ville et ses forts.",
+          "ht": "19 novanm, anvwaye Wochanbo a siyen kapitilasyon an ak Desalin: Fransè yo gen dis jou pou yo renmèt vil la ak fò li yo."
+        },
+        {
+          "en": "On 29 November the Indigenous Army enters Le Cap. At dawn on the 30th the French squadron sails, and is captured by the British ships waiting offshore. The Môle Saint-Nicolas is evacuated in the night of 3–4 December.",
+          "fr": "Le 29 novembre, l'Armée indigène entre au Cap. À l'aube du 30, l'escadre française appareille et est capturée par les navires britanniques qui l'attendent au large. Le Môle Saint-Nicolas est évacué dans la nuit du 3 au 4 décembre.",
+          "ht": "29 novanm, Lame endijèn nan antre Okap. 30 novanm douvanjou, eskad fransè a leve lank epi bato britanik ki t ap tann li nan lanmè yo kaptire l. Yo evakye Mòl Sen Nikola nan nuit 3 pou 4 desanm."
+        },
+        {
+          "en": "Nobody counted the dead of these two years exactly. Estimates run to some 50,000 French soldiers and sailors, and between 80,000 and 150,000 people on the Haitian side.",
+          "fr": "Personne n'a compté exactement les morts de ces deux années. Les estimations vont jusqu'à quelque 50 000 soldats et marins français, et entre 80 000 et 150 000 personnes du côté haïtien.",
+          "ht": "Pèsonn pa t konte egzakteman moun ki mouri nan dezan sa yo. Estimasyon yo rive anviwon 50 000 sòlda ak maren fransè, epi ant 80 000 ak 150 000 moun bò kote ayisyen an."
+        }
+      ],
+      "src": [
+        "madiou",
+        "blockade",
+        "sde",
+        "sdefr"
+      ],
+      "hero": "rochambeau"
+    },
+    {
+      "art": "ch5-09-gonaives",
+      "archive": [
+        "declaration-independence-1804-broadside",
+        "serment-des-ancetres-lethiere-1822",
+        "dessalines-leipzig-1805"
+      ],
+      "motif": "dawn",
+      "mood": "dawn",
+      "date": {
+        "en": "1 January 1804",
+        "fr": "1er janvier 1804",
+        "ht": "1ye janvye 1804"
+      },
+      "place": {
+        "en": "Gonaïves",
+        "fr": "Les Gonaïves",
+        "ht": "Gonayiv"
+      },
+      "title": {
+        "en": "Haiti",
+        "fr": "Haïti",
+        "ht": "Ayiti"
+      },
+      "lines": [
+        {
+          "en": "On 1 January 1804, at Gonaïves, Dessalines proclaims independence. The act is written by his secretary, Louis Boisrond-Tonnerre.",
+          "fr": "Le 1er janvier 1804, aux Gonaïves, Dessalines proclame l'indépendance. L'acte est rédigé par son secrétaire, Louis Boisrond-Tonnerre.",
+          "ht": "1ye janvye 1804, Gonayiv, Desalin pwoklame endepandans lan. Se sekretè li, Lwi Bwawon-Tonè, ki ekri ak la."
+        },
+        {
+          "en": "The colony's name is dropped. The country takes back the name the Taíno gave the island: Haiti.",
+          "fr": "Le nom de la colonie est abandonné. Le pays reprend le nom que les Taïnos donnaient à l'île : Haïti.",
+          "ht": "Yo lage non koloni an. Peyi a reprann non Tayino yo te bay zile a: Ayiti."
+        },
+        {
+          "en": "It is the first state founded by people who freed themselves from slavery, and the second independent nation of the Americas.",
+          "fr": "C'est le premier État fondé par des hommes et des femmes qui se sont libérés eux-mêmes de l'esclavage, et la deuxième nation indépendante des Amériques.",
+          "ht": "Se premye Eta moun ki libere tèt yo anba esklavaj fonde, e se dezyèm nasyon endepandan nan Amerik yo."
+        }
+      ],
+      "src": [
+        "independence"
+      ],
+      "credit": {
+        "en": "Guillaume Guillon-Lethière, “Le Serment des ancêtres”, 1822: an allegory of Pétion and Dessalines",
+        "fr": "Guillaume Guillon-Lethière, « Le Serment des ancêtres », 1822 : allégorie de Pétion et Dessalines",
+        "ht": "Guillaume Guillon-Lethière, « Sèman zansèt yo », 1822: yon alegori Petyon ak Desalin"
+      },
+      "hero": "dessalines"
+    }
+  ]
+}

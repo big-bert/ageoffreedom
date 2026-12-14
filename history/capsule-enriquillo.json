@@ -1,0 +1,828 @@
+{
+  "id": "enriquillo",
+  "years": "1519–1535",
+  "from": 1519,
+  "to": 1535,
+  "chapter": "1",
+  "icon": "scales",
+  "title": {
+    "en": "Enriquillo",
+    "fr": "Enriquillo",
+    "ht": "Enriquillo"
+  },
+  "teaser": {
+    "en": "A cacique raised by friars takes his people into the Bahoruco and holds the mountains for thirteen years. The emperor writes to him as “Don Enrique”. The peace has a price, and others pay it.",
+    "fr": "Un cacique élevé par des frères emmène son peuple dans le Bahoruco et tient la montagne treize ans. L'empereur lui écrit en l'appelant « Don Enrique ». La paix a un prix, et d'autres le paient.",
+    "ht": "Yon kasik frè relijye leve mennen pèp li nan Bawouko epi li kenbe mòn yo pandan trèzan. Anperè a ekri l, li rele l « Don Enrique ». Lapè a gen yon pri, e se lòt moun ki peye l."
+  },
+  "heroes": [
+    "enriquillo",
+    "lascasas",
+    "barrionuevo"
+  ],
+  "slides": [
+    {
+      "art": "enr-01-verapaz",
+      "motif": "dawn",
+      "mood": "dawn",
+      "date": {
+        "en": "c. 1503–1519",
+        "fr": "v. 1503–1519",
+        "ht": "anviwon 1503–1519"
+      },
+      "place": {
+        "en": "Verapaz, in Xaragua",
+        "fr": "Verapaz, dans le Xaragua",
+        "ht": "Verapaz, nan Zaragwa"
+      },
+      "title": {
+        "en": "A cacique raised by the friars",
+        "fr": "Un cacique élevé par les frères",
+        "ht": "Yon kasik frè yo leve"
+      },
+      "lines": [
+        {
+          "en": "He is a child of the Taíno lords of Xaragua. Las Casas, who knew the island, writes that he was “criado, siendo niño, en el monasterio de Sant Francisco” at Verapaz, the Spanish town built where Xaragua stood. The friars teach him to read and write, and he speaks Castilian well.",
+          "fr": "C'est un enfant des seigneurs taïnos du Xaragua. Las Casas, qui a connu l'île, écrit qu'il fut « criado, siendo niño, en el monasterio de Sant Francisco » à Verapaz, la ville espagnole bâtie là où se tenait le Xaragua. Les frères lui apprennent à lire et à écrire, et il parle bien le castillan.",
+          "ht": "Se pitit chèf tayino Zaragwa yo. Las Casas, ki te konnen zile a, ekri li te « criado, siendo niño, en el monasterio de Sant Francisco » nan Verapaz, vil panyòl yo bati kote Zaragwa te ye a. Frè yo aprann li li ak ekri, e li pale kastiyan byen."
+        },
+        {
+          "en": "Years later he tells a friar what he knows of the Spaniards: they killed “á su padre, y abuelo, y á todos los señores” of the kingdom of Xaragua. That is the massacre ordered by Ovando.",
+          "fr": "Des années plus tard, il dit à un frère ce qu'il sait des Espagnols : ils ont tué « á su padre, y abuelo, y á todos los señores » du royaume de Xaragua. C'est le massacre ordonné par Ovando.",
+          "ht": "Plizyè ane apre, li di yon frè sa l konnen sou Panyòl yo: yo touye « á su padre, y abuelo, y á todos los señores » wayòm Zaragwa a. Se masak Ovando te bay lòd fè a."
+        },
+        {
+          "en": "The Spaniards who knew him as a boy call him Enriquillo, little Enrique. Las Casas describes the man: “alto y gentil hombre de cuerpo”, with the face “de hombre grave y severo”.",
+          "fr": "Les Espagnols qui l'ont connu enfant l'appellent Enriquillo, le petit Enrique. Las Casas décrit l'homme : « alto y gentil hombre de cuerpo », avec le visage « de hombre grave y severo ».",
+          "ht": "Panyòl ki te konnen l lè l te timoun rele l Enriquillo, ti Enrique. Las Casas dekri nonm lan: « alto y gentil hombre de cuerpo », ak figi « de hombre grave y severo »."
+        },
+        {
+          "en": "He is a Christian, married in church, and a cacique: he and his people are given in encomienda to a Spaniard of San Juan de la Maguana, and work for him part of each year. Their own land is the Bahoruco.",
+          "fr": "Il est chrétien, marié à l'église, et cacique : lui et les siens sont donnés en encomienda à un Espagnol de San Juan de la Maguana, pour qui ils travaillent une partie de l'année. Leur terre à eux est le Bahoruco.",
+          "ht": "Li se kretyen, li marye legliz, e li se kasik: yo bay li menm ak moun li yo an encomienda nan men yon Panyòl San Juan de la Maguana, e yo travay pou li yon pati nan chak ane. Tè pa yo, se Bawouko."
+        }
+      ],
+      "more": [
+        {
+          "en": "The name Guarocuya, and the family tree that makes him a great-nephew of Anacaona, come from later tradition and from Galván's novel; the historian Peña Batlle held that his Taíno name “no ha podido determinarse”. Balcácer gives his father's name, Magiocatex, with a “se dice”. Las Casas wrote these chapters decades after the events; they were printed only in 1875–1876.",
+          "fr": "Le nom de Guarocuya, et la généalogie qui fait de lui un petit-neveu d'Anacaona, viennent d'une tradition tardive et du roman de Galván ; l'historien Peña Batlle tenait que son nom taïno « no ha podido determinarse ». Balcácer donne le nom de son père, Magiocatex, avec un « se dice ». Las Casas a écrit ces chapitres des décennies après les faits ; ils n'ont été imprimés qu'en 1875–1876.",
+          "ht": "Non Guarocuya a, ak jeneyaloji ki fè l ti neve Anakaona, soti nan yon tradisyon ki vin pita ak nan woman Galván an; istoryen Peña Batlle te di non tayino li « no ha podido determinarse ». Balcácer bay non papa l, Magiocatex, ak yon « se dice ». Las Casas ekri chapit sa yo plizyè dizèn ane apre evènman yo; se sèlman an 1875–1876 yo enprime yo."
+        }
+      ],
+      "hero": "enriquillo",
+      "disputed": [
+        0
+      ],
+      "src": [
+        "lascasas",
+        "balcacer"
+      ]
+    },
+    {
+      "art": "enr-02-complaint",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "1519",
+        "fr": "1519",
+        "ht": "1519"
+      },
+      "place": {
+        "en": "San Juan de la Maguana and Santo Domingo",
+        "fr": "San Juan de la Maguana et Santo Domingo",
+        "ht": "San Juan de la Maguana ak Santo Domingo"
+      },
+      "title": {
+        "en": "He goes to law first",
+        "fr": "Il passe d'abord par la justice",
+        "ht": "Li pase nan lajistis anvan"
+      },
+      "lines": [
+        {
+          "en": "His encomendero's son inherits him: Valenzuela, “harto mozo liviano”, a thoroughly frivolous young man, says Las Casas. Valenzuela takes his mare, then tries to take his wife.",
+          "fr": "Le fils de son encomendero hérite de lui : Valenzuela, « harto mozo liviano », un jeune homme bien léger, dit Las Casas. Valenzuela lui prend sa jument, puis tente de lui prendre sa femme.",
+          "ht": "Pitit encomendero li a eritye l: Valenzuela, « harto mozo liviano », yon jenn gason ki pa serye menm, Las Casas di. Valenzuela pran jiman l, apre sa li eseye pran madanm li."
+        },
+        {
+          "en": "Enrique complains to the lieutenant governor of the town, Pedro de Vadillo. Vadillo threatens him and puts him in jail.",
+          "fr": "Enrique se plaint au lieutenant du gouverneur dans la ville, Pedro de Vadillo. Vadillo le menace et le met en prison.",
+          "ht": "Enrique pote plent bay lyetnan gouvènè a nan vil la, Pedro de Vadillo. Vadillo menase l epi li mete l nan prizon."
+        },
+        {
+          "en": "Released, he walks to Santo Domingo and lays his case before the Audiencia, the royal court. The judges give him a letter of recommendation, a “carta de favor”, addressed to the same Vadillo.",
+          "fr": "Relâché, il marche jusqu'à Santo Domingo et porte sa cause devant l'Audiencia, le tribunal royal. Les juges lui remettent une lettre de recommandation, une « carta de favor », adressée au même Vadillo.",
+          "ht": "Lè yo lage l, li mache rive Santo Domingo epi li mete ka l devan Audiencia a, tribinal wa a. Jij yo ba l yon lèt rekòmandasyon, yon « carta de favor », pou menm Vadillo a."
+        },
+        {
+          "en": "He has used every remedy Spanish law offers a vassal. He goes home, serves out his season, and when it ends he does not come back.",
+          "fr": "Il a épuisé tous les recours que la loi espagnole offre à un vassal. Il rentre, achève sa saison de service, et quand elle finit il ne revient pas.",
+          "ht": "Li sèvi ak tout mwayen lalwa panyòl bay yon vasal. Li tounen lakay li, li fini sezon sèvis li, e lè l fini li pa retounen."
+        }
+      ],
+      "more": [
+        {
+          "en": "This is Las Casas's account. Oviedo, no friend of the Indians, agrees on the cause: Vadillo denied him justice against a Christian who “tenia que hacer con su muger”. Oviedo does not name Valenzuela, and Las Casas calls the wife Doña Lucía where Oviedo calls her Doña Mencía.",
+          "fr": "C'est le récit de Las Casas. Oviedo, qui n'aimait guère les Indiens, s'accorde sur la cause : Vadillo lui a refusé justice contre un chrétien qui « tenia que hacer con su muger ». Oviedo ne nomme pas Valenzuela, et Las Casas appelle l'épouse Doña Lucía quand Oviedo l'appelle Doña Mencía.",
+          "ht": "Se sa Las Casas rakonte. Oviedo, ki pa t renmen Endyen yo, dakò sou kòz la: Vadillo refize ba l jistis kont yon kretyen ki « tenia que hacer con su muger ». Oviedo pa nonmen Valenzuela, e Las Casas rele madanm lan Doña Lucía, alòske Oviedo rele l Doña Mencía."
+        }
+      ],
+      "disputed": [
+        1
+      ],
+      "src": [
+        "lascasas",
+        "oviedo"
+      ]
+    },
+    {
+      "art": "enr-03-bahoruco",
+      "motif": "march",
+      "mood": "dusk",
+      "date": {
+        "en": "1519",
+        "fr": "1519",
+        "ht": "1519"
+      },
+      "place": {
+        "en": "Sierra de Bahoruco",
+        "fr": "Sierra de Bahoruco",
+        "ht": "Mòn Bawouko"
+      },
+      "title": {
+        "en": "“Be thankful, Valenzuela, that I do not kill you”",
+        "fr": "« Rends grâce, Valenzuela, que je ne te tue pas »",
+        "ht": "« Di mèsi, Valenzuela, paske m pa touye w »"
+      },
+      "lines": [
+        {
+          "en": "In 1519, the year Oviedo gives, Enrique takes his people into the Bahoruco, the dry limestone range of the south-west. Valenzuela comes after him with eleven men.",
+          "fr": "En 1519, l'année que donne Oviedo, Enrique emmène les siens dans le Bahoruco, la chaîne calcaire et sèche du sud-ouest. Valenzuela vient le chercher avec onze hommes.",
+          "ht": "An 1519, ane Oviedo bay la, Enrique mennen moun li yo nan Bawouko, chenn mòn kalkè sèk ki nan sidwès la. Valenzuela vin dèyè l ak onz gason."
+        },
+        {
+          "en": "The Spaniards are beaten. Enrique lets his master go with these words: «Agradecé, Valenzuela, que no os mato, andad, ios y no volvais más acá, guardaos.» Go, and do not come back here.",
+          "fr": "Les Espagnols sont battus. Enrique laisse partir son maître sur ces mots : «Agradecé, Valenzuela, que no os mato, andad, ios y no volvais más acá, guardaos.» Va-t'en, et ne reviens plus ici.",
+          "ht": "Panyòl yo pèdi. Enrique kite mèt li ale ak pawòl sa yo: «Agradecé, Valenzuela, que no os mato, andad, ios y no volvais más acá, guardaos.» Ale, epi pa tounen isit la ankò."
+        },
+        {
+          "en": "The Audiencia sends 70 or 80 Spaniards. They are beaten too, and the news runs through the island. Indians leave their masters to join him.",
+          "fr": "L'Audiencia envoie 70 ou 80 Espagnols. Ils sont battus eux aussi, et la nouvelle court l'île. Des Indiens quittent leurs maîtres pour le rejoindre.",
+          "ht": "Audiencia a voye 70 oswa 80 Panyòl. Yo bat yo tou, e nouvèl la kouri nan tout zile a. Endyen kite mèt yo pou vin jwenn li."
+        }
+      ],
+      "more": [
+        {
+          "en": "The words are Las Casas's, written long after; he was not there. He says nearly 300 men gathered around Enrique, who had started with fewer than 100. A letter of two officials in 1529, cited by Balcácer, suggests about 200, out of some 2,500 Indians then left on the island.",
+          "fr": "Les mots sont de Las Casas, écrits longtemps après ; il n'y était pas. Il dit que près de 300 hommes se sont rassemblés autour d'Enrique, parti avec moins de 100. Une lettre de deux officiers en 1529, citée par Balcácer, suggère environ 200, sur quelque 2 500 Indiens restant alors dans l'île.",
+          "ht": "Pawòl yo se Las Casas ki ekri yo, lontan apre; li pa t la. Li di prèske 300 gason rasanble bò kote Enrique, ki te kòmanse ak mwens pase 100. Yon lèt de ofisyèl ekri an 1529, Balcácer site, kite konprann se anviwon 200, sou apeprè 2 500 Endyen ki te rete nan zile a lè sa a."
+        }
+      ],
+      "hero": "enriquillo",
+      "src": [
+        "lascasas",
+        "oviedo",
+        "balcacer"
+      ]
+    },
+    {
+      "art": "enr-04-defence",
+      "motif": "fort",
+      "mood": "night",
+      "date": {
+        "en": "1519–1533",
+        "fr": "1519–1533",
+        "ht": "1519–1533"
+      },
+      "place": {
+        "en": "Sierra de Bahoruco",
+        "fr": "Sierra de Bahoruco",
+        "ht": "Mòn Bawouko"
+      },
+      "title": {
+        "en": "A war fought only to stay alive",
+        "fr": "Une guerre menée seulement pour rester en vie",
+        "ht": "Yon lagè yo fè sèlman pou rete vivan"
+      },
+      "lines": [
+        {
+          "en": "He forbids his men to kill a Spaniard except in combat. When 71 or 72 soldiers are trapped in caves and his men want to burn them out, he says: «no quiero que se quemen, sino tomaldes las armas, y dejaldos, váyanse». Take their weapons and let them go.",
+          "fr": "Il interdit à ses hommes de tuer un Espagnol hors du combat. Quand 71 ou 72 soldats sont pris au piège dans des grottes et que les siens veulent les enfumer, il dit : «no quiero que se quemen, sino tomaldes las armas, y dejaldos, váyanse». Prenez leurs armes et laissez-les partir.",
+          "ht": "Li defann mesye l yo touye yon Panyòl andeyò batay. Lè 71 oswa 72 sòlda bare nan twou wòch e moun li yo vle mete dife pou fè yo soti, li di: «no quiero que se quemen, sino tomaldes las armas, y dejaldos, váyanse». Pran zam yo, epi kite yo ale."
+        },
+        {
+          "en": "He keeps fifty warriors always with him. The fields are scattered and hidden. The dogs and the hens are kept in a separate village, far from the people, so that no bark and no crowing gives the camp away.",
+          "fr": "Il garde toujours cinquante guerriers auprès de lui. Les champs sont dispersés et cachés. Les chiens et les poules sont tenus dans un village à part, loin des gens, pour qu'aucun aboiement ni aucun chant de coq ne trahisse le camp.",
+          "ht": "Li toujou kenbe senkant gèrye bò kote l. Jaden yo gaye epi yo kache. Chen ak poul yo rete nan yon bouk apa, lwen moun yo, pou okenn jape ak okenn chante kòk pa denonse kan an."
+        },
+        {
+          "en": "At night he walks the camp himself, saying his rosary. Las Casas compares him to David and to Pelayo, and gives his verdict in four words: “no guerra sino defension natural”.",
+          "fr": "La nuit, il fait lui-même la ronde du camp en disant son chapelet. Las Casas le compare à David et à Pélage, et rend son verdict en quatre mots : « no guerra sino defension natural ».",
+          "ht": "Lannuit, se li menm ki fè wonn kan an, l ap di chaplè l. Las Casas konpare l ak David epi ak Pelayo, e li bay vèdik li nan kat mo: « no guerra sino defension natural »."
+        }
+      ],
+      "more": [
+        {
+          "en": "Las Casas had the story of the caves from one of the soldiers, who later became a Dominican friar. He is pleading a case: for him the Indians flee “como huye la vaca ó buey de la carnecería”, as cattle flee the slaughterhouse. The Haitian historian Émile Nau, in 1854, drew the same picture of a strictly defensive war.",
+          "fr": "Las Casas tenait l'histoire des grottes d'un des soldats, devenu ensuite frère dominicain. Il plaide une cause : pour lui les Indiens fuient « como huye la vaca ó buey de la carnecería », comme le bétail fuit l'abattoir. L'historien haïtien Émile Nau, en 1854, trace le même portrait d'une guerre strictement défensive.",
+          "ht": "Las Casas te tande istwa twou wòch yo nan bouch youn nan sòlda yo, ki te vin frè dominiken apre. L ap plede yon kòz: pou li, Endyen yo kouri « como huye la vaca ó buey de la carnecería », tankou bèf k ap kouri pou labatwa. Istoryen ayisyen Émile Nau, an 1854, trase menm pòtrè a: yon lagè pou defann tèt sèlman."
+        }
+      ],
+      "hero": "lascasas",
+      "src": [
+        "lascasas",
+        "balcacer"
+      ]
+    },
+    {
+      "art": "enr-05-thirteen-years",
+      "motif": "march",
+      "mood": "storm",
+      "date": {
+        "en": "1519–1533",
+        "fr": "1519–1533",
+        "ht": "1519–1533"
+      },
+      "place": {
+        "en": "Hispaniola",
+        "fr": "Hispaniola",
+        "ht": "Ispayola"
+      },
+      "title": {
+        "en": "Thirteen years the colony cannot win",
+        "fr": "Treize ans que la colonie ne peut pas gagner",
+        "ht": "Trèzan koloni an pa ka genyen"
+      },
+      "lines": [
+        {
+          "en": "He is not alone in the mountains. Oviedo writes that “cada dia” some of the enslaved Africans of the sugar mills went to join “este Enrique é sus indios”. In 1522 the Africans of Diego Colón's own mill rise.",
+          "fr": "Il n'est pas seul dans la montagne. Oviedo écrit que « cada dia » des Africains esclaves des moulins à sucre allaient rejoindre « este Enrique é sus indios ». En 1522, les Africains du moulin de Diego Colón lui-même se soulèvent.",
+          "ht": "Li pa pou kont li nan mòn yo. Oviedo ekri « cada dia » gen Afriken esklav nan moulen sik yo ki t al jwenn « este Enrique é sus indios ». An 1522, Afriken ki nan moulen Diego Colón menm leve kanpe."
+        },
+        {
+          "en": "Other Taíno captains fight their own wars. Ciguayo raids with ten or twelve men until he is killed in a ravine. Tamayo strikes in the north; Enrique sends Tamayo's nephew to bring him into the Bahoruco, and under his rule.",
+          "fr": "D'autres capitaines taïnos mènent leur propre guerre. Ciguayo court le pays avec dix ou douze hommes jusqu'à ce qu'on le tue dans un ravin. Tamayo frappe dans le nord ; Enrique envoie le neveu de Tamayo le ramener dans le Bahoruco, et sous sa règle.",
+          "ht": "Lòt kapitèn tayino ap fè lagè pa yo. Ciguayo ap atake ak dis oswa douz gason jouk yo touye l nan yon ravin. Tamayo ap frape nan nò; Enrique voye neve Tamayo al chèche l mennen l nan Bawouko, anba kòmandman pa l."
+        },
+        {
+          "en": "The colony sends expedition after expedition: Vadillo and Iñigo Ortiz in 1525, Hernando de San Miguel a year or two later. San Miguel talks with Enrique across a gorge and agrees a truce; Enrique sets out the gold he has taken, then stays hidden when the captain arrives with a ship and a drum.",
+          "fr": "La colonie envoie expédition sur expédition : Vadillo et Iñigo Ortiz en 1525, Hernando de San Miguel un an ou deux plus tard. San Miguel parle avec Enrique par-dessus une gorge et convient d'une trêve ; Enrique fait déposer l'or qu'il a pris, puis reste caché quand le capitaine arrive avec un navire et un tambour.",
+          "ht": "Koloni an voye ekspedisyon sou ekspedisyon: Vadillo ak Iñigo Ortiz an 1525, Hernando de San Miguel yon ane oswa de pita. San Miguel pale ak Enrique lòtbò yon ravin epi yo dakò sou yon trèv; Enrique fè mete lò li te pran an deyò, apre sa li rete kache lè kapitèn nan rive ak yon bato epi yon tanbou."
+        },
+        {
+          "en": "The gold is handed over all the same, says Las Casas, “sin faltar un cornado”, not a farthing missing. He puts the cost of the war to the island at “más de 80 ó 100.000 castellanos”.",
+          "fr": "L'or est remis quand même, dit Las Casas, « sin faltar un cornado », sans qu'il manque un liard. Il chiffre le coût de la guerre pour l'île à « más de 80 ó 100.000 castellanos ».",
+          "ht": "Yo renmèt lò a kanmenm, Las Casas di, « sin faltar un cornado », san yon santim pa manke. Li di lagè a koute zile a « más de 80 ó 100.000 castellanos »."
+        }
+      ],
+      "more": [
+        {
+          "en": "Oviedo adds that there were by then so many Africans on the island, “á causa destos ingenios de açúcar”, that the land seemed “una efigie ó imagen de la misma Ethiopia”. Las Casas gives San Miguel 150 men; the documents Balcácer cites give 80. Oviedo reports that Tamayo cut off a young soldier's hand; Las Casas says Enrique had forbidden such acts. Ida Altman's study confirms that the revolt drew both African and Indigenous slaves and servants.",
+          "fr": "Oviedo ajoute qu'il y avait alors tant d'Africains dans l'île, « á causa destos ingenios de açúcar », que la terre semblait « una efigie ó imagen de la misma Ethiopia ». Las Casas donne 150 hommes à San Miguel ; les documents que cite Balcácer en donnent 80. Oviedo rapporte que Tamayo a coupé la main d'un jeune soldat ; Las Casas dit qu'Enrique avait interdit de tels actes. L'étude d'Ida Altman confirme que la révolte attira des esclaves et des serviteurs africains comme autochtones.",
+          "ht": "Oviedo ajoute lè sa a te gen tèlman Afriken nan zile a, « á causa destos ingenios de açúcar », peyi a te sanble « una efigie ó imagen de la misma Ethiopia ». Las Casas bay San Miguel 150 gason; dokiman Balcácer site yo bay 80. Oviedo rapòte Tamayo te koupe men yon jenn sòlda; Las Casas di Enrique te defann bagay konsa. Etid Ida Altman nan konfime revòlt la te rale ni esklav ak sèvitè afriken ni endijèn."
+        }
+      ],
+      "src": [
+        "oviedo",
+        "lascasas",
+        "balcacer",
+        "altman"
+      ]
+    },
+    {
+      "art": "enr-06-letter",
+      "motif": "flag",
+      "mood": "day",
+      "date": {
+        "en": "May–August 1533",
+        "fr": "Mai–août 1533",
+        "ht": "Me–out 1533"
+      },
+      "place": {
+        "en": "A lagoon in the Bahoruco",
+        "fr": "Une lagune du Bahoruco",
+        "ht": "Yon lagon nan Bawouko"
+      },
+      "title": {
+        "en": "The emperor writes to “Don Enrique”",
+        "fr": "L'empereur écrit à « Don Enrique »",
+        "ht": "Anperè a ekri « Don Enrique »"
+      },
+      "lines": [
+        {
+          "en": "Charles V sends a captain from Spain with soldiers and a letter. Francisco de Barrionuevo leaves Santo Domingo on 8 May 1533 in a caravel with 32 Christians and as many Indians, and searches the coast and the mountains for two months.",
+          "fr": "Charles Quint envoie d'Espagne un capitaine avec des soldats et une lettre. Francisco de Barrionuevo quitte Santo Domingo le 8 mai 1533 sur une caravelle avec 32 chrétiens et autant d'Indiens, et fouille la côte et la montagne pendant deux mois.",
+          "ht": "Charles V voye yon kapitèn soti Espay ak sòlda epi yon lèt. Francisco de Barrionuevo kite Santo Domingo 8 me 1533 sou yon karavèl ak 32 kretyen epi menm kantite Endyen, e li fouye kòt la ak mòn yo pandan de mwa."
+        },
+        {
+          "en": "He finds Enrique at a lagoon, with Tamayo, six captains and about 70 warriors: lances, swords, shields, armour of cotton cord, bodies painted red. Under a tree a cotton blanket is spread on the ground. The two men embrace and sit down on it.",
+          "fr": "Il trouve Enrique au bord d'une lagune, avec Tamayo, six capitaines et environ 70 guerriers : lances, épées, boucliers, armures de corde de coton, corps peints en rouge. Sous un arbre, une couverture de coton est étendue à terre. Les deux hommes s'embrassent et s'y assoient.",
+          "ht": "Li jwenn Enrique bò yon lagon, ak Tamayo, sis kapitèn ak anviwon 70 gèrye: lans, epe, boukliye, ami ki fèt ak kòd koton, kò yo pentire wouj. Anba yon pyebwa, gen yon lenn koton ki tann atè. De mesye yo anbrase epi yo chita sou li."
+        },
+        {
+          "en": "Enrique asks the captain to read, “porque tenia malos los ojos”. Barrionuevo says: «Señor don Enrique, besad la carta de Su Magestad é ponedla sobre vuestra cabeça.» He kisses it and lays it on his head.",
+          "fr": "Enrique demande au capitaine de lire, « porque tenia malos los ojos ». Barrionuevo dit : «Señor don Enrique, besad la carta de Su Magestad é ponedla sobre vuestra cabeça.» Il la baise et la pose sur sa tête.",
+          "ht": "Enrique mande kapitèn nan li lèt la, « porque tenia malos los ojos ». Barrionuevo di: «Señor don Enrique, besad la carta de Su Magestad é ponedla sobre vuestra cabeça.» Li bo lèt la epi li mete l sou tèt li."
+        },
+        {
+          "en": "He answers that he wanted nothing but peace, and held back only because of “la poca verdad que me han guardado”, the little truth the Christians had kept with him. From that day, says Oviedo, his people call him “don Enrique, mi señor”.",
+          "fr": "Il répond qu'il ne désirait que la paix, et ne s'est retenu qu'à cause de « la poca verdad que me han guardado », du peu de parole que les chrétiens lui ont tenu. De ce jour, dit Oviedo, les siens l'appellent « don Enrique, mi señor ».",
+          "ht": "Li reponn se lapè sèlman li te vle, e si l te kenbe kò l se akòz « la poca verdad que me han guardado », ti kras verite kretyen yo te kenbe avè l. Depi jou sa a, Oviedo di, moun li yo rele l « don Enrique, mi señor »."
+        }
+      ],
+      "more": [
+        {
+          "en": "The scene is Oviedo's, who lived in Santo Domingo and was not at the lagoon, which he calls “del Comendador Aybaguanex”. No copy of the emperor's letter is known: we have only what the witnesses say it said. “Don” was the title of a Spanish gentleman, and Oviedo says the Indians took it up “porque vieron que en la carta Su Magestad le llamaba don Enrique”. Barrionuevo wrote to the king on 26 August 1533 that the cacique had been in revolt thirteen years.",
+          "fr": "La scène est d'Oviedo, qui vivait à Santo Domingo et n'était pas à la lagune, qu'il nomme « del Comendador Aybaguanex ». On ne connaît aucune copie de la lettre de l'empereur : nous n'avons que ce que les témoins en rapportent. « Don » était le titre d'un gentilhomme espagnol, et Oviedo dit que les Indiens l'adoptèrent « porque vieron que en la carta Su Magestad le llamaba don Enrique ». Barrionuevo écrit au roi le 26 août 1533 que le cacique était soulevé depuis treize ans.",
+          "ht": "Se Oviedo ki bay sèn nan; li t ap viv Santo Domingo e li pa t bò lagon an, li rele « del Comendador Aybaguanex ». Pa gen okenn kopi lèt anperè a yo konnen: nou gen sèlman sa temwen yo di li te di. « Don » se te tit yon jantiyòm panyòl, e Oviedo di Endyen yo pran l « porque vieron que en la carta Su Magestad le llamaba don Enrique ». Barrionuevo ekri wa a 26 out 1533, li di kasik la te gen trèzan depi l te leve."
+        }
+      ],
+      "hero": "barrionuevo",
+      "archive": [
+        "enr-oviedo-p146-1851"
+      ],
+      "disputed": [
+        2
+      ],
+      "src": [
+        "oviedo",
+        "balcacer"
+      ]
+    },
+    {
+      "art": "enr-07-price",
+      "motif": "ledger",
+      "mood": "dusk",
+      "date": {
+        "en": "1528–1534",
+        "fr": "1528–1534",
+        "ht": "1528–1534"
+      },
+      "place": {
+        "en": "Bahoruco and Santo Domingo",
+        "fr": "Bahoruco et Santo Domingo",
+        "ht": "Bawouko ak Santo Domingo"
+      },
+      "title": {
+        "en": "The price of the peace",
+        "fr": "Le prix de la paix",
+        "ht": "Pri lapè a"
+      },
+      "lines": [
+        {
+          "en": "The peace gives Enrique's people their freedom and a place to live. It asks one thing in return. Already in 1528 the judges write that he is offered no other reward “salvo de guardar e traer los negros e indios que se alzasen e huyesen”: to keep watch for, and bring back, those who run.",
+          "fr": "La paix donne aux gens d'Enrique leur liberté et un lieu où vivre. Elle demande une chose en retour. Dès 1528, les juges écrivent qu'on ne lui offre d'autre récompense « salvo de guardar e traer los negros e indios que se alzasen e huyesen » : guetter et ramener ceux qui s'enfuient.",
+          "ht": "Lapè a bay moun Enrique yo libète yo ak yon kote pou yo viv. Li mande yon sèl bagay an retou. Depi 1528, jij yo ekri yo pa ofri l lòt rekonpans « salvo de guardar e traer los negros e indios que se alzasen e huyesen »: veye epi mennen tounen moun ki sove."
+        },
+        {
+          "en": "At the lagoon, Oviedo writes, Enrique promises that when he is told of “negros alçados” he will have them taken and brought “atados á poder de los chripstianos”, bound. He asks for two field constables among his own men, with a fee fixed for each African and each Indian returned.",
+          "fr": "À la lagune, écrit Oviedo, Enrique promet que lorsqu'on lui signalera des « negros alçados », il les fera prendre et amener « atados á poder de los chripstianos », liés. Il demande deux alguazils de campagne parmi ses hommes, avec une prime fixée pour chaque Africain et chaque Indien rendu.",
+          "ht": "Bò lagon an, Oviedo ekri, Enrique pwomèt lè yo fè l konnen gen « negros alçados », l ap fè pran yo epi mennen yo « atados á poder de los chripstianos », mare. Li mande de alguazil nan mitan pwòp moun li yo, ak yon pri fiks pou chak Afriken ak chak Endyen yo renmèt."
+        },
+        {
+          "en": "His own letter survives. On 6 June 1534 he writes to Charles V from Santo Domingo that he and all the Indians of his land have come to the Spanish towns, “después de yo haber ido a asegurar algunos cimarrones” in other parts of the island.",
+          "fr": "Sa propre lettre subsiste. Le 6 juin 1534, il écrit de Santo Domingo à Charles Quint que lui et tous les Indiens de sa terre sont venus aux bourgs des Espagnols, « después de yo haber ido a asegurar algunos cimarrones » dans d'autres parties de l'île.",
+          "ht": "Pwòp lèt pa l la toujou egziste. 6 jen 1534, li ekri Charles V soti Santo Domingo: li menm ak tout Endyen peyi l yo vin nan bouk Panyòl yo, « después de yo haber ido a asegurar algunos cimarrones » nan lòt kote nan zile a."
+        },
+        {
+          "en": "The first treaty a European crown makes with a rebel on this island frees one people by setting them to hunt another. The Africans who had joined him are not in it.",
+          "fr": "Le premier traité qu'une couronne d'Europe passe avec un révolté dans cette île libère un peuple en le chargeant d'en traquer un autre. Les Africains qui l'avaient rejoint n'y figurent pas.",
+          "ht": "Premye trete yon kouwòn Ewòp fè ak yon rebèl sou zile sa a libere yon pèp, men li ba l travay chase yon lòt. Afriken ki te vin jwenn li yo pa ladan l."
+        }
+      ],
+      "more": [
+        {
+          "en": "Las Casas, who admired him, says nothing of this clause. The letter of 1534 was found in the Archivo General de Indias by Lewis Hanke; its text is printed in Balcácer's appendix, and it is endorsed “De don Enrique yndio”. The historian Cipriano de Utrera concluded that Enrique's men became a “cuerpo de policía rural contra indios y contra negros”. “First treaty” is our own description; no treaty document survives, only the reports of the agreement.",
+          "fr": "Las Casas, qui l'admirait, ne dit rien de cette clause. La lettre de 1534 a été retrouvée à l'Archivo General de Indias par Lewis Hanke ; son texte est imprimé dans l'appendice de Balcácer, et elle porte au dos « De don Enrique yndio ». L'historien Cipriano de Utrera en conclut que les hommes d'Enrique devinrent un « cuerpo de policía rural contra indios y contra negros ». « Premier traité » est notre propre formule ; aucun acte de traité ne subsiste, seulement les rapports sur l'accord.",
+          "ht": "Las Casas, ki te admire l, pa di anyen sou kloz sa a. Se Lewis Hanke ki te jwenn lèt 1534 la nan Archivo General de Indias; tèks li enprime nan apendis Balcácer a, e sou do l yo ekri « De don Enrique yndio ». Istoryen Cipriano de Utrera konkli mesye Enrique yo tounen yon « cuerpo de policía rural contra indios y contra negros ». « Premye trete » se pawòl pa nou; pa gen okenn papye trete ki rete, sèlman rapò sou akò a."
+        }
+      ],
+      "hero": "enriquillo",
+      "disputed": [
+        2
+      ],
+      "src": [
+        "oviedo",
+        "balcacer"
+      ]
+    },
+    {
+      "art": "enr-08-azua",
+      "motif": "dawn",
+      "mood": "dusk",
+      "date": {
+        "en": "1533–1547",
+        "fr": "1533–1547",
+        "ht": "1533–1547"
+      },
+      "place": {
+        "en": "Near Azua",
+        "fr": "Près d'Azua",
+        "ht": "Toupre Azua"
+      },
+      "title": {
+        "en": "A year of peace, then the village",
+        "fr": "Un an de paix, puis le village",
+        "ht": "Yon ane lapè, apre sa bouk la"
+      },
+      "lines": [
+        {
+          "en": "On 27 August 1533 Enrique comes down near Azua with 50 or 60 men. Las Casas, now a Dominican friar, goes up to him without the Audiencia's leave, says mass and baptises Tamayo.",
+          "fr": "Le 27 août 1533, Enrique descend près d'Azua avec 50 ou 60 hommes. Las Casas, désormais frère dominicain, monte le voir sans la permission de l'Audiencia, dit la messe et baptise Tamayo.",
+          "ht": "27 out 1533, Enrique desann toupre Azua ak 50 oswa 60 gason. Las Casas, ki se frè dominiken kounye a, monte al jwenn li san pèmisyon Audiencia a, li di lamès epi li batize Tamayo."
+        },
+        {
+          "en": "Enrique asks the Spaniards for nothing but holy images. He settles with his people in a village of their own. “Vivió don Enrique poco mas de un año, después destas paces”, writes Oviedo, “é acabó como chripstiano”.",
+          "fr": "Enrique ne demande aux Espagnols que des images saintes. Il s'établit avec les siens dans un village à eux. « Vivió don Enrique poco mas de un año, después destas paces », écrit Oviedo, « é acabó como chripstiano ».",
+          "ht": "Enrique pa mande Panyòl yo anyen, sof imaj sen. Li enstale ak moun li yo nan yon bouk pa yo. « Vivió don Enrique poco mas de un año, después destas paces », Oviedo ekri, « é acabó como chripstiano »."
+        },
+        {
+          "en": "He dies on 27 September 1535, by the judges' letter of 12 October: “falleció habrá veinte días”, and asked to be buried in a church of the town of Azua. His will names his wife Mencía and his cousin Martín de Alfaro.",
+          "fr": "Il meurt le 27 septembre 1535, d'après la lettre des juges du 12 octobre : « falleció habrá veinte días », et il a demandé à être enterré dans une église de la ville d'Azua. Son testament nomme sa femme Mencía et son cousin Martín de Alfaro.",
+          "ht": "Li mouri 27 septanm 1535, dapre lèt jij yo ekri 12 oktòb: « falleció habrá veinte días », e li te mande pou yo antere l nan yon legliz vil Azua. Testaman l nonmen madanm li Mencía ak kouzen l Martín de Alfaro."
+        },
+        {
+          "en": "Twelve years later the dean of Santo Domingo reports the end: “los negros alzados han muerto estos indios y han destruido el pueblo”. Eight or ten survivors serve the Spaniards as trackers. The mountains now belong to African maroons such as Sebastián Lemba.",
+          "fr": "Douze ans plus tard, le doyen de Santo Domingo rapporte la fin : « los negros alzados han muerto estos indios y han destruido el pueblo ». Huit ou dix survivants servent de pisteurs aux Espagnols. La montagne appartient désormais aux marrons africains, comme Sebastián Lemba.",
+          "ht": "Douzan apre, dwayen Santo Domingo rapòte finisman an: « los negros alzados han muerto estos indios y han destruido el pueblo ». Uit oswa dis moun ki chape sèvi Panyòl yo kòm pistè. Kounye a mòn yo se pou mawon afriken yo, tankou Sebastián Lemba."
+        }
+      ],
+      "more": [
+        {
+          "en": "The dean, Dr Montaño, wrote on 25 July 1547; by his count about 150 Indians were left on the whole island. Balcácer reports that the attack is attributed to Lemba's band, which is an attribution, not a record. The day of his death is reckoned from “about twenty days” before 12 October; the Dominican Republic has kept 27 September as the Día de Enriquillo since 1950.",
+          "fr": "Le doyen, le docteur Montaño, écrit le 25 juillet 1547 ; selon lui il reste environ 150 Indiens dans toute l'île. Balcácer rapporte que l'attaque est attribuée à la bande de Lemba : c'est une attribution, non un procès-verbal. Le jour de sa mort se déduit des « environ vingt jours » avant le 12 octobre ; la République dominicaine fête le 27 septembre comme Día de Enriquillo depuis 1950.",
+          "ht": "Dwayen an, doktè Montaño, ekri 25 jiyè 1547; dapre li te rete anviwon 150 Endyen nan tout zile a. Balcácer rapòte yo mete atak la sou do bann Lemba a: se sa yo di, se pa yon pwosèvèbal. Jou lanmò l la, yo kalkile l apati « anviwon ven jou » anvan 12 oktòb; Repiblik Dominikèn fete 27 septanm kòm Día de Enriquillo depi 1950."
+        }
+      ],
+      "disputed": [
+        3
+      ],
+      "src": [
+        "oviedo",
+        "balcacer"
+      ]
+    },
+    {
+      "art": "enr-09-memory",
+      "motif": "dawn",
+      "mood": "dawn",
+      "date": {
+        "en": "1854–today",
+        "fr": "1854–aujourd'hui",
+        "ht": "1854–jodi a"
+      },
+      "place": {
+        "en": "Lake Enriquillo",
+        "fr": "Lac Enriquillo",
+        "ht": "Lak Enriquillo"
+      },
+      "title": {
+        "en": "Two countries remember him",
+        "fr": "Deux pays se souviennent de lui",
+        "ht": "De peyi sonje l"
+      },
+      "lines": [
+        {
+          "en": "In Haiti, Émile Nau writes him into the Histoire des caciques d'Haïti in 1854: a chief “disciplined”, who kept to the strictest defence. The first people of the island become ancestors of the nation that freed it.",
+          "fr": "En Haïti, Émile Nau l'inscrit en 1854 dans l'Histoire des caciques d'Haïti : un chef « discipliné », qui s'en tint à la plus stricte défensive. Les premiers habitants de l'île deviennent les ancêtres de la nation qui l'a libérée.",
+          "ht": "Ann Ayiti, Émile Nau mete l nan Histoire des caciques d'Haïti an 1854: yon chèf « disipline », ki te rete nan defans sèlman. Premye moun zile a tounen zansèt nasyon ki libere l la."
+        },
+        {
+          "en": "In Santo Domingo, Manuel de Jesús Galván publishes Enriquillo, leyenda histórica dominicana: a first part in 1879, the whole in 1882. He dedicates it to the president of the Spanish Abolitionist Society. The novel gives the cacique his name Guarocuya and his royal descent.",
+          "fr": "À Santo Domingo, Manuel de Jesús Galván publie Enriquillo, leyenda histórica dominicana : une première partie en 1879, l'ensemble en 1882. Il le dédie au président de la Société abolitionniste espagnole. Le roman donne au cacique son nom de Guarocuya et son ascendance royale.",
+          "ht": "Nan Santo Domingo, Manuel de Jesús Galván pibliye Enriquillo, leyenda histórica dominicana: yon premye pati an 1879, tout liv la an 1882. Li dedye l bay prezidan Sosyete abolisyonis panyòl la. Se woman an ki bay kasik la non Guarocuya ak ras wa li."
+        },
+        {
+          "en": "From 1955, under Trujillo, the novel is read in every Dominican school. A legend of an Indian nation suits a regime that does not wish to speak of Africa.",
+          "fr": "À partir de 1955, sous Trujillo, le roman est lu dans toutes les écoles dominicaines. La légende d'une nation indienne convient à un régime qui ne veut pas parler de l'Afrique.",
+          "ht": "Apati 1955, sou Trujillo, yo li woman an nan tout lekòl dominiken. Lejand yon nasyon endyen fè zafè yon rejim ki pa vle pale de Lafrik."
+        },
+        {
+          "en": "The salt lake below the Bahoruco, a few kilometres from the Haitian border, carries his name, and so do a town and a national park. The man in the documents is harder than the statue: a just war, and a peace paid for by other people's freedom.",
+          "fr": "Le lac salé au pied du Bahoruco, à quelques kilomètres de la frontière haïtienne, porte son nom, tout comme une ville et un parc national. L'homme des documents est plus rude que la statue : une guerre juste, et une paix payée de la liberté des autres.",
+          "ht": "Lak sale ki nan pye Bawouko a, kèk kilomèt ak fwontyè Ayiti a, pote non l, menm jan ak yon vil epi yon pak nasyonal. Nonm ki nan dokiman yo pi di pase estati a: yon lagè ki jis, ak yon lapè se libète lòt moun ki peye l."
+        }
+      ],
+      "more": [
+        {
+          "en": "Nau's words are quoted through Balcácer's Spanish, so we give them in translation only. The sentence on Trujillo's use of the novel is our reading of the dates Balcácer gives (compulsory school reading from 1955, the regime's 25th year); the argument is common among Dominican historians, but we did not open their books.",
+          "fr": "Les mots de Nau sont cités à travers l'espagnol de Balcácer : nous ne les donnons donc qu'en traduction. La phrase sur l'usage du roman par Trujillo est notre lecture des dates fournies par Balcácer (lecture scolaire obligatoire à partir de 1955, vingt-cinquième année du régime) ; l'argument est courant chez les historiens dominicains, mais nous n'avons pas ouvert leurs livres.",
+          "ht": "Pawòl Nau yo, nou site yo atravè panyòl Balcácer a, kidonk nou bay yo an tradiksyon sèlman. Fraz sou jan Trujillo sèvi ak woman an, se lekti pa nou sou dat Balcácer bay yo (lekti obligatwa lekòl apati 1955, venn-senkyèm ane rejim nan); agiman an kouran lakay istoryen dominiken yo, men nou pa t louvri liv yo."
+        }
+      ],
+      "archive": [
+        "enr-galvan-title-1882",
+        "enr-lake-sentinel-2023"
+      ],
+      "disputed": [
+        0
+      ],
+      "src": [
+        "balcacer",
+        "galvan"
+      ]
+    }
+  ],
+  "figures": {
+    "after": 4,
+    "date": {
+      "en": "1519–1547",
+      "fr": "1519–1547",
+      "ht": "1519–1547"
+    },
+    "credit": {
+      "en": "Figures: Las Casas, Historia de las Indias, book III, chapters 125–127; Oviedo, Historia general y natural de las Indias, book V; letters of the officials of Santo Domingo as cited by Juan Daniel Balcácer (2022).",
+      "fr": "Chiffres : Las Casas, Historia de las Indias, livre III, chapitres 125–127 ; Oviedo, Historia general y natural de las Indias, livre V ; lettres des officiers de Santo Domingo citées par Juan Daniel Balcácer (2022).",
+      "ht": "Chif yo: Las Casas, Historia de las Indias, liv III, chapit 125–127; Oviedo, Historia general y natural de las Indias, liv V; lèt ofisyèl Santo Domingo yo jan Juan Daniel Balcácer site yo (2022)."
+    },
+    "method": {
+      "en": "Every number here is a witness's round figure, not a count. Where two witnesses disagree the bar shows the range. Nobody counted the women and children in the Bahoruco, and nobody counted the Africans who joined.",
+      "fr": "Chaque nombre ici est le chiffre rond d'un témoin, non un compte. Quand deux témoins divergent, la barre montre la fourchette. Personne n'a compté les femmes et les enfants du Bahoruco, ni les Africains qui s'y sont joints.",
+      "ht": "Chak chif ki la a se chif won yon temwen bay, se pa yon kont. Lè de temwen pa dakò, ba a montre de bout yo. Pèsonn pa t konte fanm ak timoun ki te nan Bawouko, ni Afriken ki te vin jwenn yo."
+    },
+    "panels": [
+      {
+        "id": "sent",
+        "kind": "bars",
+        "tab": {
+          "en": "Against him",
+          "fr": "Contre lui",
+          "ht": "Kont li"
+        },
+        "title": {
+          "en": "The forces sent into the Bahoruco",
+          "fr": "Les troupes envoyées dans le Bahoruco",
+          "ht": "Twoup yo voye nan Bawouko"
+        },
+        "lead": {
+          "en": "Four of the expeditions the witnesses number. The last one came to talk.",
+          "fr": "Quatre des expéditions que les témoins chiffrent. La dernière venait parler.",
+          "ht": "Kat nan ekspedisyon temwen yo bay chif pou yo. Dènye a te vin pale."
+        },
+        "unit": {
+          "en": "men",
+          "fr": "hommes",
+          "ht": "gason"
+        },
+        "src": [
+          "lascasas",
+          "oviedo",
+          "balcacer"
+        ],
+        "data": [
+          {
+            "label": {
+              "en": "1519: Valenzuela",
+              "fr": "1519 : Valenzuela",
+              "ht": "1519: Valenzuela"
+            },
+            "value": 11,
+            "src": [
+              "lascasas"
+            ]
+          },
+          {
+            "label": {
+              "en": "1519: first force of the Audiencia",
+              "fr": "1519 : première troupe de l'Audiencia",
+              "ht": "1519: premye twoup Audiencia a"
+            },
+            "value": 70,
+            "high": 80,
+            "src": [
+              "lascasas"
+            ]
+          },
+          {
+            "label": {
+              "en": "1526–1527: Hernando de San Miguel",
+              "fr": "1526–1527 : Hernando de San Miguel",
+              "ht": "1526–1527: Hernando de San Miguel"
+            },
+            "value": 80,
+            "high": 150,
+            "src": [
+              "balcacer",
+              "lascasas"
+            ],
+            "note": {
+              "en": "80 in the documents Balcácer cites, 150 in Las Casas.",
+              "fr": "80 dans les documents cités par Balcácer, 150 chez Las Casas.",
+              "ht": "80 nan dokiman Balcácer site yo, 150 lakay Las Casas."
+            }
+          },
+          {
+            "label": {
+              "en": "1533: Barrionuevo, with the letter",
+              "fr": "1533 : Barrionuevo, avec la lettre",
+              "ht": "1533: Barrionuevo, ak lèt la"
+            },
+            "value": 32,
+            "src": [
+              "oviedo"
+            ],
+            "tone": "gold",
+            "note": {
+              "en": "32 Christians “and as many Indians”, says Oviedo.",
+              "fr": "32 chrétiens « et autant d'Indiens », dit Oviedo.",
+              "ht": "32 kretyen « ak menm kantite Endyen », Oviedo di."
+            }
+          }
+        ]
+      },
+      {
+        "id": "with",
+        "kind": "bars",
+        "tab": {
+          "en": "With him",
+          "fr": "Avec lui",
+          "ht": "Avè l"
+        },
+        "title": {
+          "en": "Enrique's people, as the witnesses number them",
+          "fr": "Les gens d'Enrique, tels que les témoins les chiffrent",
+          "ht": "Moun Enrique yo, jan temwen yo bay chif yo"
+        },
+        "lead": {
+          "en": "From a few hundred fighters to eight or ten trackers in under thirty years.",
+          "fr": "De quelques centaines de combattants à huit ou dix pisteurs en moins de trente ans.",
+          "ht": "Soti nan kèk santèn konbatan rive nan uit oswa dis pistè nan mwens pase trant an."
+        },
+        "unit": {
+          "en": "men",
+          "fr": "hommes",
+          "ht": "gason"
+        },
+        "src": [
+          "lascasas",
+          "oviedo",
+          "balcacer"
+        ],
+        "data": [
+          {
+            "label": {
+              "en": "At the height of the war",
+              "fr": "Au plus fort de la guerre",
+              "ht": "Lè lagè a pi cho"
+            },
+            "value": 200,
+            "high": 300,
+            "src": [
+              "balcacer",
+              "lascasas"
+            ],
+            "note": {
+              "en": "Las Casas: “cerca de 300 hombres”. About 200, by the officials' letter of 1529.",
+              "fr": "Las Casas : « cerca de 300 hombres ». Environ 200, d'après la lettre des officiers de 1529.",
+              "ht": "Las Casas: « cerca de 300 hombres ». Anviwon 200, dapre lèt ofisyèl yo an 1529."
+            }
+          },
+          {
+            "label": {
+              "en": "His standing guard",
+              "fr": "Sa garde permanente",
+              "ht": "Gad ki toujou avè l"
+            },
+            "value": 50,
+            "src": [
+              "lascasas"
+            ]
+          },
+          {
+            "label": {
+              "en": "1533: warriors at the lagoon",
+              "fr": "1533 : guerriers à la lagune",
+              "ht": "1533: gèrye bò lagon an"
+            },
+            "value": 70,
+            "src": [
+              "oviedo"
+            ]
+          },
+          {
+            "label": {
+              "en": "27 August 1533: men who come down to Azua",
+              "fr": "27 août 1533 : hommes descendus à Azua",
+              "ht": "27 out 1533: gason ki desann Azua"
+            },
+            "value": 50,
+            "high": 60,
+            "src": [
+              "oviedo"
+            ]
+          },
+          {
+            "label": {
+              "en": "1547: survivors of the village",
+              "fr": "1547 : survivants du village",
+              "ht": "1547: moun ki chape nan bouk la"
+            },
+            "value": 8,
+            "high": 10,
+            "src": [
+              "balcacer"
+            ],
+            "tone": "red"
+          }
+        ]
+      }
+    ]
+  },
+  "disputed": [
+    {
+      "claim": {
+        "en": "Was his name Guarocuya, and was he Anacaona's kin?",
+        "fr": "S'appelait-il Guarocuya, et était-il parent d'Anacaona ?",
+        "ht": "Èske l te rele Guarocuya, e èske l te fanmi Anakaona?"
+      },
+      "note": {
+        "en": "Neither Las Casas nor Oviedo gives a Taíno name. Guarocuya, the father Magiocatex, and a wife descended from Anacaona and Caonabo come from later tradition, fixed by Galván's novel in 1882. Peña Batlle judged that the name could not be established. What the witnesses do say is that he was of the lords of Xaragua and that his father and grandfather were killed there.",
+        "fr": "Ni Las Casas ni Oviedo ne donnent de nom taïno. Guarocuya, le père Magiocatex, et une épouse descendante d'Anacaona et de Caonabo viennent d'une tradition tardive, fixée par le roman de Galván en 1882. Peña Batlle jugeait que le nom ne pouvait être établi. Ce que disent les témoins, c'est qu'il était des seigneurs du Xaragua et que son père et son grand-père y furent tués.",
+        "ht": "Ni Las Casas ni Oviedo pa bay yon non tayino. Guarocuya, papa a Magiocatex, ak yon madanm ki desandan Anakaona ak Kawonabo, soti nan yon tradisyon ki vin pita, woman Galván an fikse an 1882. Peña Batlle te jije yo pa ka etabli non an. Sa temwen yo di, se li te nan fanmi chèf Zaragwa yo, e yo te touye papa l ak granpapa l la."
+      },
+      "src": [
+        "balcacer",
+        "lascasas"
+      ]
+    },
+    {
+      "claim": {
+        "en": "Lucía or Mencía?",
+        "fr": "Lucía ou Mencía ?",
+        "ht": "Lucía oswa Mencía?"
+      },
+      "note": {
+        "en": "Las Casas calls his wife Doña Lucía; Oviedo, and the will reported in 1535, call her Doña Mencía. The documents favour Mencía. That she was the daughter of Higuemota and a Spaniard named Guevara is tradition.",
+        "fr": "Las Casas appelle son épouse Doña Lucía ; Oviedo, et le testament rapporté en 1535, l'appellent Doña Mencía. Les documents penchent pour Mencía. Qu'elle ait été la fille de Higuemota et d'un Espagnol nommé Guevara relève de la tradition.",
+        "ht": "Las Casas rele madanm li Doña Lucía; Oviedo, ak testaman yo rapòte an 1535 la, rele l Doña Mencía. Dokiman yo panche pou Mencía. Koze li te pitit Higuemota ak yon Panyòl ki rele Guevara a, se tradisyon."
+      },
+      "src": [
+        "lascasas",
+        "oviedo",
+        "balcacer"
+      ]
+    },
+    {
+      "claim": {
+        "en": "Did Enriquillo agree to hunt runaways?",
+        "fr": "Enriquillo a-t-il accepté de traquer les fugitifs ?",
+        "ht": "Èske Enriquillo te dakò pou l chase moun ki sove?"
+      },
+      "note": {
+        "en": "Yes, on the evidence we read. The judges' letter of 1528, Oviedo's account of 1533, and Enrique's own letter of 6 June 1534 all say so; the historian Roberto Cassá adds that he handed over several fugitive Africans. Las Casas is silent, and so for a long time was the legend. What is not known is the wording: the emperor's letter is lost, and Charlevoix's four “articles” of the treaty, appear only two centuries later.",
+        "fr": "Oui, d'après les pièces que nous avons lues. La lettre des juges de 1528, le récit d'Oviedo pour 1533 et la propre lettre d'Enrique du 6 juin 1534 le disent tous ; l'historien Roberto Cassá ajoute qu'il a remis plusieurs Africains fugitifs. Las Casas se tait, et la légende s'est longtemps tue avec lui. Ce qu'on ignore, c'est la formulation : la lettre de l'empereur est perdue, et les quatre « articles » du traité chez Charlevoix, n'apparaissent que deux siècles plus tard.",
+        "ht": "Wi, dapre papye nou li yo. Lèt jij yo an 1528, sa Oviedo rakonte pou 1533, ak pwòp lèt Enrique 6 jen 1534 la, tout di sa; istoryen Roberto Cassá ajoute li te renmèt plizyè Afriken ki te sove. Las Casas pa di anyen, e lejand lan te rete bouch fèmen avè l pandan lontan. Sa nou pa konnen, se mo egzak yo: lèt anperè a pèdi, e kat « atik » trete a Charlevoix enprime yo, parèt sèlman de syèk apre."
+      },
+      "src": [
+        "oviedo",
+        "balcacer"
+      ]
+    },
+    {
+      "claim": {
+        "en": "Where did he die, and where does he lie?",
+        "fr": "Où est-il mort, et où repose-t-il ?",
+        "ht": "Ki kote l mouri, e ki kote l antere?"
+      },
+      "note": {
+        "en": "The judges wrote in October 1535 that he asked to be buried in a church of Azua. Bernardo Vega places his village and his death at Sabana Buey, with burial in the church of old Azua. The tradition that he founded Boyá and lies there has no document behind it.",
+        "fr": "Les juges écrivent en octobre 1535 qu'il a demandé à être enterré dans une église d'Azua. Bernardo Vega situe son village et sa mort à Sabana Buey, avec sépulture dans l'église du vieil Azua. La tradition selon laquelle il aurait fondé Boyá et y reposerait ne s'appuie sur aucun document.",
+        "ht": "Jij yo ekri an oktòb 1535 li te mande pou yo antere l nan yon legliz Azua. Bernardo Vega mete bouk li a ak lanmò l Sabana Buey, e antèman an nan legliz ansyen Azua. Tradisyon ki di se li ki te fonde Boyá e se la l antere a pa chita sou okenn dokiman."
+      },
+      "src": [
+        "balcacer"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lascasas",
+      "short": "Las Casas, Historia de las Indias, III",
+      "label": "Bartolomé de las Casas, Historia de las Indias, book III, chapters 125–127 (Madrid, 1876 edition, vol. 5; Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/53131"
+    },
+    {
+      "id": "oviedo",
+      "short": "Oviedo, Historia general, V",
+      "label": "Gonzalo Fernández de Oviedo, Historia general y natural de las Indias, book V, chapters IV–XI (Madrid: Real Academia de la Historia, 1851, vol. I, pp. 140–158)",
+      "url": "https://archive.org/details/historiageneraly01fern"
+    },
+    {
+      "id": "balcacer",
+      "short": "Balcácer, Enriquillo. Historia y leyenda",
+      "label": "Juan Daniel Balcácer, Enriquillo. Historia y leyenda (Santo Domingo: Academia Dominicana de la Historia, 2022), with the letters of 1534 and 1547 in appendix (free PDF)",
+      "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/libros/BalcacerJuanDaniel-EnriquilloHistoriayLeyenda.pdf"
+    },
+    {
+      "id": "altman",
+      "short": "Altman, Revolt of Enriquillo",
+      "label": "Ida Altman, “The Revolt of Enriquillo and the Historiography of Early Spanish America”, The Americas 63:4 (2007), pp. 587–614",
+      "url": "https://doi.org/10.1353/tam.2007.0052"
+    },
+    {
+      "id": "galvan",
+      "short": "Galván, Enriquillo (1882)",
+      "label": "Manuel de Jesús Galván, Enriquillo, leyenda histórica dominicana (1503–1533) (Santo Domingo: Imprenta de García Hermanos, 1882)",
+      "url": "https://archive.org/details/enriquilloleyen00galvgoog"
+    }
+  ]
+}

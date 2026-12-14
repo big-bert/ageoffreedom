@@ -1,0 +1,1918 @@
+{
+ "id": "4",
+ "intro": [
+  {
+   "art": "ch4-01-red-coats",
+   "motif": "fleet",
+   "mood": "storm",
+   "date": {
+    "en": "September 1793 – June 1794",
+    "fr": "Septembre 1793 – juin 1794",
+    "ht": "Septanm 1793 – jen 1794"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "The British take the West",
+    "fr": "Les Anglais prennent l'Ouest",
+    "ht": "Anglè yo pran Lwès la"
+   },
+   "lines": [
+    {
+     "en": "From Jérémie and the Môle Saint-Nicolas, the British spread along the coast. Planters open towns to them: Saint-Marc, L'Arcahaie. Wherever the redcoats land, slavery stays in force.",
+     "fr": "De Jérémie et du Môle Saint-Nicolas, les Anglais s'étendent le long de la côte. Des colons leur ouvrent des villes : Saint-Marc, l'Arcahaie. Partout où débarquent les habits rouges, l'esclavage reste en vigueur.",
+     "ht": "Soti Jeremi ak Mòl Sen Nikola, Anglè yo gaye sou tout kòt la. Kolon louvri vil ba yo: Sen Mak, Lakayè. Tout kote rad wouj yo debake, esklavaj la rete an vigè."
+    },
+    {
+     "en": "The civil commissioners Léger-Félicité Sonthonax and Étienne Polverel hold Port-au-Prince with too few men to defend it. At daybreak on 4 June 1794 they leave by the mountains for Jacmel with the generals Bauvais and Martial Besse.",
+     "fr": "Les commissaires civils Léger-Félicité Sonthonax et Étienne Polverel tiennent Port-au-Prince avec trop peu d'hommes pour le défendre. Le 4 juin 1794, au point du jour, ils partent par les mornes vers Jacmel avec les généraux Bauvais et Martial Besse.",
+     "ht": "Komisè sivil Léger-Félicité Sonthonax ak Étienne Polverel kenbe Pòtoprens ak twò piti gason pou defann li. 4 jen 1794, lè jou louvri, yo pati nan mòn yo pou Jakmèl ak jeneral Bauvais ak Martial Besse."
+    },
+    {
+     "en": "That same day, at eleven in the morning, the British enter the town “in the name of George III”, writes the Haitian historian Beaubrun Ardouin. The historian David Geggus notes that it fell almost without a shot.",
+     "fr": "Le même jour, à onze heures du matin, les Anglais entrent dans la ville « au nom de Georges III », écrit l'historien haïtien Beaubrun Ardouin. L'historien David Geggus note qu'elle est tombée presque sans un coup de feu.",
+     "ht": "Menm jou a, a onzè nan maten, Anglè yo antre nan vil la « nan non George III », dapre istoryen ayisyen Beaubrun Ardouin. Istoryen David Geggus fè remake vil la tonbe prèske san yon kout fizi."
+    },
+    {
+     "en": "By Geggus's count they then have some 3,500 armed men in Port-au-Prince and 1,800 in the Grand'Anse, with garrisons at Saint-Marc, L'Arcahaie and the Môle. The Republic keeps Le Cap, Port-de-Paix and the South of André Rigaud.",
+     "fr": "Selon le compte de Geggus, ils ont alors quelque 3 500 hommes armés à Port-au-Prince et 1 800 dans la Grand'Anse, avec des garnisons à Saint-Marc, à l'Arcahaie et au Môle. La République garde Le Cap, Port-de-Paix et le Sud d'André Rigaud.",
+     "ht": "Dapre kont Geggus, lè sa a yo gen anviwon 3 500 gason ame nan Pòtoprens ak 1 800 nan Grandans, ak ganizon Sen Mak, Lakayè ak nan Mòl la. Repiblik la kenbe Okap, Pòdepè ak Sid André Rigaud a."
+    }
+   ],
+   "more": [
+    {
+     "en": "The capsule “Five years of the red coats” tells the British war in full, from the landing at Jérémie to the last ship at the Môle; we do not repeat it here.",
+     "fr": "La capsule « Cinq ans d'habits rouges » raconte toute la guerre anglaise, du débarquement de Jérémie au dernier navire du Môle ; nous ne la répétons pas ici.",
+     "ht": "Kapsil « Senk an ak rad wouj yo » rakonte tout lagè anglè a, depi debakman Jeremi an rive nan dènye bato Mòl la; nou pa repete l isit la."
+    }
+   ],
+   "hero": "sonthonax",
+   "archive": [
+    "port-au-prince-view-ponce-1791"
+   ],
+   "src": [
+    "ardouin2",
+    "geggus-thesis"
+   ]
+  },
+  {
+   "art": "ch4-02-breda",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "c. 1743 – 1791",
+    "fr": "Vers 1743 – 1791",
+    "ht": "Anviwon 1743 – 1791"
+   },
+   "place": {
+    "en": "Bréda estate, Haut-du-Cap",
+    "fr": "Habitation Bréda, Haut-du-Cap",
+    "ht": "Bitasyon Bréda, Odikap"
+   },
+   "title": {
+    "en": "Toussaint before Louverture",
+    "fr": "Toussaint avant Louverture",
+    "ht": "Tousen anvan Louvèti"
+   },
+   "lines": [
+    {
+     "en": "The man who now enters the story is about fifty. Tradition has him born on 20 May 1743 on the Bréda sugar estate at Haut-du-Cap; no document of the time gives the date.",
+     "fr": "L'homme qui entre maintenant dans l'histoire a environ cinquante ans. La tradition le fait naître le 20 mai 1743 sur la sucrerie Bréda, au Haut-du-Cap ; aucun document de l'époque ne donne cette date.",
+     "ht": "Nonm ki antre nan istwa a kounye a gen anviwon senkant an. Tradisyon di li fèt 20 me 1743 sou sikreri Bréda, nan Odikap; pa gen okenn dokiman epòk la ki bay dat sa a."
+    },
+    {
+     "en": "The estate's list of 31 December 1785 describes him: “intelligent and skilled in dressing the animals' wounds, gentle but bigoted, fond of catechising and of making converts”. It adds that he is married to Suzanne, a laundress.",
+     "fr": "La liste de l'habitation au 31 décembre 1785 le décrit : « Sujet intelligent et entendu pour les pansements des animaux, doux mais bigot, aimant catéchiser et à faire des prosélytes. » Elle ajoute qu'il est marié avec Suzanne, blanchisseuse.",
+     "ht": "Lis bitasyon an, 31 desanm 1785, dekri l: « entèlijan e ki konn panse bèt, dou men bigo, li renmen fè katechis ak konvèti moun ». Lis la ajoute li marye ak Suzanne, yon lavandyèz."
+    },
+    {
+     "en": "In 1977 the historians Gabriel Debien, Jean Fouchard and Marie-Antoinette Menier showed from notaries' records that he was freed about 1776. From 1779 to 1781 he rents a small coffee estate from his son-in-law, with thirteen enslaved people.",
+     "fr": "En 1977, les historiens Gabriel Debien, Jean Fouchard et Marie-Antoinette Menier montrent, par les actes des notaires, qu'il est affranchi vers 1776. De 1779 à 1781, il loue à son gendre une petite caféière, avec treize esclaves.",
+     "ht": "An 1977, istoryen Gabriel Debien, Jean Fouchard ak Marie-Antoinette Menier montre, ak ak notè yo, li te afranchi vè 1776. Soti 1779 rive 1781, li lwe nan men bofis li yon ti bitasyon kafe, ak trèz esklav."
+    },
+    {
+     "en": "One of the thirteen, found in 2012, is a young man named Jean-Jacques: the future Dessalines. Toussaint is free, but on the 1785 list Suzanne and their sons are still counted among the enslaved of Bréda.",
+     "fr": "L'un des treize, retrouvé en 2012, est un jeune homme nommé Jean-Jacques : le futur Dessalines. Toussaint est libre, mais sur la liste de 1785 Suzanne et leurs fils sont toujours comptés parmi les esclaves de Bréda.",
+     "ht": "Youn nan trèz yo, yo jwenn li an 2012, se yon jenn gason ki rele Jean-Jacques: Desalin ki gen pou vini an. Tousen lib, men sou lis 1785 la Suzanne ak pitit gason yo toujou konte pami esklav Bréda yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The same records give him a first wife, Cécile, and three children, and show him buying and then freeing one enslaved man. The 1785 list names his parents, Hippolyte and Pauline, both dead in 1774. His nephew Moyse, who will command the North, is the son of Suzanne's sister.",
+     "fr": "Les mêmes actes lui donnent une première épouse, Cécile, et trois enfants, et le montrent achetant puis affranchissant un esclave. La liste de 1785 nomme ses parents, Hippolyte et Pauline, morts tous deux en 1774. Son neveu Moyse, qui commandera le Nord, est le fils de la sœur de Suzanne.",
+     "ht": "Menm ak sa yo ba li yon premye madanm, Cécile, ak twa pitit, e yo montre l ap achte yon esklav epi l ap afranchi l. Lis 1785 la nonmen paran l yo, Hippolyte ak Pauline, tou de mouri an 1774. Neve l Moyse, ki gen pou kòmande Nò a, se pitit sè Suzanne."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "hero": "toussaint",
+   "archive": [
+    "map-plaine-du-cap-phelipeau-1786-detail-cap-haut-du-cap"
+   ],
+   "src": [
+    "donnadieu",
+    "hazareesingh"
+   ]
+  },
+  {
+   "art": "ch4-03-volte-face",
+   "motif": "flag",
+   "mood": "dawn",
+   "date": {
+    "en": "April – May 1794",
+    "fr": "Avril – mai 1794",
+    "ht": "Avril – me 1794"
+   },
+   "place": {
+    "en": "Gonaïves and Marmelade",
+    "fr": "Les Gonaïves et Marmelade",
+    "ht": "Gonayiv ak Mamlad"
+   },
+   "title": {
+    "en": "Toussaint joins the Republic",
+    "fr": "Toussaint passe à la République",
+    "ht": "Tousen pase nan kan Repiblik la"
+   },
+   "lines": [
+    {
+     "en": "In the spring of 1794 Toussaint Louverture is a general of the king of Spain. At the end of April or the first days of May his troops drive the Spanish garrison out of Gonaïves and raise the tricolour.",
+     "fr": "Au printemps 1794, Toussaint Louverture est général du roi d'Espagne. À la fin d'avril ou dans les premiers jours de mai, ses troupes chassent la garnison espagnole des Gonaïves et hissent le drapeau tricolore.",
+     "ht": "Nan prentan 1794, Tousen Louvèti se jeneral wa Espay. Nan fen avril oswa nan premye jou me, twoup li yo mete ganizon espayòl la deyò Gonayiv epi yo monte drapo twa koulè a."
+    },
+    {
+     "en": "White inhabitants are killed in the fighting; Geggus counts some 150. On 18 May Toussaint writes from Marmelade to the French governor, General Étienne Laveaux, that his heart is “navré” at what befell “quelques malheureux blancs”.",
+     "fr": "Des habitants blancs sont tués dans l'affaire ; Geggus en compte environ 150. Le 18 mai, Toussaint écrit de Marmelade au gouverneur français, le général Étienne Laveaux : « j'ai le cœur navré de l'événement qui a suivi sur quelques malheureux blancs ».",
+     "ht": "Gen abitan blan ki mouri nan batay la; Geggus konte anviwon 150. 18 me, Tousen ekri soti Mamlad bay gouvènè fransè a, jeneral Étienne Laveaux, kè l « fè l mal » pou sa ki rive « kèk malere blan »."
+    },
+    {
+     "en": "The same letter explains his years with Spain: “The Spaniards offered me their protection and liberty for all who would fight for the cause of kings; having always fought to have that same liberty, I accepted their offers, seeing myself abandoned by the French, my brothers.”",
+     "fr": "La même lettre explique ses années espagnoles : « les Espagnols m'offrirent leur protection et la liberté pour tous ceux qui combattraient pour la cause des rois ; et ayant toujours combattu pour avoir cette même liberté, j'adhérai à toutes leurs offres, me voyant abandonné par les Français, mes frères ».",
+     "ht": "Menm lèt la esplike ane li pase ak Espay yo: « Espayòl yo ofri m pwoteksyon yo ak libète pou tout moun ki ta goumen pou kòz wa yo; e kòm mwen te toujou goumen pou jwenn menm libète sa a, mwen aksepte tout òf yo, paske mwen te wè Fransè yo, frè m yo, abandone m »."
+    },
+    {
+     "en": "He brings Gonaïves, Gros-Morne, Ennery, Plaisance, Marmelade, Dondon, L'Acul and Limbé, and writes: “I count four thousand armed men.” The line that closed Le Cap in from the west now covers it.",
+     "fr": "Il apporte les Gonaïves, le Gros-Morne, Ennery, Plaisance, la Marmelade, le Dondon, l'Acul et le Limbé, et écrit : « je compte quatre mille hommes armés ». Le cordon qui enfermait Le Cap à l'ouest le protège désormais.",
+     "ht": "Li pote Gonayiv, Gwomòn, Ennery, Plezans, Mamlad, Dondon, Akil ak Lenbe, epi li ekri: « mwen konte kat mil gason ame ». Liy ki te fèmen Okap bò lwès la, kounye a se li k ap pwoteje l."
+    }
+   ],
+   "more": [
+    {
+     "en": "Laveaux himself gave two dates. Before the Council of Elders in 1797 he said that Toussaint “fought against us until 6 April 1794; he fought only for the liberty of the Blacks: he had been told that a king alone could give that general liberty.” In his report of the same year he wrote that “on 6 May the brave Toussaint Louverture came to range himself under the flags of the Republic with four thousand Blacks.” Both are quoted by Ardouin.",
+     "fr": "Laveaux lui-même a donné deux dates. Devant le Conseil des Anciens, en 1797 : « Il a combattu contre nous jusqu'au 6 avril 1794 ; il ne combattait que pour la liberté des noirs : on lui avait dit qu'un roi seul pouvait donner cette liberté générale. » Dans son compte rendu de la même année : « Enfin, le 6 mai, le brave Toussaint Louverture est venu se ranger sous les drapeaux de la république avec quatre mille noirs. » Les deux textes sont cités par Ardouin.",
+     "ht": "Laveaux li menm bay de dat. Devan Konsèy Ansyen yo, an 1797, li di Tousen « goumen kont nou jiska 6 avril 1794; li t ap goumen sèlman pou libète nwa yo: yo te di l se yon wa sèlman ki te ka bay libète jeneral sa a ». Nan rapò li menm ane a, li ekri « 6 me, brav Tousen Louvèti vin mete tèt li anba drapo repiblik la ak kat mil nwa ». Se Ardouin ki site tou de tèks yo."
+    }
+   ],
+   "disputed": [
+    1
+   ],
+   "hero": "laveaux",
+   "archive": [
+    "toussaint-maurin-1832"
+   ],
+   "src": [
+    "ardouin2",
+    "geggus-thesis",
+    "hazareesingh"
+   ]
+  },
+  {
+   "art": "ch4-04-decree",
+   "motif": "dawn",
+   "mood": "day",
+   "date": {
+    "en": "8 June 1794 – 22 July 1795",
+    "fr": "8 juin 1794 – 22 juillet 1795",
+    "ht": "8 jen 1794 – 22 jiyè 1795"
+   },
+   "place": {
+    "en": "Jacmel, then Basel",
+    "fr": "Jacmel, puis Bâle",
+    "ht": "Jakmèl, apre sa Bal"
+   },
+   "title": {
+    "en": "The decree arrives, Spain gives up",
+    "fr": "Le décret arrive, l'Espagne cède",
+    "ht": "Dekrè a rive, Espay lage"
+   },
+   "lines": [
+    {
+     "en": "On 8 June 1794, four days after the fall of Port-au-Prince, the corvette L'Espérance anchors at Jacmel. She carries two papers: the Convention's decree of 4 February 1794 abolishing slavery in every French colony, and an order to arrest the two commissioners.",
+     "fr": "Le 8 juin 1794, quatre jours après la chute de Port-au-Prince, la corvette L'Espérance mouille à Jacmel. Elle apporte deux papiers : le décret de la Convention du 4 février 1794, qui abolit l'esclavage dans toutes les colonies françaises, et l'ordre d'arrêter les deux commissaires.",
+     "ht": "8 jen 1794, kat jou apre Pòtoprens tonbe, kòvèt L'Espérance jete lank Jakmèl. Li pote de papye: dekrè Konvansyon an, 4 fevriye 1794, ki aboli esklavaj nan tout koloni fransè yo, ak lòd pou arete de komisè yo."
+    },
+    {
+     "en": "Sonthonax and Polverel give themselves up and sail for France in mid-June as prisoners. What they proclaimed in 1793 without orders is now the law of the Republic; the men who did it leave under guard.",
+     "fr": "Sonthonax et Polverel se constituent prisonniers et partent pour la France au milieu de juin. Ce qu'ils ont proclamé en 1793 sans ordre est désormais la loi de la République ; ceux qui l'ont fait partent sous escorte.",
+     "ht": "Sonthonax ak Polverel rann tèt yo epi yo pati pou Lafrans nan mitan mwa jen kòm prizonye. Sa yo te pwoklame an 1793 san lòd la, kounye a se lwa Repiblik la; moun ki te fè l yo pati anba gad."
+    },
+    {
+     "en": "For a year Toussaint fights on two fronts, against the Spanish auxiliaries of Jean-François to the east and the British at Saint-Marc to the south. His letters to Laveaux report each post taken.",
+     "fr": "Pendant un an, Toussaint se bat sur deux fronts, contre les auxiliaires espagnols de Jean-François à l'est et contre les Anglais de Saint-Marc au sud. Ses lettres à Laveaux rendent compte de chaque poste pris.",
+     "ht": "Pandan yon lane, Tousen ap goumen sou de fwon, kont oksilyè espayòl Jean-François yo bò lès ak kont Anglè Sen Mak yo bò sid. Lèt li ekri Laveaux yo rann kont chak pòs li pran."
+    },
+    {
+     "en": "On 22 July 1795, at Basel, Spain makes peace. Article 9 of the treaty: the king “cedes and abandons in full ownership to the French Republic all the Spanish part of the island of Saint-Domingue”. Jean-François leaves for Havana.",
+     "fr": "Le 22 juillet 1795, à Bâle, l'Espagne fait la paix. Article 9 du traité : le roi « cède et abandonne en toute propriété à la République Françoise toute la partie Espagnole de l'Isle de Saint-Domingue ». Jean-François part pour La Havane.",
+     "ht": "22 jiyè 1795, nan Bal, Espay fè lapè. Atik 9 trete a: wa a « sede e abandone bay Repiblik fransè a, kòm pwopriyete nèt, tout pati espayòl zile Sendomeng lan ». Jean-François pati pou Lavàn."
+    }
+   ],
+   "more": [
+    {
+     "en": "France does not take possession of the Spanish part: it has neither the troops nor the ships. The cession stays on paper for five years, until Toussaint acts on it himself in January 1801. After Basel the Convention makes Toussaint, Rigaud, Bauvais and Villatte brigadier generals.",
+     "fr": "La France ne prend pas possession de la partie espagnole : elle n'a ni les troupes ni les navires. La cession reste sur le papier pendant cinq ans, jusqu'à ce que Toussaint l'exécute lui-même en janvier 1801. Après Bâle, la Convention fait de Toussaint, Rigaud, Bauvais et Villatte des généraux de brigade.",
+     "ht": "Lafrans pa pran posesyon pati espayòl la: li pa gen ni twoup ni bato. Sesyon an rete sou papye pandan senk an, jiskaske Tousen egzekite l li menm an janvye 1801. Apre Bal, Konvansyon an fè Tousen, Rigo, Bauvais ak Villatte jeneral brigad."
+    }
+   ],
+   "hero": "polverel",
+   "archive": [
+    "abolition-decree-1794"
+   ],
+   "src": [
+    "ardouin2",
+    "pluviose",
+    "basel",
+    "ardouin3"
+   ]
+  },
+  {
+   "art": "ch4-05-villatte",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "20 March – 1 April 1796",
+    "fr": "20 mars – 1er avril 1796",
+    "ht": "20 mas – 1ye avril 1796"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "The Villatte affair makes a lieutenant-governor",
+    "fr": "L'affaire Villatte fait un lieutenant au gouvernement",
+    "ht": "Zafè Villatte la fè yon lyetnan gouvènman"
+   },
+   "lines": [
+    {
+     "en": "On 20 March 1796 (30 Ventôse, year IV) a crowd at Le Cap seizes Governor Laveaux and the chief administrator Perroud and throws them in prison. The town's commander, the mixed-race general Jean-Louis Villatte, lets it happen.",
+     "fr": "Le 20 mars 1796 (30 ventôse an IV), une foule, au Cap, saisit le gouverneur Laveaux et l'ordonnateur Perroud et les jette en prison. Le commandant de la ville, le général de couleur Jean-Louis Villatte, laisse faire.",
+     "ht": "20 mas 1796 (30 vantoz an IV), yon foul Okap mete men sou gouvènè Laveaux ak òdonatè Perroud epi yo jete yo nan prizon. Kòmandan vil la, jeneral milat Jean-Louis Villatte, kite sa fèt."
+    },
+    {
+     "en": "Black officers loyal to Toussaint free the two men. Toussaint then comes down on Le Cap, “at the head of more than ten thousand Blacks”, writes the French general Pamphile de Lacroix twenty years later. Villatte withdraws.",
+     "fr": "Des officiers noirs fidèles à Toussaint libèrent les deux hommes. Toussaint descend alors sur Le Cap, « à la tête de plus de dix mille noirs », écrit vingt ans plus tard le général français Pamphile de Lacroix. Villatte se retire.",
+     "ht": "Ofisye nwa ki fidèl ak Tousen libere de mesye yo. Lè sa a Tousen desann sou Okap, « alatèt plis pase di mil nwa », dapre sa jeneral fransè Pamphile de Lacroix ekri ven an apre. Villatte rale kò l."
+    },
+    {
+     "en": "A rumour runs that Laveaux has brought two ships loaded with chains. The Haitian historian Thomas Madiou tells how Toussaint leads the crowd to the general store and opens its doors, so that all can see there are none.",
+     "fr": "Le bruit court que Laveaux a fait venir deux navires chargés de chaînes. L'historien haïtien Thomas Madiou raconte que Toussaint entraîne la foule au magasin général et lui en ouvre les portes, pour que chacun voie qu'il n'y en a pas.",
+     "ht": "Yon bri kouri Laveaux fè de bato chaje chenn vini. Istoryen ayisyen Thomas Madiou rakonte kijan Tousen mennen foul la nan magazen jeneral la epi li louvri pòt yo, pou tout moun wè pa gen chenn."
+    },
+    {
+     "en": "On 1 April 1796 (12 Germinal), to the sound of the forts' cannon, Laveaux installs Toussaint as “lieutenant au gouvernement de Saint-Domingue”. He calls him, Lacroix reports, the Black Spartacus foretold by Raynal.",
+     "fr": "Le 1er avril 1796 (12 germinal), au bruit du canon des forts, Laveaux installe Toussaint dans les fonctions de « lieutenant au gouvernement de Saint-Domingue ». Il voit en lui, rapporte Lacroix, « ce noir, ce Spartacus prédit par Raynal ».",
+     "ht": "1ye avril 1796 (12 jèminal), pandan kanon fò yo ap tire, Laveaux enstale Tousen kòm « lyetnan gouvènman Sendomeng ». Dapre Lacroix, li rele l Spatakis nwa Raynal te anonse a."
+    }
+   ],
+   "more": [
+    {
+     "en": "Laveaux declares that he will do nothing from now on without Toussaint's advice. Lacroix, who fought against Toussaint in 1802, judges that this declaration “was the death blow” to the authority of France in Saint-Domingue. Ardouin, who writes from the side of the former free people of colour, reads the whole affair as Toussaint's manoeuvre. Both write long after, and both have a side.",
+     "fr": "Laveaux déclare qu'il ne fera plus rien sans les conseils de Toussaint. Lacroix, qui a combattu Toussaint en 1802, juge que cette déclaration « fut le coup de grâce qui fit expirer à Saint-Domingue l'autorité de la métropole ». Ardouin, qui écrit du côté des anciens libres de couleur, lit toute l'affaire comme une manœuvre de Toussaint. Tous deux écrivent longtemps après, et tous deux ont un camp.",
+     "ht": "Laveaux deklare li p ap fè anyen ankò san konsèy Tousen. Lacroix, ki te goumen kont Tousen an 1802, jije deklarasyon sa a « se te dènye kou ki touye » otorite Lafrans nan Sendomeng. Ardouin, ki ekri bò kote ansyen lib koulè yo, li tout zafè a tankou yon mannèv Tousen. Tou de ekri lontan apre, e tou de gen kan pa yo."
+    }
+   ],
+   "hero": "laveaux",
+   "archive": [
+    "cap-francais-view-ponce-1791",
+    "belley-girodet-1797"
+   ],
+   "src": [
+    "lacroix1",
+    "madiou1",
+    "ardouin3"
+   ]
+  },
+  {
+   "art": "ch4-06-sonthonax",
+   "motif": "fleet",
+   "mood": "dusk",
+   "date": {
+    "en": "12 May 1796 – 24 August 1797",
+    "fr": "12 mai 1796 – 24 août 1797",
+    "ht": "12 me 1796 – 24 out 1797"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Sonthonax returns and is put on a ship",
+    "fr": "Sonthonax revient, puis on l'embarque",
+    "ht": "Sonthonax tounen, apre sa yo anbake l"
+   },
+   "lines": [
+    {
+     "en": "On 12 May 1796 the agents of the Directory land at Le Cap. Among them are Sonthonax, cleared in Paris, and Julien Raimond, a free man of colour from the South. A fifth agent, Philippe Roume, is posted to Santo Domingo.",
+     "fr": "Le 12 mai 1796, les agents du Directoire débarquent au Cap. Parmi eux, Sonthonax, blanchi à Paris, et Julien Raimond, libre de couleur du Sud. Un cinquième agent, Philippe Roume, est en poste à Santo Domingo.",
+     "ht": "12 me 1796, ajan Direktwa yo debake Okap. Pami yo gen Sonthonax, Pari te blanchi l, ak Julien Raimond, yon lib koulè ki soti nan Sid. Yon senkyèm ajan, Philippe Roume, an pòs Santo Domingo."
+    },
+    {
+     "en": "On 14 September 1796 an electoral assembly at Le Cap elects six deputies to sit in Paris, Laveaux and Sonthonax among them. Laveaux sails on 19 October. In May 1797 the agency names Toussaint general in chief of the army of Saint-Domingue.",
+     "fr": "Le 14 septembre 1796, une assemblée électorale réunie au Cap élit six députés pour siéger à Paris, dont Laveaux et Sonthonax. Laveaux s'embarque le 19 octobre. En mai 1797, l'agence nomme Toussaint général en chef de l'armée de Saint-Domingue.",
+     "ht": "14 septanm 1796, yon asanble elektoral ki reyini Okap eli sis depite pou y al chita Pari, Laveaux ak Sonthonax ladan yo. Laveaux anbake 19 oktòb. An me 1797, ajans lan nonmen Tousen jeneral an chèf lame Sendomeng."
+    },
+    {
+     "en": "Sonthonax stays. In the night of 23 to 24 August 1797 the alarm gun is fired at Le Cap. In the morning the commissioner goes aboard the ship L'Indien, which sails the next day.",
+     "fr": "Sonthonax reste. Dans la nuit du 23 au 24 août 1797, on tire le canon d'alarme au Cap. Au matin, le commissaire monte à bord du vaisseau L'Indien, qui appareille le lendemain.",
+     "ht": "Sonthonax rete. Nan nuit 23 pou 24 out 1797, yo tire kanon alam Okap. Nan maten, komisè a monte abò bato L'Indien, ki leve lank nan demen."
+    },
+    {
+     "en": "Toussaint has a proclamation printed for the town, the garrison and the cultivators of the plain: “the interests of France, the safety of the colony, made this departure necessary.” The man who proclaimed freedom in 1793 leaves by order of a Black general.",
+     "fr": "Toussaint fait imprimer une proclamation à la ville, à la garnison et aux cultivateurs de la plaine : « les intérêts de la France, le salut de la Colonie, rendaient ce départ nécessaire ». L'homme qui a proclamé la liberté en 1793 part sur l'ordre d'un général noir.",
+     "ht": "Tousen fè enprime yon pwoklamasyon pou vil la, ganizon an ak kiltivatè plèn nan: « enterè Lafrans, sali koloni an, te fè depa sa a nesesè ». Nonm ki te pwoklame libète an 1793 la pati sou lòd yon jeneral nwa."
+    }
+   ],
+   "more": [
+    {
+     "en": "To the Directory Toussaint sends a printed report in the form of a dialogue, in which Sonthonax presses him to declare the colony independent and to rid it of the white planters. Ardouin, no friend of either man, does not believe it and calls the report “machiavélisme”. Madiou and Joseph Saint-Rémy date the sailing to 3 September; Ardouin, from the documents, to 25 August.",
+     "fr": "Au Directoire, Toussaint envoie un rapport imprimé en forme de dialogue, où Sonthonax le presse de déclarer la colonie indépendante et de la débarrasser des colons blancs. Ardouin, qui n'aime ni l'un ni l'autre, n'y croit pas et parle de « machiavélisme ». Madiou et Joseph Saint-Rémy datent le départ du 3 septembre ; Ardouin, d'après les pièces, du 25 août.",
+     "ht": "Tousen voye bay Direktwa a yon rapò enprime ki fèt tankou yon dyalòg, kote Sonthonax ap pouse l deklare koloni an endepandan epi debarase l ak kolon blan yo. Ardouin, ki pa zanmi ni youn ni lòt, pa kwè sa e li pale de « machiavélisme ». Madiou ak Joseph Saint-Rémy mete depa a 3 septanm; Ardouin, dapre pyès yo, mete l 25 out."
+    }
+   ],
+   "disputed": [
+    2
+   ],
+   "hero": "sonthonax",
+   "src": [
+    "ardouin3",
+    "procl-1797",
+    "report-1797"
+   ]
+  },
+  {
+   "art": "ch4-07-letter",
+   "motif": "ledger",
+   "mood": "night",
+   "date": {
+    "en": "5 November 1797",
+    "fr": "5 novembre 1797",
+    "ht": "5 novanm 1797"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "The letter to the Directory",
+    "fr": "La lettre au Directoire",
+    "ht": "Lèt pou Direktwa a"
+   },
+   "lines": [
+    {
+     "en": "In Paris the planters' friends have the floor. On 29 May 1797 the deputy Vincent de Vaublanc attacks, before the Council of Five Hundred, the Black generals and the agents who rule Saint-Domingue.",
+     "fr": "À Paris, les amis des colons ont la parole. Le 29 mai 1797, le député Vincent de Vaublanc attaque, devant le Conseil des Cinq-Cents, les généraux noirs et les agents qui gouvernent Saint-Domingue.",
+     "ht": "Nan Pari, zanmi kolon yo gen lapawòl. 29 me 1797, depite Vincent de Vaublanc atake, devan Konsèy Senk San yo, jeneral nwa yo ak ajan k ap gouvène Sendomeng yo."
+    },
+    {
+     "en": "The coup of 18 Fructidor (4 September 1797) drives that party from the councils. Toussaint answers all the same. On 14 Brumaire, year VI (5 November 1797), he writes to the Directory.",
+     "fr": "Le coup d'État du 18 fructidor (4 septembre 1797) chasse ce parti des conseils. Toussaint répond tout de même. Le 14 brumaire an VI (5 novembre 1797), il écrit au Directoire.",
+     "ht": "Koudeta 18 friktidò a (4 septanm 1797) mete pati sa a deyò nan konsèy yo. Tousen reponn kanmenm. 14 brimè an VI (5 novanm 1797), li ekri Direktwa a."
+    },
+    {
+     "en": "The letter is known through the Trinidadian historian C. L. R. James, who read it in the French National Archives and published it in English in 1938. Of the freed, it says that if they had a thousand lives they would sacrifice them all rather than be made slaves again.",
+     "fr": "La lettre est connue par l'historien trinidadien C. L. R. James, qui l'a lue aux Archives nationales et publiée en anglais en 1938. Des nouveaux libres, elle dit que, s'ils avaient mille vies, ils les sacrifieraient toutes plutôt que d'être de nouveau soumis à l'esclavage.",
+     "ht": "Yo konnen lèt la gras a istoryen trinidadyen C. L. R. James, ki li l nan Achiv nasyonal Lafrans epi ki pibliye l ann angle an 1938. Sou nouvo lib yo, lèt la di: si yo te gen mil lavi, yo ta sakrifye yo tout olye yo tounen anba esklavaj ankò."
+    },
+    {
+     "en": "And of himself and his army: we knew how to face dangers to win our liberty, we shall know how to face death to keep it. It is a profession of loyalty to France and a warning to France, on the same page.",
+     "fr": "Et de lui-même et de son armée : nous avons su affronter des dangers pour obtenir notre liberté, nous saurons affronter la mort pour la maintenir. C'est une profession de fidélité à la France et un avertissement à la France, sur la même page.",
+     "ht": "E sou li menm ak lame li: nou te konn afwonte danje pou n jwenn libète nou, n ap konn afwonte lanmò pou n kenbe l. Se yon deklarasyon fidelite pou Lafrans ak yon avètisman pou Lafrans, sou menm paj la."
+    }
+   ],
+   "more": [
+    {
+     "en": "A caution on the words. We have not seen the French original, which James cites as “Report of 14 Brumaire, year VI, Archives nationales, AF III 210”. The French sentences given here are those of the French edition of James's book, as quoted in a 2023 publication; they may be a translation back from his English. The English is ours, from that French. We therefore give the sense without quotation marks.",
+     "fr": "Une précaution sur les mots. Nous n'avons pas vu l'original français, que James cite ainsi : « Rapport du 14 brumaire, an VI, Archives nationales AF III, 210 ». Les phrases données ici suivent l'édition française du livre de James, citée dans une publication de 2023 ; elles peuvent être une retraduction de son anglais. Nous en donnons donc le sens, sans guillemets.",
+     "ht": "Yon prekosyon sou mo yo. Nou pa wè orijinal fransè a, James site l konsa: « Rapò 14 brimè, an VI, Achiv nasyonal AF III, 210 ». Fraz nou bay isit la suiv edisyon fransè liv James la, jan yon piblikasyon 2023 site l; yo ka yon retradiksyon angle li a. Se poutèt sa nou bay sans lan, san gimè."
+    }
+   ],
+   "hero": "toussaint",
+   "archive": [
+    "rainsford-toussaint-plate-1805"
+   ],
+   "src": [
+    "james-cermtri",
+    "ardouin3"
+   ]
+  },
+  {
+   "art": "ch4-08-maitland",
+   "motif": "coin",
+   "mood": "day",
+   "date": {
+    "en": "30 April – 3 October 1798",
+    "fr": "30 avril – 3 octobre 1798",
+    "ht": "30 avril – 3 oktòb 1798"
+   },
+   "place": {
+    "en": "Port-au-Prince and the Môle Saint-Nicolas",
+    "fr": "Port-au-Prince et le Môle Saint-Nicolas",
+    "ht": "Pòtoprens ak Mòl Sen Nikola"
+   },
+   "title": {
+    "en": "The British sign with Toussaint and leave",
+    "fr": "Les Anglais signent avec Toussaint et s'en vont",
+    "ht": "Anglè yo siyen ak Tousen epi yo ale"
+   },
+   "lines": [
+    {
+     "en": "In the spring of 1798 Brigadier-General Thomas Maitland commands what is left of the British army: about 2,300 Europeans and 6,000 colonial troops, by the count of the army's historian John Fortescue. He chooses to negotiate.",
+     "fr": "Au printemps 1798, le brigadier général Thomas Maitland commande ce qui reste de l'armée anglaise : environ 2 300 Européens et 6 000 soldats coloniaux, selon l'historien de l'armée britannique John Fortescue. Il choisit de négocier.",
+     "ht": "Nan prentan 1798, brigadye jeneral Thomas Maitland ap kòmande sa ki rete nan lame anglè a: anviwon 2 300 Ewopeyen ak 6 000 sòlda kolonyal, dapre istoryen lame britanik la, John Fortescue. Li chwazi negosye."
+    },
+    {
+     "en": "On 30 April 1798 he signs a convention with Toussaint's envoy, Adjutant-General Huin. The British give up Port-au-Prince, Saint-Marc and L'Arcahaie; Toussaint guarantees the lives and the property of the inhabitants who stay.",
+     "fr": "Le 30 avril 1798, il signe une convention avec l'envoyé de Toussaint, l'adjudant général Huin. Les Anglais abandonnent Port-au-Prince, Saint-Marc et l'Arcahaie ; Toussaint garantit la vie et les biens des habitants qui restent.",
+     "ht": "30 avril 1798, li siyen yon konvansyon ak anvwaye Tousen an, adjidan jeneral Huin. Anglè yo lage Pòtoprens, Sen Mak ak Lakayè; Tousen garanti lavi ak byen abitan ki rete yo."
+    },
+    {
+     "en": "Two more conventions, on 16 August, cover Jérémie and the Môle. Secret articles, as Fortescue gives them: neither side will attack the other, Toussaint will leave Jamaica alone, and British ships will bring provisions to named ports, paid in produce.",
+     "fr": "Deux autres conventions, le 16 août, règlent Jérémie et le Môle. Des articles secrets, tels que Fortescue les donne : aucun des deux n'attaquera l'autre, Toussaint ne touchera pas à la Jamaïque, et des navires anglais apporteront des vivres dans des ports désignés, payés en denrées.",
+     "ht": "De lòt konvansyon, 16 out, regle Jeremi ak Mòl la. Atik sekrè yo, jan Fortescue bay yo: okenn nan de kan yo p ap atake lòt la, Tousen p ap manyen Jamayik, e bato anglè ap pote pwovizyon nan pò yo deziyen, y ap peye yo ak danre."
+    },
+    {
+     "en": "At the Môle, Lacroix writes, British troops line the road, Toussaint dines under a tent and receives its silver plate “in the name of the king of England”. Fortescue: “It was the 3rd of October before St. Domingo was finally evacuated.”",
+     "fr": "Au Môle, écrit Lacroix, les troupes anglaises font la haie, Toussaint dîne sous une tente et en reçoit l'argenterie « au nom du roi d'Angleterre ». Fortescue : c'est le 3 octobre seulement que Saint-Domingue est enfin évacué.",
+     "ht": "Nan Mòl la, dapre Lacroix, twoup anglè yo fè laè sou wout la, Tousen manje anba yon tant epi li resevwa ajantri a « nan non wa Angletè ». Fortescue: se 3 oktòb sèlman Sendomeng fin evakye."
+    }
+   ],
+   "more": [
+    {
+     "en": "Toussaint treats alone. The agent of France, General Hédouville, landed that spring, is kept out of the main points. The British government told the House of Commons that the occupation had cost over four million pounds. Lacroix says that he saw at Port-au-Prince, in 1802, “secret proposals” to recognise Toussaint as king of Haiti; Ardouin gives a chapter to refuting him.",
+     "fr": "Toussaint traite seul. L'agent de la France, le général Hédouville, débarqué ce printemps-là, est tenu à l'écart de l'essentiel. Le gouvernement britannique déclare aux Communes que l'occupation a coûté plus de quatre millions de livres sterling. Lacroix dit avoir vu à Port-au-Prince, en 1802, des « propositions secrètes » pour reconnaître Toussaint roi d'Haïti ; Ardouin consacre un chapitre à le réfuter.",
+     "ht": "Tousen trete pou kont li. Ajan Lafrans lan, jeneral Hédouville, ki debake prentan sa a, rete sou kote pou sa ki pi enpòtan yo. Gouvènman britanik la deklare devan Chanm Komin yo okipasyon an koute plis pase kat milyon liv estèlin. Lacroix di li te wè nan Pòtoprens, an 1802, « pwopozisyon sekrè » pou rekonèt Tousen kòm wa Ayiti; Ardouin pran yon chapit antye pou demanti l."
+    }
+   ],
+   "disputed": [
+    3
+   ],
+   "hero": "maitland",
+   "archive": [
+    "port-au-prince-poirson-1804"
+   ],
+   "src": [
+    "fortescue",
+    "ardouin3",
+    "lacroix1"
+   ]
+  },
+  {
+   "art": "ch4-09-hedouville",
+   "motif": "fire",
+   "mood": "storm",
+   "date": {
+    "en": "July – 27 October 1798",
+    "fr": "Juillet – 27 octobre 1798",
+    "ht": "Jiyè – 27 oktòb 1798"
+   },
+   "place": {
+    "en": "Fort-Liberté and Cap-Français",
+    "fr": "Fort-Liberté et Cap-Français",
+    "ht": "Fòlibète ak Okap"
+   },
+   "title": {
+    "en": "Hédouville is driven out",
+    "fr": "Hédouville est chassé",
+    "ht": "Yo mete Hédouville deyò"
+   },
+   "lines": [
+    {
+     "en": "General Gabriel de Hédouville, agent of the Directory, has a title and no army. On 24 July 1798 (6 Thermidor, year VI) he orders the cultivators to sign on with their estates for at least three years, for a quarter of the revenue.",
+     "fr": "Le général Gabriel de Hédouville, agent du Directoire, a un titre et pas d'armée. Le 24 juillet 1798 (6 thermidor an VI), il ordonne aux cultivateurs de s'engager sur leurs habitations pour trois ans au moins, contre le quart du revenu.",
+     "ht": "Jeneral Gabriel de Hédouville, ajan Direktwa a, gen yon tit men li pa gen lame. 24 jiyè 1798 (6 tèmidò an VI), li bay kiltivatè yo lòd pou yo angaje sou bitasyon yo pou twa lane pou pi piti, pou yon ka revni an."
+    },
+    {
+     "en": "In October, at Fort-Liberté, he has the Black 5th Regiment disarmed. Its commander is Moyse, Toussaint's nephew. There is fighting; the plain rises and the cultivators march on Le Cap.",
+     "fr": "En octobre, à Fort-Liberté, il fait désarmer le 5e régiment, composé de Noirs. Son chef est Moyse, le neveu de Toussaint. On se bat ; la plaine se soulève et les cultivateurs marchent sur Le Cap.",
+     "ht": "An oktòb, nan Fòlibète, li fè dezame 5yèm rejiman an, ki fèt ak Nwa. Chèf li se Moyse, neve Tousen. Gen batay; plèn nan leve e kiltivatè yo mache sou Okap."
+    },
+    {
+     "en": "Hédouville goes aboard with some 1,800 followers. His proclamation of 22 October accuses Toussaint of preparing independence with Britain and the United States. The ships sail in the night of 27 October 1798.",
+     "fr": "Hédouville s'embarque avec quelque 1 800 personnes. Sa proclamation du 22 octobre accuse Toussaint de préparer l'indépendance avec l'Angleterre et les États-Unis. Les navires appareillent dans la nuit du 27 octobre 1798.",
+     "ht": "Hédouville anbake ak anviwon 1 800 moun. Pwoklamasyon li, 22 oktòb, akize Tousen l ap prepare endepandans ak Angletè e ak Etazini. Bato yo leve lank nan nuit 27 oktòb 1798."
+    },
+    {
+     "en": "Before leaving he writes to General André Rigaud, who commands the South: “I release you entirely from the authority given to him as general in chief, and I urge you to take command of the department of the South.” Eight months later the two generals are at war.",
+     "fr": "Avant de partir, il écrit au général André Rigaud, qui commande le Sud : « je vous dégage entièrement de l'autorité qui lui était attribuée comme général en chef, et je vous engage à prendre le commandement du département du Sud ». Huit mois plus tard, les deux généraux sont en guerre.",
+     "ht": "Anvan l pati, li ekri jeneral André Rigaud, k ap kòmande Sid la: « mwen libere w nèt anba otorite yo te ba li kòm jeneral an chèf, e mwen ankouraje w pran kòmandman depatman Sid la ». Uit mwa apre, de jeneral yo nan lagè."
+    }
+   ],
+   "more": [
+    {
+     "en": "The same letter says that Toussaint “has sold himself to the English, the émigrés and the Americans”. Toussaint answers in a printed report to the Directory: the agent, he writes, has made him guilty in the eyes of the French of “the crime of independence”. Philippe Roume comes from Santo Domingo to take the agent's place.",
+     "fr": "La même lettre dit que Toussaint « s'est vendu aux Anglais, aux émigrés et aux Américains ». Toussaint répond par un rapport imprimé au Directoire : l'agent, écrit-il, l'a rendu coupable aux yeux des Français du « crime d'indépendance ». Philippe Roume vient de Santo Domingo prendre la place de l'agent.",
+     "ht": "Menm lèt la di Tousen « vann tèt li bay Anglè yo, emigre yo ak Ameriken yo ». Tousen reponn ak yon rapò enprime pou Direktwa a: dapre li, ajan an fè l koupab nan je Fransè yo pou « krim endepandans ». Philippe Roume soti Santo Domingo vin pran plas ajan an."
+    }
+   ],
+   "hero": "hedouville",
+   "archive": [
+    "toussaint-rapport-directoire-1798"
+   ],
+   "src": [
+    "ardouin3",
+    "rapport-1798",
+    "lacroix1"
+   ]
+  }
+ ],
+ "figures": {
+  "after": 9,
+  "date": {
+   "en": "1793–1802",
+   "fr": "1793–1802",
+   "ht": "1793–1802"
+  },
+  "credit": {
+   "en": "Figures as given by Fortescue, Geggus, Lacroix, Madiou, Ardouin, the consul Stevens, and the accounts of the intendant Barbé-Marbois and the administrator Vollée.",
+   "fr": "Chiffres tels que les donnent Fortescue, Geggus, Lacroix, Madiou, Ardouin, le consul Stevens, et les comptes de l'intendant Barbé-Marbois et de l'administrateur Vollée.",
+   "ht": "Chif yo jan Fortescue, Geggus, Lacroix, Madiou, Ardouin, konsil Stevens ba yo, ak kont entandan Barbé-Marbois ak administratè Vollée."
+  },
+  "method": {
+   "en": "Almost nothing in these years was counted by someone without a stake. The British government counted its dead for Parliament; Toussaint counted his soldiers for his allies; Lacroix fought him and Madiou and Ardouin wrote in the Haiti of the 1840s and 1850s, from documents and from old men's memories. We show each count on its own line, with its author, and add nothing up. A hatched bar runs from a historian's estimate to the figure claimed at the time. Colours mark the kind of voice: ink for an official or interested party, blue for a modern historian working from the records, gold for a nineteenth-century historian, red for a figure its own reporter rejects.",
+   "fr": "Presque rien, dans ces années, n'a été compté par quelqu'un de désintéressé. Le gouvernement britannique a compté ses morts pour le Parlement ; Toussaint a compté ses soldats pour ses alliés ; Lacroix l'a combattu, Madiou et Ardouin ont écrit dans l'Haïti des années 1840 et 1850, d'après des pièces et des souvenirs de vieillards. Nous montrons chaque compte sur sa ligne, avec son auteur, et nous n'additionnons rien. Une barre hachurée va de l'estimation d'un historien au chiffre revendiqué à l'époque. Les couleurs marquent le type de voix : encre pour une voix officielle ou intéressée, bleu pour un historien moderne travaillant sur les archives, or pour un historien du XIXe siècle, rouge pour un chiffre que rejette celui-là même qui le rapporte.",
+   "ht": "Nan ane sa yo, prèske pa gen anyen yon moun san enterè konte. Gouvènman britanik la konte mò l yo pou Palman an; Tousen konte sòlda l yo pou alye l yo; Lacroix te goumen kont li, Madiou ak Ardouin ekri nan Ayiti ane 1840 ak 1850 yo, dapre pyès ak souvni granmoun. Nou montre chak kont sou liy pa l, ak otè l, e nou pa adisyone anyen. Yon ba raye soti nan estimasyon yon istoryen rive nan chif yo te reklame nan epòk la. Koulè yo make ki kalite vwa: lank pou yon vwa ofisyèl oswa ki gen enterè, ble pou yon istoryen modèn k ap travay sou achiv, lò pou yon istoryen 19yèm syèk, wouj pou yon chif moun ki rapòte l la li menm rejte."
+  },
+  "panels": [
+   {
+    "id": "british",
+    "kind": "bars",
+    "src": [
+     "fortescue",
+     "geggus-thesis"
+    ],
+    "unit": {
+     "en": "soldiers dead",
+     "fr": "soldats morts",
+     "ht": "sòlda ki mouri"
+    },
+    "tab": {
+     "en": "British dead",
+     "fr": "Morts anglais",
+     "ht": "Anglè ki mouri"
+    },
+    "title": {
+     "en": "British soldiers dead in Saint-Domingue, 1793–1798, by who counted",
+     "fr": "Soldats britanniques morts à Saint-Domingue, 1793–1798, selon qui compte",
+     "ht": "Sòlda britanik ki mouri nan Sendomeng, 1793–1798, dapre moun ki konte"
+    },
+    "lead": {
+     "en": "The government admitted 7,500 dead for the first three years. Its own army's historian doubled the figure; a historian who went back to the returns found fewer than 13,000 for the whole war. Most died of fever, not in battle.",
+     "fr": "Le gouvernement a reconnu 7 500 morts pour les trois premières années. L'historien de sa propre armée a doublé le chiffre ; un historien revenu aux états en trouve moins de 13 000 pour toute la guerre. La plupart sont morts de fièvre, non au combat.",
+     "ht": "Gouvènman an rekonèt 7 500 mò pou twa premye lane yo. Istoryen pwòp lame l la double chif la; yon istoryen ki tounen nan rejis yo jwenn mwens pase 13 000 pou tout lagè a. Pifò mouri anba lafyèv, pa nan batay."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Return to the House of Commons, to September 1796",
+       "fr": "État remis aux Communes, jusqu'à septembre 1796",
+       "ht": "Rapò bay Chanm Komin yo, jiska septanm 1796"
+      },
+      "value": 7500,
+      "note": {
+       "en": "As reported by Fortescue, vol. IV, part 1, p. 565. An official figure, for three years out of five.",
+       "fr": "Tel que le rapporte Fortescue, t. IV, 1re partie, p. 565. Chiffre officiel, pour trois années sur cinq.",
+       "ht": "Jan Fortescue rapòte l, t. IV, 1ye pati, p. 565. Chif ofisyèl, pou twa lane sou senk."
+      },
+      "src": [
+       "fortescue"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Geggus, to September 1796",
+       "fr": "Geggus, jusqu'à septembre 1796",
+       "ht": "Geggus, jiska septanm 1796"
+      },
+      "value": 9050,
+      "note": {
+       "en": "His own reckoning for the same date: about 9,050. Thesis, pp. 356–357.",
+       "fr": "Son propre calcul à la même date : environ 9 050. Thèse, p. 356–357.",
+       "ht": "Pwòp kalkil li pou menm dat la: anviwon 9 050. Tèz, p. 356–357."
+      },
+      "src": [
+       "geggus-thesis"
+      ],
+      "tone": "blue"
+     },
+     {
+      "label": {
+       "en": "Geggus, whole occupation",
+       "fr": "Geggus, toute l'occupation",
+       "ht": "Geggus, tout okipasyon an"
+      },
+      "value": 12695,
+      "note": {
+       "en": "Table 14: 20,525 arrived, 12,695 died, 5,840 left, 1,710 discharged or deserted. “Fewer than 13,000 British troops died in Saint Domingue.”",
+       "fr": "Tableau 14 : 20 525 arrivés, 12 695 morts, 5 840 repartis, 1 710 réformés ou déserteurs. Moins de 13 000 soldats britanniques sont morts à Saint-Domingue, conclut-il.",
+       "ht": "Tablo 14: 20 525 rive, 12 695 mouri, 5 840 pati, 1 710 revoke oswa dezète. Li konkli: mwens pase 13 000 sòlda britanik mouri nan Sendomeng."
+      },
+      "src": [
+       "geggus-thesis"
+      ],
+      "tone": "blue"
+     },
+     {
+      "label": {
+       "en": "Fortescue (1906), whole occupation",
+       "fr": "Fortescue (1906), toute l'occupation",
+       "ht": "Fortescue (1906), tout okipasyon an"
+      },
+      "value": 15000,
+      "note": {
+       "en": "The official 7,500 “should be at the very least doubled”. An estimate, not a count.",
+       "fr": "Les 7 500 officiels devraient être « pour le moins doublés ». Une estimation, non un compte.",
+       "ht": "7 500 ofisyèl yo ta dwe « pou pi piti double ». Se yon estimasyon, se pa yon kont."
+      },
+      "src": [
+       "fortescue"
+      ],
+      "tone": "gold"
+     },
+     {
+      "label": {
+       "en": "Geggus, army and navy, all losses",
+       "fr": "Geggus, armée et marine, toutes pertes",
+       "ht": "Geggus, lame ak marin, tout pèt"
+      },
+      "value": 20000,
+      "note": {
+       "en": "“Probably not more than 20,000 men were lost to the army and navy”: dead, invalided and deserted together.",
+       "fr": "Probablement pas plus de 20 000 hommes perdus pour l'armée et la marine : morts, invalides et déserteurs ensemble.",
+       "ht": "Pwobableman pa plis pase 20 000 gason lame ak marin pèdi: mò, envalid ak dezète ansanm."
+      },
+      "src": [
+       "geggus-thesis"
+      ],
+      "tone": "blue"
+     },
+     {
+      "label": {
+       "en": "Malenfant, a French colonist (1814)",
+       "fr": "Malenfant, colon français (1814)",
+       "ht": "Malenfant, kolon fransè (1814)"
+      },
+      "value": 45000,
+      "note": {
+       "en": "His guess of over 45,000 white troops lost, as reported and rejected by Geggus.",
+       "fr": "Son estimation de plus de 45 000 soldats blancs perdus, rapportée et rejetée par Geggus.",
+       "ht": "Estimasyon li, plis pase 45 000 sòlda blan pèdi, Geggus rapòte l epi li rejte l."
+      },
+      "src": [
+       "geggus-thesis"
+      ],
+      "tone": "red"
+     }
+    ]
+   },
+   {
+    "id": "south",
+    "kind": "bars",
+    "src": [
+     "lacroix1",
+     "madiou2",
+     "ardouin4"
+    ],
+    "unit": {
+     "en": "people executed",
+     "fr": "personnes exécutées",
+     "ht": "moun yo egzekite"
+    },
+    "tab": {
+     "en": "The South",
+     "fr": "Le Sud",
+     "ht": "Sid la"
+    },
+    "title": {
+     "en": "Rigaud's partisans put to death, 1799–1800, by author",
+     "fr": "Partisans de Rigaud mis à mort, 1799–1800, selon les auteurs",
+     "ht": "Patizan Rigo yo touye, 1799–1800, dapre otè yo"
+    },
+    "lead": {
+     "en": "No list, no register, no grave count. Three figures, each from a writer working decades later from what people told him. The highest is six times the lowest.",
+     "fr": "Ni liste, ni registre, ni décompte des fosses. Trois chiffres, chacun d'un auteur qui écrit des décennies plus tard d'après ce qu'on lui a dit. Le plus haut vaut six fois le plus bas.",
+     "ht": "Pa gen lis, pa gen rejis, pa gen kont fòs. Twa chif, chak soti nan yon otè k ap ekri plizyè dizèn lane apre dapre sa moun di l. Pi wo a vo sis fwa pi ba a."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "“Almost all who have written”, per Madiou",
+       "fr": "« Presque tous ceux qui ont écrit », selon Madiou",
+       "ht": "« Prèske tout moun ki ekri », dapre Madiou"
+      },
+      "value": 30000,
+      "note": {
+       "en": "“More than thirty thousand men of colour.” Madiou rejects it: the whole free coloured population before 1789, he notes, was about 50,000. Vol. 2, p. 68.",
+       "fr": "« Plus de trente mille hommes de couleur. » Madiou le rejette : toute la population de couleur libre avant 1789, note-t-il, était d'environ 50 000. T. 2, p. 68.",
+       "ht": "« Plis pase trant mil moun koulè. » Madiou rejte l: tout popilasyon koulè lib anvan 1789, li fè remake, te anviwon 50 000. T. 2, p. 68."
+      },
+      "src": [
+       "madiou2"
+      ],
+      "tone": "red"
+     },
+     {
+      "label": {
+       "en": "Lacroix (1819)",
+       "fr": "Lacroix (1819)",
+       "ht": "Lacroix (1819)"
+      },
+      "value": 10000,
+      "note": {
+       "en": "“If public rumour is to be believed, ten thousand victims of colour perished.” Vol. I, p. 394. A French general who fought Toussaint.",
+       "fr": "« S'il faut en croire la voix publique, dix mille victimes de couleur périrent en sacrifice. » T. I, p. 394. Un général français qui a combattu Toussaint.",
+       "ht": "« Si pou n kwè sa piblik la di, di mil viktim koulè peri. » T. I, p. 394. Yon jeneral fransè ki te goumen kont Tousen."
+      },
+      "src": [
+       "lacroix1"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Madiou (1847)",
+       "fr": "Madiou (1847)",
+       "ht": "Madiou (1847)"
+      },
+      "value": 5000,
+      "note": {
+       "en": "“From the information I have obtained”: five thousand, from the age of fourteen up, during the war and after, across the colony, a third of them Black men. Vol. 2, p. 68.",
+       "fr": "« D'après les renseignements que j'ai obtenus » : cinq mille, de quatorze ans à l'âge le plus avancé, pendant la guerre et après, dans toute la colonie, dont un tiers de Noirs. T. 2, p. 68.",
+       "ht": "« Dapre ransèyman mwen jwenn »: senk mil, depi katòz an an montan, pandan lagè a e apre, nan tout koloni an, yon tyè ladan yo se Nwa. T. 2, p. 68."
+      },
+      "src": [
+       "madiou2"
+      ],
+      "tone": "gold"
+     }
+    ]
+   },
+   {
+    "id": "army",
+    "kind": "bars",
+    "src": [
+     "ardouin2",
+     "lacroix1",
+     "lacroix2",
+     "geggus-thesis",
+     "stevens"
+    ],
+    "unit": {
+     "en": "armed men",
+     "fr": "hommes armés",
+     "ht": "gason ame"
+    },
+    "tab": {
+     "en": "The army",
+     "fr": "L'armée",
+     "ht": "Lame a"
+    },
+    "title": {
+     "en": "Toussaint's army, 1794–1802, by witness",
+     "fr": "L'armée de Toussaint, 1794–1802, selon les témoins",
+     "ht": "Lame Tousen an, 1794–1802, dapre temwen yo"
+    },
+    "lead": {
+     "en": "The same army is 15,600 men or 55,000, depending on who counts, when, and whether the militia is in. Toussaint had reasons to count high; his enemies after 1802 had reasons too.",
+     "fr": "La même armée compte 15 600 hommes ou 55 000, selon qui compte, quand, et si l'on y met la milice. Toussaint avait des raisons de compter large ; ses ennemis d'après 1802 en avaient aussi.",
+     "ht": "Menm lame a gen 15 600 gason oswa 55 000, selon ki moun k ap konte, ki lè, e si milis la ladan l. Tousen te gen rezon pou l konte laj; ènmi l apre 1802 te gen rezon pa yo tou."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Toussaint, 18 May 1794",
+       "fr": "Toussaint, 18 mai 1794",
+       "ht": "Tousen, 18 me 1794"
+      },
+      "value": 4000,
+      "note": {
+       "en": "“Je compte quatre mille hommes armés”: letter to Laveaux, in Ardouin, vol. 2, pp. 434–436.",
+       "fr": "« Je compte quatre mille hommes armés » : lettre à Laveaux, dans Ardouin, t. 2, p. 434–436.",
+       "ht": "« Mwen konte kat mil gason ame »: lèt pou Laveaux, nan Ardouin, t. 2, p. 434–436."
+      },
+      "src": [
+       "ardouin2"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Lacroix, before Le Cap, March 1796",
+       "fr": "Lacroix, devant Le Cap, mars 1796",
+       "ht": "Lacroix, devan Okap, mas 1796"
+      },
+      "value": 10000,
+      "note": {
+       "en": "“More than ten thousand Blacks.” Vol. I, pp. 308–310. Written in 1819.",
+       "fr": "« Plus de dix mille noirs. » T. I, p. 308–310. Écrit en 1819.",
+       "ht": "« Plis pase di mil nwa. » T. I, p. 308–310. Li ekri sa an 1819."
+      },
+      "src": [
+       "lacroix1"
+      ],
+      "tone": "gold"
+     },
+     {
+      "label": {
+       "en": "Geggus, early 1797",
+       "fr": "Geggus, début 1797",
+       "ht": "Geggus, kòmansman 1797"
+      },
+      "value": 20000,
+      "high": 48000,
+      "note": {
+       "en": "“Toussaint probably had around 20,000 men, though he claimed 48,000.” Thesis, p. 182.",
+       "fr": "Toussaint avait probablement autour de 20 000 hommes, bien qu'il en ait revendiqué 48 000. Thèse, p. 182.",
+       "ht": "Tousen te pwobableman gen anviwon 20 000 gason, menm si li te di li gen 48 000. Tèz, p. 182."
+      },
+      "src": [
+       "geggus-thesis"
+      ],
+      "tone": "blue"
+     },
+     {
+      "label": {
+       "en": "Stevens, October 1799",
+       "fr": "Stevens, octobre 1799",
+       "ht": "Stevens, oktòb 1799"
+      },
+      "value": 55000,
+      "note": {
+       "en": "“His Army amounts to 55,000 Men, of which 30,000 are of the Line, and well disciplined. The Remainder are Militia.” The American consul, Toussaint's ally.",
+       "fr": "Son armée se monte à 55 000 hommes, dont 30 000 de ligne, bien disciplinés ; le reste est de la milice. Le consul américain, allié de Toussaint.",
+       "ht": "Lame li rive 55 000 gason, 30 000 ladan yo se twoup liy, byen disipline; rès la se milis. Konsil ameriken an, alye Tousen."
+      },
+      "src": [
+       "stevens"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Vollée's budget, 1801",
+       "fr": "Budget de Vollée, 1801",
+       "ht": "Bidjè Vollée, 1801"
+      },
+      "value": 22500,
+      "note": {
+       "en": "The colony's administrator-general budgets for 15 half-brigades of 1,500 men. Lacroix, vol. II, pp. 43–44.",
+       "fr": "L'administrateur général de la colonie prévoit 15 demi-brigades de 1 500 hommes. Lacroix, t. II, p. 43–44.",
+       "ht": "Administratè jeneral koloni an prevwa 15 demi-brigad 1 500 gason. Lacroix, t. II, p. 43–44."
+      },
+      "src": [
+       "lacroix2"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Lacroix's correction, 1801",
+       "fr": "Correction de Lacroix, 1801",
+       "ht": "Koreksyon Lacroix, 1801"
+      },
+      "value": 15600,
+      "note": {
+       "en": "In fact, he says, 13 half-brigades of 1,200 men.",
+       "fr": "En réalité, dit-il, 13 demi-brigades de 1 200 hommes.",
+       "ht": "An reyalite, li di, 13 demi-brigad 1 200 gason."
+      },
+      "src": [
+       "lacroix2"
+      ],
+      "tone": "gold"
+     },
+     {
+      "label": {
+       "en": "Lacroix, February 1802",
+       "fr": "Lacroix, février 1802",
+       "ht": "Lacroix, fevriye 1802"
+      },
+      "value": 20000,
+      "note": {
+       "en": "“A body of more than twenty thousand regular troops” at Leclerc's arrival. Vol. II, p. 64.",
+       "fr": "« Un corps de plus de vingt mille hommes de troupes régulières » à l'arrivée de Leclerc. T. II, p. 64.",
+       "ht": "« Yon kò plis pase ven mil gason twoup regilye » lè Leclerc rive. T. II, p. 64."
+      },
+      "src": [
+       "lacroix2"
+      ],
+      "tone": "gold"
+     }
+    ]
+   },
+   {
+    "id": "exports",
+    "kind": "bars",
+    "src": [
+     "marbois",
+     "lacroix2"
+    ],
+    "unit": {
+     "en": "million pounds weight",
+     "fr": "millions de livres pesant",
+     "ht": "milyon liv (pwa)"
+    },
+    "tab": {
+     "en": "Exports",
+     "fr": "Exportations",
+     "ht": "Ekspòtasyon"
+    },
+    "title": {
+     "en": "Sugar and coffee: 1788 and the year IX (1800–1801)",
+     "fr": "Sucre et café : 1788 et l'an IX (1800–1801)",
+     "ht": "Sik ak kafe: 1788 ak an IX (1800–1801)"
+    },
+    "lead": {
+     "en": "The intendant's table for 1788 against the accounts that Toussaint's administrator Vollée gave the Central Assembly. Coffee is back to two thirds; sugar to a ninth, and almost all of it raw. Neither table counts what left by smuggling.",
+     "fr": "Le tableau de l'intendant pour 1788 face aux comptes que Vollée, l'administrateur de Toussaint, a rendus à l'Assemblée centrale. Le café est revenu aux deux tiers ; le sucre à un neuvième, presque tout en brut. Aucun des deux tableaux ne compte la contrebande.",
+     "ht": "Tablo entandan an pou 1788 anfas kont Vollée, administratè Tousen an, te rann bay Asanble santral la. Kafe a tounen nan de tyè; sik la nan yon nevyèm, prèske tout se sik brit. Okenn nan de tablo yo pa konte kontrebann."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Sugar, 1788 (Barbé-Marbois)",
+       "fr": "Sucre, 1788 (Barbé-Marbois)",
+       "ht": "Sik, 1788 (Barbé-Marbois)"
+      },
+      "value": 163,
+      "note": {
+       "en": "163 million pounds, clayed and raw together, exported to France.",
+       "fr": "163 millions de livres, terré et brut ensemble, exportées en France.",
+       "ht": "163 milyon liv, sik tere ak sik brit ansanm, ekspòte an Frans."
+      },
+      "src": [
+       "marbois"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Sugar, year IX (Vollée)",
+       "fr": "Sucre, an IX (Vollée)",
+       "ht": "Sik, an IX (Vollée)"
+      },
+      "value": 18.5,
+      "note": {
+       "en": "18,518,572 pounds of raw sugar and 16,540 of clayed. Lacroix, vol. II, p. 35.",
+       "fr": "18 518 572 livres de sucre brut et 16 540 de sucre terré. Lacroix, t. II, p. 35.",
+       "ht": "18 518 572 liv sik brit ak 16 540 liv sik tere. Lacroix, t. II, p. 35."
+      },
+      "src": [
+       "lacroix2"
+      ],
+      "tone": "gold"
+     },
+     {
+      "label": {
+       "en": "Coffee, 1788 (Barbé-Marbois)",
+       "fr": "Café, 1788 (Barbé-Marbois)",
+       "ht": "Kafe, 1788 (Barbé-Marbois)"
+      },
+      "value": 68,
+      "note": {
+       "en": "68 million pounds.",
+       "fr": "68 millions de livres.",
+       "ht": "68 milyon liv."
+      },
+      "src": [
+       "marbois"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Coffee, year IX (Vollée)",
+       "fr": "Café, an IX (Vollée)",
+       "ht": "Kafe, an IX (Vollée)"
+      },
+      "value": 43.4,
+      "note": {
+       "en": "43,420,270 pounds. The same account gives 2,480,340 pounds of cotton and 804 of indigo.",
+       "fr": "43 420 270 livres. Le même compte donne 2 480 340 livres de coton et 804 d'indigo.",
+       "ht": "43 420 270 liv. Menm kont lan bay 2 480 340 liv koton ak 804 liv digo."
+      },
+      "src": [
+       "lacroix2"
+      ],
+      "tone": "gold"
+     }
+    ]
+   },
+   {
+    "id": "moyse",
+    "kind": "bars",
+    "src": [
+     "madiou2",
+     "lacroix2",
+     "ardouin4"
+    ],
+    "unit": {
+     "en": "people killed",
+     "fr": "personnes tuées",
+     "ht": "moun yo touye"
+    },
+    "tab": {
+     "en": "October 1801",
+     "fr": "Octobre 1801",
+     "ht": "Oktòb 1801"
+    },
+    "title": {
+     "en": "The rising of October 1801 and its repression, by author",
+     "fr": "Le soulèvement d'octobre 1801 et sa répression, selon les auteurs",
+     "ht": "Soulèvman oktòb 1801 an ak represyon l, dapre otè yo"
+    },
+    "lead": {
+     "en": "The white dead were counted to within fifty. For the cultivators killed afterwards there is one figure for one place, and the next historian divides it by ten.",
+     "fr": "Les morts blancs ont été comptés à cinquante près. Pour les cultivateurs tués ensuite, il existe un chiffre pour un seul lieu, et l'historien suivant le divise par dix.",
+     "ht": "Yo konte mò blan yo a senkant prè. Pou kiltivatè yo touye apre yo, gen yon chif pou yon sèl kote, e istoryen ki vin apre a divize l pa dis."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Whites killed: Lacroix",
+       "fr": "Blancs tués : Lacroix",
+       "ht": "Blan yo touye: Lacroix"
+      },
+      "value": 300,
+      "note": {
+       "en": "“Three hundred whites.” Vol. II, pp. 46–51.",
+       "fr": "« Trois cents blancs. » T. II, p. 46–51.",
+       "ht": "« Twa san blan. » T. II, p. 46–51."
+      },
+      "src": [
+       "lacroix2"
+      ],
+      "tone": "ink"
+     },
+     {
+      "label": {
+       "en": "Whites killed: Madiou",
+       "fr": "Blancs tués : Madiou",
+       "ht": "Blan yo touye: Madiou"
+      },
+      "value": 250,
+      "note": {
+       "en": "“Two hundred and fifty whites.” Vol. 2, pp. 117–124.",
+       "fr": "« Deux cent cinquante blancs. » T. 2, p. 117–124.",
+       "ht": "« De san senkant blan. » T. 2, p. 117–124."
+      },
+      "src": [
+       "madiou2"
+      ],
+      "tone": "gold"
+     },
+     {
+      "label": {
+       "en": "Cultivators killed at Le Trou: Madiou",
+       "fr": "Cultivateurs tués au Trou : Madiou",
+       "ht": "Kiltivatè yo touye nan Twou: Madiou"
+      },
+      "value": 1000,
+      "note": {
+       "en": "“A thousand cultivators.” Vol. 2, p. 123.",
+       "fr": "« Un millier de cultivateurs. » T. 2, p. 123.",
+       "ht": "« Yon milye kiltivatè. » T. 2, p. 123."
+      },
+      "src": [
+       "madiou2"
+      ],
+      "tone": "red"
+     },
+     {
+      "label": {
+       "en": "Cultivators killed at Le Trou: Ardouin",
+       "fr": "Cultivateurs tués au Trou : Ardouin",
+       "ht": "Kiltivatè yo touye nan Twou: Ardouin"
+      },
+      "value": 100,
+      "note": {
+       "en": "He thinks Madiou's figure exaggerated and would put it “at a hundred only”. Vol. 4, p. 423.",
+       "fr": "Il juge le chiffre de Madiou exagéré et le porterait « seulement à cent ». T. 4, p. 423.",
+       "ht": "Li jije chif Madiou a egzajere e li ta mete l « a san sèlman ». T. 4, p. 423."
+      },
+      "src": [
+       "ardouin4"
+      ],
+      "tone": "gold"
+     }
+    ]
+   }
+  ]
+ },
+ "outro": [
+  {
+   "art": "ch4-10-trade",
+   "motif": "coin",
+   "mood": "day",
+   "date": {
+    "en": "November 1798 – August 1799",
+    "fr": "Novembre 1798 – août 1799",
+    "ht": "Novanm 1798 – out 1799"
+   },
+   "place": {
+    "en": "Cap-Français and Philadelphia",
+    "fr": "Cap-Français et Philadelphie",
+    "ht": "Okap ak Filadèlfi"
+   },
+   "title": {
+    "en": "Toussaint trades with France's enemies",
+    "fr": "Toussaint commerce avec les ennemis de la France",
+    "ht": "Tousen fè komès ak ènmi Lafrans"
+   },
+   "lines": [
+    {
+     "en": "France and the United States are fighting at sea, and American law has closed French ports to American ships. On 6 November 1798 Toussaint writes to President John Adams to ask that trade with Saint-Domingue be reopened.",
+     "fr": "La France et les États-Unis se battent sur mer, et la loi américaine a fermé les ports français aux navires américains. Le 6 novembre 1798, Toussaint écrit au président John Adams pour demander la reprise du commerce avec Saint-Domingue.",
+     "ht": "Lafrans ak Etazini ap goumen sou lanmè, e lwa ameriken an fèmen pò fransè yo pou bato ameriken. 6 novanm 1798, Tousen ekri prezidan John Adams pou mande pou komès ak Sendomeng rekòmanse."
+    },
+    {
+     "en": "On 9 February 1799 Congress lets the President reopen trade, by proclamation, with any French port he judges safe. Adams sends Edward Stevens to Le Cap as consul-general. General Maitland returns to speak for Britain.",
+     "fr": "Le 9 février 1799, le Congrès autorise le président à rouvrir le commerce, par proclamation, avec tout port français qu'il juge sûr. Adams envoie Edward Stevens au Cap comme consul général. Le général Maitland revient parler pour l'Angleterre.",
+     "ht": "9 fevriye 1799, Kongrè a otorize prezidan an relouvri komès, ak yon pwoklamasyon, ak nenpòt pò fransè li jije ki san danje. Adams voye Edward Stevens Okap kòm konsil jeneral. Jeneral Maitland tounen pou l pale pou Angletè."
+    },
+    {
+     "en": "On 13 June 1799 Toussaint and Maitland sign a secret convention. On 26 June Adams proclaims that from 1 August American ships may enter two ports, “Cape Francois and Port Republicain”, and no others.",
+     "fr": "Le 13 juin 1799, Toussaint et Maitland signent une convention secrète. Le 26 juin, Adams proclame qu'à partir du 1er août les navires américains pourront entrer dans deux ports, « Cape Francois and Port Republicain », et dans aucun autre.",
+     "ht": "13 jen 1799, Tousen ak Maitland siyen yon konvansyon sekrè. 26 jen, Adams pwoklame apati 1ye out bato ameriken ka antre nan de pò, « Cape Francois and Port Republicain », e nan okenn lòt."
+    },
+    {
+     "en": "Both ports are Toussaint's. Rigaud's ports in the South stay closed. Rigaud prints his answer: these are “acts of sovereignty and independence”, a trade treaty made with “the enemies of the Republic”.",
+     "fr": "Les deux ports sont à Toussaint. Ceux de Rigaud, dans le Sud, restent fermés. Rigaud imprime sa réponse : ce sont des « actes de souveraineté et d'indépendance », un traité de commerce passé avec « les ennemis de la république ».",
+     "ht": "Tou de pò yo se pa Tousen. Pò Rigo yo, nan Sid, rete fèmen. Rigo enprime repons li: sa yo se « ak souverènte ak endepandans », yon trete komès ki fèt ak « ènmi repiblik la »."
+    }
+   ],
+   "more": [
+    {
+     "en": "The section of the act of 9 February 1799 that allowed this is often called “Toussaint's clause”; we have not traced who first gave it the name. Stevens, who is a party to the bargain, writes to the Secretary of State on 13 February 1800: “All connection with France will soon be broken off… as soon as France interferes with this colony he will throw off the mask and declare it independent.” Toussaint never writes such a thing himself.",
+     "fr": "L'article de la loi du 9 février 1799 qui a permis cela est souvent appelé « la clause de Toussaint » ; nous n'avons pas retrouvé qui lui a donné ce nom le premier. Stevens, partie prenante du marché, écrit au secrétaire d'État le 13 février 1800 que tout lien avec la France sera bientôt rompu et que, dès que la France se mêlera de la colonie, Toussaint « jettera le masque » et la déclarera indépendante (“he will throw off the mask and declare it independent”). Toussaint lui-même n'écrit jamais rien de tel.",
+     "ht": "Atik lwa 9 fevriye 1799 la ki pèmèt sa a, yo konn rele l « kloz Tousen »; nou pa jwenn ki moun ki ba l non sa a an premye. Stevens, ki gen men l nan mache a, ekri sekretè deta a 13 fevriye 1800: tout lyen ak Lafrans pral kase talè, e depi Lafrans mele nan koloni an, Tousen « ap jete mas la » epi l ap deklare l endepandan (“he will throw off the mask and declare it independent”). Tousen li menm pa janm ekri yon bagay konsa."
+    }
+   ],
+   "disputed": [
+    7
+   ],
+   "hero": "toussaint",
+   "archive": [
+    "rigaud-reponse-1799",
+    "rainsford-toussaint-letter-facsimile-p1-1805"
+   ],
+   "src": [
+    "stevens",
+    "adams-1799",
+    "rigaud-reponse",
+    "fortescue"
+   ]
+  },
+  {
+   "art": "ch4-11-south",
+   "motif": "fort",
+   "mood": "fire",
+   "date": {
+    "en": "18 June 1799 – 13 March 1800",
+    "fr": "18 juin 1799 – 13 mars 1800",
+    "ht": "18 jen 1799 – 13 mas 1800"
+   },
+   "place": {
+    "en": "Petit-Goâve and Jacmel",
+    "fr": "Petit-Goâve et Jacmel",
+    "ht": "Tigwav ak Jakmèl"
+   },
+   "title": {
+    "en": "The War of the South",
+    "fr": "La guerre du Sud",
+    "ht": "Lagè Sid la"
+   },
+   "lines": [
+    {
+     "en": "Two armies of the same Republic face each other. Toussaint holds the North and the West; General André Rigaud, born free and of mixed race, has held the South since 1793. Each accuses the other of betraying France.",
+     "fr": "Deux armées de la même République se font face. Toussaint tient le Nord et l'Ouest ; le général André Rigaud, né libre et de couleur, tient le Sud depuis 1793. Chacun accuse l'autre de trahir la France.",
+     "ht": "De lame menm Repiblik la kanpe fas a fas. Tousen kenbe Nò ak Lwès; jeneral André Rigaud, ki fèt lib e milat, kenbe Sid la depi 1793. Chak akize lòt la l ap trayi Lafrans."
+    },
+    {
+     "en": "On 21 February 1799, from the pulpit of the church of Port-au-Prince, Toussaint denounces a conspiracy of the men of colour. On 18 June, at daybreak, Rigaud's officer Faubert surprises Petit-Goâve. The war has begun.",
+     "fr": "Le 21 février 1799, du haut de la chaire de l'église de Port-au-Prince, Toussaint dénonce une conspiration des hommes de couleur. Le 18 juin, à la pointe du jour, Faubert, officier de Rigaud, surprend le Petit-Goâve. La guerre est commencée.",
+     "ht": "21 fevriye 1799, sou chè legliz Pòtoprens lan, Tousen denonse yon konplo moun koulè yo. 18 jen, lè jou louvri, Faubert, yon ofisye Rigo, pran Tigwav pa sipriz. Lagè a kòmanse."
+    },
+    {
+     "en": "In November Jean-Jacques Dessalines closes in on Jacmel. Madiou counts 3,000 defenders and 4,000 cultivators crowded inside. Alexandre Pétion takes command of the town. An American warship cruises off the town.",
+     "fr": "En novembre, Jean-Jacques Dessalines investit Jacmel. Madiou compte 3 000 défenseurs et 4 000 cultivateurs entassés dans la place. Alexandre Pétion en prend le commandement. Un navire de guerre américain croise devant la ville.",
+     "ht": "An novanm, Jan-Jak Desalin sènen Jakmèl. Madiou konte 3 000 defansè ak 4 000 kiltivatè ki anpile anndan vil la. Aleksann Petyon pran kòmandman vil la. Yon bato lagè ameriken ap fè patwouy devan vil la."
+    },
+    {
+     "en": "Famine does the rest. In the night of 12 March 1800 some 1,400 men of the garrison break out; Madiou says 600 reach Grand-Goâve. Dessalines enters Jacmel on 13 March, Toussaint on the 17th.",
+     "fr": "La famine fait le reste. Dans la nuit du 12 mars 1800, environ 1 400 hommes de la garnison forcent le passage ; Madiou dit que 600 atteignent le Grand-Goâve. Dessalines entre à Jacmel le 13 mars, Toussaint le 17.",
+     "ht": "Grangou fè rès la. Nan nuit 12 mas 1800, anviwon 1 400 gason nan ganizon an fòse pasaj la; Madiou di 600 rive Grangwav. Desalin antre Jakmèl 13 mas, Tousen 17 mas."
+    }
+   ],
+   "more": [
+    {
+     "en": "It is often told as a war of colour, Black against mixed-race. The sources are less simple. Both armies are made up mostly of Black soldiers, and Madiou counts a third of Black men among those Toussaint has executed as Rigaud's partisans. The consul Stevens, who backs Toussaint, describes Rigaud as “proud, haughty and cruel” and Toussaint as “more mild and humane”; Rigaud tells the cultivators that Toussaint has sold the colony to the British, who will bring slavery back. According to Madiou, Henri Christophe wants Jacmel razed after its fall and Dessalines opposes it.",
+     "fr": "On la raconte souvent comme une guerre de couleur, Noirs contre mulâtres. Les sources sont moins simples. Les deux armées sont faites surtout de soldats noirs, et Madiou compte un tiers de Noirs parmi ceux que Toussaint fait exécuter comme partisans de Rigaud. Le consul Stevens, qui soutient Toussaint, décrit Rigaud comme “proud, haughty and cruel” (orgueilleux, hautain et cruel) et Toussaint comme “more mild and humane” (plus doux et plus humain) ; Rigaud dit aux cultivateurs que Toussaint a vendu la colonie aux Anglais, qui ramèneront l'esclavage. Selon Madiou, Henri Christophe veut que Jacmel soit rasée après sa chute, et Dessalines s'y oppose.",
+     "ht": "Yo konn rakonte l tankou yon lagè koulè, Nwa kont milat. Sous yo pa senp konsa. Tou de lame yo fèt sitou ak sòlda nwa, e Madiou konte yon tyè Nwa pami moun Tousen fè egzekite kòm patizan Rigo. Konsil Stevens, ki soutni Tousen, dekri Rigo kòm “proud, haughty and cruel” (ògeye, awogan e mechan) e Tousen kòm “more mild and humane” (pi dou e pi imen); Rigo di kiltivatè yo Tousen vann koloni an bay Anglè yo, ki pral remete esklavaj. Dapre Madiou, Anri Kristòf vle yo raze Jakmèl apre l tonbe, e Desalin opoze."
+    }
+   ],
+   "hero": "rigaud",
+   "src": [
+    "madiou1",
+    "madiou2",
+    "ardouin4",
+    "stevens"
+   ]
+  },
+  {
+   "art": "ch4-12-repression",
+   "motif": "cell",
+   "mood": "night",
+   "date": {
+    "en": "July – August 1800",
+    "fr": "Juillet – août 1800",
+    "ht": "Jiyè – out 1800"
+   },
+   "place": {
+    "en": "Tiburon and Les Cayes",
+    "fr": "Tiburon et les Cayes",
+    "ht": "Tibiwon ak Okay"
+   },
+   "title": {
+    "en": "Rigaud sails, the South is punished",
+    "fr": "Rigaud s'embarque, le Sud est châtié",
+    "ht": "Rigo anbake, Sid la peye"
+   },
+   "lines": [
+    {
+     "en": "At the end of July 1800 Rigaud takes leave of the crowd at Les Cayes and embarks at Tiburon with his family. The officers who rode with him, Borgella among them, turn back to Les Cayes rather than follow him.",
+     "fr": "À la fin de juillet 1800, Rigaud fait ses adieux à la foule des Cayes et s'embarque à Tiburon avec sa famille. Les officiers qui l'ont accompagné, dont Borgella, retournent aux Cayes plutôt que de le suivre.",
+     "ht": "Nan fen jiyè 1800, Rigo di foul Okay la orevwa epi li anbake Tibiwon ak fanmi l. Ofisye ki te akonpaye l yo, Borgella ladan yo, tounen Okay olye yo suiv li."
+    },
+    {
+     "en": "Dessalines enters Les Cayes first. Madiou notes that his army, after months of privation, “commits no excess”. Toussaint arrives in the first days of August and is met by a deputation of the town's ladies.",
+     "fr": "Dessalines entre le premier aux Cayes. Madiou note que son armée, après des mois de privations, « ne se livra à aucun excès ». Toussaint arrive dans les premiers jours d'août et reçoit une députation des dames de la ville.",
+     "ht": "Desalin antre Okay an premye. Madiou fè remake lame li a, apre plizyè mwa privasyon, « pa fè okenn eksè ». Tousen rive nan premye jou mwa out e yon depitasyon medam vil la vin resevwa l."
+    },
+    {
+     "en": "Then come the executions of Rigaud's partisans, during the war and after it, across the colony. Nobody counted them. Lacroix writes that Toussaint “alone knew the number”; Ardouin doubts that even he did.",
+     "fr": "Viennent alors les exécutions des partisans de Rigaud, pendant la guerre et après, dans toute la colonie. Personne ne les a comptées. Lacroix écrit que Toussaint en a « seul connu le nombre » ; Ardouin doute que lui-même l'ait su.",
+     "ht": "Apre sa vin egzekisyon patizan Rigo yo, pandan lagè a e apre l, nan tout koloni an. Pèsonn pa konte yo. Lacroix ekri se Tousen « sèl ki te konnen konbyen »; Ardouin doute si li menm te konnen."
+    },
+    {
+     "en": "The figures run from 5,000 (Madiou, from what he was told) to 10,000 (Lacroix, “if public rumour is to be believed”) and 30,000 (the writers Madiou refutes). Madiou reports that Dessalines's wife hides many of the hunted.",
+     "fr": "Les chiffres vont de 5 000 (Madiou, d'après ses renseignements) à 10 000 (Lacroix, « s'il faut en croire la voix publique ») et 30 000 (les auteurs que Madiou réfute). Madiou rapporte que la femme de Dessalines cache beaucoup de proscrits.",
+     "ht": "Chif yo soti nan 5 000 (Madiou, dapre ransèyman li jwenn) rive 10 000 (Lacroix, « si pou n kwè sa piblik la di ») ak 30 000 (otè Madiou demanti yo). Madiou rapòte madanm Desalin kache anpil moun yo t ap chache."
+    }
+   ],
+   "more": [
+    {
+     "en": "Madiou also reports a sentence that tradition gives to Toussaint when he learned what had been done in his name: “I said to prune the tree, not to uproot it.” It is a saying collected forty years later, not a document. The figures panel after this section sets the three counts side by side.",
+     "fr": "Madiou rapporte aussi une phrase que la tradition prête à Toussaint apprenant ce qu'on avait fait en son nom : « j'avais dit de tailler l'arbre, mais non pas de le déraciner ». C'est un mot recueilli quarante ans plus tard, non un document. Le panneau de chiffres qui suit cette partie met les trois comptes côte à côte.",
+     "ht": "Madiou rapòte tou yon fraz tradisyon bay Tousen lè l aprann sa yo te fè nan non l: « mwen te di taye pyebwa a, men pa derasinen l ». Se yon pawòl yo ranmase karant an apre, se pa yon dokiman. Panno chif yo mete twa kont yo kòt a kòt."
+    }
+   ],
+   "disputed": [
+    4
+   ],
+   "hero": "dessalines",
+   "src": [
+    "madiou2",
+    "lacroix1",
+    "ardouin4"
+   ]
+  },
+  {
+   "art": "ch4-13-labour",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "12 October 1800",
+    "fr": "12 octobre 1800",
+    "ht": "12 oktòb 1800"
+   },
+   "place": {
+    "en": "Port-Républicain (Port-au-Prince)",
+    "fr": "Port-Républicain (Port-au-Prince)",
+    "ht": "Pò Repibliken (Pòtoprens)"
+   },
+   "title": {
+    "en": "The estates are run like regiments",
+    "fr": "Les habitations sont menées comme des régiments",
+    "ht": "Yo mennen bitasyon yo tankou rejiman"
+   },
+   "lines": [
+    {
+     "en": "The war over, Toussaint turns to the estates. His regulation of 20 Vendémiaire, year IX (12 October 1800) begins: all managers, drivers and cultivators shall do their duty “with exactness, submission and obedience, as soldiers do”.",
+     "fr": "La guerre finie, Toussaint se tourne vers les habitations. Son règlement du 20 vendémiaire an IX (12 octobre 1800) commence ainsi : « Tous les gérans, conducteurs et cultivateurs seront tenus de remplir avec exactitude, soumission et obéissance, leurs devoirs, comme le font les militaires. »",
+     "ht": "Lagè a fini, Tousen vire sou bitasyon yo. Règleman li, 20 vandemyè an IX (12 oktòb 1800), kòmanse konsa: tout jeran, kondiktè ak kiltivatè dwe ranpli devwa yo « ak egzaktitid, soumisyon ak obeyisans, menm jan militè yo fè l »."
+    },
+    {
+     "en": "Whoever fails is punished “with the same severity as soldiers”. Cultivators living in the towns or on another estate have eight days to go back to their own. Domestic service “is not considered a useful occupation”.",
+     "fr": "Qui manque à ses devoirs est puni « avec la même sévérité que les militaires ». Les cultivateurs établis dans les villes ou sur une autre habitation ont huit jours pour rentrer sur la leur. La domesticité « n'est point considéré[e] comme état utile ».",
+     "ht": "Moun ki manke devwa l, yo pini l « ak menm severite ak militè yo ». Kiltivatè ki rete nan vil yo oswa sou yon lòt bitasyon gen uit jou pou yo tounen sou pa yo. Travay domestik « pa konsidere kòm yon eta itil »."
+    },
+    {
+     "en": "The cultivators are no longer property: they cannot be sold, and they are paid a quarter of what the estate produces. But they cannot leave it. The generals answer for the work in their districts; Dessalines and Moyse are named inspectors of cultivation.",
+     "fr": "Les cultivateurs ne sont plus une propriété : on ne peut pas les vendre, et ils touchent le quart de ce que produit l'habitation. Mais ils ne peuvent pas la quitter. Les généraux répondent du travail dans leur arrondissement ; Dessalines et Moyse sont nommés inspecteurs de la culture.",
+     "ht": "Kiltivatè yo pa yon pwopriyete ankò: moun pa ka vann yo, e yo touche yon ka nan sa bitasyon an pwodui. Men yo pa ka kite l. Jeneral yo responsab travay la nan awondisman yo; Desalin ak Moyse nonmen enspektè kilti."
+    },
+    {
+     "en": "The text ends: “liberty cannot subsist without labour.” Abandoned estates are leased out, often to officers. Lacroix writes that Dessalines farms thirty-two sugar estates, and that he has cultivators beaten on his rounds.",
+     "fr": "Le texte finit ainsi : « la liberté ne peut subsister sans le travail ». Les habitations abandonnées sont affermées, souvent à des officiers. Lacroix écrit que Dessalines est fermier de trente-deux sucreries et qu'il fait battre des cultivateurs dans ses tournées.",
+     "ht": "Tèks la fini konsa: « libète pa ka kenbe san travay ». Yo bay bitasyon ki abandone yo an fèm, souvan bay ofisye. Lacroix ekri Desalin gen trannde sikreri an fèm, e li fè bat kiltivatè lè l ap fè tounen l."
+    }
+   ],
+   "more": [
+    {
+     "en": "Toussaint did not invent the system. Sonthonax in 1793, Polverel in 1794 and Hédouville in 1798 had each tied the freed to the estates for a share of the crop. What he adds is the army: its discipline, its punishments and its officers as landlords. On 25 November 1801, after the rising in the North, a new proclamation tightens it again and orders that children be put to work on the estates.",
+     "fr": "Toussaint n'a pas inventé le système. Sonthonax en 1793, Polverel en 1794 et Hédouville en 1798 avaient chacun attaché les nouveaux libres aux habitations contre une part de la récolte. Ce qu'il ajoute, c'est l'armée : sa discipline, ses punitions et ses officiers devenus fermiers. Le 25 novembre 1801, après le soulèvement du Nord, une nouvelle proclamation resserre encore le régime et ordonne de mettre les enfants au travail sur les habitations.",
+     "ht": "Se pa Tousen ki envante sistèm nan. Sonthonax an 1793, Polverel an 1794 ak Hédouville an 1798 te chak mare nouvo lib yo sou bitasyon yo pou yon pati nan rekòt la. Sa li ajoute, se lame a: disiplin li, pinisyon li ak ofisye l yo ki tounen fèmye. 25 novanm 1801, apre soulèvman Nò a, yon nouvo pwoklamasyon sere rejim nan pi plis e li bay lòd pou mete timoun yo nan travay sou bitasyon yo."
+    }
+   ],
+   "disputed": [
+    5
+   ],
+   "hero": "toussaint",
+   "archive": [
+    "rainsford-frontispiece-1805"
+   ],
+   "src": [
+    "ardouin4",
+    "lacroix2",
+    "madiou2"
+   ]
+  },
+  {
+   "art": "ch4-14-santo-domingo",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "January 1801",
+    "fr": "Janvier 1801",
+    "ht": "Janvye 1801"
+   },
+   "place": {
+    "en": "Santo Domingo",
+    "fr": "Santo Domingo",
+    "ht": "Santo Domingo"
+   },
+   "title": {
+    "en": "Santo Domingo taken, slavery ended in the East",
+    "fr": "Santo Domingo prise, l'esclavage aboli dans l'Est",
+    "ht": "Santo Domingo pran, esklavaj fini nan Lès"
+   },
+   "lines": [
+    {
+     "en": "The treaty of Basel gave France the Spanish part in 1795; nobody has taken it. On 27 April 1800 the agent Roume signs a decree authorising Toussaint to take possession, then revokes it a few weeks later. Toussaint keeps the first paper.",
+     "fr": "Le traité de Bâle a donné la partie espagnole à la France en 1795 ; personne ne l'a prise. Le 27 avril 1800, l'agent Roume signe un arrêté qui autorise Toussaint à en prendre possession, puis le révoque quelques semaines plus tard. Toussaint garde le premier papier.",
+     "ht": "Trete Bal la te bay Lafrans pati espayòl la an 1795; pèsonn pa pran l. 27 avril 1800, ajan Roume siyen yon arete ki otorize Tousen pran posesyon l, apre sa li revoke l kèk semèn apre. Tousen kenbe premye papye a."
+    },
+    {
+     "en": "In January 1801 two columns cross the border. Moyse takes Santiago in the north on 11 and 12 January. Toussaint marches by San Juan and Azua and forces the passage of the Nisao river.",
+     "fr": "En janvier 1801, deux colonnes passent la frontière. Moyse prend Santiago, au nord, les 11 et 12 janvier. Toussaint marche par San Juan et Azua et force le passage de la rivière Nisao.",
+     "ht": "An janvye 1801, de kolòn travèse fwontyè a. Moyse pran Santiago, nan nò, 11 ak 12 janvye. Tousen mache pa San Juan ak Azua epi li fòse pasaj rivyè Nisao."
+    },
+    {
+     "en": "On 27 January, by Madiou's account, he enters Santo Domingo to the bells of every church. The governor, Don Joaquín García, hands him the keys. “I accept them in the name of the Republic,” Toussaint answers.",
+     "fr": "Le 27 janvier, selon Madiou, il entre à Santo Domingo au son des cloches de toutes les églises. Le gouverneur, don Joaquín García, lui présente les clefs. « Je les accepte au nom de la République », répond Toussaint.",
+     "ht": "27 janvye, dapre Madiou, li antre Santo Domingo pandan klòch tout legliz yo ap sonnen. Gouvènè a, don Joaquín García, lonje kle yo ba li. « Mwen aksepte yo nan non Repiblik la », Tousen reponn."
+    },
+    {
+     "en": "Madiou continues: he gathers the population on the great square “and proclaims the general liberty of the slaves”. The whole island is now under one command, and slavery is abolished from one end to the other.",
+     "fr": "Madiou poursuit : il réunit toute la population sur la grande place « et proclama la liberté générale des esclaves ». Toute l'île est désormais sous un seul commandement, et l'esclavage y est aboli d'un bout à l'autre.",
+     "ht": "Madiou kontinye: li reyini tout popilasyon an sou gran plas la « e li pwoklame libète jeneral esklav yo ». Tout zile a kounye a anba yon sèl kòmandman, e esklavaj aboli ladan l depi yon bout rive nan lòt la."
+    }
+   ],
+   "more": [
+    {
+     "en": "Bonaparte had forbidden it. His decree of 7 Brumaire, year X (29 October 1801) states: “The taking of possession of the Spanish part by Toussaint Louverture is null and void.” Other accounts date the entry to 26 January. Toussaint leaves his brother Paul Louverture in command of the city.",
+     "fr": "Bonaparte l'avait interdit. Son arrêté du 7 brumaire an X (29 octobre 1801) porte : « La prise de possession de la partie espagnole faite par Toussaint Louverture est nulle et non avenue. » D'autres récits datent l'entrée du 26 janvier. Toussaint laisse son frère Paul Louverture au commandement de la ville.",
+     "ht": "Bonapat te defann sa. Arete li, 7 brimè an X (29 oktòb 1801), di: « Pran posesyon pati espayòl la Tousen Louvèti fè a nil e li pa valab. » Gen lòt resi ki mete antre a 26 janvye. Tousen kite frè l Paul Louverture nan kòmandman vil la."
+    }
+   ],
+   "hero": "moyse",
+   "archive": [
+    "map-saint-domingue-tardieu-1802"
+   ],
+   "src": [
+    "madiou2",
+    "basel",
+    "napoleon7"
+   ]
+  },
+  {
+   "art": "ch4-15-constitution",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "9 May – 3 July 1801",
+    "fr": "9 mai – 3 juillet 1801",
+    "ht": "9 me – 3 jiyè 1801"
+   },
+   "place": {
+    "en": "Port-Républicain and Cap-Français",
+    "fr": "Port-Républicain et Cap-Français",
+    "ht": "Pò Repibliken ak Okap"
+   },
+   "title": {
+    "en": "The Constitution of 1801",
+    "fr": "La Constitution de 1801",
+    "ht": "Konstitisyon 1801 an"
+   },
+   "lines": [
+    {
+     "en": "Toussaint calls a Central Assembly: a handful of deputies, planters and officials, with Bernard Borgella in the chair and Julien Raimond among them. On 9 May 1801 they adopt a constitution for the colony.",
+     "fr": "Toussaint convoque une Assemblée centrale : une poignée de députés, colons et administrateurs, présidée par Bernard Borgella, où siège Julien Raimond. Le 9 mai 1801, ils adoptent une constitution pour la colonie.",
+     "ht": "Tousen konvoke yon Asanble santral: yon ti ponyen depite, kolon ak administratè, Bernard Borgella prezide l e Julien Raimond chita ladan l. 9 me 1801, yo adopte yon konstitisyon pou koloni an."
+    },
+    {
+     "en": "Article 3: “There can be no slaves on this territory; servitude is forever abolished there.” The text names Toussaint governor for life and lets him choose his successor.",
+     "fr": "Article 3 : « Il ne peut exister d'esclaves sur ce territoire, la servitude y est à jamais abolie. » Le texte nomme Toussaint gouverneur à vie et lui permet de choisir son successeur.",
+     "ht": "Atik 3: « Pa ka gen esklav sou teritwa sa a, esklavaj aboli ladan l pou tout tan. » Tèks la nonmen Tousen gouvènè pou tout lavi l e li pèmèt li chwazi siksesè l."
+    },
+    {
+     "en": "Toussaint proclaims it at Le Cap on 3 July 1801 (14 Messidor, year IX). The last article says that he will send it to France for approval, and that it is in force meanwhile.",
+     "fr": "Toussaint la proclame au Cap le 3 juillet 1801 (14 messidor an IX). Le dernier article dit qu'il l'enverra en France pour être sanctionnée, et qu'elle s'applique en attendant.",
+     "ht": "Tousen pwoklame l Okap 3 jiyè 1801 (14 mesidò an IX). Dènye atik la di l ap voye l Lafrans pou yo apwouve l, e l ap aplike antretan."
+    },
+    {
+     "en": "The colony stays French and makes its own laws. Bonaparte's answer, in November: the text contains things “contrary to the dignity and the sovereignty of the French people”.",
+     "fr": "La colonie reste française et fait ses propres lois. Réponse de Bonaparte, en novembre : le texte contient des choses « contraires à la dignité et à la souveraineté du peuple français ».",
+     "ht": "Koloni an rete fransè e li fè pwòp lwa pa l. Repons Bonapat, an novanm: tèks la gen bagay ladan l ki « kontrè ak diyite ak souverènte pèp fransè a »."
+    }
+   ],
+   "more": [
+    {
+     "en": "The capsule “The Constitution of 1801” reads the text article by article: liberty, religion, the estates, the governor's powers, and what Paris made of it. We do not repeat it here.",
+     "fr": "La capsule « La Constitution de 1801 » lit le texte article par article : la liberté, la religion, les habitations, les pouvoirs du gouverneur, et ce que Paris en a fait. Nous ne la répétons pas ici.",
+     "ht": "Kapsil « Konstitisyon 1801 an » li tèks la atik pa atik: libète, relijyon, bitasyon yo, pouvwa gouvènè a, ak sa Pari fè ak li. Nou pa repete l isit la."
+    }
+   ],
+   "disputed": [
+    7
+   ],
+   "hero": "borgella",
+   "src": [
+    "const-1801",
+    "napoleon7"
+   ]
+  },
+  {
+   "art": "ch4-16-moyse",
+   "motif": "fire",
+   "mood": "night",
+   "date": {
+    "en": "21 October – late November 1801",
+    "fr": "21 octobre – fin novembre 1801",
+    "ht": "21 oktòb – fen novanm 1801"
+   },
+   "place": {
+    "en": "The Northern Plain and Port-de-Paix",
+    "fr": "La plaine du Nord et Port-de-Paix",
+    "ht": "Plèn Nò a ak Pòdepè"
+   },
+   "title": {
+    "en": "The North rises, Moyse is shot",
+    "fr": "Le Nord se soulève, Moyse est fusillé",
+    "ht": "Nò a leve, yo fizye Moyse"
+   },
+   "lines": [
+    {
+     "en": "In the night of 21 to 22 October 1801 the cultivators rise at Limbé, L'Acul, Port-Margot, Plaisance, Marmelade and Dondon, the country of August 1791. The cry is death to the whites. Lacroix counts 300 killed, Madiou 250.",
+     "fr": "Dans la nuit du 21 au 22 octobre 1801, les cultivateurs se soulèvent au Limbé, à l'Acul, à Port-Margot, à Plaisance, à la Marmelade et au Dondon, le pays d'août 1791. Le cri est « mort aux blancs ». Lacroix compte 300 tués, Madiou 250.",
+     "ht": "Nan nuit 21 pou 22 oktòb 1801, kiltivatè yo leve nan Lenbe, Akil, Pòmago, Plezans, Mamlad ak Dondon, peyi out 1791 la. Rèl la se « lanmò pou blan yo ». Lacroix konte 300 moun mouri, Madiou 250."
+    },
+    {
+     "en": "The rumour says that Dessalines and Christophe have agreed to restore slavery and that General Moyse has refused. Moyse commands the North and inspects its estates. He is Toussaint's nephew.",
+     "fr": "La rumeur dit que Dessalines et Christophe ont accepté de rétablir l'esclavage et que le général Moyse a refusé. Moyse commande le Nord et en inspecte les habitations. Il est le neveu de Toussaint.",
+     "ht": "Bri a di Desalin ak Kristòf dakò pou remete esklavaj e jeneral Moyse refize. Moyse ap kòmande Nò a e l ap enspekte bitasyon l yo. Se neve Tousen."
+    },
+    {
+     "en": "Lacroix gives him these words: “Whatever my old uncle does, I cannot bring myself to be the executioner of my colour.” Madiou says that he wanted the state's lands sold in small lots to junior officers and soldiers.",
+     "fr": "Lacroix lui prête ces mots : « Quoi que fasse mon vieux oncle, je ne puis me résoudre à être le bourreau de ma couleur. » Madiou dit qu'il voulait que les terres de l'État soient vendues par petits lots aux officiers subalternes et aux soldats.",
+     "ht": "Lacroix mete pawòl sa yo nan bouch li: « Kèlkeswa sa vye tonton m fè, mwen pa ka deside m tounen bouwo koulè m. » Madiou di li te vle yo vann tè Leta yo an ti moso bay ti ofisye ak sòlda."
+    },
+    {
+     "en": "Toussaint, Dessalines and Christophe put the rising down within days. On 4 November prisoners are shot down with cannon on the parade ground of Le Cap. Moyse is arrested, tried by officers and shot at Port-de-Paix at the end of November.",
+     "fr": "Toussaint, Dessalines et Christophe écrasent le soulèvement en quelques jours. Le 4 novembre, des prisonniers sont mitraillés sur la place d'armes du Cap. Moyse est arrêté, jugé par des officiers et fusillé à Port-de-Paix à la fin de novembre.",
+     "ht": "Tousen, Desalin ak Kristòf kraze soulèvman an nan kèk jou. 4 novanm, yo touye prizonye ak mitray sou plas dam Okap. Yo arete Moyse, ofisye jije l epi yo fizye l nan Pòdepè nan fen novanm."
+    }
+   ],
+   "more": [
+    {
+     "en": "Moyse's sentence goes on, in Lacroix: his uncle scolds him in the name of the interests of France, “but those interests are those of the whites, and I shall love the whites only when they have given me back the eye they made me lose in battle.” Lacroix was not there; he writes what was reported to him. For the repression, Madiou speaks of a quarter of the people of Plaisance put to the sword and of a thousand cultivators killed at Le Trou; Ardouin thinks the last figure ten times too high.",
+     "fr": "La phrase de Moyse continue, chez Lacroix : son oncle le gronde au nom des intérêts de la métropole, « mais ces intérêts sont ceux des blancs, et je n'aimerai les blancs que quand ils m'auront rendu l'œil qu'ils m'ont fait perdre dans les combats ». Lacroix n'y était pas ; il écrit ce qu'on lui a rapporté. Pour la répression, Madiou parle d'un quart de la population de Plaisance passé au fil de l'épée et d'un millier de cultivateurs tués au Trou ; Ardouin juge ce dernier chiffre dix fois trop élevé.",
+     "ht": "Fraz Moyse la kontinye, nan Lacroix: tonton l ap joure l nan non enterè Lafrans, « men enterè sa yo se enterè blan yo, e m ap renmen blan yo sèlman lè yo renmèt mwen je yo fè m pèdi nan batay ». Lacroix pa t la; li ekri sa yo rapòte l. Pou represyon an, Madiou pale de yon ka popilasyon Plezans yo pase anba kouto ak yon milye kiltivatè yo touye nan Twou; Ardouin jije dènye chif sa a dis fwa twò wo."
+    }
+   ],
+   "disputed": [
+    6
+   ],
+   "hero": "moyse",
+   "src": [
+    "madiou2",
+    "lacroix2",
+    "ardouin4"
+   ]
+  },
+  {
+   "art": "ch4-17-bonaparte",
+   "motif": "ledger",
+   "mood": "storm",
+   "date": {
+    "en": "1 October – 13 November 1801",
+    "fr": "1er octobre – 13 novembre 1801",
+    "ht": "1ye oktòb – 13 novanm 1801"
+   },
+   "place": {
+    "en": "Paris",
+    "fr": "Paris",
+    "ht": "Pari"
+   },
+   "title": {
+    "en": "Bonaparte decides",
+    "fr": "Bonaparte décide",
+    "ht": "Bonapat deside"
+   },
+   "lines": [
+    {
+     "en": "Napoleon Bonaparte has been First Consul since November 1799. In March 1801 a letter is drawn up in his name appointing Toussaint captain-general of the French part of Saint-Domingue: “The Government could give you no greater mark of confidence.”",
+     "fr": "Napoléon Bonaparte est Premier consul depuis novembre 1799. En mars 1801, une lettre est rédigée en son nom, qui nomme Toussaint capitaine général de la partie française de Saint-Domingue : « Le Gouvernement ne pouvait pas vous donner une plus grande marque de confiance. »",
+     "ht": "Napoléon Bonaparte se Premye konsil depi novanm 1799. An mas 1801, yo ekri yon lèt nan non l ki nonmen Tousen kapitèn jeneral pati fransè Sendomeng lan: « Gouvènman an pa t ka ba ou yon pi gwo mak konfyans. »"
+    },
+    {
+     "en": "Then come Santo Domingo, the Constitution, and peace. On 1 October 1801 France and Britain sign preliminaries of peace in London. The sea is open to a French fleet for the first time in eight years.",
+     "fr": "Puis viennent Santo Domingo, la Constitution, et la paix. Le 1er octobre 1801, la France et l'Angleterre signent à Londres des préliminaires de paix. La mer est ouverte à une flotte française pour la première fois depuis huit ans.",
+     "ht": "Apre sa vin Santo Domingo, Konstitisyon an, ak lapè. 1ye oktòb 1801, Lafrans ak Angletè siyen nan Lonn preliminè lapè. Lanmè a louvri pou yon flòt fransè pou premye fwa depi uit an."
+    },
+    {
+     "en": "On 13 November Bonaparte writes to his foreign minister, Talleyrand, of “the course I have taken of annihilating the government of the Blacks at Saint-Domingue”. He adds that if the expedition were put off a year he would be “obliged to recognise Toussaint”.",
+     "fr": "Le 13 novembre, Bonaparte écrit à son ministre des Relations extérieures, Talleyrand : « dans le parti que j'ai pris d'anéantir à Saint-Domingue le gouvernement des noirs… ». Il ajoute que, s'il devait renvoyer l'expédition d'un an, il serait « obligé de reconnaître Toussaint ».",
+     "ht": "13 novanm, Bonapat ekri minis Relasyon eksteryè l, Talleyrand, sou « desizyon mwen pran pou m detwi gouvènman nwa yo nan Sendomeng ». Li ajoute: si l ta oblije ranvwaye ekspedisyon an pou yon lane, li ta « oblije rekonèt Tousen »."
+    },
+    {
+     "en": "His reason, in the same letter: less “considerations of commerce and finance” than the need “to stifle, in every part of the world, every kind of germ of disquiet and trouble”. Britain, he tells his brother-in-law Leclerc, looks kindly on the expedition.",
+     "fr": "Sa raison, dans la même lettre : moins des « considérations de commerce et de finances » que « la nécessité d'étouffer, dans toutes les parties du monde, toute espèce de germe d'inquiétude et de troubles ». L'Angleterre, dit-il à son beau-frère Leclerc, paraît bien disposée pour l'expédition.",
+     "ht": "Rezon l, nan menm lèt la: mwens « konsiderasyon komès ak finans » pase « nesesite pou toufe, nan tout pati nan mond lan, tout kalite jèm enkyetid ak twoub ». Angletè, li di bòfrè l Leclerc, sanble byen dispoze pou ekspedisyon an."
+    }
+   ],
+   "more": [
+    {
+     "en": "We have not read the secret instructions that Bonaparte gave Leclerc. Historians who have, Laurent Dubois among them, summarise them in three stages: promise and reassure, occupy the towns, then arrest the Black generals and send them to France. Lacroix says that Bonaparte never answered Toussaint's letters, one of which was headed, he claims, “The first of the Blacks to the first of the Whites”; nobody else has produced that letter.",
+     "fr": "Nous n'avons pas lu les instructions secrètes que Bonaparte a données à Leclerc. Les historiens qui les ont lues, dont Laurent Dubois, les résument en trois temps : promettre et rassurer, occuper les villes, puis arrêter les généraux noirs et les envoyer en France. Lacroix dit que Bonaparte n'a jamais répondu aux lettres de Toussaint, dont l'une portait selon lui en tête : « Le premier des noirs au premier des blancs » ; personne d'autre n'a produit cette lettre.",
+     "ht": "Nou pa li enstriksyon sekrè Bonapat te bay Leclerc yo. Istoryen ki li yo, Laurent Dubois ladan yo, rezime yo an twa etap: pwomèt e rasire, okipe vil yo, apre sa arete jeneral nwa yo epi voye yo Lafrans. Lacroix di Bonapat pa janm reponn lèt Tousen yo, e dapre li youn ladan yo te gen antèt sa a: « Premye nwa a bay premye blan an »; pa gen lòt moun ki janm montre lèt sa a."
+    }
+   ],
+   "disputed": [
+    7
+   ],
+   "archive": [
+    "toussaint-bonneville-1802"
+   ],
+   "src": [
+    "napoleon7",
+    "lacroix2",
+    "dubois"
+   ]
+  },
+  {
+   "art": "ch4-18-brest",
+   "motif": "fleet",
+   "mood": "dusk",
+   "date": {
+    "en": "18 November – December 1801",
+    "fr": "18 novembre – décembre 1801",
+    "ht": "18 novanm – desanm 1801"
+   },
+   "place": {
+    "en": "Paris and Brest",
+    "fr": "Paris et Brest",
+    "ht": "Pari ak Brès"
+   },
+   "title": {
+    "en": "A letter, two sons and a fleet",
+    "fr": "Une lettre, deux fils et une flotte",
+    "ht": "Yon lèt, de pitit gason ak yon flòt"
+   },
+   "lines": [
+    {
+     "en": "On 18 November 1801 Bonaparte at last writes to Toussaint. He praises him: “If its flag flies over Saint-Domingue, it is to you and to the brave Blacks that it owes it,” he says of the French people. He sends the letter with Toussaint's sons, who were at school in France.",
+     "fr": "Le 18 novembre 1801, Bonaparte écrit enfin à Toussaint. Il le loue, parlant du peuple français : « Si son pavillon flotte sur Saint-Domingue, c'est à vous et aux braves noirs qu'il le doit. » Il fait porter la lettre par les fils de Toussaint, qui étudiaient en France.",
+     "ht": "18 novanm 1801, Bonapat resi ekri Tousen. Li fè lwanj li: « Si drapo l ap flote sou Sendomeng, se ou menm ak brav nwa yo li dwe sa », li di sou pèp fransè a. Li voye lèt la ak pitit gason Tousen yo, ki te lekòl an Frans."
+    },
+    {
+     "en": "He promises: “What can you desire? The liberty of the Blacks? You know that in every country where we have been, we have given it to the peoples who did not have it.” And he warns that resistance would open “a precipice” under Toussaint's feet.",
+     "fr": "Il promet : « Que pouvez-vous désirer ? La liberté des noirs ? Vous savez que, dans tous les pays où nous avons été, nous l'avons donnée aux peuples qui ne l'avaient pas. » Et il prévient que la résistance « creuserait sous vos pas un précipice ».",
+     "ht": "Li pwomèt: « Kisa ou ka dezire? Libète nwa yo? Ou konnen nan tout peyi kote nou pase, nou bay pèp ki pa t genyen l yo libète. » E li avèti: si Tousen reziste, sa « ap fouye yon twou san fon anba pye w »."
+    },
+    {
+     "en": "The letter travels with an army. In December 1801 General Charles Leclerc sails from Brest; other squadrons leave Rochefort and Lorient. Lacroix, who is aboard, counts 54 ships of the line and frigates when they gather off Cape Samaná.",
+     "fr": "La lettre voyage avec une armée. En décembre 1801, le général Charles Leclerc quitte Brest ; d'autres escadres partent de Rochefort et de Lorient. Lacroix, qui est à bord, compte 54 vaisseaux et frégates quand elles se rallient au cap Samaná.",
+     "ht": "Lèt la vwayaje ak yon lame. An desanm 1801, jeneral Charles Leclerc kite Brès; lòt eskad pati Rochefort ak Lorient. Lacroix, ki abò, konte 54 veso ak fregat lè yo rasanble devan kap Samana."
+    },
+    {
+     "en": "Toussaint has, by the same Lacroix, more than twenty thousand regular soldiers, an island without slaves, and a constitution that Paris has refused. The fleet is at sea. Chapter V begins when it appears off Le Cap.",
+     "fr": "Toussaint a, selon le même Lacroix, plus de vingt mille soldats réguliers, une île sans esclaves, et une constitution que Paris a refusée. La flotte est en mer. Le chapitre V commence quand elle paraît devant Le Cap.",
+     "ht": "Tousen gen, dapre menm Lacroix a, plis pase ven mil sòlda regilye, yon zile san esklav, ak yon konstitisyon Pari refize. Flòt la sou lanmè. Chapit V kòmanse lè li parèt devan Okap."
+    }
+   ],
+   "more": [
+    {
+     "en": "Lacroix gives 10,500 combatants aboard those first squadrons; the Bibliothèque nationale de France counts about 40,000 sailors and soldiers for the largest of the expeditions that sailed that winter. Lacroix has Toussaint ride to Samaná, look at the ships and say to his officers: “We must perish; all France is coming to Saint-Domingue.” He was not beside him to hear it.",
+     "fr": "Lacroix donne 10 500 combattants à bord de ces premières escadres ; la Bibliothèque nationale de France compte environ 40 000 marins et soldats pour la plus grande des expéditions parties cet hiver-là. Lacroix montre Toussaint galopant jusqu'à Samaná, regardant les navires et disant à ses officiers : « Il faut périr ; la France entière vient à Saint-Domingue. » Il n'était pas à ses côtés pour l'entendre.",
+     "ht": "Lacroix bay 10 500 konbatan abò premye eskad sa yo; Bibliyotèk nasyonal Lafrans konte anviwon 40 000 maren ak sòlda pou pi gwo ekspedisyon ki pati ivè sa a. Lacroix montre Tousen k ap galope rive Samana, k ap gade bato yo epi ki di ofisye l yo: « Se pou n peri; tout Lafrans ap vin Sendomeng. » Li pa t bò kote l pou l tande sa."
+    }
+   ],
+   "hero": "toussaint",
+   "archive": [
+    "leclerc-kinson-1804"
+   ],
+   "src": [
+    "napoleon7",
+    "lacroix2",
+    "bnf-1802"
+   ]
+  }
+ ],
+ "heroes": [
+  "toussaint",
+  "laveaux",
+  "sonthonax",
+  "polverel",
+  "rigaud",
+  "hedouville",
+  "maitland",
+  "dessalines",
+  "christophe",
+  "petion",
+  "moyse",
+  "raimond",
+  "borgella",
+  "roume",
+  "suzanne",
+  "belley"
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "Was Toussaint free, and a slave-holder, before 1791?",
+    "fr": "Toussaint était-il libre, et maître d'esclaves, avant 1791 ?",
+    "ht": "Èske Tousen te lib, e mèt esklav, anvan 1791?"
+   },
+   "note": {
+    "en": "For 180 years he was told as a slave until the revolution. Since Debien, Fouchard and Menier (1977) the notaries' records show him freed about 1776, owning and then freeing one man, and renting thirteen enslaved people from 1779 to 1781. What it means is argued. Pierre Pluchon made him an heir of the colonial order; others answer, with David Geggus, that he cannot have been rich, since his wife and sons stayed enslaved. Sudhir Hazareesingh notes that official records counted very few free Black men like him.",
+    "fr": "Pendant 180 ans, on l'a raconté esclave jusqu'à la révolution. Depuis Debien, Fouchard et Menier (1977), les actes notariés le montrent affranchi vers 1776, propriétaire puis libérateur d'un homme, et locataire de treize esclaves de 1779 à 1781. Le sens à y donner est discuté. Pierre Pluchon en a fait un héritier de l'ordre colonial ; d'autres répondent, avec David Geggus, qu'il ne pouvait pas être riche, puisque sa femme et ses fils sont restés esclaves. Sudhir Hazareesingh rappelle que les registres officiels comptaient très peu de Noirs libres comme lui.",
+    "ht": "Pandan 180 an, yo te rakonte l kòm esklav jiska revolisyon an. Depi Debien, Fouchard ak Menier (1977), ak notè yo montre l afranchi vè 1776, mèt yon nonm li libere apre, e lokatè trèz esklav soti 1779 rive 1781. Sans pou bay sa a, yo diskite l. Pierre Pluchon fè l tounen yon eritye lòd kolonyal la; lòt reponn, ak David Geggus, li pa t ka rich, piske madanm li ak pitit gason l yo rete esklav. Sudhir Hazareesingh raple rejis ofisyèl yo te konte trè piti Nwa lib tankou l."
+   }
+  },
+  {
+   "claim": {
+    "en": "When and why did Toussaint leave Spain for the Republic?",
+    "fr": "Quand et pourquoi Toussaint a-t-il quitté l'Espagne pour la République ?",
+    "ht": "Ki lè e poukisa Tousen kite Espay pou Repiblik la?"
+   },
+   "note": {
+    "en": "Laveaux gave two dates himself, 6 April and 6 May 1794; Ardouin has the tricolour raised at Gonaïves on 4 May; Geggus puts the fighting at Gonaïves on 29 April and shows Toussaint keeping up “a double game” with the Spaniards until early July. Hazareesingh counts four dates in the literature. On the motive: the Convention's decree of 4 February 1794 reached the colony only in June, so he did not change sides because of a text he had read. Whether he acted on news of it, on Spain's defeats, on his rivalry with Jean-François and Biassou, or on a conviction that only the Republic would free everyone, the sources do not settle.",
+    "fr": "Laveaux a lui-même donné deux dates, le 6 avril et le 6 mai 1794 ; Ardouin fait hisser le tricolore aux Gonaïves le 4 mai ; Geggus place les combats des Gonaïves au 29 avril et montre Toussaint menant « un double jeu » avec les Espagnols jusqu'au début de juillet. Hazareesingh compte quatre dates dans la littérature. Sur le motif : le décret de la Convention du 4 février 1794 n'est arrivé dans la colonie qu'en juin, il n'a donc pas changé de camp à cause d'un texte qu'il aurait lu. A-t-il agi sur la nouvelle du décret, sur les défaites de l'Espagne, par rivalité avec Jean-François et Biassou, ou par conviction que seule la République libérerait tout le monde ? Les sources ne tranchent pas.",
+    "ht": "Laveaux li menm bay de dat, 6 avril ak 6 me 1794; Ardouin fè monte drapo twa koulè a Gonayiv 4 me; Geggus mete batay Gonayiv la 29 avril e li montre Tousen ap jwe « yon jwèt doub » ak Espayòl yo jiska kòmansman jiyè. Hazareesingh konte kat dat nan liv yo. Sou rezon an: dekrè Konvansyon an, 4 fevriye 1794, rive nan koloni an sèlman an jen, kidonk li pa chanje kan akòz yon tèks li ta li. Èske li aji sou nouvèl dekrè a, sou defèt Espay yo, akòz rivalite l ak Jean-François ak Biassou, oswa paske l te kwè se Repiblik la sèlman ki t ap libere tout moun? Sous yo pa tranche."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did Sonthonax propose independence to Toussaint?",
+    "fr": "Sonthonax a-t-il proposé l'indépendance à Toussaint ?",
+    "ht": "Èske Sonthonax te pwopoze Tousen endepandans?"
+   },
+   "note": {
+    "en": "Toussaint says so in the report he sent to the Directory in 1797, written as a dialogue in which he refuses. It is the only source, and it is the accuser's. Ardouin, who had no liking for Sonthonax, calls it machiavellianism. Many later historians read the report as a pretext for removing the last official who could rival him; some think that Sonthonax, fearing the reaction in Paris, may indeed have spoken loosely. Nothing in Sonthonax's hand confirms it.",
+    "fr": "Toussaint le dit dans le rapport qu'il envoie au Directoire en 1797, rédigé comme un dialogue où il refuse. C'est la seule source, et c'est celle de l'accusateur. Ardouin, qui n'aimait pas Sonthonax, parle de machiavélisme. Beaucoup d'historiens ont lu ce rapport comme un prétexte pour écarter le dernier fonctionnaire capable de lui faire de l'ombre ; certains pensent que Sonthonax, craignant la réaction à Paris, a pu en effet parler à la légère. Rien de la main de Sonthonax ne le confirme.",
+    "ht": "Tousen di sa nan rapò li voye bay Direktwa a an 1797, ki ekri tankou yon dyalòg kote l refize. Se sèl sous la, e se sous akizatè a. Ardouin, ki pa t renmen Sonthonax, pale de machiavelis. Anpil istoryen li rapò sa a tankou yon pretèks pou retire dènye fonksyonè ki te ka fè l lonbraj; gen ki panse Sonthonax, ki te pè reyaksyon Pari a, te ka vrèman pale alalejè. Pa gen anyen nan men Sonthonax ki konfime sa."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did Maitland offer Toussaint a crown?",
+    "fr": "Maitland a-t-il offert une couronne à Toussaint ?",
+    "ht": "Èske Maitland te ofri Tousen yon kouwòn?"
+   },
+   "note": {
+    "en": "Lacroix writes that he saw at Port-au-Prince “secret proposals” by which Britain would recognise Toussaint as king of Haiti. Ardouin gives a chapter to showing that Lacroix and General Kerverseau, both enemies of Toussaint in 1802, cannot be trusted on this. The secret articles that Fortescue summarises speak only of non-aggression and trade. No such proposal has been published.",
+    "fr": "Lacroix écrit avoir vu à Port-au-Prince des « propositions secrètes » par lesquelles l'Angleterre reconnaîtrait Toussaint roi d'Haïti. Ardouin consacre un chapitre à montrer que Lacroix et le général Kerverseau, tous deux ennemis de Toussaint en 1802, ne sont pas fiables sur ce point. Les articles secrets que résume Fortescue ne parlent que de non-agression et de commerce. Aucune proposition de ce genre n'a été publiée.",
+    "ht": "Lacroix ekri li te wè nan Pòtoprens « pwopozisyon sekrè » kote Angletè t ap rekonèt Tousen kòm wa Ayiti. Ardouin pran yon chapit pou montre Lacroix ak jeneral Kerverseau, tou de ènmi Tousen an 1802, pa fyab sou pwen sa a. Atik sekrè Fortescue rezime yo pale sèlman de pa atake youn lòt ak komès. Pa gen okenn pwopozisyon konsa ki janm pibliye."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many died in the repression of the South?",
+    "fr": "Combien de morts dans la répression du Sud ?",
+    "ht": "Konbyen moun ki mouri nan represyon Sid la?"
+   },
+   "note": {
+    "en": "Lacroix: ten thousand, “if public rumour is to be believed”. Madiou: five thousand, a third of them Black, “from the information I have obtained”, against the thirty thousand that he says almost every writer before him had advanced. Ardouin repeats both and adds that Toussaint himself may not have known. No register survives. Who ordered what is also argued: tradition has Toussaint blame Dessalines for excess, and Madiou has Dessalines's wife hiding the hunted.",
+    "fr": "Lacroix : dix mille, « s'il faut en croire la voix publique ». Madiou : cinq mille, dont un tiers de Noirs, « d'après les renseignements que j'ai obtenus », contre les trente mille que, dit-il, presque tous les auteurs avant lui avaient avancés. Ardouin reprend les deux et ajoute que Toussaint lui-même ne l'a peut-être pas su. Aucun registre ne subsiste. Qui a ordonné quoi est aussi discuté : la tradition fait reprocher à Dessalines ses excès par Toussaint, et Madiou montre la femme de Dessalines cachant les proscrits.",
+    "ht": "Lacroix: di mil, « si pou n kwè sa piblik la di ». Madiou: senk mil, yon tyè ladan yo Nwa, « dapre ransèyman mwen jwenn », kont trant mil li di prèske tout otè anvan l te avanse. Ardouin repete tou de e li ajoute Tousen li menm petèt pa t konnen. Pa gen okenn rejis ki rete. Ki moun ki bay ki lòd, yo diskite sa tou: tradisyon fè Tousen repwoche Desalin eksè l yo, e Madiou montre madanm Desalin k ap kache moun yo t ap chache."
+   }
+  },
+  {
+   "claim": {
+    "en": "Was Toussaint's labour regime freedom or slavery under another name?",
+    "fr": "Le régime de travail de Toussaint : liberté, ou esclavage sous un autre nom ?",
+    "ht": "Rejim travay Tousen an: libète, oswa esklavaj anba yon lòt non?"
+   },
+   "note": {
+    "en": "The cultivators could not be bought or sold, were paid a share and were citizens in law. They could not leave their estate, choose their work or refuse it, and were punished like soldiers. Toussaint's case, in the regulation itself, is that liberty would not survive without exports to pay for an army. Historians such as Carolyn Fick stress that the freed wanted something else: a plot of their own. Moyse's words, as Lacroix reports them, say the same from inside the regime.",
+    "fr": "Les cultivateurs ne pouvaient être ni achetés ni vendus, touchaient une part et étaient citoyens en droit. Ils ne pouvaient ni quitter leur habitation, ni choisir leur travail, ni le refuser, et ils étaient punis comme des soldats. L'argument de Toussaint, dans le règlement lui-même, est que la liberté ne survivrait pas sans exportations pour payer une armée. Des historiennes comme Carolyn Fick soulignent que les nouveaux libres voulaient autre chose : un lopin à eux. Les mots de Moyse, tels que Lacroix les rapporte, disent la même chose de l'intérieur du régime.",
+    "ht": "Moun pa t ka ni achte ni vann kiltivatè yo, yo te touche yon pati e yo te sitwayen devan lalwa. Yo pa t ka kite bitasyon yo, ni chwazi travay yo, ni refize l, e yo te pini yo tankou sòlda. Agiman Tousen, nan règleman an menm, se libète pa t ap kenbe san ekspòtasyon pou peye yon lame. Istoryen tankou Carolyn Fick souliye nouvo lib yo te vle yon lòt bagay: yon ti moso tè pa yo. Pawòl Moyse yo, jan Lacroix rapòte yo, di menm bagay la depi anndan rejim nan."
+   }
+  },
+  {
+   "claim": {
+    "en": "What did Moyse want, and how did he die?",
+    "fr": "Que voulait Moyse, et comment est-il mort ?",
+    "ht": "Kisa Moyse te vle, e kijan l mouri?"
+   },
+   "note": {
+    "en": "Nobody has shown that Moyse ordered the rising; it was made in his name. Lacroix has him shot “as guilty of negligence in his duties”. Madiou says he was condemned on papers, without being heard, and dates the execution to 29 November 1801; Ardouin, following Saint-Rémy, to the 24th, since Toussaint's proclamation of the 25th already says that he “perished miserably”. Hérard Dumesle and Saint-Rémy say that a first court acquitted him and a second was convened. His programme is known only through others: Lacroix's quotation and Madiou's remark about land for soldiers.",
+    "fr": "Personne n'a montré que Moyse a ordonné le soulèvement ; il s'est fait en son nom. Lacroix le dit fusillé « comme coupable de négligence dans l'exercice de ses fonctions ». Madiou dit qu'il a été condamné sur pièces, sans être entendu, et date l'exécution du 29 novembre 1801 ; Ardouin, suivant Saint-Rémy, du 24, puisque la proclamation de Toussaint du 25 dit déjà qu'« il a péri misérablement ». Hérard Dumesle et Saint-Rémy disent qu'un premier tribunal l'a acquitté et qu'on en a réuni un second. Son programme n'est connu que par d'autres : la citation de Lacroix et la remarque de Madiou sur la terre pour les soldats.",
+    "ht": "Pèsonn pa montre se Moyse ki bay lòd pou soulèvman an; li fèt nan non l. Lacroix di yo fizye l « kòm koupab neglijans nan fonksyon l ». Madiou di yo kondane l sou papye, san yo pa tande l, e li mete egzekisyon an 29 novanm 1801; Ardouin, ki suiv Saint-Rémy, mete l 24, piske pwoklamasyon Tousen 25 la deja di « li peri mizerabman ». Hérard Dumesle ak Saint-Rémy di yon premye tribinal te akite l e yo reyini yon dezyèm. Pwogram li, se lòt moun sèlman ki fè n konnen l: sitasyon Lacroix a ak remak Madiou sou tè pou sòlda yo."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did Toussaint want independence?",
+    "fr": "Toussaint voulait-il l'indépendance ?",
+    "ht": "Èske Tousen te vle endepandans?"
+   },
+   "note": {
+    "en": "His enemies said so from 1798: Hédouville, Rigaud, then Bonaparte's officers. His ally the consul Stevens wrote in 1800 that he would “declare it independent” as soon as France interfered. Toussaint always wrote the opposite, and his constitution declares the colony part of the French empire while leaving France almost nothing to decide. Hazareesingh calls independence, “and the extent to which the ruler of Saint Domingue believed it to be possible or even desirable”, the most vexed question of his last years. He never declared it.",
+    "fr": "Ses ennemis le disent dès 1798 : Hédouville, Rigaud, puis les officiers de Bonaparte. Son allié le consul Stevens écrit en 1800 qu'il déclarera la colonie indépendante dès que la France s'en mêlera. Toussaint a toujours écrit le contraire, et sa constitution déclare la colonie partie de l'empire français tout en ne laissant presque rien à décider à la France. Hazareesingh fait de l'indépendance, et de la question de savoir si le maître de Saint-Domingue la croyait possible ou même souhaitable, le point le plus disputé de ses dernières années. Il ne l'a jamais proclamée.",
+    "ht": "Ènmi l yo di sa depi 1798: Hédouville, Rigo, apre sa ofisye Bonapat yo. Alye l, konsil Stevens, ekri an 1800 l ap deklare koloni an endepandan depi Lafrans mele ladan l. Tousen toujou ekri lekontrè, e konstitisyon l lan deklare koloni an fè pati anpi fransè a pandan li prèske pa kite anyen pou Lafrans deside. Hazareesingh fè endepandans, ak kesyon si mèt Sendomeng lan te kwè l posib oswa menm dezirab, pwen ki pi diskite nan dènye ane l yo. Li pa janm pwoklame l."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ardouin2",
+   "short": "Ardouin, 1853, II",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti (Paris, 1853), vol. 2, pp. 432–438 (Toussaint's letter of 18 May 1794, Laveaux's two dates), 457–480 (the fall of Port-au-Prince, the decree at Jacmel)",
+   "url": "https://archive.org/details/tudessurlhisto02ardo"
+  },
+  {
+   "id": "ardouin3",
+   "short": "Ardouin, 1853, III",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti (Paris, 1853), vol. 3, pp. 77 ff. (after Basel), 115–165 (the Villatte affair), 184–185, 226–227, 251 (the agents, the elections, Laveaux's departure), 312–313, 367–369 (Sonthonax embarked), 415–416, 458–459 (the conventions with Maitland), 482, 499–512 (Hédouville)",
+   "url": "https://archive.org/details/tudessurlhisto03ardo"
+  },
+  {
+   "id": "ardouin4",
+   "short": "Ardouin, 1853, IV",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti (Paris, 1853), vol. 4, pp. 22–26 (21 February 1799), 247–253 (text of the règlement of 20 vendémiaire an IX), 269–270, 400, 423–436 (the rising of October 1801, the proclamation of 4 frimaire an X)",
+   "url": "https://archive.org/details/tudessurlhisto04ardo"
+  },
+  {
+   "id": "madiou1",
+   "short": "Madiou, 1847, I",
+   "label": "Thomas Madiou, Histoire d'Haïti (Port-au-Prince, 1847), vol. 1, pp. 237–238 (30 Ventôse and 1 April 1796), 331–333 (18 June 1799)",
+   "url": "https://archive.org/details/histoiredhaiti01madi"
+  },
+  {
+   "id": "madiou2",
+   "short": "Madiou, 1847, II",
+   "label": "Thomas Madiou, Histoire d'Haïti (Port-au-Prince, 1847), vol. 2, pp. 1–26 (Jacmel), 59–61, 67–68 (Rigaud's departure, the executions), 84–86 (Santo Domingo), 108, 117–124 (October–November 1801)",
+   "url": "https://archive.org/details/histoiredhaiti02madi"
+  },
+  {
+   "id": "lacroix1",
+   "short": "Lacroix, 1819, I",
+   "label": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue (Paris, 1819), vol. I, pp. 308–310 (Villatte), 333–358 (Maitland, Hédouville), 393–394 (the South)",
+   "url": "https://archive.org/details/mmoirespourser01lacr"
+  },
+  {
+   "id": "lacroix2",
+   "short": "Lacroix, 1819, II",
+   "label": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue (Paris, 1819), vol. II, pp. 35–36, 43–52 (Vollée's accounts, the army, cultivation, Moyse), 62–64 (the fleet at Samaná)",
+   "url": "https://archive.org/details/mmoirespourser02lacr"
+  },
+  {
+   "id": "geggus-thesis",
+   "short": "Geggus, 1978",
+   "label": "David Patrick Geggus, The British Occupation of Saint Domingue, 1793–98 (DPhil thesis, University of York, 1978), pp. 113–114, 182, 336–338, 356–357 and table 14; the basis of his Slavery, War and Revolution (Oxford, 1982)",
+   "url": "https://etheses.whiterose.ac.uk/14096/"
+  },
+  {
+   "id": "fortescue",
+   "short": "Fortescue, 1906",
+   "label": "J. W. Fortescue, A History of the British Army, vol. IV, part 1 (London, 1906), pp. 558–565",
+   "url": "https://archive.org/details/historyofbritish04fortuoft"
+  },
+  {
+   "id": "stevens",
+   "short": "Stevens letters, 1798–1800",
+   "label": "“Letters of Toussaint Louverture and of Edward Stevens, 1798–1800”, American Historical Review 16:1 (1910), pp. 64–101: Toussaint to Adams, 6 November 1798; Stevens to Pickering, June and 26 October 1799, 13 February 1800",
+   "url": "https://archive.org/details/jstor-1834309"
+  },
+  {
+   "id": "adams-1799",
+   "short": "Adams, proclamation, 1799",
+   "label": "John Adams, proclamation of 26 June 1799 reopening trade with “Cape Francois and Port Republicain” (Avalon Project, Yale Law School)",
+   "url": "https://avalon.law.yale.edu/18th_century/japroc02.asp"
+  },
+  {
+   "id": "rigaud-reponse",
+   "short": "Rigaud, Réponse, 1799",
+   "label": "André Rigaud, Réponse à la proclamation de Toussaint Louverture, datée, au Port-Républicain, le 20 brumaire an huitième ([1799]), pp. 1–2, John Carter Brown Library copy",
+   "url": "https://archive.org/details/rponselaprocla00riga"
+  },
+  {
+   "id": "rapport-1798",
+   "short": "Toussaint, Rapport, 1798",
+   "label": "Rapport fait par Toussaint Louverture, général en chef de l'armée de St-Domingue, au Directoire exécutif (Cap-Français, 1798), p. 1, John Carter Brown Library copy",
+   "url": "https://archive.org/details/rapport00tous"
+  },
+  {
+   "id": "procl-1797",
+   "short": "Toussaint, proclamation, 1797",
+   "label": "Proclamation. Toussaint Louverture, général en chef de l'armée de Saint-Domingue, à ses concitoyens de la ville du Cap, aux militaires de sa garnison et aux cultivateurs de la plaine (Cap-Français, 1797), John Carter Brown Library copy",
+   "url": "https://archive.org/details/proclamationtous00tous"
+  },
+  {
+   "id": "report-1797",
+   "short": "Toussaint, report on Sonthonax, 1797",
+   "label": "Toussaint Louverture, report to the Directory on his conversations with Sonthonax (1797), in English translation at the Marxists Internet Archive",
+   "url": "https://www.marxists.org/reference/archive/toussaint-louverture/1797/report.htm"
+  },
+  {
+   "id": "james-cermtri",
+   "short": "James, 1938, via Cermtri",
+   "label": "C. L. R. James, The Black Jacobins (1938), quoting Toussaint's letter to the Directory of 14 brumaire an VI (Archives nationales, AF III 210); read here second-hand, in the French edition as quoted in Les Cahiers du Cermtri no. 181 (2023), extract",
+   "url": "https://cermtri.com/system/files/Adherents/Les%20Cahiers%20du%20Cermtri%20ann%C3%A9e%202023%20EXTRAIT%20n%C2%B0%20181_2.pdf"
+  },
+  {
+   "id": "basel",
+   "short": "Treaty of Basel, 1795",
+   "label": "Tratado definitivo de paz concluido entre el Rey nuestro Señor y la República Francesa, firmado en Basilea a 22 de julio de 1795 (bilingual printing, Madrid, 1795), article IX",
+   "url": "https://archive.org/details/tratadodefinitiv00spai"
+  },
+  {
+   "id": "pluviose",
+   "short": "Decree of 16 pluviôse, year II",
+   "label": "Décret de la Convention nationale no. 2262, 16 pluviôse an II (4 February 1794), which abolishes slavery in all the colonies; reproduced in La Révolution française et l'abolition de l'esclavage, vol. 12 (Wikisource)",
+   "url": "https://fr.wikisource.org/wiki/Page:La_R%C3%A9volution_fran%C3%A7aise_et_l%27abolition_de_l%27esclavage,_t12.djvu/55"
+  },
+  {
+   "id": "donnadieu",
+   "short": "Donnadieu & Girard, 2014",
+   "label": "Jean-Louis Donnadieu and Philippe Girard, “Nouveaux documents sur la vie de Toussaint Louverture”, Bulletin de la Société d'Histoire de la Guadeloupe 166–167 (2013–2014), pp. 117–139, after Gabriel Debien, Jean Fouchard and Marie-Antoinette Menier, “Toussaint Louverture avant 1789” (1977)",
+   "url": "https://erudit.org/en/revue/bshg/2014/v/n166-167/1023735ar.pdf"
+  },
+  {
+   "id": "hazareesingh",
+   "short": "Hazareesingh, 2022",
+   "label": "Sudhir Hazareesingh, “Toussaint Louverture: A Black Jacobin in the Age of Revolutions”, lecture transcript, Gresham College (17 October 2022), summarising his Black Spartacus (2020)",
+   "url": "https://www.gresham.ac.uk/sites/default/files/transcript/2022-10-17-1800-HAZAREESINGH-T.pdf"
+  },
+  {
+   "id": "const-1801",
+   "short": "Constitution of 1801",
+   "label": "Constitution de la colonie française de Saint-Domingue, 19 floréal an IX (9 May 1801), proclaimed 14 messidor an IX (3 July 1801), articles 3, 28, 30, 77 (Digithèque MJP, Université de Perpignan)",
+   "url": "https://mjp.univ-perp.fr/constit/ht1801.htm"
+  },
+  {
+   "id": "napoleon7",
+   "short": "Correspondance de Napoléon, VII",
+   "label": "Correspondance de Napoléon Ier, vol. 7 (Paris, 1861), nos. 5439 (4 March 1801), 5841 (decree of 29 October 1801), 5863 (to Talleyrand, 13 November), 5867 (to Toussaint, 18 November), 5868 (to Leclerc, 19 November), pp. 319–322",
+   "url": "https://archive.org/details/correspondancede07napouoft"
+  },
+  {
+   "id": "marbois",
+   "short": "Barbé-Marbois, 1788",
+   "label": "“État général de la population noire, des manufactures, bestiaux, cultures et des denrées exportées en France” for 1788, table XIX drawn from the finance account of the intendant Barbé de Marbois (Bibliothèque municipale de Bordeaux, via Manioc)",
+   "url": "https://beta-omk.manioc.org/files/original/22020/BBX19011.pdf"
+  },
+  {
+   "id": "bnf-1802",
+   "short": "BnF, the 1802 expedition",
+   "label": "Bibliothèque nationale de France, “1802: the expedition to Saint-Domingue”, France-Amériques heritage site",
+   "url": "https://heritage.bnf.fr/france-ameriques/en/1802-expedition-saint-domingue-haiti-and-louisiana-purchase"
+  },
+  {
+   "id": "dubois",
+   "short": "Dubois, 2004",
+   "label": "Laurent Dubois, Avengers of the New World: The Story of the Haitian Revolution (Harvard University Press, 2004), chs. 8–12; cited here for the summary of Leclerc's instructions, from memory of the book and not re-read for this chapter",
+   "url": "https://www.hup.harvard.edu/books/9780674018266"
+  }
+ ]
+}

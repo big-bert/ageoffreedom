@@ -1,0 +1,1041 @@
+{
+ "id": "1789",
+ "years": "1789",
+ "from": 1788,
+ "to": 1789,
+ "chapter": "2",
+ "icon": "scales",
+ "title": {
+  "en": "Saint-Domingue in 1789",
+  "fr": "Saint-Domingue en 1789",
+  "ht": "Sendomeng an 1789"
+ },
+ "teaser": {
+  "en": "The colony in figures on the eve of the revolution: who lived there, what left its quays, what it was worth to France, and the column its masters left out.",
+  "fr": "La colonie en chiffres à la veille de la révolution : qui y vivait, ce qui quittait ses quais, ce qu'elle valait pour la France, et la colonne que ses maîtres ont laissée de côté.",
+  "ht": "Koloni an an chif lavèy revolisyon an: kiyès ki t ap viv ladan l, sa ki te kite waf li yo, sa li te vo pou Lafrans, ak kolòn mèt li yo te kite sou kote a."
+ },
+ "heroes": [],
+ "slides": [
+  {
+   "art": "s89-01-harbour",
+   "motif": "fleet",
+   "mood": "dawn",
+   "date": {
+    "en": "1789",
+    "fr": "1789",
+    "ht": "1789"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "The roadstead of Le Cap",
+    "fr": "La rade du Cap",
+    "ht": "Rad Okap la"
+   },
+   "lines": [
+    {
+     "en": "On an ordinary day some eighty French ships ride at anchor before Cap-Français, with fifty American ones beside them. Behind the quay stands a town of stone, with 1,361 houses and a theatre of 1,500 seats.",
+     "fr": "Un jour ordinaire, quelque quatre-vingts navires français sont à l'ancre devant le Cap-Français, et cinquante américains à côté d'eux. Derrière le quai, une ville de pierre : 1 361 maisons et un théâtre de 1 500 places.",
+     "ht": "Yon jou òdinè, anviwon katreven bato fransè lank devan Okap, ak senkant bato ameriken bò kote yo. Dèyè waf la, yon vil an wòch: 1 361 kay ak yon teyat 1 500 plas."
+    },
+    {
+     "en": "Of its 15,000 residents, 10,000 are enslaved. This capsule counts the colony the way its masters counted it, and then counts what they left out.",
+     "fr": "Sur ses 15 000 habitants, 10 000 sont esclaves. Cette capsule compte la colonie comme ses maîtres la comptaient, puis compte ce qu'ils ont laissé de côté.",
+     "ht": "Sou 15 000 moun ki rete la, 10 000 se esklav. Kapsil sa a konte koloni an jan mèt li yo te konte l, epi li konte sa yo te kite sou kote."
+    }
+   ],
+   "more": [
+    {
+     "en": "The figures are Moreau de Saint-Méry's own estimates for 1788–1789: 3,600 whites, 1,400 free people of colour and 10,000 enslaved people in the town, plus some 3,500 soldiers and sailors. Port-au-Prince, the capital, has about 6,200 residents and Les Cayes 4,550.",
+     "fr": "Les chiffres sont les estimations de Moreau de Saint-Méry pour 1788–1789 : 3 600 Blancs, 1 400 libres de couleur et 10 000 esclaves dans la ville, plus quelque 3 500 soldats et marins. Port-au-Prince, la capitale, a environ 6 200 habitants et Les Cayes 4 550.",
+     "ht": "Chif yo se estimasyon Moreau de Saint-Méry pou 1788–1789: 3 600 Blan, 1 400 moun koulè lib ak 10 000 esklav nan vil la, plis anviwon 3 500 sòlda ak maren. Pòtoprens, kapital la, gen anviwon 6 200 moun e Okay 4 550."
+    }
+   ],
+   "src": [
+    "moreau1",
+    "popkin"
+   ],
+   "archive": [
+    "cap-francais-view-ponce-1791"
+   ]
+  },
+  {
+   "art": "s89-02-census",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "August 1789",
+    "fr": "Août 1789",
+    "ht": "Out 1789"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "The last census",
+    "fr": "Le dernier recensement",
+    "ht": "Dènye resansman an"
+   },
+   "lines": [
+    {
+     "en": "The last census of the colony closes in August 1789: 30,831 whites, 24,848 free people of colour, 434,429 enslaved people.",
+     "fr": "Le dernier recensement de la colonie est clos en août 1789 : 30 831 Blancs, 24 848 libres de couleur, 434 429 esclaves.",
+     "ht": "Dènye resansman koloni an fèmen an out 1789: 30 831 Blan, 24 848 moun koulè lib, 434 429 esklav."
+    },
+    {
+     "en": "The last number is a floor. Masters pay a tax on every head they declare, so they declare fewer. The intendant himself reckons the true figure near 480,000.",
+     "fr": "Le dernier chiffre est un plancher. Les maîtres paient un impôt par tête déclarée : ils en déclarent donc moins. L'intendant lui-même estime le vrai chiffre proche de 480 000.",
+     "ht": "Dènye chif la se yon minimòm. Mèt yo peye yon taks pou chak tèt yo deklare, kidonk yo deklare mwens. Entandan an menm estime vrè chif la toupre 480 000."
+    }
+   ],
+   "more": [
+    {
+     "en": "Nine people in ten are enslaved. Just over half of them were born in Africa (David Geggus's sample); Moreau de Saint-Méry said two thirds. There are about eight enslaved men for seven women. The pages that follow give each figure with its source, and a range where historians disagree.",
+     "fr": "Neuf personnes sur dix sont esclaves. Un peu plus de la moitié d'entre elles sont nées en Afrique (échantillon de David Geggus) ; Moreau de Saint-Méry disait les deux tiers. On compte environ huit hommes esclaves pour sept femmes. Les pages qui suivent donnent chaque chiffre avec sa source, et une fourchette quand les historiens divergent.",
+     "ht": "Nèf moun sou dis se esklav. Yon ti kras plis pase mwatye ladan yo fèt ann Afrik (echantiyon David Geggus); Moreau de Saint-Méry te di de tyè. Gen anviwon uit gason esklav pou sèt fanm. Paj ki vin apre yo bay chak chif ak sous li, ak yon mwayèn ant de chif lè istoryen yo pa dakò."
+    }
+   ],
+   "src": [
+    "geggus-kongo",
+    "edwards",
+    "moreau1"
+   ],
+   "archive": [
+    "moreau-saint-mery-sharples-1798"
+   ]
+  },
+  {
+   "art": "s89-03-cup",
+   "motif": "coin",
+   "mood": "day",
+   "date": {
+    "en": "1789",
+    "fr": "1789",
+    "ht": "1789"
+   },
+   "place": {
+    "en": "Paris, Amsterdam, Hamburg",
+    "fr": "Paris, Amsterdam, Hambourg",
+    "ht": "Pari, Amstèdam, Anbou"
+   },
+   "title": {
+    "en": "In Europe's cups",
+    "fr": "Dans les tasses de l'Europe",
+    "ht": "Nan tas Ewòp yo"
+   },
+   "lines": [
+    {
+     "en": "About two in every five pounds of the sugar that reaches Europe, and at least half of its coffee, come from this one colony, a land the size of Belgium.",
+     "fr": "Environ deux livres sur cinq du sucre qui arrive en Europe, et au moins la moitié de son café, viennent de cette seule colonie, un pays grand comme la Belgique.",
+     "ht": "Anviwon de liv sou chak senk nan sik ki rive ann Ewòp, ak omwen mwatye kafe l, soti nan sèl koloni sa a, yon peyi ki gwo tankou Bèljik."
+    },
+    {
+     "en": "Coffee is the newcomer: its exports have quadrupled since 1767. By 1788 it is worth nearly as much as all the sugar.",
+     "fr": "Le café est le nouveau venu : ses exportations ont quadruplé depuis 1767. En 1788, il vaut presque autant que tout le sucre.",
+     "ht": "Kafe se sa ki fèk vini: ekspòtasyon l miltipliye pa kat depi 1767. An 1788, li vo prèske menm jan ak tout sik la."
+    }
+   ],
+   "more": [
+    {
+     "en": "“40% of the world's sugar and 60% of its coffee” is repeated everywhere and has no traceable first source. What can be checked: about 80,000 tonnes of sugar shipped in 1788, against some 200,000 tonnes reaching Europe from all colonies (Marzagalli); and about 32,000 tonnes of coffee a year, roughly half of the world's supply (Marquese). Other historians say up to two thirds.",
+     "fr": "« 40 % du sucre mondial et 60 % du café » se répète partout sans première source identifiable. Ce que l'on peut vérifier : environ 80 000 tonnes de sucre expédiées en 1788, pour quelque 200 000 tonnes arrivant en Europe de toutes les colonies (Marzagalli) ; et environ 32 000 tonnes de café par an, à peu près la moitié de l'offre mondiale (Marquese). D'autres historiens vont jusqu'aux deux tiers.",
+     "ht": "« 40 % sik lemonn ak 60 % kafe l » repete toupatou san yo pa ka jwenn premye sous li. Sa yo ka verifye: anviwon 80 000 tòn sik yo voye an 1788, pou kèk 200 000 tòn ki rive ann Ewòp soti nan tout koloni yo (Marzagalli); ak anviwon 32 000 tòn kafe chak ane, apeprè mwatye sa lemonn bay (Marquese). Gen lòt istoryen ki di jiska de tyè."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "marbois",
+    "marzagalli",
+    "marquese"
+   ]
+  },
+  {
+   "art": "s89-04-bordeaux",
+   "motif": "bank",
+   "mood": "day",
+   "date": {
+    "en": "1788",
+    "fr": "1788",
+    "ht": "1788"
+   },
+   "place": {
+    "en": "Bordeaux and Nantes",
+    "fr": "Bordeaux et Nantes",
+    "ht": "Bòdo ak Nant"
+   },
+   "title": {
+    "en": "What it was worth to France",
+    "fr": "Ce qu'elle valait pour la France",
+    "ht": "Sa li te vo pou Lafrans"
+   },
+   "lines": [
+    {
+     "en": "In 1788 one third of everything France imports, by value, comes from Saint-Domingue: 170 million livres out of 516 million.",
+     "fr": "En 1788, un tiers de tout ce que la France importe, en valeur, vient de Saint-Domingue : 170 millions de livres sur 516 millions.",
+     "ht": "An 1788, yon tyè nan tout sa Lafrans enpòte, an valè, soti Sendomeng: 170 milyon liv sou 516 milyon."
+    },
+    {
+     "en": "More than half of it is sold on to northern Europe. The façades of Bordeaux and Nantes are built with it. By law the colony may trade with France alone: the system is called the Exclusif.",
+     "fr": "Plus de la moitié est revendue à l'Europe du Nord. Les façades de Bordeaux et de Nantes en sont bâties. Par la loi, la colonie ne peut commercer qu'avec la France : c'est l'Exclusif.",
+     "ht": "Yo revann plis pase mwatye ladan l nan nò Ewòp. Se ak sa yo bati fasad Bòdo ak Nant. Dapre lalwa, koloni an ka fè komès ak Lafrans sèlman: sistèm nan rele Exclusif."
+    }
+   ],
+   "more": [
+    {
+     "en": "The customs clerks of 1788 valued imports from Saint-Domingue at 170.1 million livres tournois, against 25.6 million from Martinique and 13 million from Guadeloupe. France sold the colony 56 million in return, 12% of its exports. In 1787, 470 ships and 11,220 seamen worked this one trade (Bryan Edwards, from the intendant's reports).",
+     "fr": "Les commis des douanes de 1788 évaluent les importations de Saint-Domingue à 170,1 millions de livres tournois, contre 25,6 millions pour la Martinique et 13 millions pour la Guadeloupe. La France vend en retour 56 millions à la colonie, soit 12 % de ses exportations. En 1787, 470 navires et 11 220 marins font ce seul commerce (Bryan Edwards, d'après les rapports de l'intendant).",
+     "ht": "Komi ladwann 1788 yo evalye enpòtasyon ki soti Sendomeng a 170,1 milyon liv tounwa, kont 25,6 milyon pou Matinik ak 13 milyon pou Gwadloup. Lafrans vann koloni an 56 milyon an retou, sa vle di 12 % ekspòtasyon l. An 1787, 470 bato ak 11 220 maren ap fè sèl komès sa a (Bryan Edwards, dapre rapò entandan an)."
+    },
+    {
+     "en": "It is often written that one French person in eight lived off the colony. No source of the time says so, and modern authors who repeat it give no reference; Laurent Dubois speaks of up to a million people in 25 million depending directly on colonial trade. The planters, for their part, owed the merchants of France some 148 million livres in 1788.",
+     "fr": "On écrit souvent qu'un Français sur huit vivait de la colonie. Aucune source de l'époque ne le dit, et les auteurs modernes qui le répètent ne donnent pas de référence ; Laurent Dubois parle de jusqu'à un million de personnes sur 25 millions dépendant directement du commerce colonial. Les colons, de leur côté, devaient quelque 148 millions de livres aux négociants de France en 1788.",
+     "ht": "Yo souvan ekri yon Fransè sou uit t ap viv sou koloni an. Pa gen okenn sous nan epòk la ki di sa, e otè modèn ki repete l pa bay referans; Laurent Dubois pale de jiska yon milyon moun sou 25 milyon ki te depann dirèkteman de komès kolonyal la. Kolon yo, bò kote pa yo, te dwe negosyan Lafrans anviwon 148 milyon liv an 1788."
+    }
+   ],
+   "disputed": [
+    1
+   ],
+   "src": [
+    "toflit",
+    "marzagalli",
+    "edwards",
+    "dessens"
+   ],
+   "archive": [
+    "bordeaux-port-vernet-1758"
+   ]
+  },
+  {
+   "art": "s89-05-cost",
+   "motif": "fever",
+   "mood": "dusk",
+   "date": {
+    "en": "1787",
+    "fr": "1787",
+    "ht": "1787"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "The column they left out",
+    "fr": "La colonne qu'ils ont laissée de côté",
+    "ht": "Kolòn yo te kite sou kote a"
+   },
+   "lines": [
+    {
+     "en": "In 1787 the planters themselves declare 3,556 births and 6,166 deaths among the enslaved. That same year the ships land some 30,000 Africans.",
+     "fr": "En 1787, les colons eux-mêmes déclarent 3 556 naissances et 6 166 décès parmi les esclaves. La même année, les navires débarquent quelque 30 000 Africains.",
+     "ht": "An 1787, kolon yo menm deklare 3 556 nesans ak 6 166 lanmò pami esklav yo. Menm ane a, bato yo debake anviwon 30 000 Afriken."
+    },
+    {
+     "en": "The colony does not grow: it is refilled. Of those who land, between a third and a half are dead within three to eight years.",
+     "fr": "La colonie ne croît pas : on la remplit à nouveau. De ceux qui débarquent, entre un tiers et la moitié sont morts en trois à huit ans.",
+     "ht": "Koloni an pa grandi: yo plen l ankò. Nan moun ki debake yo, ant yon tyè ak mwatye mouri nan twa a uit an."
+    }
+   ],
+   "more": [
+    {
+     "en": "The declared deaths are far too low. David Geggus works with a death rate of about 5% a year and a birth rate of 1%: on 480,000 people, a loss of some 19,000 a year that only the slave trade makes good. SlaveVoyages documents about 228,000 people landed in the eight years from 1784 to 1791.",
+     "fr": "Les décès déclarés sont très en dessous de la réalité. David Geggus retient une mortalité d'environ 5 % par an et une natalité de 1 % : sur 480 000 personnes, une perte de quelque 19 000 par an que seule la traite comble. SlaveVoyages documente environ 228 000 personnes débarquées dans les huit années de 1784 à 1791.",
+     "ht": "Lanmò yo deklare yo byen pi ba pase reyalite a. David Geggus travay ak yon to lanmò anviwon 5 % pa ane ak yon to nesans 1 %: sou 480 000 moun, yon pèt anviwon 19 000 pa ane se trèt la sèlman ki konble l. SlaveVoyages gen dokiman sou anviwon 228 000 moun ki debake nan uit ane ki soti 1784 rive 1791."
+    }
+   ],
+   "src": [
+    "deputies-1789",
+    "geggus-kongo",
+    "voyages"
+   ]
+  },
+  {
+   "art": "s89-06-eve",
+   "motif": "dawn",
+   "mood": "storm",
+   "date": {
+    "en": "Autumn 1789",
+    "fr": "Automne 1789",
+    "ht": "Otòn 1789"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "The news from Paris",
+    "fr": "Les nouvelles de Paris",
+    "ht": "Nouvèl ki soti Pari"
+   },
+   "lines": [
+    {
+     "en": "In the autumn of 1789 the ships bring the news of the Bastille and a declaration: “Men are born and remain free and equal in rights.”",
+     "fr": "À l'automne 1789, les navires apportent la nouvelle de la Bastille et une déclaration : « Les hommes naissent et demeurent libres et égaux en droits. »",
+     "ht": "Nan otòn 1789, bato yo pote nouvèl Bastiy la ak yon deklarasyon: « Lèzòm fèt e yo rete lib e egal nan dwa. »"
+    },
+    {
+     "en": "The richest colony in the world rests on half a million people who hear it too. Less than two years later, they answer.",
+     "fr": "La plus riche colonie du monde repose sur un demi-million de personnes qui l'entendent aussi. Moins de deux ans plus tard, elles répondent.",
+     "ht": "Koloni ki pi rich sou latè chita sou yon demi milyon moun ki tande l tou. Mwens pase dezan apre, yo reponn."
+    }
+   ],
+   "src": [
+    "popkin",
+    "geggus-kongo"
+   ]
+  }
+ ],
+ "figures": {
+  "after": 1,
+  "date": {
+   "en": "1788–1789",
+   "fr": "1788–1789",
+   "ht": "1788–1789"
+  },
+  "credit": {
+   "en": "Figures: the census of 1789 (via D. Geggus and B. Edwards), Moreau de Saint-Méry (1797), the intendant Barbé de Marbois's tables for 1788, and the TOFLIT18 database of French trade statistics (ODbL).",
+   "fr": "Chiffres : le recensement de 1789 (via D. Geggus et B. Edwards), Moreau de Saint-Méry (1797), les tableaux de l'intendant Barbé de Marbois pour 1788, et la base TOFLIT18 des statistiques du commerce français (ODbL).",
+   "ht": "Chif yo: resansman 1789 (atravè D. Geggus ak B. Edwards), Moreau de Saint-Méry (1797), tablo entandan Barbé de Marbois pou 1788, ak baz TOFLIT18 sou estatistik komès fransè (ODbL)."
+  },
+  "method": {
+   "en": "These are the colony's own counts, made to tax and to boast: they are precise and they are not exact. Where the census and the estimates of the time differ, the bar shows both: solid to the counted figure, hatched to the highest serious estimate. Weights are converted from French pounds (0.4895 kg). Values of exports are in livres of the colony, worth about two thirds of a livre tournois; French customs values are in livres tournois: the two are never added. The 1788 export table is often misdated 1789. The shares of French trade are our own sums from the TOFLIT18 transcription of the customs' “Objet général” for 1788 (Archives nationales, F12 1835).",
+   "fr": "Ce sont les comptes de la colonie elle-même, faits pour taxer et pour se vanter : ils sont précis et ils ne sont pas exacts. Quand le recensement et les estimations de l'époque divergent, la barre montre les deux : pleine jusqu'au chiffre compté, hachurée jusqu'à la plus haute estimation sérieuse. Les poids sont convertis depuis la livre française (0,4895 kg). Les valeurs des exportations sont en livres de la colonie, qui valent environ deux tiers d'une livre tournois ; les valeurs des douanes françaises sont en livres tournois : on ne les additionne jamais. Le tableau des exportations de 1788 est souvent daté à tort de 1789. Les parts du commerce français sont nos propres sommes à partir de la transcription par TOFLIT18 de l'« Objet général » des douanes pour 1788 (Archives nationales, F12 1835).",
+   "ht": "Se kont koloni an menm te fè, pou takse e pou vante tèt li: yo presi men yo pa egzak. Lè resansman an ak estimasyon epòk la pa menm, ba a montre toude: plen jiska chif yo konte a, raye jiska pi wo estimasyon serye a. Pwa yo konvèti apati liv fransè (0,4895 kg). Valè ekspòtasyon yo an liv koloni an, ki vo anviwon de tyè yon liv tounwa; valè ladwann fransè yo an liv tounwa: nou pa janm adisyone yo. Tablo ekspòtasyon 1788 la, yo souvan ba l dat 1789 pa erè. Pati nan komès fransè a se pwòp sòm pa nou apati transkripsyon TOFLIT18 fè « Objet général » ladwann pou 1788 (Achiv nasyonal, F12 1835)."
+  },
+  "panels": [
+   {
+    "id": "people",
+    "kind": "bars",
+    "src": [
+     "geggus-kongo",
+     "edwards",
+     "moreau1"
+    ],
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "tab": {
+     "en": "People",
+     "fr": "Population",
+     "ht": "Popilasyon"
+    },
+    "title": {
+     "en": "Who lived in the colony",
+     "fr": "Qui vivait dans la colonie",
+     "ht": "Kiyès ki t ap viv nan koloni an"
+    },
+    "lead": {
+     "en": "The census of 1789, and the higher estimates of those who knew how it was made. For every white person, fourteen people are enslaved.",
+     "fr": "Le recensement de 1789, et les estimations plus hautes de ceux qui savaient comment il était fait. Pour chaque Blanc, quatorze personnes sont esclaves.",
+     "ht": "Resansman 1789 la, ak estimasyon ki pi wo moun ki te konnen kijan yo te fè l yo bay. Pou chak Blan, katòz moun se esklav."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Enslaved people",
+       "fr": "Esclaves",
+       "ht": "Esklav"
+      },
+      "value": 434429,
+      "high": 480000,
+      "note": {
+       "en": "434,429 declared for the head tax. The intendant Proisy reckoned about 480,000; Geggus puts the number near 510,000 by mid-1791.",
+       "fr": "434 429 déclarés pour l'impôt par tête. L'intendant Proisy estimait environ 480 000 ; Geggus situe le nombre près de 510 000 à la mi-1791.",
+       "ht": "434 429 deklare pou taks pa tèt la. Entandan Proisy te estime anviwon 480 000; Geggus mete chif la toupre 510 000 nan mitan 1791."
+      },
+      "src": [
+       "geggus-kongo",
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Whites",
+       "fr": "Blancs",
+       "ht": "Blan"
+      },
+      "value": 30831,
+      "high": 40000,
+      "tone": "blue",
+      "note": {
+       "en": "30,831 in the census, which leaves out the garrison and seafarers. Moreau de Saint-Méry estimated 40,000.",
+       "fr": "30 831 au recensement, qui omet la garnison et les gens de mer. Moreau de Saint-Méry estimait 40 000.",
+       "ht": "30 831 nan resansman an, ki pa konte ganizon an ak moun lanmè. Moreau de Saint-Méry te estime 40 000."
+      },
+      "src": [
+       "geggus-kongo",
+       "moreau1"
+      ]
+     },
+     {
+      "label": {
+       "en": "Free people of colour",
+       "fr": "Libres de couleur",
+       "ht": "Moun koulè lib"
+      },
+      "value": 24848,
+      "high": 28000,
+      "tone": "gold",
+      "note": {
+       "en": "24,848 in the census; Moreau de Saint-Méry estimated 28,000. They were about 6,000 in 1770.",
+       "fr": "24 848 au recensement ; Moreau de Saint-Méry estimait 28 000. Ils étaient environ 6 000 en 1770.",
+       "ht": "24 848 nan resansman an; Moreau de Saint-Méry te estime 28 000. Yo te anviwon 6 000 an 1770."
+      },
+      "src": [
+       "geggus-kongo",
+       "moreau1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "growth",
+    "kind": "series",
+    "src": [
+     "popkin",
+     "marbois",
+     "geggus-kongo"
+    ],
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "tab": {
+     "en": "A century",
+     "fr": "Un siècle",
+     "ht": "Yon syèk"
+    },
+    "title": {
+     "en": "Enslaved people counted, 1687–1789",
+     "fr": "Esclaves recensés, 1687–1789",
+     "ht": "Esklav yo konte, 1687–1789"
+    },
+    "lead": {
+     "en": "In a hundred years the number of people held in slavery is multiplied by more than a hundred. Deaths exceed births throughout: the growth is the slave trade. The years shown are those with a surviving count; they are not evenly spaced.",
+     "fr": "En cent ans, le nombre de personnes tenues en esclavage est multiplié par plus de cent. Les décès dépassent les naissances d'un bout à l'autre : cette croissance, c'est la traite. Les années montrées sont celles dont un compte subsiste ; elles ne sont pas régulièrement espacées.",
+     "ht": "Nan san ane, kantite moun yo kenbe nan esklavaj miltipliye pa plis pase san. Lanmò depase nesans depi nan kòmansman rive nan fen: kwasans sa a, se trèt la. Ane nou montre yo se sa ki gen yon kont ki rete; espas ant yo pa egal."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "1687",
+       "fr": "1687",
+       "ht": "1687"
+      },
+      "value": 3358,
+      "tone": "red",
+      "note": {
+       "en": "With 4,411 whites.",
+       "fr": "Avec 4 411 Blancs.",
+       "ht": "Ak 4 411 Blan."
+      },
+      "src": [
+       "popkin"
+      ]
+     },
+     {
+      "label": {
+       "en": "1715",
+       "fr": "1715",
+       "ht": "1715"
+      },
+      "value": 35451,
+      "tone": "red",
+      "note": {
+       "en": "With 6,668 whites and about 1,500 free people of colour.",
+       "fr": "Avec 6 668 Blancs et environ 1 500 libres de couleur.",
+       "ht": "Ak 6 668 Blan ak anviwon 1 500 moun koulè lib."
+      },
+      "src": [
+       "popkin"
+      ]
+     },
+     {
+      "label": {
+       "en": "1730",
+       "fr": "1730",
+       "ht": "1730"
+      },
+      "value": 79545,
+      "tone": "red",
+      "src": [
+       "popkin"
+      ]
+     },
+     {
+      "label": {
+       "en": "1779",
+       "fr": "1779",
+       "ht": "1779"
+      },
+      "value": 249098,
+      "tone": "red",
+      "src": [
+       "popkin"
+      ]
+     },
+     {
+      "label": {
+       "en": "1788",
+       "fr": "1788",
+       "ht": "1788"
+      },
+      "value": 405528,
+      "tone": "red",
+      "note": {
+       "en": "The count of the head tax.",
+       "fr": "Le compte de l'impôt par tête.",
+       "ht": "Kont taks pa tèt la."
+      },
+      "src": [
+       "marbois"
+      ]
+     },
+     {
+      "label": {
+       "en": "1789",
+       "fr": "1789",
+       "ht": "1789"
+      },
+      "value": 434429,
+      "tone": "red",
+      "note": {
+       "en": "The last census.",
+       "fr": "Le dernier recensement.",
+       "ht": "Dènye resansman an."
+      },
+      "src": [
+       "geggus-kongo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "estates",
+    "kind": "bars",
+    "src": [
+     "edwards",
+     "moreau2"
+    ],
+    "unit": {
+     "en": "estates",
+     "fr": "habitations",
+     "ht": "bitasyon"
+    },
+    "tab": {
+     "en": "Estates",
+     "fr": "Habitations",
+     "ht": "Bitasyon"
+    },
+    "title": {
+     "en": "8,536 estates",
+     "fr": "8 536 habitations",
+     "ht": "8 536 bitasyon"
+    },
+    "lead": {
+     "en": "The census of 1789 by crop. A sugar estate holds 170 to 190 people, a coffee estate about fifty, an indigo or cotton estate about thirty.",
+     "fr": "Le recensement de 1789 par culture. Une sucrerie tient 170 à 190 personnes, une caféière une cinquantaine, une indigoterie ou une cotonnerie une trentaine.",
+     "ht": "Resansman 1789 la dapre kilti. Yon sikreri kenbe 170 a 190 moun, yon bitasyon kafe anviwon senkant, yon bitasyon digo oswa koton anviwon trant."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Indigo",
+       "fr": "Indigo",
+       "ht": "Digo"
+      },
+      "value": 3150,
+      "tone": "blue",
+      "note": {
+       "en": "3,150 by Moreau's provinces; 3,160 in Edwards.",
+       "fr": "3 150 d'après les provinces de Moreau ; 3 160 chez Edwards.",
+       "ht": "3 150 dapre pwovens Moreau yo; 3 160 kay Edwards."
+      },
+      "src": [
+       "moreau2",
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Coffee",
+       "fr": "Café",
+       "ht": "Kafe"
+      },
+      "value": 3117,
+      "tone": "gold",
+      "note": {
+       "en": "2,009 of them in the North.",
+       "fr": "Dont 2 009 dans le Nord.",
+       "ht": "2 009 ladan yo nan Nò."
+      },
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Sugar",
+       "fr": "Sucre",
+       "ht": "Sik"
+      },
+      "value": 793,
+      "note": {
+       "en": "431 making clayed (semi-refined) sugar and 362 raw sugar.",
+       "fr": "431 font du sucre terré (semi-raffiné) et 362 du sucre brut.",
+       "ht": "431 fè sik tere (mwatye rafine) e 362 fè sik brit."
+      },
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Cotton",
+       "fr": "Coton",
+       "ht": "Koton"
+      },
+      "value": 789,
+      "tone": "ink",
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Food crops",
+       "fr": "Vivres",
+       "ht": "Viv"
+      },
+      "value": 623,
+      "tone": "ink",
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "Cacao",
+       "fr": "Cacao",
+       "ht": "Kakawo"
+      },
+      "value": 54,
+      "tone": "ink",
+      "src": [
+       "edwards"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "exports",
+    "kind": "bars",
+    "src": [
+     "marbois"
+    ],
+    "unit": {
+     "en": "tonnes shipped to France, 1788",
+     "fr": "tonnes expédiées en France, 1788",
+     "ht": "tòn yo voye an Frans, 1788"
+    },
+    "tab": {
+     "en": "Exports",
+     "fr": "Exportations",
+     "ht": "Ekspòtasyon"
+    },
+    "title": {
+     "en": "What left the quays in 1788",
+     "fr": "Ce qui a quitté les quais en 1788",
+     "ht": "Sa ki kite waf yo an 1788"
+    },
+    "lead": {
+     "en": "The intendant's own table, from the receipts of the export duty. Smuggled cargoes, sold to Americans and Jamaicans, are not in it.",
+     "fr": "Le tableau de l'intendant lui-même, d'après les recettes du droit de sortie. Les cargaisons de contrebande, vendues aux Américains et aux Jamaïcains, n'y sont pas.",
+     "ht": "Tablo entandan an menm, dapre resèt taks sou ekspòtasyon. Chajman kontrebann, yo vann bay Ameriken ak Jamayiken, pa ladan l."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Raw sugar",
+       "fr": "Sucre brut",
+       "ht": "Sik brit"
+      },
+      "value": 45600,
+      "note": {
+       "en": "93,177,512 French pounds, valued at 41.9 million livres of the colony.",
+       "fr": "93 177 512 livres, estimées 41,9 millions de livres de la colonie.",
+       "ht": "93 177 512 liv, yo evalye a 41,9 milyon liv koloni an."
+      },
+      "src": [
+       "marbois"
+      ]
+     },
+     {
+      "label": {
+       "en": "Clayed sugar",
+       "fr": "Sucre terré",
+       "ht": "Sik tere"
+      },
+      "value": 34400,
+      "note": {
+       "en": "70,227,709 French pounds, valued at 52.7 million livres of the colony.",
+       "fr": "70 227 709 livres, estimées 52,7 millions de livres de la colonie.",
+       "ht": "70 227 709 liv, yo evalye a 52,7 milyon liv koloni an."
+      },
+      "src": [
+       "marbois"
+      ]
+     },
+     {
+      "label": {
+       "en": "Coffee",
+       "fr": "Café",
+       "ht": "Kafe"
+      },
+      "value": 33400,
+      "tone": "gold",
+      "note": {
+       "en": "68,151,181 French pounds, valued at 68.2 million livres of the colony: nearly as much as all the sugar (94.6 million).",
+       "fr": "68 151 181 livres, estimées 68,2 millions de livres de la colonie : presque autant que tout le sucre (94,6 millions).",
+       "ht": "68 151 181 liv, yo evalye a 68,2 milyon liv koloni an: prèske menm jan ak tout sik la (94,6 milyon)."
+      },
+      "src": [
+       "marbois"
+      ]
+     },
+     {
+      "label": {
+       "en": "Cotton",
+       "fr": "Coton",
+       "ht": "Koton"
+      },
+      "value": 3080,
+      "tone": "ink",
+      "note": {
+       "en": "6,286,126 French pounds, valued at 10.7 million livres.",
+       "fr": "6 286 126 livres, estimées 10,7 millions de livres.",
+       "ht": "6 286 126 liv, yo evalye a 10,7 milyon liv."
+      },
+      "src": [
+       "marbois"
+      ]
+     },
+     {
+      "label": {
+       "en": "Indigo",
+       "fr": "Indigo",
+       "ht": "Digo"
+      },
+      "value": 455,
+      "tone": "blue",
+      "note": {
+       "en": "930,016 French pounds, valued at 9.3 million livres: the dearest cargo by weight.",
+       "fr": "930 016 livres, estimées 9,3 millions de livres : la cargaison la plus chère au poids.",
+       "ht": "930 016 liv, yo evalye a 9,3 milyon liv: chajman ki pi chè dapre pwa."
+      },
+      "src": [
+       "marbois"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "france",
+    "kind": "bars",
+    "src": [
+     "toflit"
+    ],
+    "unit": {
+     "en": "million livres tournois, 1788",
+     "fr": "millions de livres tournois, 1788",
+     "ht": "milyon liv tounwa, 1788"
+    },
+    "tab": {
+     "en": "France",
+     "fr": "La France",
+     "ht": "Lafrans"
+    },
+    "title": {
+     "en": "In the books of the French customs",
+     "fr": "Dans les livres des douanes françaises",
+     "ht": "Nan liv ladwann fransè yo"
+    },
+    "lead": {
+     "en": "What France bought from the world in 1788, and how much of it came from one colony. Add what was re-exported and the colony's weight in French trade grows further.",
+     "fr": "Ce que la France a acheté au monde en 1788, et la part venue d'une seule colonie. Si l'on ajoute ce qui a été réexporté, le poids de la colonie dans le commerce français grandit encore.",
+     "ht": "Sa Lafrans achte nan lemonn an 1788, ak pati ki soti nan yon sèl koloni. Si ou ajoute sa yo re-ekspòte, pwa koloni an nan komès fransè a grandi plis toujou."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "All French imports",
+       "fr": "Toutes les importations françaises",
+       "ht": "Tout enpòtasyon fransè"
+      },
+      "value": 516.2,
+      "tone": "ink",
+      "src": [
+       "toflit"
+      ]
+     },
+     {
+      "label": {
+       "en": "from Saint-Domingue",
+       "fr": "dont Saint-Domingue",
+       "ht": "ki soti Sendomeng"
+      },
+      "value": 170.1,
+      "note": {
+       "en": "33% of French imports. Coffee 75.2 million, sugar 67.8 million, cotton 15.3 million, indigo 10.4 million.",
+       "fr": "33 % des importations françaises. Café 75,2 millions, sucre 67,8 millions, coton 15,3 millions, indigo 10,4 millions.",
+       "ht": "33 % enpòtasyon fransè. Kafe 75,2 milyon, sik 67,8 milyon, koton 15,3 milyon, digo 10,4 milyon."
+      },
+      "src": [
+       "toflit"
+      ]
+     },
+     {
+      "label": {
+       "en": "from Martinique",
+       "fr": "dont la Martinique",
+       "ht": "ki soti Matinik"
+      },
+      "value": 25.6,
+      "tone": "gold",
+      "src": [
+       "toflit"
+      ]
+     },
+     {
+      "label": {
+       "en": "from Guadeloupe",
+       "fr": "dont la Guadeloupe",
+       "ht": "ki soti Gwadloup"
+      },
+      "value": 13.05,
+      "tone": "gold",
+      "src": [
+       "toflit"
+      ]
+     },
+     {
+      "label": {
+       "en": "French exports to Saint-Domingue",
+       "fr": "Exportations françaises vers Saint-Domingue",
+       "ht": "Ekspòtasyon fransè pou Sendomeng"
+      },
+      "value": 56.0,
+      "tone": "blue",
+      "note": {
+       "en": "12% of French exports (465.2 million): flour, wine, cloth, tools.",
+       "fr": "12 % des exportations françaises (465,2 millions) : farine, vin, étoffes, outils.",
+       "ht": "12 % ekspòtasyon fransè (465,2 milyon): farin, diven, twal, zouti."
+      },
+      "src": [
+       "toflit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cost",
+    "kind": "bars",
+    "src": [
+     "deputies-1789"
+    ],
+    "unit": {
+     "en": "people, 1787",
+     "fr": "personnes, 1787",
+     "ht": "moun, 1787"
+    },
+    "tab": {
+     "en": "The cost",
+     "fr": "Le coût",
+     "ht": "Pri a"
+    },
+    "title": {
+     "en": "Births, deaths and arrivals, 1787",
+     "fr": "Naissances, décès et arrivées, 1787",
+     "ht": "Nesans, lanmò ak arive, 1787"
+    },
+    "lead": {
+     "en": "Figures put before the National Assembly in 1789 by the merchants of France, from the planters' own declarations.",
+     "fr": "Chiffres présentés à l'Assemblée nationale en 1789 par les négociants de France, d'après les déclarations des colons eux-mêmes.",
+     "ht": "Chif negosyan Lafrans yo prezante devan Asanble nasyonal la an 1789, dapre deklarasyon kolon yo menm."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Africans landed",
+       "fr": "Africains débarqués",
+       "ht": "Afriken ki debake"
+      },
+      "value": 30000,
+      "note": {
+       "en": "A round figure of the time. SlaveVoyages documents 31,980 people landed in 1787.",
+       "fr": "Chiffre rond de l'époque. SlaveVoyages documente 31 980 personnes débarquées en 1787.",
+       "ht": "Yon chif won epòk la. SlaveVoyages gen dokiman sou 31 980 moun ki debake an 1787."
+      },
+      "src": [
+       "deputies-1789",
+       "voyages"
+      ]
+     },
+     {
+      "label": {
+       "en": "Deaths declared",
+       "fr": "Décès déclarés",
+       "ht": "Lanmò yo deklare"
+      },
+      "value": 6166,
+      "tone": "ink",
+      "note": {
+       "en": "Among 364,196 enslaved people declared. Far too low: historians estimate about 5% a year.",
+       "fr": "Parmi 364 196 esclaves déclarés. Très en dessous de la réalité : les historiens estiment environ 5 % par an.",
+       "ht": "Pami 364 196 esklav yo deklare. Byen pi ba pase reyalite a: istoryen yo estime anviwon 5 % pa ane."
+      },
+      "src": [
+       "deputies-1789"
+      ]
+     },
+     {
+      "label": {
+       "en": "Births declared",
+       "fr": "Naissances déclarées",
+       "ht": "Nesans yo deklare"
+      },
+      "value": 3556,
+      "tone": "gold",
+      "src": [
+       "deputies-1789"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "disputed": [
+  {
+   "claim": {
+    "en": "“40% of the sugar, 60% of the coffee”?",
+    "fr": "« 40 % du sucre, 60 % du café » ?",
+    "ht": "« 40 % sik, 60 % kafe »?"
+   },
+   "note": {
+    "en": "The pair has no identifiable first source, and its denominator shifts between world production and European consumption. Checkable figures give about 40% of the sugar reaching Europe and between half and two thirds of the world's coffee.",
+    "fr": "Ce couple de chiffres n'a pas de première source identifiable, et son dénominateur glisse de la production mondiale à la consommation européenne. Les chiffres vérifiables donnent environ 40 % du sucre arrivant en Europe et entre la moitié et les deux tiers du café mondial.",
+    "ht": "De chif sa yo pa gen premye sous yo ka idantifye, e sa yo konpare yo avè l chanje ant pwodiksyon lemonn ak konsomasyon Ewòp. Chif yo ka verifye bay anviwon 40 % sik ki rive ann Ewòp e ant mwatye ak de tyè kafe lemonn."
+   }
+  },
+  {
+   "claim": {
+    "en": "A third, or two fifths, of French trade? One French person in eight?",
+    "fr": "Un tiers, ou deux cinquièmes, du commerce français ? Un Français sur huit ?",
+    "ht": "Yon tyè, oswa de senkyèm, komès fransè? Yon Fransè sou uit?"
+   },
+   "note": {
+    "en": "The customs books of 1788 give one third of imports and 12% of exports. Higher shares count re-exports. “One in eight” appears in modern texts without a source; no author of the time has been found for it.",
+    "fr": "Les livres des douanes de 1788 donnent un tiers des importations et 12 % des exportations. Les parts plus élevées comptent les réexportations. « Un sur huit » figure dans des textes modernes sans source ; on ne lui a trouvé aucun auteur de l'époque.",
+    "ht": "Liv ladwann 1788 yo bay yon tyè enpòtasyon ak 12 % ekspòtasyon. Pati ki pi wo yo konte re-ekspòtasyon. « Youn sou uit » parèt nan tèks modèn san sous; yo pa jwenn okenn otè epòk la pou li."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many people were enslaved in 1789?",
+    "fr": "Combien de personnes étaient esclaves en 1789 ?",
+    "ht": "Konbyen moun ki te esklav an 1789?"
+   },
+   "note": {
+    "en": "405,528 (the tax of 1788), 434,429 (the census of 1789), 452,000 (Moreau de Saint-Méry), 470,000 to 480,000 (the intendant, and the Indemnity Commission of the 1820s), up to 510,000 by 1791 (Geggus).",
+    "fr": "405 528 (l'impôt de 1788), 434 429 (le recensement de 1789), 452 000 (Moreau de Saint-Méry), 470 000 à 480 000 (l'intendant, et la commission de l'indemnité des années 1820), jusqu'à 510 000 en 1791 (Geggus).",
+    "ht": "405 528 (taks 1788), 434 429 (resansman 1789), 452 000 (Moreau de Saint-Méry), 470 000 a 480 000 (entandan an, ak komisyon endamnite ane 1820 yo), jiska 510 000 an 1791 (Geggus)."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "voyages",
+   "short": "SlaveVoyages",
+   "label": "The Trans-Atlantic Slave Trade Database. 2020. SlaveVoyages. https://www.slavevoyages.org (accessed December 10, 2026). Counts by Age of Freedom from the 2,336 voyages landing in Saint-Domingue; imputed figures under CC BY-NC 3.0 US",
+   "url": "https://www.slavevoyages.org"
+  },
+  {
+   "id": "geggus-kongo",
+   "short": "Geggus, 2024",
+   "label": "David Geggus, “Kongomania and the Haitian Revolution”, The Americas 81:2 (2024), pp. 219–247 (open access, CC BY 4.0)",
+   "url": "https://doi.org/10.1017/tam.2023.85"
+  },
+  {
+   "id": "popkin",
+   "short": "Popkin, 2012",
+   "label": "Jeremy D. Popkin, A Concise History of the Haitian Revolution (Wiley-Blackwell, 2012), ch. 1, pp. 10–34",
+   "url": "https://catalogimages.wiley.com/images/db/pdf/9781405198202.excerpt.pdf"
+  },
+  {
+   "id": "moreau1",
+   "short": "Moreau de Saint-Méry, 1797",
+   "label": "M. L. E. Moreau de Saint-Méry, Description topographique, physique, civile, politique et historique de la partie française de l'isle Saint-Domingue (Philadelphia, 1797), vol. 1 (John Carter Brown Library copy)",
+   "url": "https://archive.org/details/descriptiontopog00more"
+  },
+  {
+   "id": "moreau2",
+   "short": "Moreau de Saint-Méry, 1797, vol. 2",
+   "label": "Moreau de Saint-Méry, Description… de la partie française de l'isle Saint-Domingue (Philadelphia, 1797), vol. 2",
+   "url": "https://archive.org/details/descriptiontopog01more"
+  },
+  {
+   "id": "edwards",
+   "short": "Edwards, 1797",
+   "label": "Bryan Edwards, An Historical Survey of the French Colony in the Island of St. Domingo (London, 1797), ch. IX, pp. 130–137",
+   "url": "https://archive.org/details/historicalsurvey00edwa"
+  },
+  {
+   "id": "marbois",
+   "short": "Barbé-Marbois, 1788",
+   "label": "“État général de la population noire, des manufactures, bestiaux, cultures et des denrées exportées en France” for 1788, table XIX drawn from the finance account of the intendant Barbé de Marbois, deposited 14 July 1789 (Bibliothèque municipale de Bordeaux, via Manioc)",
+   "url": "https://beta-omk.manioc.org/files/original/22020/BBX19011.pdf"
+  },
+  {
+   "id": "toflit",
+   "short": "TOFLIT18",
+   "label": "Guillaume Daudin, Loïc Charles, Pierre Gervais, Paul Girard and Guillaume Plique, TOFLIT18 data set of French trade statistics, 1716–1821 (2022; ODbL 1.0): “Objet général” of 1788, Archives nationales F12 1835. Sums by Age of Freedom",
+   "url": "https://toflit18.medialab.sciences-po.fr/"
+  },
+  {
+   "id": "deputies-1789",
+   "short": "Deputies of commerce, 1789",
+   "label": "Réponse des Députés des Manufactures et du Commerce de France aux motions de MM. de Cocherel et de Reynaud (13 September 1789), translated in A Colony in Crisis (University of Maryland)",
+   "url": "https://colonyincrisis.lib.umd.edu/1789/09/13/response-from-the-deputies-of-manufacturers-and-commerce-of-france-to-the-motions-of-mm-de-cocherel-de-reynaud-deputies-from-the-isle-of-saint-domingue-to-the-national-assembly-september-13/"
+  },
+  {
+   "id": "marzagalli",
+   "short": "Marzagalli, 2018",
+   "label": "Silvia Marzagalli, on French colonial trade and re-exports at the end of the Old Regime (seminar paper, Yale University, 2018)",
+   "url": "https://economics.yale.edu/sites/default/files/marzagalli_-_yale_paper_-_30_april_2018.pdf"
+  },
+  {
+   "id": "marquese",
+   "short": "Marquese, 2022",
+   "label": "Rafael de Bivar Marquese, Asymmetrical Dependencies in the Making of a Global Commodity: Coffee in the Longue Durée (2022), p. 22 (open access)",
+   "url": "https://www.buchgestaltung-online.de/OPENACCESS/OA_9783868934458.pdf"
+  },
+  {
+   "id": "dessens",
+   "short": "Dessens, 2017",
+   "label": "Nathalie Dessens, on Saint-Domingue and France, Caravelle 109 (2017)",
+   "url": "https://journals.openedition.org/caravelle/2430"
+  }
+ ]
+}

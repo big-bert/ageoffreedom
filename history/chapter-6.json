@@ -1,0 +1,1910 @@
+{
+  "id": "6",
+  "heroes": [
+    "dessalines",
+    "boisrond",
+    "claireheureuse",
+    "defilee",
+    "capois",
+    "christophe",
+    "marielouise",
+    "petion",
+    "gerin",
+    "goman",
+    "boyer",
+    "vastey",
+    "bolivar"
+  ],
+  "sources": [
+    {
+      "id": "madiou3",
+      "short": "Madiou, vol. 3",
+      "label": "Thomas Madiou, Histoire d'Haïti, vol. 3 (Port-au-Prince, 1848): the night of 31 December 1803 and Boisrond-Tonnerre (pp. 113–114), the killings of February–April 1804 (pp. 128–137), the proclamation of 28 April 1804 (pp. 141–146), the ordinance of 9 April 1804 (pp. 145–147), the mission of Edward Corbet (pp. 153–154), the imperial title (pp. 170–175), the campaign of Santo Domingo (pp. 189–207), the leases of state land (p. 223), Dessalines on the land (pp. 247–248), the death of Capois (p. 314), Pont-Rouge and Défilée (pp. 324–326), the death of Boisrond-Tonnerre (pp. 339–340)",
+      "url": "https://archive.org/details/histoiredhaiti03madi"
+    },
+    {
+      "id": "ardouin6",
+      "short": "Ardouin, vol. 6",
+      "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 6 (Paris, 1856): Défilée (p. 341), Pétion's letter of 19 October 1806 to Madame Dessalines (pp. 359–360), the causes of the war between Christophe and Pétion and the battle of Sibert, 1 January 1807 (pp. 483–500)",
+      "url": "https://archive.org/details/tudessurlhisto06ardo"
+    },
+    {
+      "id": "ardouin7",
+      "short": "Ardouin, vol. 7",
+      "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 7 (Paris, 1856): Goman's rising in the Grande-Anse (pp. 100–101), the order of 30 December 1809 on land (pp. 290–293), Gérin's death, Rigaud's return and the scission of the South (chapters XII–XVI), the monarchy and the nobility of 1811 (pp. 409–413), the siege of Port-au-Prince in 1812 (chapters XVII–XVIII)",
+      "url": "https://archive.org/details/tudessurlhisto07ardo"
+    },
+    {
+      "id": "ardouin8",
+      "short": "Ardouin, vol. 8",
+      "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 8 (Paris, 1856): the French agents of 1814 and Pétion's offer (pp. 79–115), the commissioners of 1816 and the presidency for life (pp. 229–235), Pétion's death (chapter VII), the end of Goman (pp. 417–419), the king's stroke, the rising and his death (pp. 436–452), Boyer at Le Cap (p. 488)",
+      "url": "https://archive.org/details/tudessurlhisto08ardo"
+    },
+    {
+      "id": "ardouin9",
+      "short": "Ardouin, vol. 9",
+      "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 9 (Paris, 1860): the mission of Dupetit-Thouars in 1821 (chapter I), Boyer's entry into Santo Domingo on 9 February 1822 (pp. 126–130), the mission of Liot in 1823 and the negotiation of Larose and Rouanez in Paris in 1824 (pp. 245–281)",
+      "url": "https://archive.org/details/etudessurlhistoi09ardo"
+    },
+    {
+      "id": "act1804",
+      "short": "Act of 1 January 1804",
+      "label": "Acte d'indépendance et proclamation du général en chef au peuple d'Hayti, 1 January 1804: text of the pamphlet printed by the government press at Port-au-Prince, after the copy in the British National Archives, CO 137/111 (Digithèque MJP, Université de Perpignan)",
+      "url": "https://mjp.univ-perp.fr/constit/ht1804.htm"
+    },
+    {
+      "id": "const1805",
+      "short": "Constitution of 1805",
+      "label": "Constitution impériale d'Haïti, 20 May 1805: articles 2, 12, 13, 14, 20, 23, 28, 36 and 50–52, and articles 12, 19 and 20 of the general dispositions (Digithèque MJP, Université de Perpignan)",
+      "url": "https://mjp.univ-perp.fr/constit/ht1805.htm"
+    },
+    {
+      "id": "const1806",
+      "short": "Constitution of 1806",
+      "label": "Constitution de la République d'Haïti, 27 December 1806: articles 27, 28, 41, 103 and 109, with the editor's notice on the constituent assembly (Digithèque MJP, Université de Perpignan)",
+      "url": "https://mjp.univ-perp.fr/constit/ht1806.htm"
+    },
+    {
+      "id": "const1807",
+      "short": "Constitution of 1807",
+      "label": "Constitution de l'État d'Haïti, 17 February 1807: articles 2, 8, 9, 30, 34, 36 and 37 (Digithèque MJP, Université de Perpignan)",
+      "url": "https://mjp.univ-perp.fr/constit/ht1807.htm"
+    },
+    {
+      "id": "const1811",
+      "short": "Royal constitution, 1811",
+      "label": "Loi constitutionnelle du conseil d'État qui établit la royauté à Haïti, 28 March 1811: articles 1 and 7 (Digithèque MJP, Université de Perpignan)",
+      "url": "https://mjp.univ-perp.fr/constit/ht1811.htm"
+    },
+    {
+      "id": "const1816",
+      "short": "Constitution of 1816",
+      "label": "Constitution de la République d'Haïti révisée le 2 juin 1816: articles 38, 39, 44, 56, 142 and 164 (Digithèque MJP, Université de Perpignan)",
+      "url": "https://mjp.univ-perp.fr/constit/ht1816.htm"
+    },
+    {
+      "id": "mackenzie2",
+      "short": "Mackenzie, 1830",
+      "label": "Charles Mackenzie, Notes on Haiti, made during a residence in that republic, vol. 2 (London, 1830): the population returns (pp. 108–116), a Haitian's account of labour under the king (pp. 147–148), the exports of 1789, 1801 and 1818–1826 (pp. 156–169, 180–182)",
+      "url": "https://archive.org/details/notesonhaitimade02mack"
+    },
+    {
+      "id": "franklin",
+      "short": "Franklin, 1828",
+      "label": "James Franklin, The Present State of Hayti (Saint Domingo) (London, 1828): the census of 1805 (pp. 188–189), the two governments compared (pp. 328–331), the census of 1824 and the author's own figure (pp. 402–405)",
+      "url": "https://archive.org/details/presentstateofha00fran"
+    },
+    {
+      "id": "harvey",
+      "short": "Harvey, 1827",
+      "label": "W. W. Harvey, Sketches of Hayti; from the Expulsion of the French to the Death of Christophe (London, 1827): the schools (pp. 199–203), the population (pp. 233–243), the cultivators' quarter (p. 246)",
+      "url": "https://archive.org/details/india.history.resource.36141"
+    },
+    {
+      "id": "haytian",
+      "short": "Haytian Papers, 1816",
+      "label": "Prince Sanders (ed.), Haytian Papers: a collection of the very interesting proclamations and other official documents of the kingdom of Hayti (London, 1816): the extracts of the Code Henry, “Law respecting the culture”, printed in the preface",
+      "url": "https://archive.org/details/haytianpaperscol00henr"
+    },
+    {
+      "id": "wilberforce",
+      "short": "Life of Wilberforce, 1838",
+      "label": "Robert Isaac and Samuel Wilberforce, The Life of William Wilberforce, vol. 4 (London, 1838), pp. 352–361: the correspondence with King Henry, the schoolmasters and professors sent in 1816–1817",
+      "url": "https://archive.org/details/lifewilliamwilb09wilbgoog"
+    },
+    {
+      "id": "girard",
+      "short": "Girard, 2011 (via Wikipedia)",
+      "label": "Wikipedia, “1804 Haitian massacre”: the counts gathered from Philippe Girard, The Slaves Who Defeated Napoleon (2011), pp. 319–322, his article “Caribbean genocide: racial war in Haiti, 1802–4” (Patterns of Prejudice, 2005) and Jeremy Popkin, A Concise History of the Haitian Revolution (2012), p. 137. We could not open the books themselves",
+      "url": "https://en.wikipedia.org/wiki/1804_Haitian_massacre"
+    },
+    {
+      "id": "statute1806",
+      "short": "US Statutes, 1806",
+      "label": "“An Act to suspend the commercial intercourse between the United States, and certain parts of the island of St. Domingo”, 28 February 1806, United States Statutes at Large, vol. 2, p. 351, with the note on its continuation by the act of 24 February 1807",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg351.pdf"
+    },
+    {
+      "id": "oriol",
+      "short": "Oriol and Dorner, 2012",
+      "label": "Michèle Oriol and Véronique Dorner, “L'indivision en Haïti. Droits, temps et arrangements sociaux”, Économie rurale 330–331 (2012), pp. 161–174: the 76,805 carreaux distributed between 1809 and 1821",
+      "url": "https://ageconsearch.umn.edu/record/335055/files/economierurale-3552.pdf"
+    },
+    {
+      "id": "gaffield",
+      "short": "Gaffield, haitidoi.com",
+      "label": "Julia Gaffield, “Haiti and the Atlantic World”: sources on Haiti's founding documents, the constitutions of 1790–1860, the Dessalines Reader and the finding of the printed Declaration of Independence",
+      "url": "https://haitidoi.com/"
+    },
+    {
+      "id": "perrier",
+      "short": "Wikipedia, “Perrier”",
+      "label": "Wikipedia, “Jean-Baptiste Perrier” (Goman): what is gathered there from Carolyn Fick, David Nicholls, Kate Ramsey and Charles Mackenzie on his origins and on the rising of 1807–1820",
+      "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Perrier"
+    },
+    {
+      "id": "bazile",
+      "short": "Wikipedia, “Dédée Bazile”",
+      "label": "Wikipedia, “Dédée Bazile”: the later traditions about Défilée gathered from Joseph Jérémie, Octave Petit, Joan Dayan (Haiti, History, and the Gods, 1995) and Jana Evans Braziel (“Re-membering Défilée”, Small Axe, 2005)",
+      "url": "https://en.wikipedia.org/wiki/D%C3%A9d%C3%A9e_Bazile"
+    },
+    {
+      "id": "boisrondwiki",
+      "short": "Wikipédia, « Boisrond-Tonnerre »",
+      "label": "Wikipédia, « Louis Boisrond-Tonnerre »: his birth at Torbeck on 6 June 1776, his studies in Paris and his return in 1798",
+      "url": "https://fr.wikipedia.org/wiki/Louis_Boisrond-Tonnerre"
+    },
+    {
+      "id": "gomanproject",
+      "short": "Goman Memory Project",
+      "label": "University of North Carolina at Charlotte, “Goman Memory Project”: bibliography of the studies on Goman and the Grande-Anse (Michel Hector, Johnhenry Gonzalez and others), which we list without having read them",
+      "url": "https://exhibits.charlotte.edu/s/gomanmemoryproject/page/bibliography"
+    },
+    {
+      "id": "coidavid",
+      "short": "Wikipedia, “Coidavid”",
+      "label": "Wikipedia, “Marie-Louise Coidavid”: her departure from Haiti in August 1821, her years in England and her death at Pisa in March 1851",
+      "url": "https://en.wikipedia.org/wiki/Marie-Louise_Coidavid"
+    }
+  ],
+  "disputed": [
+    {
+      "claim": {
+        "en": "How many French were killed in 1804, and what should it be called?",
+        "fr": "Combien de Français ont été tués en 1804, et comment nommer ces tueries ?",
+        "ht": "Konbyen Fransè yo te touye an 1804, e ki non pou yo bay sa?"
+      },
+      "note": {
+        "en": "Nobody counted. A merchant captain wrote of about 800 dead at Port-au-Prince and some 50 survivors; papers of the time said 3,000 at Le Cap, which Philippe Girard calls impossible, since only about 1,700 whites were left in the town. Girard's own estimate for the whole country is 3,000 to 5,000. Thomas Madiou, who questioned old men in the 1840s, gives no total: he gives dates, places and names, and writes that the killing lasted “from the first days of February to 22 April”. He calls it an evil “over which we groan today” and yet “almost inevitable” after the drownings and the dogs of 1802–1803. Girard titled his study of 2005 “Caribbean genocide”; Dessalines himself called it vengeance and a measure of safety.",
+        "fr": "Personne n'a compté. Un capitaine marchand écrit environ 800 morts à Port-au-Prince et une cinquantaine de survivants ; des papiers de l'époque disent 3 000 au Cap, ce que Philippe Girard juge impossible, puisqu'il ne restait qu'environ 1 700 Blancs dans la ville. L'estimation de Girard pour tout le pays est de 3 000 à 5 000. Thomas Madiou, qui interroge des vieillards dans les années 1840, ne donne aucun total : il donne des dates, des lieux, des noms, et écrit que les massacres ont duré « des premiers jours de Février au 22 Avril ». Il y voit un « mal sur lequel nous gémissons aujourd'hui », pourtant « presque inévitable » après les noyades et les chiens de 1802-1803. Girard a intitulé son étude de 2005 « Caribbean genocide » ; Dessalines, lui, parle de vengeance et de mesure de sûreté.",
+        "ht": "Pèsonn pa t konte. Yon kapitèn bato komès ekri anviwon 800 mò Pòtoprens ak yon senkantèn moun ki chape; papye epòk la di 3 000 Okap, e Philippe Girard di sa pa posib, paske te rete anviwon 1 700 Blan sèlman nan vil la. Estimasyon Girard pou tout peyi a se 3 000 a 5 000. Toma Madyou, ki kesyone granmoun nan ane 1840 yo, pa bay okenn total: li bay dat, kote ak non, e li ekri masak yo dire « depi premye jou fevriye rive 22 avril ». Li rele sa yon « mal n ap plenn jodi a », men ki te « prèske inevitab » apre moun yo te neye ak chen yo nan 1802-1803. Girard bay etid li fè an 2005 la tit « Caribbean genocide »; Desalin li menm pale de vanjans ak mezi sekirite."
+      }
+    },
+    {
+      "claim": {
+        "en": "Who wrote the words of 1804?",
+        "fr": "Qui a écrit les textes de 1804 ?",
+        "ht": "Ki moun ki ekri tèks 1804 yo?"
+      },
+      "note": {
+        "en": "The act of 1 January is signed “Boisrond Tonnerre, secrétaire”; the proclamation of 28 April is countersigned by Juste Chanlatte, who drafted it according to Madiou. The story of the night of 31 December, with a first draft by Charéron “modelled on the American act” and Boisrond-Tonnerre's words about the skin, the skull and the bayonet, rests on Madiou alone, forty-four years later. The texts are spoken in the first person by a general who signed but, by every account, did not write. How much of the voice is Dessalines's own and how much his secretaries' cannot be settled from the documents.",
+        "fr": "L'acte du 1er janvier est signé « Boisrond Tonnerre, secrétaire » ; la proclamation du 28 avril est contresignée par Juste Chanlatte, qui l'a rédigée selon Madiou. Le récit de la nuit du 31 décembre, avec un premier projet de Charéron « calqué sur l'acte de l'indépendance américaine » et les paroles de Boisrond-Tonnerre sur la peau, le crâne et la baïonnette, repose sur le seul Madiou, quarante-quatre ans plus tard. Ces textes parlent à la première personne au nom d'un général qui signait mais qui, de l'avis de tous, n'écrivait pas. Les documents ne permettent pas de dire quelle part de cette voix est celle de Dessalines et quelle part celle de ses secrétaires.",
+        "ht": "Ak 1ye janvye a siyen « Boisrond Tonnerre, secrétaire »; pwoklamasyon 28 avril la gen siyati Juste Chanlatte anba l, e dapre Madyou se li ki ekri l. Istwa nuit 31 desanm nan, ak premye pwojè Charéron an ki « kopye sou ak endepandans ameriken an » epi pawòl Bwawon-Tonè sou po, zo tèt ak bayonèt la, se Madyou sèl ki rakonte l, karannkat an apre. Tèks sa yo pale nan non yon jeneral ki te siyen men ki, dapre tout moun, pa t ekri. Dokiman yo pa pèmèt nou di ki pati nan vwa sa a ki pou Desalin e ki pati ki pou sekretè l yo."
+      }
+    },
+    {
+      "claim": {
+        "en": "What did Défilée do on 17 October 1806?",
+        "fr": "Qu'a fait Défilée le 17 octobre 1806 ?",
+        "ht": "Kisa Defile te fè 17 oktòb 1806?"
+      },
+      "note": {
+        "en": "Madiou (1848): “an old madwoman named Défilée” puts the remains in a sack and carries them to the town's inner cemetery, where soldiers sent by Pétion bury them. Ardouin (1856): she “was moaning alone” beside the body when Pétion's soldiers came to take it; she followed them, and went back for a long time to throw flowers on the grave. Neither gives her another name. That she was Dédée Bazile, a sutler of the army whose sons had been killed, comes from traditions written down around 1900 and after; Joan Dayan and Jana Evans Braziel have studied how the figure was made.",
+        "fr": "Madiou (1848) : « une vieille femme folle, nommée Défilée », met les restes dans un sac et les porte au cimetière intérieur de la ville, où des militaires envoyés par Pétion les enterrent. Ardouin (1856) : elle « gémissait seule » auprès du corps quand les militaires de Pétion vinrent l'enlever ; elle les suivit, et retourna longtemps jeter des fleurs sur la fosse. Ni l'un ni l'autre ne lui donne d'autre nom. Qu'elle ait été Dédée Bazile, vivandière de l'armée dont les fils avaient été tués, vient de traditions mises par écrit vers 1900 et après ; Joan Dayan et Jana Evans Braziel ont étudié la fabrication de cette figure.",
+        "ht": "Madyou (1848): « yon vye fanm fòl yo rele Défilée » mete rès kò a nan yon sak epi li pote l nan simityè ki anndan vil la, kote sòlda Petyon voye antere l. Ardouin (1856): li « t ap plenn pou kont li » bò kò a lè sòlda Petyon yo vin pran l; li swiv yo, e pandan lontan li tounen al jete flè sou fòs la. Ni youn ni lòt pa ba l lòt non. Koze li te rele Dede Bazil, yon machann manje ki t ap swiv lame a e yo te touye pitit gason l yo, soti nan tradisyon yo ekri vè 1900 ak apre; Joan Dayan ak Jana Evans Braziel etidye jan figi sa a te fèt."
+      }
+    },
+    {
+      "claim": {
+        "en": "Christophe against Pétion: a war of colour?",
+        "fr": "Christophe contre Pétion : une guerre de couleur ?",
+        "ht": "Kristòf kont Petyon: yon lagè koulè?"
+      },
+      "note": {
+        "en": "It has often been told as the black North against the mulatto South. Beaubrun Ardouin, a man of colour of Pétion's party, denies it: these were “struggles of opposed political principles, and not wars of colour or of caste”, aristocracy against democracy. The facts fit neither story neatly: Christophe's nobility counted men of colour such as Vastey and Prévost, Pétion's generals were black as well as brown, and Goman's peasants fought the Republic in the name of the king. The Republic's leaders were nevertheless mostly former free men of colour, and its opponents said so.",
+        "fr": "On l'a souvent racontée comme le Nord noir contre le Sud mulâtre. Beaubrun Ardouin, homme de couleur du parti de Pétion, le nie : ce furent « des luttes de principes politiques opposés, et non pas des guerres de couleur ni de caste », l'aristocratie contre la démocratie. Les faits n'entrent bien dans aucun des deux récits : la noblesse de Christophe compte des hommes de couleur comme Vastey et Prévost, les généraux de Pétion sont noirs autant que jaunes, et les paysans de Goman combattent la République au nom du roi. Les dirigeants de la République sont pourtant, pour la plupart, d'anciens libres de couleur, et leurs adversaires le disent.",
+        "ht": "Anpil fwa yo rakonte l tankou Nò nwa a kont Sid milat la. Beaubrun Ardouin, yon nèg koulè nan pati Petyon, di non: se te « lit ant prensip politik ki opoze, se pa t lagè koulè ni lagè kas », aristokrasi kont demokrasi. Reyalite a pa antre byen nan okenn nan de istwa yo: nan noblès Kristòf la gen moun koulè tankou Vastey ak Prévost, jeneral Petyon yo gen nwa kou milat, e peyizan Goman yo goumen kont Repiblik la nan non wa a. Men pifò chèf Repiblik la se ansyen moun koulè lib, e advèsè yo di sa."
+      }
+    },
+    {
+      "claim": {
+        "en": "Pétion's land: freedom for the peasant, or ruin for the state?",
+        "fr": "La terre de Pétion : liberté du paysan, ou ruine de l'État ?",
+        "ht": "Tè Petyon an: libète pou peyizan, oswa dezas pou Leta?"
+      },
+      "note": {
+        "en": "General Bonnet, Pétion's secretary of state, told Ardouin in 1839 that he had opposed the grants of December 1809, “foreseeing” the break-up of the great estates; Ardouin answers that Bonnet's system was “aristocratic” and Pétion's “democratic”. The British consul Mackenzie writes that the “numerous small grants” had caused “the decline of combined industry”; James Franklin, who admired the king's order, writes that the North “had a flowing treasury” while the South “was reduced to the lowest state of poverty”. The export tables agree that sugar vanished. Later historians, Jean Casimir among them, read the same facts from the other side: families who chose their own gardens over the plantation.",
+        "fr": "Le général Bonnet, secrétaire d'État de Pétion, dit à Ardouin en 1839 qu'il a combattu les concessions de décembre 1809, « prévoyant » le morcellement des grandes habitations ; Ardouin répond que le système de Bonnet était « aristocratique » et celui de Pétion « démocratique ». Le consul britannique Mackenzie écrit que les « nombreuses petites concessions » ont causé « le déclin du travail en commun » ; James Franklin, qui admire l'ordre du roi, écrit que le Nord avait « un trésor abondant » quand le Sud était « réduit au dernier degré de pauvreté ». Les tableaux d'exportation s'accordent : le sucre disparaît. Des historiens plus récents, dont Jean Casimir, lisent les mêmes faits de l'autre côté : des familles qui choisissent leurs propres jardins contre la plantation.",
+        "ht": "Jeneral Bonnet, sekretè Deta Petyon, di Ardouin an 1839 li te kont don tè desanm 1809 yo, paske li te « prevwa » gwo bitasyon yo t ap kraze an ti moso; Ardouin reponn sistèm Bonnet an te « aristokratik » e pa Petyon an « demokratik ». Konsil britanik la, Mackenzie, ekri « anpil ti konsesyon » yo lakòz « travay ansanm nan bese »; James Franklin, ki renmen lòd wa a, ekri Nò a te gen « yon kès ki toujou plen » pandan Sid la te « tonbe nan dènye degre povrete ». Tablo ekspòtasyon yo dakò sou yon bagay: sik la disparèt. Istoryen ki vin pi ta, Jean Casimir pami yo, li menm reyalite a nan lòt sans: fanmi ki chwazi pwòp jaden pa yo pase bitasyon an."
+      }
+    },
+    {
+      "claim": {
+        "en": "King Henry: builder or tyrant?",
+        "fr": "Le roi Henry : bâtisseur ou tyran ?",
+        "ht": "Wa Anri: moun ki bati oswa tiran?"
+      },
+      "note": {
+        "en": "Wilberforce's sons, who printed his letters, write that Christophe “was truly a great man” who sought “to educate his people”. Franklin credits his government with “a flowing treasury”. Ardouin, of the other camp, calls him “His Most Barbarous Majesty” and tells of forced labour and executions. A Haitian whom Mackenzie quotes remembers that the cultivator who failed “was sometimes struck with the liana” by the driver or by “the royal dahomet” posted on the estate, and that complaints went unheard. All of them wrote after his fall or from abroad; the king's own printers, Vastey first, wrote to answer France. The capsules “The Citadelle” and “Vastey: the kingdom writes back” take up the question.",
+        "fr": "Les fils de Wilberforce, qui publient ses lettres, écrivent que Christophe « fut vraiment un grand homme », soucieux « d'instruire son peuple ». Franklin lui reconnaît « un trésor abondant ». Ardouin, de l'autre camp, l'appelle « S. M. Très-Barbare » et raconte le travail forcé et les exécutions. Un Haïtien que cite Mackenzie se souvient que le cultivateur en faute « était quelquefois frappé de la liane » par son conducteur ou par « le royal dahomet » placé sur l'habitation, et que sa plainte n'était pas écoutée. Tous écrivent après sa chute ou de l'étranger ; les imprimeurs du roi, Vastey en tête, écrivaient pour répondre à la France. Les capsules « La Citadelle » et « Vastey : le royaume répond par écrit » reprennent la question.",
+        "ht": "Pitit gason Wilberforce yo, ki pibliye lèt li yo, ekri Kristòf « te vrèman yon gran nonm » ki te vle « bay pèp li enstriksyon ». Franklin di li te gen « yon kès ki toujou plen ». Ardouin, ki nan lòt kan an, rele l « Sa Majeste Trè Baba » e li rakonte travay fòse ak egzekisyon. Yon Ayisyen Mackenzie site sonje kiltivatè ki an fot la « pafwa te pran kou lyann » nan men kondiktè l oswa nan men « royal dahomet » ki te sou bitasyon an, e pèsonn pa t koute plent li. Yo tout ekri apre li fin tonbe oswa depi lòt bò dlo; enprimè wa a, Vastey an premye, t ap ekri pou reponn Lafrans. Kapsil « Sitadèl la » ak « Vastey: wayòm nan reponn sou papye » tounen sou kesyon an."
+      }
+    },
+    {
+      "claim": {
+        "en": "How many people lived in Haiti?",
+        "fr": "Combien d'habitants comptait Haïti ?",
+        "ht": "Konbyen moun ki t ap viv an Ayiti?"
+      },
+      "note": {
+        "en": "A census under Dessalines gave about 380,000 according to Placide Justin and W. W. Harvey, 400,000 according to a note given to Franklin. The government's statement of 1824 gives 935,335 for the whole island. Franklin calls it “a fabrication of government” and prefers 715,500; Mackenzie obtained an unpublished return of 423,042 and distrusts both; Humboldt allowed 820,000 at most; General Borgella believed in more than a million. Mackenzie's conclusion holds: “I have not any two statements that correspond.”",
+        "fr": "Un recensement fait sous Dessalines donne environ 380 000 selon Placide Justin et W. W. Harvey, 400 000 selon une note remise à Franklin. L'état publié par le gouvernement en 1824 donne 935 335 pour toute l'île. Franklin y voit « une fabrication du gouvernement » et préfère 715 500 ; Mackenzie obtient un état inédit de 423 042 et se méfie des deux ; Humboldt n'admettait pas plus de 820 000 ; le général Borgella croyait à plus d'un million. La conclusion de Mackenzie tient toujours : il n'a « pas deux états qui concordent ».",
+        "ht": "Yon resansman ki fèt sou Desalin bay anviwon 380 000 dapre Placide Justin ak W. W. Harvey, 400 000 dapre yon nòt yo te bay Franklin. Chif gouvènman an bay an 1824 se 935 335 pou tout zile a. Franklin di se « yon bagay gouvènman an fabrike » e li pito 715 500; Mackenzie jwenn yon lòt kont ki pa t janm pibliye, 423 042, e li pa fè ni youn ni lòt konfyans; Humboldt pa t admèt plis pase 820 000; jeneral Borgella te kwè gen plis pase yon milyon. Konklizyon Mackenzie a kanpe toujou: li pa gen « de kont ki dakò »."
+      }
+    },
+    {
+      "claim": {
+        "en": "What became of Franco de Medina?",
+        "fr": "Qu'est devenu Franco de Médina ?",
+        "ht": "Sa k te rive Franco de Medina?"
+      },
+      "note": {
+        "en": "Agustín Franco de Medina, the French agent sent to Christophe, was arrested in November 1814 and condemned to death as a spy by a military council presided by the Duke of Marmelade. Many books say he was executed. Ardouin, no friend of the king, describes instead a funeral mass sung in the church of Le Cap with the prisoner on a platform beside his coffin, and adds: “it was claimed that he died of hunger in prison”, while writings printed at Le Cap in April 1815 said he was still held. No account of an execution is known to us.",
+        "fr": "Agustín Franco de Médina, l'agent français envoyé auprès de Christophe, est arrêté en novembre 1814 et condamné à mort comme espion par un conseil militaire que préside le duc de la Marmelade. Bien des livres disent qu'il fut exécuté. Ardouin, qui n'aime pas le roi, décrit plutôt une messe de Requiem chantée dans l'église du Cap, le prisonnier placé sur une estrade à côté de son cercueil, et ajoute : « on prétendit qu'il mourut de faim en prison », alors que des écrits imprimés au Cap en avril 1815 affirmaient qu'il y était encore détenu. Nous ne connaissons aucun récit d'une exécution.",
+        "ht": "Agustín Franco de Medina, ajan fransè yo te voye bò kote Kristòf, yo arete l an novanm 1814 e yon konsèy militè, ak dik Mamlad alatèt li, kondane l amò kòm espyon. Anpil liv di yo te egzekite l. Ardouin, ki pa renmen wa a, dekri pito yon mès mò yo chante nan legliz Okap ak prizonye a kanpe sou yon estrad bò sèkèy li, epi li ajoute: « yo te di li mouri grangou nan prizon », alòske ekri ki enprime Okap an avril 1815 te di li te fèmen la toujou. Nou pa konnen okenn temwayaj sou yon egzekisyon."
+      }
+    },
+    {
+      "claim": {
+        "en": "Who first offered an indemnity?",
+        "fr": "Qui a proposé l'indemnité le premier ?",
+        "ht": "Ki moun ki te pwopoze endamnite a an premye?"
+      },
+      "note": {
+        "en": "Not France. In November 1814 Pétion, with his senators and generals, offered the agent Dauxion-Lavaysse an indemnity for the colonists' lost land and the reopening of trade, on condition of a treaty recognising independence. Christophe offered nothing, and declared in 1816 that he would treat only “power to power, sovereign to sovereign”, with independence as the prior basis. Ardouin, who defends Pétion, notes that until 1825 “nobody said anything against the indemnity”, and that in 1824 Boyer's envoys offered 80 million francs, raised to 100 million in the talks. What Haitians rejected in 1825 was an indemnity “dictated by an ordinance” instead of agreed by treaty, at 150 million, under the guns. Chapter VII and the capsule “The Debt of Independence” tell what followed.",
+        "fr": "Pas la France. En novembre 1814, Pétion, avec ses sénateurs et ses généraux, offre à l'agent Dauxion-Lavaysse une indemnité pour les terres perdues des colons et le rétablissement du commerce, à condition d'un traité reconnaissant l'indépendance. Christophe n'offre rien, et déclare en 1816 qu'il ne traitera que « de puissance à puissance, de souverain à souverain », l'indépendance pour base préalable. Ardouin, qui défend Pétion, note que jusqu'à 1825 « personne ne disait rien contre l'indemnité », et qu'en 1824 les envoyés de Boyer offrent 80 millions de francs, portés à 100 millions dans la discussion. Ce que les Haïtiens rejettent en 1825, c'est une indemnité « dictée par une ordonnance » au lieu d'être convenue par traité, à 150 millions, sous les canons. Le chapitre VII et la capsule « La dette de l'indépendance » racontent la suite.",
+        "ht": "Se pa Lafrans. An novanm 1814, Petyon, ansanm ak senatè ak jeneral li yo, ofri ajan Dauxion-Lavaysse yon endamnite pou tè kolon yo te pèdi ak komès ki relouvri, depi gen yon trete ki rekonèt endepandans lan. Kristòf pa ofri anyen, e an 1816 li deklare li p ap trete sof « puisans ak puisans, souvren ak souvren », ak endepandans lan kòm premye baz. Ardouin, k ap defann Petyon, fè remake jiska 1825 « pèsonn pa t di anyen kont endamnite a », e an 1824 anvwaye Bwaye yo ofri 80 milyon fran, ki monte 100 milyon nan diskisyon an. Sa Ayisyen yo rejte an 1825, se yon endamnite « yon òdonans dikte » olye se yon trete ki fikse l, 150 milyon, anba bouch kanno. Chapit VII ak kapsil « Dèt endepandans lan » rakonte rès la."
+      }
+    }
+  ],
+  "intro": [
+    {
+      "art": "ch6-01-act-of-independence",
+      "motif": "flag",
+      "mood": "night",
+      "date": {
+        "en": "Night of 31 December 1803 – 1 January 1804",
+        "fr": "Nuit du 31 décembre 1803 au 1er janvier 1804",
+        "ht": "Nuit 31 desanm 1803 pou 1ye janvye 1804"
+      },
+      "place": {
+        "en": "Gonaïves",
+        "fr": "Les Gonaïves",
+        "ht": "Gonayiv"
+      },
+      "title": {
+        "en": "The act, and the man who wrote it",
+        "fr": "L'acte, et celui qui l'a écrit",
+        "ht": "Ak la, ak moun ki ekri l la"
+      },
+      "lines": [
+        {
+          "en": "The act read at Gonaïves is the work of one night. Its author is Louis Boisrond-Tonnerre, 27, born at Torbeck in the South and schooled in Paris, secretary to the general-in-chief.",
+          "fr": "L'acte lu aux Gonaïves est l'ouvrage d'une nuit. Son auteur est Louis Boisrond-Tonnerre, 27 ans, né à Torbeck dans le Sud, élevé à Paris, secrétaire du général en chef.",
+          "ht": "Ak yo li Gonayiv la se travay yon sèl nuit. Moun ki ekri l la se Lwi Bwawon-Tonè, 27 an, ki fèt Tòbèk nan Sid, ki te lekòl Pari, sekretè jeneral an chèf la."
+        },
+        {
+          "en": "Thomas Madiou tells it in 1848: a first draft by the secretary Charéron, “modelled on the American act of independence”, displeases Jean-Jacques Dessalines. It speaks of rights and principles, without heat.",
+          "fr": "Thomas Madiou le raconte en 1848 : un premier projet du secrétaire Charéron, « calqué sur l'acte de l'indépendance américaine », déplaît à Jean-Jacques Dessalines. Il parle de droit et de principes, « sans chaleur ».",
+          "ht": "Toma Madyou rakonte sa an 1848: yon premye pwojè sekretè Charéron ekri, « kopye sou ak endepandans ameriken an », pa fè Jan-Jak Desalin plezi. Li pale de dwa ak prensip, san chalè."
+        },
+        {
+          "en": "Boisrond-Tonnerre, by the same account, cries that to draw up the act “we need the skin of a white man for parchment, his skull for an inkwell, his blood for ink, and a bayonet for a pen”. He is given the night.",
+          "fr": "Boisrond-Tonnerre, d'après le même récit, s'écrie : « pour dresser l'acte de l'indépendance, il nous faut la peau d'un blanc pour parchemin, son crâne pour écritoire, son sang pour encre, et une baïonnette pour plume ! » On lui donne la nuit.",
+          "ht": "Dapre menm istwa a, Bwawon-Tonè rele: pou ekri ak endepandans lan, « nou bezwen po yon Blan pou pachemen, zo tèt li pou ankriye, san l pou lank, ak yon bayonèt pou plim ». Yo ba li nuit la."
+        },
+        {
+          "en": "In the morning the generals swear “to renounce France for ever, and to die rather than live under its domination”. The proclamation ends: “Peace to our neighbours! But anathema to the French name! Eternal hatred of France!”",
+          "fr": "Au matin, les généraux jurent « de renoncer à jamais à la France, et de mourir plutôt que de vivre sous sa domination ». La proclamation s'achève : « Paix à nos voisins ! mais anathème au nom français ! haine éternelle à la France ! »",
+          "ht": "Nan maten, jeneral yo fè sèman « pou yo renonse Lafrans pou tout tan, e pou yo mouri pase yo viv anba dominasyon l ». Pwoklamasyon an fini konsa: « Lapè ak vwazen nou yo! men madichon sou non fransè a! rayisman pou tout tan pou Lafrans! »"
+        }
+      ],
+      "more": [
+        {
+          "en": "The words about the skin and the skull have no other witness than Madiou, who wrote forty-four years later from what old men told him. What the documents show is a signature: “Boisrond Tonnerre, secrétaire”.",
+          "fr": "Les paroles sur la peau et le crâne n'ont d'autre témoin que Madiou, qui écrit quarante-quatre ans plus tard d'après les récits des vieillards. Ce que montrent les documents, c'est une signature : « Boisrond Tonnerre, secrétaire ».",
+          "ht": "Pawòl sou po ak zo tèt la pa gen lòt temwen pase Madyou, ki ekri karannkat an apre dapre sa granmoun rakonte l. Sa dokiman yo montre, se yon siyati: « Boisrond Tonnerre, secrétaire »."
+        },
+        {
+          "en": "The text we read is that of a pamphlet from the government press at Port-au-Prince, kept in the British National Archives (CO 137/111). The historian Julia Gaffield identified it there in 2010; no manuscript signed at Gonaïves is known.",
+          "fr": "Le texte que nous lisons est celui d'une brochure de l'imprimerie du gouvernement à Port-au-Prince, conservée aux Archives nationales britanniques (CO 137/111). L'historienne Julia Gaffield l'y a identifiée en 2010 ; on ne connaît aucun manuscrit signé aux Gonaïves.",
+          "ht": "Tèks n ap li a se pa yon ti liv enprimri gouvènman an fè Pòtoprens, ki konsève nan Achiv nasyonal britanik yo (CO 137/111). Istoryèn Julia Gaffield idantifye l la an 2010; pa gen okenn maniskri ki siyen Gonayiv moun konnen."
+        }
+      ],
+      "disputed": [
+        1
+      ],
+      "hero": "boisrond",
+      "archive": [
+        "declaration-independence-1804-broadside"
+      ],
+      "src": [
+        "madiou3",
+        "act1804",
+        "boisrondwiki",
+        "gaffield"
+      ]
+    },
+    {
+      "art": "ch6-02-the-french-of-1804",
+      "motif": "fire",
+      "mood": "dusk",
+      "date": {
+        "en": "February – 22 April 1804",
+        "fr": "Février – 22 avril 1804",
+        "ht": "Fevriye – 22 avril 1804"
+      },
+      "place": {
+        "en": "Les Cayes, Jérémie, Port-au-Prince, Le Cap",
+        "fr": "Les Cayes, Jérémie, Port-au-Prince, Le Cap",
+        "ht": "Okay, Jeremi, Pòtoprens, Okap"
+      },
+      "title": {
+        "en": "The killing of the French",
+        "fr": "Le massacre des Français",
+        "ht": "Masak Fransè yo"
+      },
+      "lines": [
+        {
+          "en": "French planters, merchants and artisans have stayed after the army left. In February Dessalines sets out through the South, then the West and the North, and in each town orders them put to death: Les Cayes, Jérémie, Port-au-Prince from 16 to 25 March, Le Cap from 21 April.",
+          "fr": "Des colons, des négociants et des artisans français sont restés après le départ de l'armée. En février, Dessalines parcourt le Sud, puis l'Ouest et le Nord, et dans chaque ville ordonne de les mettre à mort : Les Cayes, Jérémie, Port-au-Prince du 16 au 25 mars, Le Cap à partir du 21 avril.",
+          "ht": "Gen kolon, negosyan ak atizan fransè ki rete apre lame a fin ale. An fevriye, Desalin pati nan Sid, apre sa nan Lwès ak nan Nò, e nan chak vil li bay lòd touye yo: Okay, Jeremi, Pòtoprens soti 16 rive 25 mas, Okap apati 21 avril."
+        },
+        {
+          "en": "Some are set apart. The Poles of the French legions become citizens, on Boisrond-Tonnerre's plea according to Madiou; Germans, British and American merchants are left alone; doctors, surgeons, pharmacists, priests and a few craftsmen are kept.",
+          "fr": "Certains sont mis à part. Les Polonais des légions françaises deviennent citoyens, sur l'intervention de Boisrond-Tonnerre selon Madiou ; les Allemands, les négociants anglais et américains sont respectés ; on garde les médecins, les chirurgiens, les pharmaciens, les prêtres et quelques ouvriers.",
+          "ht": "Gen moun yo mete apa. Polonè ki te nan lejyon fransè yo vin sitwayen, paske Bwawon-Tonè mande sa dapre Madyou; yo pa manyen Alman yo ni negosyan angle ak ameriken yo; yo kenbe doktè, chirijyen, famasyen, pè ak kèk ouvriye."
+        },
+        {
+          "en": "Officers disobey. At Port-au-Prince Alexandre Pétion and Guy-Joseph Bonnet hide people; at Jérémie Férou and others hide some forty and ship them to Cuba; at Aquin Jean-Louis François saves twelve; at Port-de-Paix François Capois saves five.",
+          "fr": "Des officiers désobéissent. À Port-au-Prince, Alexandre Pétion et Guy-Joseph Bonnet cachent des personnes ; à Jérémie, Férou et d'autres en cachent une quarantaine et les embarquent pour Cuba ; à Aquin, Jean-Louis François en sauve douze ; à Port-de-Paix, François Capois en sauve cinq.",
+          "ht": "Gen ofisye ki dezobeyi. Pòtoprens, Aleksann Petyon ak Guy-Joseph Bonnet kache moun; Jeremi, Férou ak lòt kache yon karantèn epi yo anbake yo pou Kiba; Aken, Jean-Louis François sove douz; Pòdepè, Franswa Kapwa sove senk."
+        },
+        {
+          "en": "Madiou gives Dessalines these words: “What we are doing is very cruel; yet it must be done to make our independence firm; I want the crime to be national.” Nobody counts the dead.",
+          "fr": "Madiou prête à Dessalines ces paroles : « Ce que nous faisons est bien cruel ; il le faut cependant pour l'affermissement de notre indépendance ; je veux que le crime soit national. » Personne ne compte les morts.",
+          "ht": "Madyou mete pawòl sa yo nan bouch Desalin: « Sa n ap fè a mechan anpil; men fòk nou fè l pou endepandans nou ka chita; mwen vle krim nan nasyonal. » Pèsonn pa konte mò yo."
+        }
+      ],
+      "more": [
+        {
+          "en": "The white women are killed last, at Le Cap and elsewhere, on the urging of advisers and, Madiou writes, against Dessalines's first objection. A decree of 1 April deals with the French who had been naturalised.",
+          "fr": "Les femmes blanches sont tuées en dernier, au Cap et ailleurs, sur l'insistance de conseillers et, écrit Madiou, malgré une première objection de Dessalines. Un arrêté du 1er avril règle le sort des Français naturalisés.",
+          "ht": "Fanm blan yo, se an dènye yo touye yo, Okap ak lòt kote, paske konseye yo ensiste e, dapre Madyou, malgre Desalin te di non anvan. Yon arete 1ye avril regle sò Fransè ki te natiralize yo."
+        },
+        {
+          "en": "Madiou does not excuse it. He calls it an evil “over which we groan today”, and adds that it was then “almost inevitable”: the same French army had drowned prisoners in the harbours and brought dogs from Cuba a year earlier, as chapter V tells.",
+          "fr": "Madiou n'excuse rien. Il y voit un « mal sur lequel nous gémissons aujourd'hui », et ajoute qu'il était alors « presque inévitable » : la même armée française noyait les prisonniers dans les rades et faisait venir des chiens de Cuba un an plus tôt, comme le raconte le chapitre V.",
+          "ht": "Madyou pa eskize anyen. Li rele sa yon « mal n ap plenn jodi a », epi li ajoute lè sa a li te « prèske inevitab »: menm lame fransè a t ap neye prizonye nan rad yo e li te fè chen soti Kiba yon ane anvan, jan chapit V rakonte l."
+        }
+      ],
+      "disputed": [
+        0
+      ],
+      "archive": [
+        "port-au-prince-poirson-1804"
+      ],
+      "src": [
+        "madiou3",
+        "girard"
+      ]
+    },
+    {
+      "art": "ch6-03-i-have-avenged-america",
+      "motif": "flag",
+      "mood": "fire",
+      "date": {
+        "en": "28 April 1804",
+        "fr": "28 avril 1804",
+        "ht": "28 avril 1804"
+      },
+      "place": {
+        "en": "Headquarters, Le Cap",
+        "fr": "Quartier général du Cap",
+        "ht": "Katye jeneral Okap"
+      },
+      "title": {
+        "en": "“I have avenged America”",
+        "fr": "« J'ai vengé l'Amérique »",
+        "ht": "« Mwen vanje Lamerik »"
+      },
+      "lines": [
+        {
+          "en": "From Le Cap, six days after the last killings, a proclamation countersigned by the secretary Juste Chanlatte answers the world in advance: “Yes, we have repaid these true cannibals war for war, crime for crime, outrage for outrage.”",
+          "fr": "Du Cap, six jours après les dernières tueries, une proclamation contresignée par le secrétaire Juste Chanlatte répond d'avance au monde : « Oui, nous avons rendu à ces vrais cannibales, guerre pour guerre, crimes pour crimes, outrages pour outrages. »",
+          "ht": "Depi Okap, sis jou apre dènye masak yo, yon pwoklamasyon ki gen siyati sekretè Juste Chanlatte anba l reponn lemonn davans: « Wi, nou rann vrè kanibal sa yo lagè pou lagè, krim pou krim, outraj pou outraj. »"
+        },
+        {
+          "en": "And: “Yes, I have saved my country, I have avenged America.” The text names Guadeloupe and Louis Delgrès, and Martinique still enslaved. It speaks for more than one island.",
+          "fr": "Et : « Oui, j'ai sauvé mon pays, j'ai vengé l'Amérique. » Le texte nomme la Guadeloupe et Louis Delgrès, et la Martinique encore esclave. Il parle pour plus d'une île.",
+          "ht": "Epi: « Wi, mwen sove peyi m, mwen vanje Lamerik. » Tèks la nonmen Gwadloup ak Lwi Delgrès, ak Matinik ki nan esklavaj toujou. Li pale pou plis pase yon sèl zile."
+        },
+        {
+          "en": "It lays down the rule that every later constitution keeps: “Never shall any colonist or European set foot on this territory as master or owner.”",
+          "fr": "Il pose la règle que toutes les constitutions suivantes garderont : « Jamais aucun colon ni européen ne mettra le pied sur ce territoire à titre de maître ou de propriétaire. »",
+          "ht": "Li poze règ tout konstitisyon ki vin apre yo ap kenbe: « Pa janm gen okenn kolon ni ewopeyen k ap mete pye sou tè sa a kòm mèt oswa kòm pwopriyetè. »"
+        },
+        {
+          "en": "The country expects the French to return. By the ordinance of 9 April the generals must “raise fortifications on the summit of the highest mountains of the interior”. One of them becomes the Citadelle: the capsule “The Citadelle” tells it in full.",
+          "fr": "Le pays attend le retour des Français. Par l'ordonnance du 9 avril, les généraux doivent « élever des fortifications au sommet des plus hautes montagnes de l'intérieur ». L'une d'elles devient la Citadelle : la capsule « La Citadelle » la raconte en entier.",
+          "ht": "Peyi a ap tann Fransè yo tounen. Dapre òdonans 9 avril la, jeneral yo dwe « monte fòtifikasyon sou tèt pi wo mòn ki anndan peyi a ». Youn ladan yo vin tounen Sitadèl la: kapsil « Sitadèl la » rakonte l nèt."
+        }
+      ],
+      "more": [
+        {
+          "en": "In January the governor of Jamaica, George Nugent, sends Edward Corbet to renew the trade agreement made with Toussaint Louverture. Dessalines amends it; Nugent declines on 31 January, and Admiral Duckworth warns that Haitian vessels found outside their own waters will be seized.",
+          "fr": "En janvier, le gouverneur de la Jamaïque, George Nugent, envoie Edward Corbet renouveler la convention de commerce faite avec Toussaint Louverture. Dessalines la modifie ; Nugent refuse le 31 janvier, et l'amiral Duckworth prévient que les bâtiments haïtiens rencontrés hors de leurs eaux seront capturés.",
+          "ht": "An janvye, gouvènè Jamayik la, George Nugent, voye Edward Corbet renouvle akò komès ki te fèt ak Tousen Louvèti a. Desalin chanje ladan l; Nugent refize 31 janvye, e amiral Duckworth avèti y ap sezi bato ayisyen yo jwenn deyò dlo peyi yo."
+        },
+        {
+          "en": "Madiou notes that the proclamations of 1 January and 28 April were printed in the country's almanacs until after 1818, and recalled by every government “whenever it wished to revive the nation's energy”.",
+          "fr": "Madiou note que les proclamations du 1er janvier et du 28 avril ont été publiées dans les almanachs du pays jusqu'après 1818, et rappelées par tous les gouvernements « toutes les fois qu'on a voulu ranimer l'énergie de la nation ».",
+          "ht": "Madyou fè remake pwoklamasyon 1ye janvye ak 28 avril yo te enprime nan almanak peyi a jis apre 1818, e tout gouvènman te raple yo « chak fwa yo te vle reveye kouraj nasyon an »."
+        }
+      ],
+      "disputed": [
+        1
+      ],
+      "src": [
+        "madiou3",
+        "gaffield"
+      ]
+    },
+    {
+      "art": "ch6-04-jacques-emperor",
+      "motif": "flag",
+      "mood": "day",
+      "date": {
+        "en": "2 September – 8 October 1804",
+        "fr": "2 septembre – 8 octobre 1804",
+        "ht": "2 septanm – 8 oktòb 1804"
+      },
+      "place": {
+        "en": "Marchand and Le Cap",
+        "fr": "Marchand et Le Cap",
+        "ht": "Machan ak Okap"
+      },
+      "title": {
+        "en": "Jacques I, emperor of Haiti",
+        "fr": "Jacques Ier, empereur d'Haïti",
+        "ht": "Jak Premye, anperè Ayiti"
+      },
+      "lines": [
+        {
+          "en": "In the summer of 1804 Dessalines learns that Bonaparte has made himself emperor of the French. A petition goes round the generals; on 2 September, at his capital of Marchand in the Artibonite, the governor-general is acclaimed emperor.",
+          "fr": "À l'été 1804, Dessalines apprend que Bonaparte s'est fait empereur des Français. Une pétition circule parmi les généraux ; le 2 septembre, dans sa capitale de Marchand, dans l'Artibonite, le gouverneur général est acclamé empereur.",
+          "ht": "Nan ete 1804, Desalin aprann Bonapat fè tèt li anperè Fransè yo. Yon petisyon pase nan men jeneral yo; 2 septanm, nan kapital li Machan, nan Latibonit, yo aklame gouvènè jeneral la anperè."
+        },
+        {
+          "en": "His secretaries date the act of nomination 25 January and his acceptance 15 February, Madiou writes, so that nobody can say he imitated Bonaparte. The coronation is celebrated on 8 October.",
+          "fr": "Ses secrétaires datent l'acte de nomination du 25 janvier et son acceptation du 15 février, écrit Madiou, pour qu'on ne puisse pas dire qu'il a imité Bonaparte. Le couronnement est célébré le 8 octobre.",
+          "ht": "Sekretè l yo mete dat 25 janvye sou ak nominasyon an ak 15 fevriye sou akseptasyon l, dapre Madyou, pou pèsonn pa di li imite Bonapat. Yo fete kouwònman an 8 oktòb."
+        },
+        {
+          "en": "He creates no nobility. Only one other person has a title: his wife, Marie-Claire Heureuse, whom he married at Léogâne under Toussaint Louverture, is empress.",
+          "fr": "Il ne crée pas de noblesse. Une seule autre personne porte un titre : son épouse, Marie-Claire Heureuse, qu'il a épousée à Léogâne sous Toussaint Louverture, est impératrice.",
+          "ht": "Li pa kreye noblès. Se yon sèl lòt moun ki gen tit: madanm li, Mari-Klè Erez, li te marye ak li Leyogàn sou Tousen Louvèti, se enperatris."
+        },
+        {
+          "en": "She is remembered for mercy. When the emperor throws the officer Bédouet into a cell for telling him hard truths, Madiou writes, she sends food every day for a month and obtains his pardon.",
+          "fr": "On se souvient d'elle pour sa clémence. Quand l'empereur jette au cachot l'officier Bédouet, qui lui a dit de dures vérités, écrit Madiou, elle lui envoie à manger chaque jour pendant un mois et obtient sa grâce.",
+          "ht": "Yo sonje l pou kè sansib li. Lè anperè a lage ofisye Bédouet nan kacho paske li di l verite ki di, dapre Madyou, li voye manje ba li chak jou pandan yon mwa e li jwenn padon pou li."
+        }
+      ],
+      "more": [
+        {
+          "en": "Beaubrun Ardouin, who had no love for the emperor, writes of her “private virtues”: she had no children of her own and brought up in her house young people she had taken under her protection.",
+          "fr": "Beaubrun Ardouin, qui n'aime pas l'empereur, parle de ses « vertus privées » : elle n'avait pas d'enfants et faisait élever chez elle des jeunes personnes qu'elle avait prises sous sa protection.",
+          "ht": "Beaubrun Ardouin, ki pa renmen anperè a, pale de « vèti prive » li: li pa t gen pitit pa l e li t ap leve lakay li jèn moun li te pran anba pwoteksyon l."
+        }
+      ],
+      "hero": "claireheureuse",
+      "archive": [
+        "dessalines-leipzig-1805"
+      ],
+      "src": [
+        "madiou3",
+        "ardouin6"
+      ]
+    },
+    {
+      "art": "ch6-05-constitution-1805",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "20 May 1805",
+        "fr": "20 mai 1805",
+        "ht": "20 me 1805"
+      },
+      "place": {
+        "en": "Imperial palace of Dessalines (Marchand)",
+        "fr": "Palais impérial de Dessalines (Marchand)",
+        "ht": "Palè enperyal Desalin (Machan)"
+      },
+      "title": {
+        "en": "One name for all Haitians: “Blacks”",
+        "fr": "Un seul nom pour tous les Haïtiens : « Noirs »",
+        "ht": "Yon sèl non pou tout Ayisyen: « Nwa »"
+      },
+      "lines": [
+        {
+          "en": "The empire's constitution has 53 articles and a set of general dispositions. Article 2: “Slavery is for ever abolished.” Article 12: no white man, “whatever his nation”, shall set foot on the territory “as master or owner”, nor acquire property there.",
+          "fr": "La constitution de l'empire compte 53 articles et des dispositions générales. Article 2 : « L'esclavage est à jamais aboli. » Article 12 : aucun blanc, « quelle que soit sa nation », ne mettra le pied sur le territoire « à titre de maître ou de propriétaire », ni n'y acquerra de propriété.",
+          "ht": "Konstitisyon anpi a gen 53 atik ak yon seri dispozisyon jeneral. Atik 2: « Esklavaj aboli pou tout tan. » Atik 12: okenn Blan, « kèlkeswa nasyon l », p ap mete pye sou tè a « kòm mèt oswa pwopriyetè », ni li p ap ka achte byen ladan l."
+        },
+        {
+          "en": "Article 13 makes the exceptions: the white women naturalised by the government, their children, and the Germans and Poles who have been naturalised.",
+          "fr": "L'article 13 fait les exceptions : les femmes blanches naturalisées par le gouvernement, leurs enfants, et les Allemands et Polonais naturalisés.",
+          "ht": "Atik 13 bay eksepsyon yo: fanm blan gouvènman an natiralize, pitit yo, ak Alman ak Polonè ki natiralize."
+        },
+        {
+          "en": "Article 14 then abolishes colour as a rank: “all distinction of colour” must cease among the children of one family, and “Haitians shall henceforth be known only by the generic name of Blacks”.",
+          "fr": "L'article 14 abolit alors la couleur comme rang : « toute acception de couleur » doit cesser parmi les enfants d'une même famille, et « les Haïtiens ne seront désormais connus que sous la dénomination générique de Noirs ».",
+          "ht": "Atik 14 aboli koulè kòm ran: « tout diferans koulè » dwe sispann nan mitan pitit yon sèl fanmi, e « depi kounye a y ap konnen Ayisyen sèlman sou non jenerik Nwa »."
+        },
+        {
+          "en": "The crown is “elective and not hereditary”; the emperor may keep no privileged guard and make no conquests; the law admits “no dominant religion”; marriage is a civil act. The last article: “At the first alarm gun, the towns disappear and the nation is on its feet.”",
+          "fr": "La couronne est « élective et non héréditaire » ; l'empereur ne peut avoir de garde privilégiée ni faire de conquêtes ; la loi n'admet « pas de religion dominante » ; le mariage est un acte civil. Dernier article : « Au premier coup de canon d'alarme, les villes disparaissent et la nation est debout. »",
+          "ht": "Kouwòn nan « se eleksyon ki bay li, li pa eritaj »; anperè a pa ka gen gad privilejye ni fè konkèt; lalwa pa admèt « relijyon ki domine »; maryaj se yon ak sivil. Dènye atik la: « Depi premye kout kanno alam nan tire, vil yo disparèt e nasyon an kanpe. »"
+        }
+      ],
+      "more": [
+        {
+          "en": "The general dispositions confiscate “to the profit of the State” every property that belonged to a white Frenchman, plan a public school in each military division, honour agriculture as “the first, the noblest and the most useful of all the arts”, and fix the national colours: black and red.",
+          "fr": "Les dispositions générales confisquent « au profit de l'État » toute propriété ayant appartenu à un blanc français, prévoient une école publique par division militaire, honorent l'agriculture comme « le premier, le plus noble et le plus utile de tous les arts », et fixent les couleurs nationales : noir et rouge.",
+          "ht": "Dispozisyon jeneral yo konfiske « pou Leta » tout byen ki te pou yon Blan fransè, yo prevwa yon lekòl piblik nan chak divizyon militè, yo onore agrikilti kòm « premye, pi nòb e pi itil nan tout metye », e yo fikse koulè nasyonal yo: nwa ak wouj."
+        }
+      ],
+      "src": [
+        "const1805",
+        "gaffield"
+      ]
+    },
+    {
+      "art": "ch6-06-santo-domingo-1805",
+      "motif": "march",
+      "mood": "storm",
+      "date": {
+        "en": "February – 28 March 1805",
+        "fr": "Février – 28 mars 1805",
+        "ht": "Fevriye – 28 mas 1805"
+      },
+      "place": {
+        "en": "Santo Domingo",
+        "fr": "Santo Domingo",
+        "ht": "Santo Domingo"
+      },
+      "title": {
+        "en": "The siege of Santo Domingo",
+        "fr": "Le siège de Santo Domingo",
+        "ht": "Syèj Santo Domingo"
+      },
+      "lines": [
+        {
+          "en": "In the east of the island a French general, Louis Ferrand, still holds Santo Domingo. His order of 6 January 1805 allows the inhabitants of the border to raid into Haiti and keep as property the children under fourteen they capture, the older ones to be sold abroad.",
+          "fr": "Dans l'est de l'île, un général français, Louis Ferrand, tient toujours Santo Domingo. Son arrêté du 6 janvier 1805 autorise les habitants des frontières à faire des courses en Haïti et à garder comme propriété les enfants de moins de quatorze ans qu'ils prendront, les plus âgés devant être vendus au dehors.",
+          "ht": "Nan lès zile a, yon jeneral fransè, Louis Ferrand, kenbe Santo Domingo toujou. Arete li pran 6 janvye 1805 la pèmèt moun ki rete sou fwontyè a antre ann Ayiti e kenbe kòm byen pa yo timoun ki poko gen katòz an yo pran, pi gran yo pou vann lòt bò dlo."
+        },
+        {
+          "en": "Dessalines marches in mid-February with Henry Christophe from the north and Pétion from the south. By 7 March the city is surrounded; with Nicolas Geffrard's division Madiou counts about 30,000 men before the walls.",
+          "fr": "Dessalines se met en marche à la mi-février, avec Henry Christophe par le nord et Pétion par le sud. Le 7 mars, la ville est cernée ; avec la division de Nicolas Geffrard, Madiou compte environ 30 000 hommes devant les murs.",
+          "ht": "Desalin pran wout la nan mitan fevriye, ak Anri Kristòf pa nò e Petyon pa sid. 7 mas, vil la sènen; ak divizyon Nicolas Geffrard la, Madyou konte anviwon 30 000 gason devan miray yo."
+        },
+        {
+          "en": "On 27 March a French squadron under Admiral Missiessy appears and lands 500 men. Dessalines believes France is about to land in Haiti itself. On 28 March he lifts the siege.",
+          "fr": "Le 27 mars, une escadre française de l'amiral Missiessy paraît et débarque 500 hommes. Dessalines croit que la France va débarquer en Haïti même. Le 28 mars, il lève le siège.",
+          "ht": "27 mas, yon eskad fransè amiral Missiessy ap kòmande parèt e li debake 500 gason. Desalin kwè Lafrans pral debake ann Ayiti menm. 28 mas, li leve syèj la."
+        },
+        {
+          "en": "The retreat is made, in Madiou's words, “by fire and blood”: Monte Plata, Cotuí, La Vega, Moca and Santiago are burned, and people of the Cibao are marched west. The East does not forget it.",
+          "fr": "La retraite se fait, selon les mots de Madiou, « à feu et à sang » : Monte Plata, Cotuí, La Vega, Moca et Santiago sont incendiés, et des habitants du Cibao sont emmenés vers l'ouest. L'Est ne l'oubliera pas.",
+          "ht": "Retrèt la fèt, jan Madyou di l, « ak dife ak san »: yo boule Monte Plata, Cotuí, La Vega, Moca ak Santiago, e yo mennen moun Sibao yo nan lwès. Lès la p ap bliye sa."
+        }
+      ],
+      "more": [
+        {
+          "en": "Madiou, a Haitian writing for Haitians, hides nothing of it: he counts 900 people taken from La Vega alone, and notes that Geffrard, Pétion and Magloire Ambroise held their own troops back.",
+          "fr": "Madiou, Haïtien écrivant pour des Haïtiens, n'en cache rien : il compte 900 personnes emmenées de la seule ville de La Vega, et note que Geffrard, Pétion et Magloire Ambroise ont retenu leurs propres troupes.",
+          "ht": "Madyou, yon Ayisyen k ap ekri pou Ayisyen, pa kache anyen: li konte 900 moun yo mennen ale nan La Vega sèlman, e li fè remake Geffrard, Petyon ak Magloire Ambroise te kenbe twoup pa yo."
+        }
+      ],
+      "src": [
+        "madiou3"
+      ]
+    },
+    {
+      "art": "ch6-07-whose-land",
+      "motif": "ledger",
+      "mood": "dusk",
+      "date": {
+        "en": "1804–1806",
+        "fr": "1804-1806",
+        "ht": "1804-1806"
+      },
+      "place": {
+        "en": "The plains of the South and the West",
+        "fr": "Les plaines du Sud et de l'Ouest",
+        "ht": "Plenn Sid ak Lwès yo"
+      },
+      "title": {
+        "en": "Whose land?",
+        "fr": "À qui la terre ?",
+        "ht": "Tè a pou ki moun?"
+      },
+      "lines": [
+        {
+          "en": "The estates of the French now belong to the State, which becomes by far the largest landowner. It leases them for five years, at auction, to officers and officials; the rent is paid in coffee.",
+          "fr": "Les habitations des Français appartiennent désormais à l'État, qui devient de loin le premier propriétaire du pays. Il les afferme pour cinq ans, aux enchères, à des officiers et à des fonctionnaires ; le prix se paie en café.",
+          "ht": "Bitasyon Fransè yo se pou Leta kounye a, e Leta vin pi gwo pwopriyetè nan peyi a lontan. Li lwe yo pou senk an, nan lansè, bay ofisye ak anplwaye Leta; pri a peye an kafe."
+        },
+        {
+          "en": "The cultivators who work them own nothing. The ordinance of 9 April 1804 takes a quarter of every crop for the State, and the farmer of an estate owes 250 pounds of coffee or cotton for each able-bodied cultivator on it.",
+          "fr": "Les cultivateurs qui les travaillent ne possèdent rien. L'ordonnance du 9 avril 1804 prend pour l'État le quart de toute récolte, et le fermier d'une habitation doit 250 livres de café ou de coton par cultivateur valide qui s'y trouve.",
+          "ht": "Kiltivatè k ap travay yo pa posede anyen. Òdonans 9 avril 1804 la pran yon ka nan tout rekòt pou Leta, e fèmye yon bitasyon dwe 250 liv kafe oswa koton pou chak kiltivatè ki an sante sou li."
+        },
+        {
+          "en": "In 1805 every owner must show his titles. In the South many former free men of colour hold land from white fathers or by sales made in the last year of the war; the inspectors cancel them. Dessalines, according to Madiou: “So the Blacks whose fathers are in Africa shall have nothing?”",
+          "fr": "En 1805, tout propriétaire doit présenter ses titres. Dans le Sud, beaucoup d'anciens libres de couleur tiennent des terres de pères blancs ou de ventes faites dans la dernière année de la guerre ; les vérificateurs les annulent. Dessalines, selon Madiou : « les noirs, dont les pères sont en Afrique, n'auront donc rien ».",
+          "ht": "An 1805, tout pwopriyetè dwe montre tit yo. Nan Sid, anpil ansyen moun koulè lib gen tè papa blan yo kite oswa tè yo achte nan dènye ane lagè a; verifikatè yo anile yo. Desalin, dapre Madyou: « kidonk Nwa ki gen papa yo ann Afrik yo p ap gen anyen? »"
+        },
+        {
+          "en": "And: “We all fought against the whites; the property we won by shedding our blood belongs to us all; I mean it to be shared with equity.” He does not have the time. In the South, officers and landowners prepare a rising.",
+          "fr": "Et : « nous avons tous combattu contre les blancs ; les biens que nous avons conquis en versant notre sang, appartiennent à nous tous ; j'entends qu'ils soient partagés avec équité. » Il n'en aura pas le temps. Dans le Sud, des officiers et des propriétaires préparent une prise d'armes.",
+          "ht": "Epi: « nou tout te goumen kont Blan yo; byen nou pran ak san nou, se pou nou tout; mwen vle yo separe yo ak jistis. » Li p ap gen tan fè l. Nan Sid, ofisye ak pwopriyetè ap prepare yon soulèvman."
+        }
+      ],
+      "more": [
+        {
+          "en": "The verification in the district of Les Cayes is led by Balthazar Inginac, director of the domains. Madiou also records the abuses of the regime itself: state land leased to favourites “at a paltry price”, sometimes fifty gourdes a year.",
+          "fr": "La vérification dans l'arrondissement des Cayes est conduite par Balthazar Inginac, directeur des domaines. Madiou consigne aussi les abus du régime lui-même : des biens de l'État affermés « à vil prix » à des favoris, parfois pour cinquante gourdes par an.",
+          "ht": "Se Balthazar Inginac, direktè domèn yo, ki mennen verifikasyon an nan awondisman Okay. Madyou ekri tou abi rejim nan li menm: tè Leta yo lwe bay moun pa « pou yon ti kraze monnen », pafwa senkant goud pa ane."
+        }
+      ],
+      "src": [
+        "madiou3",
+        "const1805"
+      ]
+    },
+    {
+      "art": "ch6-08-pont-rouge",
+      "motif": "cell",
+      "mood": "dusk",
+      "date": {
+        "en": "17 October 1806",
+        "fr": "17 octobre 1806",
+        "ht": "17 oktòb 1806"
+      },
+      "place": {
+        "en": "Pont-Rouge, north gate of Port-au-Prince",
+        "fr": "Pont-Rouge, entrée nord de Port-au-Prince",
+        "ht": "Pon Wouj, antre nò Pòtoprens"
+      },
+      "title": {
+        "en": "Pont-Rouge",
+        "fr": "Le Pont-Rouge",
+        "ht": "Pon Wouj"
+      },
+      "lines": [
+        {
+          "en": "The rising starts on 8 October near Port-Salut. General Étienne Gérin, minister of war, takes its head; Pétion and General Yayou bring Port-au-Prince over. The same day, in the North, François Capois is arrested and shot, on Christophe's orders by Madiou's account.",
+          "fr": "La prise d'armes commence le 8 octobre près de Port-Salut. Le général Étienne Gérin, ministre de la guerre, en prend la tête ; Pétion et le général Yayou y rallient Port-au-Prince. Le même jour, dans le Nord, François Capois est arrêté et fusillé, sur l'ordre de Christophe selon Madiou.",
+          "ht": "Soulèvman an kòmanse 8 oktòb toupre Pòsali. Jeneral Étienne Gérin, minis lagè, pran tèt li; Petyon ak jeneral Yayou fè Pòtoprens pase bò kote l. Menm jou a, nan Nò, yo arete Franswa Kapwa e yo fiziye l, sou lòd Kristòf dapre Madyou."
+        },
+        {
+          "en": "Dessalines leaves Arcahaie at five in the morning of 17 October with a small escort, to put the revolt down. At nine, at Pont-Rouge, the soldiers lining the road are not his. A soldier named Garat fires; Colonel Charlotin Marcadieux dies shielding the emperor.",
+          "fr": "Dessalines quitte l'Arcahaie à cinq heures du matin, le 17 octobre, avec une faible escorte, pour réduire la révolte. À neuf heures, au Pont-Rouge, les soldats rangés le long de la route ne sont pas les siens. Un soldat nommé Garat tire ; le colonel Charlotin Marcadieux meurt en couvrant l'empereur.",
+          "ht": "Desalin kite Akayè a senk è nan maten, 17 oktòb, ak yon ti eskòt, pou l al kraze revòlt la. A nevè, nan Pon Wouj, sòlda ki kanpe bò wout la pa pou li. Yon sòlda yo rele Garat tire; kolonèl Charlotin Marcadieux mouri pandan l ap kouvri anperè a."
+        },
+        {
+          "en": "The body is mutilated and dragged to the Government square. Madiou: “an old madwoman named Défilée” gathers the remains in a sack and carries them to the cemetery. Tradition has made her a figure of the nation.",
+          "fr": "Le corps est mutilé et traîné jusqu'à la place du Gouvernement. Madiou : « une vieille femme folle, nommée Défilée », recueille les restes dans un sac et les porte au cimetière. La tradition a fait d'elle une figure de la nation.",
+          "ht": "Yo demanbre kò a e yo trennen l jis sou plas Gouvènman an. Madyou: « yon vye fanm fòl yo rele Défilée » ranmase rès yo nan yon sak e li pote yo nan simityè. Tradisyon fè l tounen yon figi nasyon an."
+        },
+        {
+          "en": "Two days later Pétion writes to the empress: “forget that you were the wife of Dessalines, to become the adoptive spouse of the nation”. Boisrond-Tonnerre is killed in prison within days. On the wall, scratched with a nail, he leaves four lines of verse.",
+          "fr": "Deux jours plus tard, Pétion écrit à l'impératrice : « oubliez que vous fûtes la femme de Dessalines, pour devenir l'épouse adoptive de la nation ». Boisrond-Tonnerre est tué en prison dans les jours qui suivent. Sur le mur, gravés avec un clou, il laisse quatre vers.",
+          "ht": "De jou apre, Petyon ekri enperatris la: « bliye ou te madanm Desalin, pou ou vin madanm adoptif nasyon an ». Yo touye Bwawon-Tonè nan prizon kèk jou apre. Sou mi an, li kite kat vè li grave ak yon klou."
+        }
+      ],
+      "more": [
+        {
+          "en": "The quatrain, as Madiou gives it: “Humide et froid séjour fait par et pour le crime, / Où le crime en riant immole sa victime ! / Que peuvent inspirer tes fers et tes barreaux, / Quand un cœur pur y goûte un innocent repos ?”",
+          "fr": "Le quatrain, tel que le donne Madiou : « Humide et froid séjour fait par et pour le crime, / Où le crime en riant immole sa victime ! / Que peuvent inspirer tes fers et tes barreaux, / Quand un cœur pur y goûte un innocent repos ? »",
+          "ht": "Kat vè yo, jan Madyou bay yo an franse: « Humide et froid séjour fait par et pour le crime, / Où le crime en riant immole sa victime ! / Que peuvent inspirer tes fers et tes barreaux, / Quand un cœur pur y goûte un innocent repos ? »"
+        },
+        {
+          "en": "Madame Inginac later had a tomb built in the cemetery, with the words: “Ci-gît Dessalines mort à 48 ans” (“Here lies Dessalines, dead at 48”). The men who planned the day accused him of tyranny in their act “Resistance to oppression”; none of them was ever tried.",
+          "fr": "Madame Inginac fit plus tard élever une tombe au cimetière, avec ces mots : « Ci-gît Dessalines mort à 48 ans ». Les hommes qui ont préparé la journée l'accusent de tyrannie dans leur acte « Résistance à l'oppression » ; aucun d'eux ne sera jamais jugé.",
+          "ht": "Pita, Madan Inginac fè bati yon tonm nan simityè a, ak pawòl sa yo: « Ci-gît Dessalines mort à 48 ans » (« Se la Desalin kouche, li mouri a 48 an »). Mesye ki te prepare jou a akize l de tirani nan ak yo rele « Rezistans kont opresyon »; yo pa janm jije okenn nan yo."
+        }
+      ],
+      "disputed": [
+        2
+      ],
+      "hero": "defilee",
+      "src": [
+        "madiou3",
+        "ardouin6",
+        "bazile"
+      ]
+    },
+    {
+      "art": "ch6-09-two-states",
+      "motif": "fort",
+      "mood": "storm",
+      "date": {
+        "en": "27 December 1806 – 17 February 1807",
+        "fr": "27 décembre 1806 – 17 février 1807",
+        "ht": "27 desanm 1806 – 17 fevriye 1807"
+      },
+      "place": {
+        "en": "Port-au-Prince, Sibert, Le Cap",
+        "fr": "Port-au-Prince, Sibert, Le Cap",
+        "ht": "Pòtoprens, Sibè, Okap"
+      },
+      "title": {
+        "en": "Two states",
+        "fr": "Deux États",
+        "ht": "De Leta"
+      },
+      "lines": [
+        {
+          "en": "Christophe, the senior general, is named provisional head of government. A constituent assembly of 74 members meets at Port-au-Prince, where Pétion commands. Its constitution of 27 December gives power to a Senate of 24 and leaves the president, elected for four years, very little.",
+          "fr": "Christophe, le plus ancien général, est nommé chef provisoire du gouvernement. Une assemblée constituante de 74 membres se réunit à Port-au-Prince, où commande Pétion. Sa constitution du 27 décembre donne le pouvoir à un Sénat de 24 membres et laisse peu de chose au président, élu pour quatre ans.",
+          "ht": "Kristòf, jeneral ki pi ansyen an, vin chèf pwovizwa gouvènman an. Yon asanble konstitiyant 74 manm reyini Pòtoprens, kote se Petyon k ap kòmande. Konstitisyon li fè 27 desanm nan bay yon Sena 24 manm pouvwa a e li kite ti kras bagay pou prezidan an, yo eli pou kat an."
+        },
+        {
+          "en": "Elected president on 28 December, Christophe refuses the office and marches on the capital. On 1 January 1807, at Sibert, he routs Pétion's 3,000 men. Pétion escapes because an officer, Coutilien Coustard, puts on his braided hat and is killed in his place.",
+          "fr": "Élu président le 28 décembre, Christophe refuse la charge et marche sur la capitale. Le 1er janvier 1807, à Sibert, il met en déroute les 3 000 hommes de Pétion. Pétion n'échappe que parce qu'un officier, Coutilien Coustard, coiffe son chapeau galonné et se fait tuer à sa place.",
+          "ht": "Yo eli l prezidan 28 desanm, men Kristòf refize chaj la e li mache sou kapital la. 1ye janvye 1807, nan Sibè, li kraze 3 000 gason Petyon yo. Petyon chape paske yon ofisye, Coutilien Coustard, mete chapo galonnen l lan e li mouri nan plas li."
+        },
+        {
+          "en": "The assaults on Port-au-Prince fail; after the last, on 7 January, Christophe withdraws north. On 17 February his own constitution creates the State of Haiti, with a president and generalissimo for life. On 9 March the Senate elects Pétion president of the Republic.",
+          "fr": "Les assauts contre Port-au-Prince échouent ; après le dernier, le 7 janvier, Christophe se retire vers le nord. Le 17 février, sa propre constitution crée l'État d'Haïti, avec un président et généralissime à vie. Le 9 mars, le Sénat élit Pétion président de la République.",
+          "ht": "Atak sou Pòtoprens yo echwe; apre dènye a, 7 janvye, Kristòf fè bak nan nò. 17 fevriye, pwòp konstitisyon pa l kreye Leta d Ayiti, ak yon prezidan e jeneralisim pou tout lavi. 9 mas, Sena a eli Petyon prezidan Repiblik la."
+        },
+        {
+          "en": "There are now two Haitis, the North and the Artibonite on one side, the West and the South on the other, at war for thirteen years. Both keep the two founding rules: slavery abolished for ever, and no white master or owner.",
+          "fr": "Il y a désormais deux Haïti, le Nord et l'Artibonite d'un côté, l'Ouest et le Sud de l'autre, en guerre pendant treize ans. Les deux gardent les deux règles fondatrices : l'esclavage aboli pour toujours, et aucun blanc maître ou propriétaire.",
+          "ht": "Kounye a gen de Ayiti, Nò ak Latibonit yon bò, Lwès ak Sid lòt bò, nan lagè pandan trèz an. Toulède kenbe de règ fondasyon yo: esklavaj aboli pou tout tan, e okenn Blan pa mèt ni pwopriyetè."
+        }
+      ],
+      "more": [
+        {
+          "en": "The Republic's article 28 recognises as Haitians the whites who serve in the army or hold civil office. The State of Haiti's article 36 promises the powers with colonies nearby “not to disturb the regime by which they are governed”: the first free nation must reassure the slaveholding empires around it.",
+          "fr": "L'article 28 de la République reconnaît Haïtiens les blancs qui font partie de l'armée ou exercent des fonctions civiles. L'article 36 de l'État d'Haïti promet aux puissances qui ont des colonies voisines de « ne point troubler le régime » qui les gouverne : la première nation libre doit rassurer les empires esclavagistes qui l'entourent.",
+          "ht": "Atik 28 Repiblik la rekonèt kòm Ayisyen Blan ki nan lame a oswa ki gen fonksyon sivil. Atik 36 Leta d Ayiti pwomèt peyi ki gen koloni toupre yo li « p ap twouble rejim » k ap gouvène yo: premye nasyon lib la oblije rasire anpi esklavajis ki antoure l yo."
+        }
+      ],
+      "disputed": [
+        3
+      ],
+      "archive": [
+        "christophe-evans-1816",
+        "petion-jcb-c1807-1818"
+      ],
+      "src": [
+        "ardouin6",
+        "const1806",
+        "const1807"
+      ]
+    }
+  ],
+  "figures": {
+    "date": {
+      "en": "1804–1826",
+      "fr": "1804-1826",
+      "ht": "1804-1826"
+    },
+    "credit": {
+      "en": "Figures as given by those who counted: Thomas Madiou and Beaubrun Ardouin, the British consul Charles Mackenzie (1830), James Franklin (1828), W. W. Harvey (1827), the Haitian government's statement of 1824, and the historians Philippe Girard, Michèle Oriol and Véronique Dorner.",
+      "fr": "Chiffres tels que les donnent ceux qui ont compté : Thomas Madiou et Beaubrun Ardouin, le consul britannique Charles Mackenzie (1830), James Franklin (1828), W. W. Harvey (1827), l'état publié par le gouvernement haïtien en 1824, et les historiens Philippe Girard, Michèle Oriol et Véronique Dorner.",
+      "ht": "Chif yo jan moun ki te konte yo bay yo: Toma Madyou ak Beaubrun Ardouin, konsil britanik Charles Mackenzie (1830), James Franklin (1828), W. W. Harvey (1827), kont gouvènman ayisyen an pibliye an 1824, ak istoryen Philippe Girard, Michèle Oriol ak Véronique Dorner."
+    },
+    "method": {
+      "en": "The first free nation counted itself badly, and was counted worse by others. Nobody numbered the dead of 1804. The census taken under Dessalines survives only in what foreigners were told of it; the one of 1824 was doubted as soon as it appeared. The export tables are the best series we have, and they too are second-hand: Mackenzie copied 1789 from the colonist Page, 1801 from the French general Pamphile de Lacroix, and the years after 1818 from Haitian official documents. We therefore show each witness on a line of their own and add nothing up. A hatched bar is a range. A grey bar is a figure its own reporter doubts. Weights are French pounds, as in the sources; a carreau is about 1.3 hectares.",
+      "fr": "La première nation libre s'est mal comptée, et d'autres l'ont comptée plus mal encore. Personne n'a dénombré les morts de 1804. Le recensement fait sous Dessalines ne survit que dans ce qu'on en a dit à des étrangers ; celui de 1824 a été mis en doute dès sa publication. Les tableaux d'exportation sont la meilleure série que nous ayons, et ils sont eux aussi de seconde main : Mackenzie a copié 1789 chez le colon Page, 1801 chez le général français Pamphile de Lacroix, et les années postérieures à 1818 dans les documents officiels haïtiens. Nous montrons donc chaque témoin sur sa propre ligne et nous n'additionnons rien. Une barre hachurée est une fourchette. Une barre grise est un chiffre dont doute celui-là même qui le rapporte. Les poids sont en livres françaises, comme dans les sources ; un carreau vaut environ 1,3 hectare.",
+      "ht": "Premye nasyon lib la te mal konte tèt li, e lòt moun te konte l pi mal toujou. Pèsonn pa t konte mò 1804 yo. Resansman ki fèt sou Desalin nan, se sèlman sa yo te di etranje sou li ki rete; pa 1824 la, moun doute l depi li parèt. Tablo ekspòtasyon yo se pi bon seri nou genyen, e yo menm tou se dezyèm men: Mackenzie kopye 1789 kay kolon Page, 1801 kay jeneral fransè Pamphile de Lacroix, e ane apre 1818 yo nan dokiman ofisyèl ayisyen yo. Se poutèt sa nou montre chak temwen sou liy pa l e nou pa adisyone anyen. Yon ba raye se yon chif ant de limit. Yon ba gri se yon chif moun ki rapòte l la menm doute. Pwa yo an liv fransè, jan sous yo bay yo; yon kawo se anviwon 1,3 ekta."
+    },
+    "panels": [
+      {
+        "id": "killed",
+        "kind": "bars",
+        "tab": {
+          "en": "1804",
+          "fr": "1804",
+          "ht": "1804"
+        },
+        "title": {
+          "en": "The French killed in 1804, by who counted",
+          "fr": "Les Français tués en 1804, selon qui compte",
+          "ht": "Fransè yo touye an 1804, dapre moun ki konte"
+        },
+        "lead": {
+          "en": "No register, no list. One ship's captain, the newspapers of the time, and a historian's estimate two centuries later.",
+          "fr": "Ni registre, ni liste. Un capitaine de navire, les journaux de l'époque, et l'estimation d'un historien deux siècles plus tard.",
+          "ht": "Pa gen rejis, pa gen lis. Yon kapitèn bato, jounal epòk la, ak estimasyon yon istoryen de syèk apre."
+        },
+        "unit": {
+          "en": "people killed",
+          "fr": "personnes tuées",
+          "ht": "moun yo touye"
+        },
+        "data": [
+          {
+            "label": {
+              "en": "A merchant captain: Port-au-Prince, March",
+              "fr": "Un capitaine marchand : Port-au-Prince, mars",
+              "ht": "Yon kapitèn bato komès: Pòtoprens, mas"
+            },
+            "value": 800,
+            "note": {
+              "en": "“About 800” killed and some 50 survivors, as reported by Philippe Girard.",
+              "fr": "« Environ 800 » tués et une cinquantaine de survivants, d'après Philippe Girard.",
+              "ht": "« Anviwon 800 » moun yo touye ak yon senkantèn ki chape, dapre Philippe Girard."
+            }
+          },
+          {
+            "label": {
+              "en": "Papers of the time: Le Cap, April",
+              "fr": "Papiers de l'époque : Le Cap, avril",
+              "ht": "Papye epòk la: Okap, avril"
+            },
+            "value": 3000,
+            "note": {
+              "en": "Girard holds this impossible: only about 1,700 whites were left in the town.",
+              "fr": "Girard le juge impossible : il ne restait qu'environ 1 700 Blancs dans la ville.",
+              "ht": "Girard di sa pa posib: te rete anviwon 1 700 Blan sèlman nan vil la."
+            },
+            "tone": "ink"
+          },
+          {
+            "label": {
+              "en": "Philippe Girard (2011): the whole country",
+              "fr": "Philippe Girard (2011) : tout le pays",
+              "ht": "Philippe Girard (2011): tout peyi a"
+            },
+            "value": 3000,
+            "high": 5000,
+            "note": {
+              "en": "An estimate of 3,000 to 5,000, read in the summary of his book; we could not open the book itself.",
+              "fr": "Une estimation de 3 000 à 5 000, lue dans le résumé de son livre ; nous n'avons pas pu ouvrir le livre lui-même.",
+              "ht": "Yon estimasyon 3 000 a 5 000, nou li nan rezime liv li a; nou pa t ka louvri liv la li menm."
+            }
+          },
+          {
+            "label": {
+              "en": "Thomas Madiou (1848)",
+              "fr": "Thomas Madiou (1848)",
+              "ht": "Toma Madyou (1848)"
+            },
+            "value": 0,
+            "text": {
+              "en": "no total",
+              "fr": "aucun total",
+              "ht": "pa gen total"
+            },
+            "note": {
+              "en": "He gives towns, dates and the names of those who saved people, and no figure for the dead.",
+              "fr": "Il donne des villes, des dates et les noms de ceux qui ont sauvé des gens, et aucun chiffre pour les morts.",
+              "ht": "Li bay vil, dat ak non moun ki te sove moun, e li pa bay okenn chif pou mò yo."
+            },
+            "src": [
+              "madiou3"
+            ]
+          }
+        ],
+        "src": [
+          "girard"
+        ]
+      },
+      {
+        "id": "people",
+        "kind": "bars",
+        "tab": {
+          "en": "People",
+          "fr": "Habitants",
+          "ht": "Moun"
+        },
+        "title": {
+          "en": "The people of Haiti, 1802–1826, by who counted",
+          "fr": "Les habitants d'Haïti, 1802-1826, selon qui compte",
+          "ht": "Moun ki t ap viv an Ayiti, 1802-1826, dapre moun ki konte"
+        },
+        "lead": {
+          "en": "Mackenzie gives the French part 523,803 people in 1789. After that, in Mackenzie's words: “I have not any two statements that correspond.” The figures of the 1820s are for the whole island.",
+          "fr": "Mackenzie donne à la partie française 523 803 habitants en 1789. Ensuite, selon Mackenzie, il n'y a « pas deux états qui concordent ». Les chiffres des années 1820 valent pour toute l'île.",
+          "ht": "Mackenzie bay pati fransè a 523 803 moun an 1789. Apre sa, jan Mackenzie di l, pa gen « de kont ki dakò ». Chif ane 1820 yo se pou tout zile a."
+        },
+        "unit": {
+          "en": "inhabitants",
+          "fr": "habitants",
+          "ht": "moun"
+        },
+        "data": [
+          {
+            "label": {
+              "en": "Humboldt, for 1802",
+              "fr": "Humboldt, pour 1802",
+              "ht": "Humboldt, pou 1802"
+            },
+            "value": 375000,
+            "note": {
+              "en": "Quoted by Mackenzie, vol. 2, pp. 108–116.",
+              "fr": "Cité par Mackenzie, t. 2, p. 108-116.",
+              "ht": "Mackenzie site l, t. 2, p. 108-116."
+            },
+            "src": [
+              "mackenzie2"
+            ]
+          },
+          {
+            "label": {
+              "en": "Census under Dessalines, 1805 (Justin, Harvey)",
+              "fr": "Recensement sous Dessalines, 1805 (Justin, Harvey)",
+              "ht": "Resansman sou Desalin, 1805 (Justin, Harvey)"
+            },
+            "value": 380000,
+            "note": {
+              "en": "Harvey, p. 233; Placide Justin as quoted by Franklin, p. 188.",
+              "fr": "Harvey, p. 233 ; Placide Justin cité par Franklin, p. 188.",
+              "ht": "Harvey, p. 233; Placide Justin jan Franklin site l, p. 188."
+            },
+            "src": [
+              "harvey",
+              "franklin"
+            ]
+          },
+          {
+            "label": {
+              "en": "The same census, as given to Franklin",
+              "fr": "Le même recensement, tel qu'on le donne à Franklin",
+              "ht": "Menm resansman an, jan yo bay Franklin li"
+            },
+            "value": 400000,
+            "note": {
+              "en": "“About 400,000”: 380,000 counted and 20,000 thought omitted.",
+              "fr": "« Environ 400 000 » : 380 000 comptés et 20 000 qu'on croit omis.",
+              "ht": "« Anviwon 400 000 »: 380 000 yo konte ak 20 000 yo kwè yo bliye."
+            },
+            "src": [
+              "franklin"
+            ]
+          },
+          {
+            "label": {
+              "en": "Government statement, 1824",
+              "fr": "État du gouvernement, 1824",
+              "ht": "Kont gouvènman an, 1824"
+            },
+            "value": 935335,
+            "note": {
+              "en": "East 61,468, North 367,721, West and South 506,146. Franklin: “a fabrication of government”.",
+              "fr": "Est 61 468, Nord 367 721, Ouest et Sud 506 146. Franklin : « une fabrication du gouvernement ».",
+              "ht": "Lès 61 468, Nò 367 721, Lwès ak Sid 506 146. Franklin: « yon bagay gouvènman an fabrike »."
+            },
+            "src": [
+              "mackenzie2",
+              "franklin"
+            ],
+            "tone": "ink"
+          },
+          {
+            "label": {
+              "en": "Unpublished return seen by Mackenzie",
+              "fr": "État inédit vu par Mackenzie",
+              "ht": "Kont ki pa pibliye Mackenzie wè"
+            },
+            "value": 423042,
+            "note": {
+              "en": "Laid before the Chamber: 351,819 in the former French part, 71,223 in the East.",
+              "fr": "Soumis à la Chambre : 351 819 dans l'ancienne partie française, 71 223 dans l'Est.",
+              "ht": "Yo te prezante l devan Chanm nan: 351 819 nan ansyen pati fransè a, 71 223 nan Lès."
+            },
+            "src": [
+              "mackenzie2"
+            ]
+          },
+          {
+            "label": {
+              "en": "Franklin's informant, 1820s",
+              "fr": "L'informateur de Franklin, années 1820",
+              "ht": "Moun ki ranseye Franklin, ane 1820 yo"
+            },
+            "value": 715500,
+            "note": {
+              "en": "608,400 Blacks, 90,700 people of colour, 16,400 foreigners (pp. 404–405).",
+              "fr": "608 400 Noirs, 90 700 gens de couleur, 16 400 étrangers (p. 404-405).",
+              "ht": "608 400 Nwa, 90 700 moun koulè, 16 400 etranje (p. 404-405)."
+            },
+            "src": [
+              "franklin"
+            ]
+          },
+          {
+            "label": {
+              "en": "Placide Justin, 1820s",
+              "fr": "Placide Justin, années 1820",
+              "ht": "Placide Justin, ane 1820 yo"
+            },
+            "value": 700000,
+            "note": {
+              "en": "“Not more than 700,000”, quoted by Mackenzie.",
+              "fr": "« Pas plus de 700 000 », cité par Mackenzie.",
+              "ht": "« Pa plis pase 700 000 », Mackenzie site l."
+            },
+            "src": [
+              "mackenzie2"
+            ]
+          },
+          {
+            "label": {
+              "en": "Humboldt, 1820s",
+              "fr": "Humboldt, années 1820",
+              "ht": "Humboldt, ane 1820 yo"
+            },
+            "value": 820000,
+            "note": {
+              "en": "At most 820,000, quoted by Mackenzie.",
+              "fr": "820 000 au plus, cité par Mackenzie.",
+              "ht": "820 000 pou pi plis, Mackenzie site l."
+            },
+            "src": [
+              "mackenzie2"
+            ]
+          },
+          {
+            "label": {
+              "en": "General Borgella, to Mackenzie",
+              "fr": "Le général Borgella, à Mackenzie",
+              "ht": "Jeneral Borgella, bay Mackenzie"
+            },
+            "value": 1000000,
+            "note": {
+              "en": "He believed the true number to “exceed a million”.",
+              "fr": "Il croyait le vrai nombre « supérieur à un million ».",
+              "ht": "Li te kwè vrè kantite a « depase yon milyon »."
+            },
+            "src": [
+              "mackenzie2"
+            ],
+            "tone": "ink"
+          }
+        ],
+        "src": [
+          "mackenzie2",
+          "franklin",
+          "harvey"
+        ]
+      },
+      {
+        "id": "coffee",
+        "kind": "bars",
+        "tab": {
+          "en": "Coffee",
+          "fr": "Café",
+          "ht": "Kafe"
+        },
+        "title": {
+          "en": "Coffee exported, 1789–1826, in Mackenzie's tables",
+          "fr": "Le café exporté, 1789-1826, dans les tableaux de Mackenzie",
+          "ht": "Kafe ki ekspòte, 1789-1826, nan tablo Mackenzie yo"
+        },
+        "lead": {
+          "en": "Coffee grows on the hillsides, needs no mill and can be picked by a family. It falls by more than half, and holds.",
+          "fr": "Le café pousse sur les mornes, n'a pas besoin de moulin et se cueille en famille. Il baisse de plus de moitié, et tient.",
+          "ht": "Kafe pouse nan mòn, li pa bezwen moulen e yon fanmi ka keyi l. Li bese plis pase mwatye, epi li kenbe."
+        },
+        "unit": {
+          "en": "French pounds of coffee",
+          "fr": "livres de café",
+          "ht": "liv kafe"
+        },
+        "data": [
+          {
+            "label": {
+              "en": "1789 (after Page)",
+              "fr": "1789 (d'après Page)",
+              "ht": "1789 (dapre Page)"
+            },
+            "value": 76835219,
+            "tone": "gold"
+          },
+          {
+            "label": {
+              "en": "1801 (after Lacroix)",
+              "fr": "1801 (d'après Lacroix)",
+              "ht": "1801 (dapre Lacroix)"
+            },
+            "value": 43420270,
+            "note": {
+              "en": "Under Toussaint Louverture.",
+              "fr": "Sous Toussaint Louverture.",
+              "ht": "Sou Tousen Louvèti."
+            }
+          },
+          {
+            "label": {
+              "en": "1818",
+              "fr": "1818",
+              "ht": "1818"
+            },
+            "value": 26000000,
+            "note": {
+              "en": "“Little more than 26 million”, from Haitian official documents.",
+              "fr": "« Un peu plus de 26 millions », d'après les documents officiels haïtiens.",
+              "ht": "« Yon ti kras plis pase 26 milyon », dapre dokiman ofisyèl ayisyen yo."
+            }
+          },
+          {
+            "label": {
+              "en": "1819–1824",
+              "fr": "1819-1824",
+              "ht": "1819-1824"
+            },
+            "value": 29000000,
+            "high": 44000000,
+            "note": {
+              "en": "Between 29 and 44 million a year.",
+              "fr": "Entre 29 et 44 millions par an.",
+              "ht": "Ant 29 ak 44 milyon pa ane."
+            }
+          },
+          {
+            "label": {
+              "en": "1825",
+              "fr": "1825",
+              "ht": "1825"
+            },
+            "value": 36000000
+          },
+          {
+            "label": {
+              "en": "1826",
+              "fr": "1826",
+              "ht": "1826"
+            },
+            "value": 32000000,
+            "note": {
+              "en": "Mackenzie: “less than four-ninths” of 1789.",
+              "fr": "Mackenzie : « moins des quatre neuvièmes » de 1789.",
+              "ht": "Mackenzie: « mwens pase kat nevyèm » 1789."
+            }
+          }
+        ],
+        "src": [
+          "mackenzie2"
+        ]
+      },
+      {
+        "id": "sugar",
+        "kind": "bars",
+        "tab": {
+          "en": "Sugar",
+          "fr": "Sucre",
+          "ht": "Sik"
+        },
+        "title": {
+          "en": "Raw sugar exported, 1789–1826, in Mackenzie's tables",
+          "fr": "Le sucre brut exporté, 1789-1826, dans les tableaux de Mackenzie",
+          "ht": "Sik brit ki ekspòte, 1789-1826, nan tablo Mackenzie yo"
+        },
+        "lead": {
+          "en": "Sugar needs a mill, a gang and a master. Clayed sugar, more than 47 million pounds in 1789, is down to 198 pounds in 1818 and nothing after 1820. Raw sugar follows it.",
+          "fr": "Le sucre demande un moulin, un atelier et un maître. Le sucre terré, plus de 47 millions de livres en 1789, tombe à 198 livres en 1818 et à rien après 1820. Le sucre brut le suit.",
+          "ht": "Sik mande yon moulen, yon atelye ak yon mèt. Sik tere a, plis pase 47 milyon liv an 1789, desann a 198 liv an 1818 e anyen apre 1820. Sik brit la swiv li."
+        },
+        "unit": {
+          "en": "French pounds of raw sugar",
+          "fr": "livres de sucre brut",
+          "ht": "liv sik brit"
+        },
+        "data": [
+          {
+            "label": {
+              "en": "1789 (after Page)",
+              "fr": "1789 (d'après Page)",
+              "ht": "1789 (dapre Page)"
+            },
+            "value": 93500000,
+            "note": {
+              "en": "“More than 93,500,000.”",
+              "fr": "« Plus de 93 500 000. »",
+              "ht": "« Plis pase 93 500 000. »"
+            },
+            "tone": "gold"
+          },
+          {
+            "label": {
+              "en": "1801 (after Lacroix)",
+              "fr": "1801 (d'après Lacroix)",
+              "ht": "1801 (dapre Lacroix)"
+            },
+            "value": 18500000
+          },
+          {
+            "label": {
+              "en": "1818",
+              "fr": "1818",
+              "ht": "1818"
+            },
+            "value": 5500000,
+            "note": {
+              "en": "For comparison, Mackenzie puts the exports of Le Cap alone under Christophe at 500,000 to 6 million pounds a year.",
+              "fr": "À titre de comparaison, Mackenzie évalue les seules exportations du Cap, sous Christophe, entre 500 000 et 6 millions de livres par an.",
+              "ht": "Pou konpare, Mackenzie di ekspòtasyon Okap sèlman, sou Kristòf, te ant 500 000 ak 6 milyon liv pa ane."
+            }
+          },
+          {
+            "label": {
+              "en": "1825",
+              "fr": "1825",
+              "ht": "1825"
+            },
+            "value": 2020,
+            "tone": "red"
+          },
+          {
+            "label": {
+              "en": "1826",
+              "fr": "1826",
+              "ht": "1826"
+            },
+            "value": 33000,
+            "note": {
+              "en": "“Nearly 33,000” pounds.",
+              "fr": "« Près de 33 000 » livres.",
+              "ht": "« Prèske 33 000 » liv."
+            }
+          }
+        ],
+        "src": [
+          "mackenzie2"
+        ]
+      },
+      {
+        "id": "land",
+        "kind": "bars",
+        "tab": {
+          "en": "Land",
+          "fr": "Terre",
+          "ht": "Tè"
+        },
+        "title": {
+          "en": "Pétion's national gift of 30 December 1809, by rank",
+          "fr": "Le don national de Pétion, 30 décembre 1809, selon le grade",
+          "ht": "Don nasyonal Petyon an, 30 desanm 1809, dapre grad"
+        },
+        "lead": {
+          "en": "The first grants go to the army, by rank. Michèle Oriol and Véronique Dorner count 76,805 carreaux, about 100,000 hectares, distributed by Pétion and Boyer between 1809 and 1821.",
+          "fr": "Les premières concessions vont à l'armée, selon le grade. Michèle Oriol et Véronique Dorner comptent 76 805 carreaux, environ 100 000 hectares, distribués par Pétion et Boyer entre 1809 et 1821.",
+          "ht": "Premye don yo ale pou lame a, dapre grad. Michèle Oriol ak Véronique Dorner konte 76 805 kawo, anviwon 100 000 ekta, Petyon ak Bwaye separe ant 1809 ak 1821."
+        },
+        "unit": {
+          "en": "carreaux of land",
+          "fr": "carreaux de terre",
+          "ht": "kawo tè"
+        },
+        "data": [
+          {
+            "label": {
+              "en": "Soldiers and non-commissioned officers",
+              "fr": "Soldats et sous-officiers",
+              "ht": "Sòlda ak sou-ofisye"
+            },
+            "value": 5,
+            "tone": "gold"
+          },
+          {
+            "label": {
+              "en": "Officers up to captain",
+              "fr": "Officiers jusqu'au grade de capitaine",
+              "ht": "Ofisye jis nan grad kapitèn"
+            },
+            "value": 10
+          },
+          {
+            "label": {
+              "en": "Battalion chiefs",
+              "fr": "Chefs de bataillon",
+              "ht": "Chèf batayon"
+            },
+            "value": 15
+          },
+          {
+            "label": {
+              "en": "Colonels",
+              "fr": "Colonels",
+              "ht": "Kolonèl"
+            },
+            "value": 25
+          }
+        ],
+        "src": [
+          "ardouin7",
+          "oriol"
+        ]
+      }
+    ]
+  },
+  "outro": [
+    {
+      "art": "ch6-10-republic-of-petion",
+      "motif": "flag",
+      "mood": "day",
+      "date": {
+        "en": "1807–1812",
+        "fr": "1807-1812",
+        "ht": "1807-1812"
+      },
+      "place": {
+        "en": "Port-au-Prince and Les Cayes",
+        "fr": "Port-au-Prince et Les Cayes",
+        "ht": "Pòtoprens ak Okay"
+      },
+      "title": {
+        "en": "The Republic and its quarrels",
+        "fr": "La République et ses querelles",
+        "ht": "Repiblik la ak kont li yo"
+      },
+      "lines": [
+        {
+          "en": "Alexandre Pétion, 36, an artillery officer by training, governs the West and the South from Port-au-Prince. He is re-elected on 9 March 1811. His rule is mild; James Franklin, who dislikes it, says he “left every thing to the will and inclination of his people”.",
+          "fr": "Alexandre Pétion, 36 ans, officier d'artillerie de formation, gouverne l'Ouest et le Sud depuis Port-au-Prince. Il est réélu le 9 mars 1811. Son gouvernement est doux ; James Franklin, qui ne l'aime pas, dit qu'il « laissait tout à la volonté et au penchant de son peuple ».",
+          "ht": "Aleksann Petyon, 36 an, yon ofisye atiri dapre fòmasyon l, ap gouvène Lwès ak Sid depi Pòtoprens. Yo reeli l 9 mas 1811. Gouvènman l dous; James Franklin, ki pa renmen l, di li « te kite tout bagay nan volonte ak anvi pèp li »."
+        },
+        {
+          "en": "His rivals are his own allies. General Gérin, who led the rising of 1806, plots in his turn; surrounded in his house at Anse-à-Veau on 18 January 1810, he shoots himself.",
+          "fr": "Ses rivaux sont ses propres alliés. Le général Gérin, qui a conduit la prise d'armes de 1806, conspire à son tour ; cerné dans sa maison de l'Anse-à-Veau le 18 janvier 1810, il se brûle la cervelle.",
+          "ht": "Rival li yo se pwòp alye l. Jeneral Gérin, ki te mennen soulèvman 1806 la, fè konplo pa l tou; yo sènen l lakay li Ansavo 18 janvye 1810, e li tire tèt li."
+        },
+        {
+          "en": "On 7 April 1810 André Rigaud, Toussaint's old rival, lands at Les Cayes from France and is welcomed with joy. Pétion puts the forces of the South under him. On 3 November a departmental assembly declares the South a separate state, with Rigaud at its head.",
+          "fr": "Le 7 avril 1810, André Rigaud, l'ancien rival de Toussaint, débarque aux Cayes venant de France et y est accueilli avec allégresse. Pétion place sous ses ordres les forces du Sud. Le 3 novembre, une assemblée départementale déclare le Sud État séparé, Rigaud à sa tête.",
+          "ht": "7 avril 1810, André Rigo, ansyen rival Tousen an, debake Okay soti an Frans e yo resevwa l ak kè kontan. Petyon mete fòs Sid yo anba lòd li. 3 novanm, yon asanble depatmantal deklare Sid la yon Leta apa, ak Rigo alatèt li."
+        },
+        {
+          "en": "Haiti then has three governments, and a fourth power in the mountains of the Grande-Anse. Rigaud dies in the night of 17 to 18 September 1811. His successor, General Jérôme Borgella, brings the South back to the Republic in March 1812, as the king's army comes down on Port-au-Prince.",
+          "fr": "Haïti a alors trois gouvernements, et un quatrième pouvoir dans les montagnes de la Grande-Anse. Rigaud meurt dans la nuit du 17 au 18 septembre 1811. Son successeur, le général Jérôme Borgella, ramène le Sud à la République en mars 1812, quand l'armée du roi descend sur Port-au-Prince.",
+          "ht": "Lè sa a Ayiti gen twa gouvènman, ak yon katriyèm pouvwa nan mòn Grandans yo. Rigo mouri nan nuit 17 pou 18 septanm 1811. Moun ki ranplase l la, jeneral Jérôme Borgella, fè Sid la tounen nan Repiblik la an mas 1812, lè lame wa a ap desann sou Pòtoprens."
+        }
+      ],
+      "hero": "gerin",
+      "archive": [
+        "petion-jcb-c1807-1818"
+      ],
+      "src": [
+        "ardouin7",
+        "const1806",
+        "franklin"
+      ]
+    },
+    {
+      "art": "ch6-11-goman",
+      "motif": "march",
+      "mood": "dawn",
+      "date": {
+        "en": "January 1807 – February 1820",
+        "fr": "Janvier 1807 – février 1820",
+        "ht": "Janvye 1807 – fevriye 1820"
+      },
+      "place": {
+        "en": "Mountains of the Grande-Anse",
+        "fr": "Montagnes de la Grande-Anse",
+        "ht": "Mòn Grandans yo"
+      },
+      "title": {
+        "en": "Goman's mountain",
+        "fr": "La montagne de Goman",
+        "ht": "Mòn Goman an"
+      },
+      "lines": [
+        {
+          "en": "In January 1807 the cultivators of the hills behind Jérémie rise against the Republic. Their chief is Jean-Baptiste Perrier, called Goman, a maroon under the colony and again under the French army.",
+          "fr": "En janvier 1807, les cultivateurs des mornes derrière Jérémie se soulèvent contre la République. Leur chef est Jean-Baptiste Perrier, dit Goman, marron sous la colonie puis de nouveau sous l'armée française.",
+          "ht": "An janvye 1807, kiltivatè ki nan mòn dèyè Jeremi yo leve kont Repiblik la. Chèf yo se Jean-Baptiste Perrier, yo rele Goman, ki te mawon sou koloni an epi ankò sou lame fransè a."
+        },
+        {
+          "en": "Christophe makes him a brigadier general, and later “Count of Jérémie”. Goman holds the heights for thirteen years, against the generals of Pétion, of Rigaud, and of Jean-Pierre Boyer.",
+          "fr": "Christophe le fait général de brigade, puis « comte de Jérémie ». Goman tient les hauteurs treize ans, contre les généraux de Pétion, de Rigaud, puis de Jean-Pierre Boyer.",
+          "ht": "Kristòf fè l jeneral brigad, epi pita « kont Jeremi ». Goman kenbe tèt mòn yo pandan trèz an, kont jeneral Petyon, jeneral Rigo, epi jeneral Jan-Pyè Bwaye."
+        },
+        {
+          "en": "Ardouin, who fought him with the pen, describes his rule: the followers divided into two classes, those who fight and those who plant. “He had created a small State in these high mountains, of which he was the absolute sovereign.”",
+          "fr": "Ardouin, son adversaire, décrit son régime : des partisans divisés en deux classes, ceux qui combattent et ceux qui cultivent. « Il avait créé un petit État dans ces hautes montagnes, dont il était le souverain absolu. »",
+          "ht": "Ardouin, ki te advèsè l, dekri rejim li: patizan yo separe an de klas, sa k ap goumen ak sa k ap plante. « Li te kreye yon ti Leta nan gwo mòn sa yo, e se li ki te sèl chèf ladan l. »"
+        },
+        {
+          "en": "Boyer's columns end it in 1819–1820; his proclamation of 18 February 1820, at Jérémie, announces the end of an insurrection begun “in January 1807”. Soldiers find a trail of blood leading to a precipice. Goman's body is never found.",
+          "fr": "Les colonnes de Boyer y mettent fin en 1819-1820 ; sa proclamation du 18 février 1820, à Jérémie, annonce la fin d'une insurrection commencée « depuis le mois de janvier 1807 ». Des soldats trouvent des traces de sang conduisant à un précipice. Le corps de Goman n'est jamais retrouvé.",
+          "ht": "Kolòn Bwaye yo fini ak sa nan 1819-1820; pwoklamasyon li fè 18 fevriye 1820, Jeremi, anonse fen yon ensireksyon ki kòmanse « depi mwa janvye 1807 ». Sòlda jwenn tras san ki mennen nan yon presipis. Yo pa janm jwenn kò Goman."
+        }
+      ],
+      "more": [
+        {
+          "en": "We know Goman almost only through his enemies. Ardouin reports, and rejects, the rumour that he was taken and secretly put to death. The historians Michel Hector and Johnhenry Gonzalez have read his rising as that of a peasantry which wanted neither the plantation nor the State.",
+          "fr": "Nous ne connaissons Goman presque que par ses ennemis. Ardouin rapporte, pour la rejeter, la rumeur qu'il aurait été pris et exécuté en secret. Les historiens Michel Hector et Johnhenry Gonzalez ont lu son soulèvement comme celui d'une paysannerie qui ne voulait ni de la plantation ni de l'État.",
+          "ht": "Se prèske sèlman nan bouch ènmi l yo nou konnen Goman. Ardouin rapòte, pou l rejte l, rimè ki di yo te pran l e touye l an kachèt. Istoryen Michel Hector ak Johnhenry Gonzalez li soulèvman l lan tankou pa yon peyizànri ki pa t vle ni bitasyon ni Leta."
+        }
+      ],
+      "hero": "goman",
+      "src": [
+        "ardouin7",
+        "ardouin8",
+        "perrier",
+        "gomanproject"
+      ]
+    },
+    {
+      "art": "ch6-12-five-carreaux",
+      "motif": "ledger",
+      "mood": "dawn",
+      "date": {
+        "en": "30 December 1809",
+        "fr": "30 décembre 1809",
+        "ht": "30 desanm 1809"
+      },
+      "place": {
+        "en": "Port-au-Prince",
+        "fr": "Port-au-Prince",
+        "ht": "Pòtoprens"
+      },
+      "title": {
+        "en": "Five carreaux for a soldier",
+        "fr": "Cinq carreaux pour un soldat",
+        "ht": "Senk kawo pou yon sòlda"
+      },
+      "lines": [
+        {
+          "en": "The Republic has land and no money to pay its army. By his order of 30 December 1809, Pétion gives state land as a “national gift”: 5 carreaux to soldiers and non-commissioned officers, 10 to officers up to captain, 15 to battalion chiefs, 25 to colonels.",
+          "fr": "La République a des terres et pas d'argent pour payer son armée. Par son arrêté du 30 décembre 1809, Pétion donne des terres de l'État à titre de « don national » : 5 carreaux aux soldats et sous-officiers, 10 aux officiers jusqu'au grade de capitaine, 15 aux chefs de bataillon, 25 aux colonels.",
+          "ht": "Repiblik la gen tè, men li pa gen lajan pou l peye lame l. Ak arete 30 desanm 1809 la, Petyon bay tè Leta kòm « don nasyonal »: 5 kawo pou sòlda ak sou-ofisye, 10 pou ofisye jis nan grad kapitèn, 15 pou chèf batayon, 25 pou kolonèl."
+        },
+        {
+          "en": "Other grants and sales follow, to officials and to estate managers, and state land is put on sale. Michèle Oriol and Véronique Dorner count 76,805 carreaux, about 100,000 hectares, distributed between 1809 and 1821.",
+          "fr": "D'autres concessions et des ventes suivent, aux fonctionnaires et aux gérants d'habitations, et des terres de l'État sont mises en vente. Michèle Oriol et Véronique Dorner comptent 76 805 carreaux, environ 100 000 hectares, distribués entre 1809 et 1821.",
+          "ht": "Lòt don ak lavant vin apre, pou anplwaye Leta ak jeran bitasyon, e yo mete tè Leta an vant. Michèle Oriol ak Véronique Dorner konte 76 805 kawo, anviwon 100 000 ekta, ki separe ant 1809 ak 1821."
+        },
+        {
+          "en": "Thousands of men born in slavery, or sons of the enslaved, become owners of the ground they stand on. Families leave the gang and the mill for their own gardens; they grow food, and coffee to sell.",
+          "fr": "Des milliers d'hommes nés esclaves, ou fils d'esclaves, deviennent propriétaires du sol qu'ils foulent. Les familles quittent l'atelier et le moulin pour leurs propres jardins ; elles cultivent des vivres, et du café à vendre.",
+          "ht": "Plizyè milye gason ki fèt nan esklavaj, oswa pitit esklav, vin mèt tè ki anba pye yo. Fanmi yo kite atelye a ak moulen an pou pwòp jaden pa yo; yo plante manje, ak kafe pou vann."
+        },
+        {
+          "en": "Sugar pays for it. General Bonnet, who opposed the measure, foresaw the end of the great estates; the British consul Charles Mackenzie blames the “numerous small grants” for “the decline of combined industry”. The figures of this chapter show both sides of the ledger.",
+          "fr": "Le sucre en fait les frais. Le général Bonnet, qui a combattu la mesure, prévoyait la fin des grandes habitations ; le consul britannique Charles Mackenzie attribue aux « nombreuses petites concessions » « le déclin du travail en commun ». Les chiffres de ce chapitre montrent les deux colonnes du compte.",
+          "ht": "Se sik la ki peye sa. Jeneral Bonnet, ki te kont mezi a, te prevwa fen gwo bitasyon yo; konsil britanik Charles Mackenzie di se « anpil ti konsesyon » yo ki lakòz « travay ansanm nan bese ». Chif ki nan chapit sa a montre de bò kont lan."
+        }
+      ],
+      "disputed": [
+        4
+      ],
+      "src": [
+        "ardouin7",
+        "oriol",
+        "mackenzie2"
+      ]
+    },
+    {
+      "art": "ch6-13-kingdom-of-henry",
+      "motif": "flag",
+      "mood": "day",
+      "date": {
+        "en": "28 March – 2 June 1811",
+        "fr": "28 mars – 2 juin 1811",
+        "ht": "28 mas – 2 jen 1811"
+      },
+      "place": {
+        "en": "Cap-Henry",
+        "fr": "Cap-Henry",
+        "ht": "Okap Anri"
+      },
+      "title": {
+        "en": "The kingdom of Henry I",
+        "fr": "Le royaume de Henry Ier",
+        "ht": "Wayòm Anri Premye a"
+      },
+      "lines": [
+        {
+          "en": "On 28 March 1811 the Council of State of the North makes its president a king: Henry Christophe becomes Henry I, the crown hereditary in his family. Le Cap takes the name Cap-Henry.",
+          "fr": "Le 28 mars 1811, le conseil d'État du Nord fait de son président un roi : Henry Christophe devient Henry Ier, la couronne héréditaire dans sa famille. Le Cap prend le nom de Cap-Henry.",
+          "ht": "28 mas 1811, konsèy Deta Nò a fè prezidan l tounen wa: Anri Kristòf vin Anri Premye, e kouwòn nan ap pase nan fanmi l. Okap pran non Okap Anri."
+        },
+        {
+          "en": "The edict of 5 April creates a hereditary nobility: 4 princes, 8 dukes, 22 counts, 37 barons and 14 knights, as Ardouin counts them. The arms show a phoenix: “Je renais de mes cendres”, I rise again from my ashes.",
+          "fr": "L'édit du 5 avril crée une noblesse héréditaire : 4 princes, 8 ducs, 22 comtes, 37 barons et 14 chevaliers, d'après le compte d'Ardouin. Les armes portent un phénix : « Je renais de mes cendres ».",
+          "ht": "Edi 5 avril la kreye yon noblès ki pase nan fanmi: 4 prens, 8 dik, 22 kont, 37 bawon ak 14 chevalye, dapre kont Ardouin. Sou zam wayòm nan gen yon feniks: « Je renais de mes cendres », mwen leve ankò nan sann mwen."
+        },
+        {
+          "en": "On 2 June Archbishop Corneille Brelle crowns the king and the queen. Marie-Louise Coidavid, born at Ouanaminthe in 1778, married Christophe in 1793. The constitution gives her one line: “The wife of the king is declared queen of Haiti.”",
+          "fr": "Le 2 juin, l'archevêque Corneille Brelle couronne le roi et la reine. Marie-Louise Coidavid, née à Ouanaminthe en 1778, a épousé Christophe en 1793. La constitution lui donne une ligne : « L'épouse du roi est déclarée reine d'Haïti. »",
+          "ht": "2 jen, achevèk Corneille Brelle kouwone wa a ak rèn nan. Mari-Lwiz Kwadavid, ki fèt Wanament an 1778, te marye ak Kristòf an 1793. Konstitisyon an ba li yon sèl liy: « Madanm wa a deklare rèn Ayiti. »"
+        },
+        {
+          "en": "A black king, crowned and titled like those of Europe, in a sea of slave colonies: the court, the palace of Sans-Souci and the fortress above it are his answer to those who say that Africans cannot govern. The capsule “The Citadelle” tells that story; we do not repeat it here.",
+          "fr": "Un roi noir, couronné et titré comme ceux d'Europe, dans une mer de colonies à esclaves : la cour, le palais de Sans-Souci et la forteresse qui le domine sont sa réponse à ceux qui disent que les Africains ne savent pas gouverner. La capsule « La Citadelle » raconte cette histoire ; nous ne la répétons pas ici.",
+          "ht": "Yon wa nwa, ak kouwòn ak tit tankou wa Ewòp yo, nan mitan yon lanmè koloni esklavajis: lakou a, palè Sansousi a ak fò ki anwo l la, se repons li bay moun ki di Afriken pa konn gouvène. Kapsil « Sitadèl la » rakonte istwa sa a; nou p ap repete l isit la."
+        }
+      ],
+      "hero": "marielouise",
+      "archive": [
+        "henry-i-hofel-engraving",
+        "coin-essai-2-gourdes-1811",
+        "sanssouci-ritter-1836"
+      ],
+      "src": [
+        "ardouin7",
+        "const1811",
+        "coidavid"
+      ]
+    },
+    {
+      "art": "ch6-14-code-henry-and-schools",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "1812–1817",
+        "fr": "1812-1817",
+        "ht": "1812-1817"
+      },
+      "place": {
+        "en": "Kingdom of Haiti",
+        "fr": "Royaume d'Haïti",
+        "ht": "Wayòm Ayiti"
+      },
+      "title": {
+        "en": "The Code Henry, the quarter and the schools",
+        "fr": "Le Code Henry, le quart et les écoles",
+        "ht": "Kòd Anri, ka a ak lekòl yo"
+      },
+      "lines": [
+        {
+          "en": "The king keeps the great estates whole and leases them to his nobles and officers. The Code Henry of 1812 fixes the cultivators' share: “In lieu of wages, the labourers in plantations shall be allowed a full fourth of the gross product.”",
+          "fr": "Le roi garde entières les grandes habitations et les afferme à ses nobles et à ses officiers. Le Code Henry de 1812 fixe la part des cultivateurs : au lieu de gages, ils reçoivent « un quart entier du produit brut ».",
+          "ht": "Wa a kenbe gwo bitasyon yo ann antye e li lwe yo bay nòb ak ofisye l yo. Kòd Anri 1812 la fikse pa kiltivatè yo: olye yo touche, yo resevwa « yon ka antye nan pwodui brit la »."
+        },
+        {
+          "en": "The same law sets the day, from dawn to nightfall with two breaks, orders a hospital on each estate, and adds: “The law punishes the lazy and vagabond.” No cultivator may leave his plantation without leave. A corps called the Royal Dahomets polices the countryside.",
+          "fr": "La même loi règle la journée, de l'aube à la nuit avec deux pauses, ordonne un hôpital sur chaque habitation, et ajoute que la loi punit « les paresseux et les vagabonds ». Aucun cultivateur ne quitte son habitation sans permission. Un corps appelé les Royal-Dahomets fait la police des campagnes.",
+          "ht": "Menm lwa a regle jounen an, depi douvanjou rive aswè ak de poz, li bay lòd pou gen yon lopital sou chak bitasyon, e li ajoute lalwa pini « parese ak vagabon ». Okenn kiltivatè pa ka kite bitasyon l san pèmisyon. Yon kò yo rele Royal Dahomets ap fè lapolis nan lakanpay."
+        },
+        {
+          "en": "The treasury fills, and the king spends it on stone and on schools. In 1816 teachers sent by the British and Foreign School Society open schools on Joseph Lancaster's plan; W. W. Harvey finds “nearly 2000 pupils” at Cap-Henry, Saint-Marc and Gonaïves.",
+          "fr": "Le trésor se remplit, et le roi le dépense en pierre et en écoles. En 1816, des maîtres envoyés par la British and Foreign School Society ouvrent des écoles selon la méthode de Joseph Lancaster ; W. W. Harvey y trouve « près de 2 000 élèves » au Cap-Henry, à Saint-Marc et aux Gonaïves.",
+          "ht": "Kès Leta a plen, e wa a depanse l nan wòch ak nan lekòl. An 1816, mèt British and Foreign School Society voye louvri lekòl dapre metòd Joseph Lancaster; W. W. Harvey jwenn « prèske 2 000 elèv » Okap Anri, Sen Mak ak Gonayiv."
+        },
+        {
+          "en": "He writes to the British abolitionists Thomas Clarkson and William Wilberforce. In 1817 Wilberforce tells a friend: “He has requested me to get for him seven schoolmasters, a tutor for his son, and seven different professors for a Royal College.” The king means to replace French with English.",
+          "fr": "Il écrit aux abolitionnistes britanniques Thomas Clarkson et William Wilberforce. En 1817, Wilberforce confie à un ami que le roi lui demande « sept maîtres d'école, un précepteur pour son fils, et sept professeurs pour un Collège royal ». Le roi veut remplacer le français par l'anglais.",
+          "ht": "Li ekri abolisyonis britanik yo, Thomas Clarkson ak William Wilberforce. An 1817, Wilberforce di yon zanmi wa a mande l « sèt mèt lekòl, yon pwofesè pou pitit gason l, ak sèt pwofesè pou yon Kolèj wayal ». Wa a vle ranplase franse ak angle."
+        }
+      ],
+      "more": [
+        {
+          "en": "A Haitian whose account Mackenzie prints in French remembers the other side: the cultivator at fault “was sometimes struck with the liana by his driver, his manager, or by the royal dahomet” on the estate, and “they were deaf to his complaint”.",
+          "fr": "Un Haïtien dont Mackenzie imprime le récit en français se souvient de l'envers : le cultivateur en faute « était quelquefois frappé de la liane par son conducteur, son gérant, ou enfin par le royal dahomet » de l'habitation, et « on était sourd à sa plainte ».",
+          "ht": "Yon Ayisyen Mackenzie enprime temwayaj li an franse sonje lòt bò a: kiltivatè ki an fot la « pafwa te pran kou lyann nan men kondiktè l, jeran l, oswa royal dahomet » ki sou bitasyon an, e « yo te fè soud devan plent li »."
+        },
+        {
+          "en": "The kingdom also prints. From the royal press at Cap-Henry come the Almanach royal, the Gazette royale and the books of the Baron de Vastey, written to answer the former colonists. The capsule “Vastey: the kingdom writes back” tells it.",
+          "fr": "Le royaume imprime aussi. De l'imprimerie royale du Cap-Henry sortent l'Almanach royal, la Gazette royale et les livres du baron de Vastey, écrits pour répondre aux anciens colons. La capsule « Vastey : le royaume répond par écrit » le raconte.",
+          "ht": "Wayòm nan enprime tou. Nan enprimri wayal Okap Anri a soti Almanach royal la, Gazette royale la ak liv bawon de Vastey yo, li ekri pou reponn ansyen kolon yo. Kapsil « Vastey: wayòm nan reponn sou papye » rakonte sa."
+        }
+      ],
+      "disputed": [
+        5
+      ],
+      "hero": "christophe",
+      "archive": [
+        "code-henry-title-1812",
+        "haytian-papers-title-1816",
+        "prince-saunders-haytian-papers-1816",
+        "gazette-royale-hayti-1816"
+      ],
+      "src": [
+        "haytian",
+        "harvey",
+        "wilberforce",
+        "mackenzie2"
+      ]
+    },
+    {
+      "art": "ch6-15-siege-of-1812",
+      "motif": "fort",
+      "mood": "fire",
+      "date": {
+        "en": "24 March – 15 June 1812",
+        "fr": "24 mars – 15 juin 1812",
+        "ht": "24 mas – 15 jen 1812"
+      },
+      "place": {
+        "en": "Port-au-Prince",
+        "fr": "Port-au-Prince",
+        "ht": "Pòtoprens"
+      },
+      "title": {
+        "en": "The king before Port-au-Prince",
+        "fr": "Le roi devant Port-au-Prince",
+        "ht": "Wa a devan Pòtoprens"
+      },
+      "lines": [
+        {
+          "en": "In March 1812 the king throws his army on the Republic. On the 24th his vanguard under General Magny reaches Santo, at the gates of Port-au-Prince. Pétion is away in the South and the town is almost empty of troops.",
+          "fr": "En mars 1812, le roi jette son armée sur la République. Le 24, son avant-garde, sous le général Magny, atteint Santo, aux portes de Port-au-Prince. Pétion est dans le Sud et la ville est presque vide de troupes.",
+          "ht": "An mas 1812, wa a lage lame l sou Repiblik la. Jou 24 la, avangad li, anba jeneral Magny, rive Santo, nan pòt Pòtoprens. Petyon nan Sid e vil la prèske pa gen twoup."
+        },
+        {
+          "en": "Magny has orders to wait, and waits. He told Ardouin's father afterwards: “The King's instructions were formal; had I taken the town, my head would have fallen.” Pétion returns, with the South reunited behind him.",
+          "fr": "Magny a l'ordre d'attendre, et il attend. Il le dira plus tard au père d'Ardouin : « les instructions du Roi étaient formelles ; en prenant la ville, ma tête fût tombée. » Pétion revient, le Sud réuni derrière lui.",
+          "ht": "Magny gen lòd pou l tann, e li tann. Pita li di papa Ardouin: « enstriksyon Wa a te klè; si m te pran vil la, tèt mwen t ap tonbe. » Petyon tounen, ak Sid la ki reyini dèyè l."
+        },
+        {
+          "en": "The siege lasts nearly three months. Then Colonel Marc Servant takes the 7th regiment of Saint-Marc and two others over to the Republic, and Magny goes with them.",
+          "fr": "Le siège dure près de trois mois. Puis le colonel Marc Servant fait passer à la République le 7e régiment de Saint-Marc et deux autres, et Magny les suit.",
+          "ht": "Syèj la dire prèske twa mwa. Apre sa, kolonèl Marc Servant fè 7yèm rejiman Sen Mak la ak de lòt pase bò kote Repiblik la, e Magny ale ak yo."
+        },
+        {
+          "en": "In the night of 14 to 15 June the royal army withdraws. Pétion does not pursue it. Neither state will try again to conquer the other: for eight years they face each other across the Artibonite, each waiting for the other to fall.",
+          "fr": "Dans la nuit du 14 au 15 juin, l'armée royale se retire. Pétion ne la poursuit pas. Aucun des deux États ne tentera plus de conquérir l'autre : pendant huit ans, ils se font face de part et d'autre de l'Artibonite, chacun attendant la chute de l'autre.",
+          "ht": "Nan nuit 14 pou 15 jen, lame wayal la fè bak. Petyon pa kouri dèyè l. Okenn nan de Leta yo p ap eseye pran lòt la ankò: pandan uit an, youn ap gade lòt de bò Latibonit, chak ap tann lòt la tonbe."
+        }
+      ],
+      "src": [
+        "ardouin7"
+      ]
+    },
+    {
+      "art": "ch6-16-no-recognition",
+      "motif": "fleet",
+      "mood": "storm",
+      "date": {
+        "en": "1806–1814",
+        "fr": "1806-1814",
+        "ht": "1806-1814"
+      },
+      "place": {
+        "en": "Washington, London, Paris, Cap-Henry",
+        "fr": "Washington, Londres, Paris, Cap-Henry",
+        "ht": "Washington, Lonn, Pari, Okap Anri"
+      },
+      "title": {
+        "en": "A country no power recognises",
+        "fr": "Un pays qu'aucune puissance ne reconnaît",
+        "ht": "Yon peyi okenn puisans pa rekonèt"
+      },
+      "lines": [
+        {
+          "en": "No state recognises Haiti. On 28 February 1806 the United States Congress, pressed by France, suspends all trade with the parts of the island “not in possession, and under the acknowledged government of France”. The act is renewed in 1807, then lapses.",
+          "fr": "Aucun État ne reconnaît Haïti. Le 28 février 1806, le Congrès des États-Unis, pressé par la France, suspend tout commerce avec les parties de l'île qui ne sont pas « en la possession et sous le gouvernement reconnu de la France ». La loi est renouvelée en 1807, puis s'éteint.",
+          "ht": "Okenn Leta pa rekonèt Ayiti. 28 fevriye 1806, Kongrè Etazini, anba presyon Lafrans, sispann tout komès ak pati zile a ki pa « nan men Lafrans e anba gouvènman li rekonèt la ». Yo renouvle lwa a an 1807, apre sa li tonbe."
+        },
+        {
+          "en": "Britain trades without recognising: its Order in Council of 14 December 1808 regulates the trade and grants nothing more; Ardouin calls it “insufficient”. Both Haitis court London. In October 1814 Pétion halves the duty on British goods, from 10 to 5 per cent.",
+          "fr": "L'Angleterre commerce sans reconnaître : son ordre en conseil du 14 décembre 1808 règle ce commerce et n'accorde rien de plus ; Ardouin le dit « insuffisant ». Les deux Haïti courtisent Londres. En octobre 1814, Pétion réduit de moitié les droits sur les marchandises anglaises, de 10 à 5 pour cent.",
+          "ht": "Angletè fè komès san l pa rekonèt: lòd an konsèy 14 desanm 1808 li a regle komès la e li pa bay anyen anplis; Ardouin di li « pa ase ». Toulède Ayiti ap file Lonn. An oktòb 1814, Petyon koupe an de dwa sou machandiz angle yo, soti 10 rive 5 pou san."
+        },
+        {
+          "en": "In 1814 the Bourbons return to Paris, and the former colonists with them. The minister Malouet sends three agents. Their secret instructions speak of returning the cultivators to “their former owners” and of “purging the island” of the Blacks who cannot be made to fit.",
+          "fr": "En 1814, les Bourbons rentrent à Paris, et les anciens colons avec eux. Le ministre Malouet envoie trois agents. Leurs instructions secrètes parlent de « rendre à leurs anciens propriétaires » les cultivateurs et de « purger l'île » des Noirs qu'on ne saurait où classer.",
+          "ht": "An 1814, Bourbon yo tounen Pari, e ansyen kolon yo ak yo. Minis Malouet voye twa ajan. Enstriksyon sekrè yo pale de « renmèt ansyen mèt yo » kiltivatè yo e de « netwaye zile a » anba Nwa yo pa konn ki kote pou mete."
+        },
+        {
+          "en": "At Port-au-Prince Pétion receives the agent Dauxion-Lavaysse and offers an indemnity to the colonists in exchange for recognition. In the North the agent Franco de Medina is arrested in November; the king has the instructions printed and read out, and tries him as a spy.",
+          "fr": "À Port-au-Prince, Pétion reçoit l'agent Dauxion-Lavaysse et offre une indemnité aux colons en échange de la reconnaissance. Dans le Nord, l'agent Franco de Médina est arrêté en novembre ; le roi fait imprimer et lire en public les instructions, et le fait juger comme espion.",
+          "ht": "Pòtoprens, Petyon resevwa ajan Dauxion-Lavaysse e li ofri kolon yo yon endamnite an echanj pou rekonesans. Nan Nò, yo arete ajan Franco de Medina an novanm; wa a fè enprime enstriksyon yo e li fè li yo an piblik, epi li fè jije l kòm espyon."
+        }
+      ],
+      "more": [
+        {
+          "en": "The king offers France nothing; Pétion's offer is the one Paris remembers. The two replies of 1814 are the two roads that lead to 1825.",
+          "fr": "Le roi n'offre rien à la France ; l'offre de Pétion est celle dont Paris se souvient. Les deux réponses de 1814 sont les deux chemins qui mènent à 1825.",
+          "ht": "Wa a pa ofri Lafrans anyen; òf Petyon an, se li Pari sonje. De repons 1814 yo se de chemen ki mennen nan 1825."
+        }
+      ],
+      "disputed": [
+        7,
+        8
+      ],
+      "archive": [
+        "refutation-lavaysse-prezeau-1814",
+        "christophe-letter-1814"
+      ],
+      "src": [
+        "statute1806",
+        "ardouin8"
+      ]
+    },
+    {
+      "art": "ch6-17-president-for-life",
+      "motif": "dawn",
+      "mood": "dusk",
+      "date": {
+        "en": "2 June 1816 – 29 March 1818",
+        "fr": "2 juin 1816 – 29 mars 1818",
+        "ht": "2 jen 1816 – 29 mas 1818"
+      },
+      "place": {
+        "en": "Port-au-Prince",
+        "fr": "Port-au-Prince",
+        "ht": "Pòtoprens"
+      },
+      "title": {
+        "en": "President for life",
+        "fr": "Président à vie",
+        "ht": "Prezidan pou tout lavi"
+      },
+      "lines": [
+        {
+          "en": "The Republic revises its constitution on 2 June 1816. Article 142: “The president of Haiti is for life.” He may name his successor in a sealed letter. A Chamber of Representatives of the communes is added to the Senate, which elects Pétion on 9 October.",
+          "fr": "La République révise sa constitution le 2 juin 1816. Article 142 : « Le président d'Haïti est à vie. » Il peut désigner son successeur par une lettre cachetée. Une Chambre des représentants des communes s'ajoute au Sénat, qui élit Pétion le 9 octobre.",
+          "ht": "Repiblik la revize konstitisyon l 2 jen 1816. Atik 142: « Prezidan Ayiti la pou tout lavi. » Li ka chwazi moun k ap ranplase l nan yon lèt kachte. Yon Chanm reprezantan komin yo vin ajoute sou Sena a, ki eli Petyon 9 oktòb."
+        },
+        {
+          "en": "Article 44 opens the country: “Every African, Indian and those issued from their blood” who come to live in the Republic “shall be recognised as Haitians”. They have the rights of citizens after a year's residence. For the enslaved of the neighbouring islands, Haiti becomes a place to run to.",
+          "fr": "L'article 44 ouvre le pays : « Tout Africain, Indien et ceux issus de leur sang » qui viendraient résider dans la République « seront reconnus Haïtiens ». Ils jouissent des droits de citoyen après une année de résidence. Pour les esclaves des îles voisines, Haïti devient un lieu où fuir.",
+          "ht": "Atik 44 louvri peyi a: « Tout Afriken, Endyen ak moun ki soti nan san yo » ki vin rete nan Repiblik la « ap rekonèt kòm Ayisyen ». Yo gen dwa sitwayen apre yon ane nan peyi a. Pou esklav zile vwazen yo, Ayiti vin yon kote pou yo sove ale."
+        },
+        {
+          "en": "In 1816 Pétion twice arms Simón Bolívar, on one condition: that he free the slaves wherever he commands. The capsule “Bolívar in Haiti” tells it. In October 1816 two French commissioners write to “Monsieur le général Pétion”; he will hear of nothing short of independence.",
+          "fr": "En 1816, Pétion arme deux fois Simón Bolívar, à une condition : qu'il libère les esclaves partout où il commandera. La capsule « Bolívar en Haïti » le raconte. En octobre 1816, deux commissaires français écrivent à « Monsieur le général Pétion » ; il ne veut entendre parler que de l'indépendance.",
+          "ht": "An 1816, Petyon bay Simón Bolívar zam de fwa, ak yon sèl kondisyon: pou l libere esklav yo tout kote l ap kòmande. Kapsil « Boliva ann Ayiti » rakonte sa. An oktòb 1816, de komisè fransè ekri « Monsieur le général Pétion »; li pa vle tande pale de anyen ki pa endepandans."
+        },
+        {
+          "en": "Pétion dies at Port-au-Prince on 29 March 1818, at 47, without having named a successor. The Senate elects General Jean-Pierre Boyer, the commander of his guard. Tradition keeps the dead president's nickname: “Papa Bon-Cœur”.",
+          "fr": "Pétion meurt à Port-au-Prince le 29 mars 1818, à 47 ans, sans avoir désigné de successeur. Le Sénat élit le général Jean-Pierre Boyer, le commandant de sa garde. La tradition garde le surnom du président mort : « Papa Bon-Cœur ».",
+          "ht": "Petyon mouri Pòtoprens 29 mas 1818, a 47 an, san l pa t chwazi moun pou ranplase l. Sena a eli jeneral Jan-Pyè Bwaye, ki t ap kòmande gad li. Tradisyon kenbe ti non prezidan ki mouri a: « Papa Bonkè »."
+        }
+      ],
+      "more": [
+        {
+          "en": "The commissioners of 1816, Fontanges and Esmangart, also write to the North. Their letter is addressed to “General Christophe”; the king sends it back unopened, because of what Ardouin calls its “insulting superscription”, and declares: “We shall treat with the French government only on the same footing, power to power, sovereign to sovereign.”",
+          "fr": "Les commissaires de 1816, Fontanges et Esmangart, écrivent aussi au Nord. Leur lettre est adressée au « général Christophe » ; le roi la renvoie sans l'ouvrir, à cause de ce qu'Ardouin appelle sa « suscription injurieuse », et déclare : « Nous ne traiterons avec le gouvernement français que sur le même pied, de puissance à puissance, de souverain à souverain. »",
+          "ht": "Komisè 1816 yo, Fontanges ak Esmangart, ekri Nò a tou. Lèt yo a adrese bay « jeneral Kristòf »; wa a voye l tounen san l pa louvri l, akòz sa Ardouin rele « adrès ki joure l » la, epi li deklare: « Nou p ap trete ak gouvènman fransè a sof sou menm pye, puisans ak puisans, souvren ak souvren. »"
+        }
+      ],
+      "hero": "petion",
+      "archive": [
+        "petion-jcb-c1807-1818"
+      ],
+      "src": [
+        "const1816",
+        "ardouin8"
+      ]
+    },
+    {
+      "art": "ch6-18-one-haiti-again",
+      "motif": "dawn",
+      "mood": "dawn",
+      "date": {
+        "en": "15 August – 26 October 1820",
+        "fr": "15 août – 26 octobre 1820",
+        "ht": "15 out – 26 oktòb 1820"
+      },
+      "place": {
+        "en": "Limonade, Sans-Souci, Le Cap",
+        "fr": "Limonade, Sans-Souci, Le Cap",
+        "ht": "Limonad, Sansousi, Okap"
+      },
+      "title": {
+        "en": "One Haiti again",
+        "fr": "De nouveau une seule Haïti",
+        "ht": "Yon sèl Ayiti ankò"
+      },
+      "lines": [
+        {
+          "en": "On 15 August 1820 the king is struck down by a stroke in the church of Limonade. In early October the garrison of Saint-Marc rises and calls on the Republic; on the 8th his own guard goes over at Haut-du-Cap, and Henry shoots himself at Sans-Souci. The capsule “The Citadelle” tells that night.",
+          "fr": "Le 15 août 1820, le roi est frappé d'apoplexie dans l'église de Limonade. Au début d'octobre, la garnison de Saint-Marc se soulève et appelle la République ; le 8, sa propre garde passe à l'insurrection au Haut-du-Cap, et Henry se tue d'un coup de pistolet à Sans-Souci. La capsule « La Citadelle » raconte cette nuit.",
+          "ht": "15 out 1820, wa a pran yon estwòk nan legliz Limonad. Nan kòmansman oktòb, ganizon Sen Mak leve e li rele Repiblik la; jou 8 la, pwòp gad li pase nan kan ensije yo nan Ho-di-Kap, e Anri tire tèt li Sansousi. Kapsil « Sitadèl la » rakonte nuit sa a."
+        },
+        {
+          "en": "Ten days later the generals who have taken Le Cap put to death the prince royal Victor Henry, sixteen, and the Baron de Vastey with other officers. Queen Marie-Louise and her daughters Améthyste and Athénaïre are spared.",
+          "fr": "Dix jours plus tard, les généraux maîtres du Cap font mettre à mort le prince royal Victor Henry, seize ans, et le baron de Vastey avec d'autres officiers. La reine Marie-Louise et ses filles Améthyste et Athénaïre sont épargnées.",
+          "ht": "Dis jou apre, jeneral ki pran Okap yo fè touye prens wayal Victor Henry, sèz an, ak bawon de Vastey ansanm ak lòt ofisye. Yo pa touye rèn Mari-Lwiz ak pitit fi l yo, Améthyste ak Athénaïre."
+        },
+        {
+          "en": "Boyer marches north without fighting a battle. On 26 October he enters the king's capital and gives it a new name: “This town becomes today Cap-Haïtien.”",
+          "fr": "Boyer marche vers le nord sans livrer bataille. Le 26 octobre, il entre dans la capitale du roi et lui donne un nouveau nom : « Cette ville devient aujourd'hui le Cap-Haïtien. »",
+          "ht": "Bwaye mache nan nò san l pa fè yon sèl batay. 26 oktòb, li antre nan kapital wa a e li ba li yon lòt non: « Jodi a vil sa a vin rele Okap Ayisyen. »"
+        },
+        {
+          "en": "With Goman beaten in February and the king dead in October, one government rules from Jérémie to Fort-Liberté for the first time since 1806. The queen leaves in August 1821 on a British ship; she dies at Pisa in 1851 without seeing Haiti again.",
+          "fr": "Goman vaincu en février et le roi mort en octobre, un seul gouvernement commande de Jérémie à Fort-Liberté pour la première fois depuis 1806. La reine part en août 1821 sur un navire britannique ; elle meurt à Pise en 1851 sans avoir revu Haïti.",
+          "ht": "Ak Goman ki pèdi an fevriye e wa a ki mouri an oktòb, yon sèl gouvènman ap kòmande depi Jeremi rive Fòlibète pou premye fwa depi 1806. Rèn nan pati an out 1821 sou yon bato britanik; li mouri Piz an 1851 san l pa janm wè Ayiti ankò."
+        }
+      ],
+      "hero": "boyer",
+      "archive": [
+        "cap-henry-ritter-1836",
+        "sanssouci-mackenzie-1830",
+        "prince-victor-henry-evans-1816"
+      ],
+      "src": [
+        "ardouin8",
+        "coidavid"
+      ]
+    },
+    {
+      "art": "ch6-19-the-whole-island-and-france",
+      "motif": "fleet",
+      "mood": "dusk",
+      "date": {
+        "en": "9 February 1822 – 31 July 1824",
+        "fr": "9 février 1822 – 31 juillet 1824",
+        "ht": "9 fevriye 1822 – 31 jiyè 1824"
+      },
+      "place": {
+        "en": "Santo Domingo and Paris",
+        "fr": "Santo Domingo et Paris",
+        "ht": "Santo Domingo ak Pari"
+      },
+      "title": {
+        "en": "The whole island, and France at the door",
+        "fr": "Toute l'île, et la France à la porte",
+        "ht": "Tout zile a, ak Lafrans devan pòt la"
+      },
+      "lines": [
+        {
+          "en": "On 9 February 1822 Boyer enters Santo Domingo by the Puerta del Conde. José Núñez de Cáceres offers him the keys; he answers: “I do not accept them, because I have not come here as a conqueror.” Slavery ends in the East. The capsule “One island, 1822–1844” tells the twenty-two years that follow.",
+          "fr": "Le 9 février 1822, Boyer entre à Santo Domingo par la Puerta del Conde. José Núñez de Cáceres lui présente les clés ; il répond : « je ne les accepte point, parce que je ne suis pas venu ici en conquérant ». L'esclavage prend fin dans l'Est. La capsule « Une seule île, 1822–1844 » raconte les vingt-deux années qui suivent.",
+          "ht": "9 fevriye 1822, Bwaye antre Santo Domingo pa Puerta del Conde. José Núñez de Cáceres lonje kle yo ba li; li reponn: « mwen p ap pran yo, paske mwen pa vin isit la kòm konkeran ». Esklavaj fini nan Lès. Kapsil « Yon sèl zile, 1822–1844 » rakonte venndezan ki vin apre yo."
+        },
+        {
+          "en": "One flag over the whole island, and still no recognition. France sends agents in secret: Aubert Dupetit-Thouars in 1821, with the idea of a French suzerainty; Liot, who lands at Jacmel on 24 January 1823.",
+          "fr": "Un seul drapeau sur toute l'île, et toujours aucune reconnaissance. La France envoie des agents en secret : Aubert Dupetit-Thouars en 1821, avec l'idée d'une suzeraineté française ; Liot, qui débarque à Jacmel le 24 janvier 1823.",
+          "ht": "Yon sèl drapo sou tout zile a, e toujou pa gen rekonesans. Lafrans voye ajan an kachèt: Aubert Dupetit-Thouars an 1821, ak lide yon sizerènte fransè; Liot, ki debake Jakmèl 24 janvye 1823."
+        },
+        {
+          "en": "In 1824 Boyer sends Senator Larose and the notary Rouanez to Paris. They offer an indemnity of 80 million francs, then 100 million, for a treaty of recognition. France will treat only for the “former French part” and means to keep the “external sovereignty”. The talks break off on 31 July.",
+          "fr": "En 1824, Boyer envoie à Paris le sénateur Larose et le notaire Rouanez. Ils offrent une indemnité de 80 millions de francs, puis de 100 millions, contre un traité de reconnaissance. La France ne veut traiter que pour l'« ancienne partie française » et entend garder la « souveraineté extérieure ». Les pourparlers sont rompus le 31 juillet.",
+          "ht": "An 1824, Bwaye voye senatè Larose ak notè Rouanez Pari. Yo ofri yon endamnite 80 milyon fran, apre sa 100 milyon, pou yon trete rekonesans. Lafrans vle trete sèlman pou « ansyen pati fransè a » e li vle kenbe « souvrènte deyò » a. Pale a kase 31 jiyè."
+        },
+        {
+          "en": "Twenty years after Gonaïves, Haiti has beaten every army sent against it, freed every person on its soil and united the island. It has no treaty with anyone. In Paris, the next move is being prepared without it.",
+          "fr": "Vingt ans après les Gonaïves, Haïti a battu toutes les armées envoyées contre elle, libéré toute personne sur son sol et réuni l'île. Elle n'a de traité avec personne. À Paris, le prochain coup se prépare sans elle.",
+          "ht": "Ven an apre Gonayiv, Ayiti bat tout lame yo voye kont li, li libere tout moun ki sou tè l e li reyini zile a. Li pa gen trete ak pèsonn. Pari, y ap prepare pwochen kou a san li."
+        }
+      ],
+      "more": [
+        {
+          "en": "Nobody can even say how many Haitians there are. The government's statement of 1824 gives 935,335 for the whole island; James Franklin calls it “a fabrication of government”, and the British consul Charles Mackenzie finds no two counts that agree.",
+          "fr": "Personne ne peut même dire combien il y a d'Haïtiens. L'état publié par le gouvernement en 1824 donne 935 335 habitants pour toute l'île ; James Franklin y voit « une fabrication du gouvernement », et le consul britannique Charles Mackenzie ne trouve pas deux comptes qui concordent.",
+          "ht": "Pèsonn pa ka di menm konbyen Ayisyen ki genyen. Kont gouvènman an pibliye an 1824 bay 935 335 moun pou tout zile a; James Franklin rele l « yon bagay gouvènman an fabrike », e konsil britanik Charles Mackenzie pa jwenn de kont ki dakò."
+        }
+      ],
+      "disputed": [
+        6,
+        8
+      ],
+      "hero": "boyer",
+      "archive": [
+        "boyer-port-au-prince-1825"
+      ],
+      "src": [
+        "ardouin9",
+        "ardouin8",
+        "mackenzie2",
+        "franklin"
+      ]
+    }
+  ]
+}

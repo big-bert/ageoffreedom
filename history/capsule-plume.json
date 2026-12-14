@@ -1,0 +1,720 @@
+{
+ "id": "plume",
+ "years": "1915–1934",
+ "from": 1915,
+ "to": 1934,
+ "icon": "quill",
+ "chapter": "8",
+ "title": {
+  "en": "The pen against the occupation",
+  "fr": "La plume contre l'occupation",
+  "ht": "Plim kont okipasyon an"
+ },
+ "teaser": {
+  "en": "Thirteen days after the Marines land, a lawyer founds a newspaper. For nineteen years Haitians and their allies answer the occupation in print: articles, memoirs to the Senate, a book on folklore, and the prison terms that went with them.",
+  "fr": "Treize jours après le débarquement des Marines, un avocat fonde un journal. Pendant dix-neuf ans, des Haïtiens et leurs alliés répondent à l'occupation par l'imprimé : articles, mémoires au Sénat, un livre sur le folklore, et les peines de prison qui vont avec.",
+  "ht": "Trèz jou apre Marin yo debake, yon avoka fonde yon jounal. Pandan diznèf an, Ayisyen ak alye yo reponn okipasyon an ak sa ki enprime: atik, memwa pou Sena a, yon liv sou fòlklò, ak tan prizon ki mache ak yo."
+ },
+ "heroes": [
+  "sylvain",
+  "jwjohnson",
+  "pricemars",
+  "roumain"
+ ],
+ "slides": [
+  {
+   "art": "plu-01-patrie",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "10 August 1915",
+    "fr": "10 août 1915",
+    "ht": "10 out 1915"
+   },
+   "place": {
+    "en": "19, rue du Port, Port-au-Prince",
+    "fr": "19, rue du Port, Port-au-Prince",
+    "ht": "19, ri di Pò, Pòtoprens"
+   },
+   "title": {
+    "en": "Thirteen days after the landing",
+    "fr": "Treize jours après le débarquement",
+    "ht": "Trèz jou apre debakman an"
+   },
+   "lines": [
+    {
+     "en": "On 10 August 1915, at eleven in the morning, twelve men meet at 19, rue du Port. The Marines landed thirteen days ago. The man who called the meeting is Georges Sylvain: lawyer, poet, former minister of Haiti in Paris.",
+     "fr": "Le 10 août 1915, à onze heures du matin, douze hommes se réunissent au 19, rue du Port. Les Marines ont débarqué il y a treize jours. Celui qui les a convoqués est Georges Sylvain : avocat, poète, ancien ministre d'Haïti à Paris.",
+     "ht": "10 out 1915, a onzè nan maten, douz mesye reyini nan 19, ri di Pò. Marin yo debake gen trèz jou. Moun ki rele reyinyon an se Georges Sylvain: avoka, powèt, ansyen minis Ayiti nan Pari."
+    },
+    {
+     "en": "“Pour la première fois depuis qu'il s'est constitué en État souverain, l'étranger occupe militairement son territoire,” he tells them. For the first time since it became a sovereign state, the foreigner occupies its territory.",
+     "fr": "« Pour la première fois depuis qu'il s'est constitué en État souverain, l'étranger occupe militairement son territoire », leur dit-il.",
+     "ht": "« Pour la première fois depuis qu'il s'est constitué en État souverain, l'étranger occupe militairement son territoire », li di yo. Se premye fwa, depi peyi a tounen yon Eta souvren, etranje okipe teritwa l ak lame."
+    },
+    {
+     "en": "He proposes neither a party nor a rising: “prendre en mains le drapeau national et l'arborer au-dessus des factions”, to take up the national flag and raise it above the factions. The meeting founds the Union Patriotique.",
+     "fr": "Il ne propose ni un parti ni un soulèvement : « prendre en mains le drapeau national et l'arborer au-dessus des factions ». La réunion fonde l'Union Patriotique.",
+     "ht": "Li pa pwopoze ni yon pati ni yon soulèvman: « prendre en mains le drapeau national et l'arborer au-dessus des factions », pran drapo nasyonal la nan men epi leve l pi wo pase tout klan. Reyinyon an fonde Union Patriotique."
+    },
+    {
+     "en": "Its weapon is a newspaper. The first number of La Patrie comes out on 21 August 1915, then twice a week. Abroad, Sylvain says, “on n'entend qu'un seul son de cloche, celui que donnent les journaux des États-Unis”: only one bell is heard, the one American newspapers ring.",
+     "fr": "Son arme est un journal. Le premier numéro de La Patrie paraît le 21 août 1915, puis deux fois par semaine. À l'étranger, dit Sylvain, « on n'entend qu'un seul son de cloche, celui que donnent les journaux des États-Unis ».",
+     "ht": "Zam li se yon jounal. Premye nimewo La Patrie parèt 21 out 1915, apre sa de fwa pa semèn. Aletranje, Sylvain di, « on n'entend qu'un seul son de cloche, celui que donnent les journaux des États-Unis »: se yon sèl klòch moun tande, sa jounal Etazini yo sonnen an."
+    }
+   ],
+   "more": [
+    {
+     "en": "The minutes name those present: Charles Bouchereau, Dr Carré, Victor Cauvin, F. Féquière, Dr S. Holly, Occide Jeanty, Edmond Laforest, Lys Latortue, L. C. Lhérisson, F. Porsenna, Joseph Sylvain and Georges Sylvain. Twenty had been invited; “douze, c'est de bon augure, lorsqu'on doit faire œuvre d'apôtres.” Dantès Bellegarde was among those who sent their agreement.",
+     "fr": "Le procès-verbal nomme les présents : Charles Bouchereau, le Dr Carré, Victor Cauvin, F. Féquière, le Dr S. Holly, Occide Jeanty, Edmond Laforest, Lys Latortue, L. C. Lhérisson, F. Porsenna, Joseph Sylvain et Georges Sylvain. Vingt avaient été conviés ; « douze, c'est de bon augure, lorsqu'on doit faire œuvre d'apôtres. » Dantès Bellegarde est de ceux qui envoient leur adhésion.",
+     "ht": "Pwosè-vèbal la nonmen moun ki te la: Charles Bouchereau, Dr Carré, Victor Cauvin, F. Féquière, Dr S. Holly, Occide Jeanty, Edmond Laforest, Lys Latortue, L. C. Lhérisson, F. Porsenna, Joseph Sylvain ak Georges Sylvain. Yo te envite ven moun; « douze, c'est de bon augure, lorsqu'on doit faire œuvre d'apôtres » (douz, se bon siy, lè se travay apot pou n fè). Dantès Bellegarde nan moun ki voye di yo dakò."
+    },
+    {
+     "en": "Sylvain (1866–1925) was already known for a book of 1901, Cric? Crac!: the fables of La Fontaine retold in Haitian Creole “by a mountain man”, one of the first literary books printed in the language.",
+     "fr": "Sylvain (1866-1925) est déjà connu pour un livre de 1901, Cric ? Crac ! : les fables de La Fontaine racontées en créole haïtien « par un montagnard », l'un des premiers livres littéraires imprimés dans cette langue.",
+     "ht": "Sylvain (1866-1925) te deja koni pou yon liv 1901, Cric? Crac!: fab La Fontaine yo « yon montaya » rakonte an kreyòl ayisyen, youn nan premye liv literè ki enprime nan lang sa a."
+    }
+   ],
+   "hero": "sylvain",
+   "archive": [
+    "sylvain-rol-1909"
+   ],
+   "credit": {
+    "en": "Image: Georges Sylvain at his desk, photograph of 1909 (public domain; Black Republic of Letters, York University).",
+    "fr": "Image : Georges Sylvain à son bureau, photographie de 1909 (domaine public ; Black Republic of Letters, York University).",
+    "ht": "Imaj: Georges Sylvain bò biwo l, foto 1909 (domèn piblik; Black Republic of Letters, York University)."
+   },
+   "src": [
+    "sylvain",
+    "robertshaw"
+   ]
+  },
+  {
+   "art": "plu-02-provost",
+   "motif": "cell",
+   "mood": "dusk",
+   "date": {
+    "en": "September 1915 – 1917",
+    "fr": "Septembre 1915 – 1917",
+    "ht": "Septanm 1915 – 1917"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "Before the provost marshal",
+    "fr": "Devant le prévôt",
+    "ht": "Devan prevo a"
+   },
+   "lines": [
+    {
+     "en": "On 3 September 1915 Admiral Caperton proclaims martial law. Within days Sylvain is summoned by Captain Williams of the Marines, who has a number of La Patrie on his desk and two of its news items to complain of.",
+     "fr": "Le 3 septembre 1915, l'amiral Caperton proclame la loi martiale. Quelques jours plus tard, Sylvain est convoqué par le capitaine Williams, des Marines, qui a sur son bureau un numéro de La Patrie et deux de ses nouvelles à lui reprocher.",
+     "ht": "3 septanm 1915, amiral Caperton pwoklame lwa masyal. Kèk jou apre, kapitèn Williams, nan Marin yo, konvoke Sylvain; li gen yon nimewo La Patrie sou biwo l ak de nouvèl ladan pou l repwoche l."
+    },
+    {
+     "en": "Sylvain asks by what right he is questioned. “En ma qualité de Prévôt-Maréchal, constitué en vertu des ordres de l'Amiral Caperton,” the captain answers: as provost marshal, by the admiral's orders.",
+     "fr": "Sylvain demande en quelle qualité on l'interroge. « En ma qualité de Prévôt-Maréchal, constitué en vertu des ordres de l'Amiral Caperton », répond le capitaine.",
+     "ht": "Sylvain mande nan ki kalite y ap poze l kesyon. « En ma qualité de Prévôt-Maréchal, constitué en vertu des ordres de l'Amiral Caperton », kapitèn nan reponn: kòm prevo-marechal, sou lòd amiral la."
+    },
+    {
+     "en": "He replies as a lawyer: “La Patrie a été fondée pour répandre la vérité”, founded to spread the truth at home and to inform foreign opinion; if it errs, it corrects. The paper does not last the year.",
+     "fr": "Il répond en avocat : « La Patrie a été fondée pour répandre la vérité », dans le pays et auprès de l'opinion étrangère ; si elle se trompe, elle rectifie. Le journal ne passe pas l'année.",
+     "ht": "Li reponn tankou avoka: « La Patrie a été fondée pour répandre la vérité », yo fonde l pou gaye laverite nan peyi a e pou enfòme opinyon etranje; si l twonpe l, l ap korije. Jounal la pa rive nan fen ane a."
+    },
+    {
+     "en": "In June 1917 the gendarmerie closes the National Assembly, which was about to vote a constitution of its own. The same day the editors of every newspaper are called in and handed a written order: print nothing about it.",
+     "fr": "En juin 1917, la gendarmerie ferme l'Assemblée nationale, qui allait voter sa propre constitution. Le même jour, les directeurs de tous les journaux sont convoqués et reçoivent un ordre écrit : ne rien publier là-dessus.",
+     "ht": "An jen 1917, jandamri a fèmen Asanble nasyonal la, ki ta pral vote pwòp konstitisyon pa l. Menm jou a, yo rele direktè tout jounal yo epi yo ba yo yon lòd ekri: pa pibliye anyen sou sa."
+    }
+   ],
+   "more": [
+    {
+     "en": "Sylvain wrote down the interview himself and printed it. The order of 1917 is described in the memoir the Union Patriotique carried to Washington in 1921: the editors “received a written order to publish nothing whatever concerning the dissolution of the chambers”. James Weldon Johnson found the same rule in force in 1920: no criticism of the occupation or of the government, “and the same order carried the injunction not to print the order”.",
+     "fr": "Sylvain a noté lui-même l'entretien et l'a publié. L'ordre de 1917 est décrit dans le mémoire que l'Union Patriotique porte à Washington en 1921 : les directeurs « reçurent l'ordre écrit de ne rien publier du tout sur la dissolution des Chambres ». James Weldon Johnson trouve la même règle en vigueur en 1920 : aucune critique de l'occupation ni du gouvernement, « et le même ordre portait l'injonction de ne pas publier l'ordre ».",
+     "ht": "Se Sylvain li menm ki ekri antretyen an e ki pibliye l. Lòd 1917 la dekri nan memwa Union Patriotique pote Washington an 1921: direktè yo « resevwa lòd ekri pou yo pa pibliye anyen ditou sou disolisyon Chanm yo ». James Weldon Johnson jwenn menm règ la an 1920: okenn kritik sou okipasyon an ni sou gouvènman an, « e menm lòd la te di pou yo pa pibliye lòd la »."
+    }
+   ],
+   "hero": "sylvain",
+   "disputed": [
+    2
+   ],
+   "src": [
+    "sylvain",
+    "hearings1",
+    "johnson"
+   ]
+  },
+  {
+   "art": "plu-03-johnson",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "Summer 1920",
+    "fr": "Été 1920",
+    "ht": "Ete 1920"
+   },
+   "place": {
+    "en": "Port-au-Prince and New York",
+    "fr": "Port-au-Prince et New York",
+    "ht": "Pòtoprens ak Nouyòk"
+   },
+   "title": {
+    "en": "“Self-Determining Haiti”",
+    "fr": "« Self-Determining Haiti »",
+    "ht": "« Self-Determining Haiti »"
+   },
+   "lines": [
+    {
+     "en": "For five years almost nothing printed in Haiti reaches readers in the United States. In 1920 the National Association for the Advancement of Colored People sends its secretary to see for himself: James Weldon Johnson, poet, lawyer and former American consul.",
+     "fr": "Pendant cinq ans, presque rien de ce qui s'imprime en Haïti n'atteint les lecteurs des États-Unis. En 1920, la National Association for the Advancement of Colored People envoie son secrétaire voir sur place : James Weldon Johnson, poète, avocat et ancien consul américain.",
+     "ht": "Pandan senk an, prèske anyen ki enprime ann Ayiti pa rive jwenn lektè Ozetazini. An 1920, National Association for the Advancement of Colored People voye sekretè l al gade ak je l: James Weldon Johnson, powèt, avoka ak ansyen konsil ameriken."
+    },
+    {
+     "en": "That summer The Nation of New York prints his four articles, “Self-Determining Haiti”. The first sentence asks “why some three thousand Haitian men, women, and children have been shot down by American rifles and machine guns”, and answers with a name: the National City Bank of New York.",
+     "fr": "Cet été-là, The Nation, de New York, publie ses quatre articles, « Self-Determining Haiti ». La première phrase demande « pourquoi quelque trois mille Haïtiens, hommes, femmes et enfants, ont été abattus par les fusils et les mitrailleuses américains », et répond par un nom : la National City Bank de New York.",
+     "ht": "Ete sa a, The Nation, nan Nouyòk, pibliye kat atik li yo, « Self-Determining Haiti ». Premye fraz la mande « poukisa anviwon twa mil Ayisyen, gason, fanm ak timoun, tonbe anba fizi ak mitrayèz ameriken », e li reponn ak yon non: National City Bank nan Nouyòk."
+    },
+    {
+     "en": "He describes the corvée, the dissolved Assembly, the censorship, the death of Charlemagne Péralte. The title turns President Wilson's word against him: self-determination is what he has just promised the small nations of Europe.",
+     "fr": "Il décrit la corvée, l'Assemblée dissoute, la censure, la mort de Charlemagne Péralte. Le titre retourne contre le président Wilson son propre mot : l'autodétermination, c'est ce qu'il vient de promettre aux petites nations d'Europe.",
+     "ht": "Li dekri kòve a, Asanble yo kraze a, sansi a, lanmò Chalmay Peral. Tit la vire pwòp mo prezidan Wilson an kont li: otodetèminasyon, se sa li fèk pwomèt ti nasyon Ewòp yo."
+    },
+    {
+     "en": "It is an election year. In October the commandant of the Marine Corps admits in a report that Haitians have been killed “indiscriminately”; the Navy has to open an inquiry. The occupation has become an American quarrel.",
+     "fr": "C'est une année d'élection. En octobre, le commandant du corps des Marines reconnaît dans un rapport que des Haïtiens ont été tués « sans discernement » ; la Marine doit ouvrir une enquête. L'occupation est devenue une querelle américaine.",
+     "ht": "Se yon ane eleksyon. An oktòb, kòmandan kò Marin yo rekonèt nan yon rapò yo te touye Ayisyen « san fè diferans »; Lamarin oblije louvri yon ankèt. Okipasyon an tounen yon kont ant Ameriken."
+    }
+   ],
+   "more": [
+    {
+     "en": "The pamphlet that reprints the articles says in its foreword, dated October 1920, that the report of General George Barnett, “just issued, strikingly confirms the facts set forth by The Nation”. Barnett told the senators the next year that he had written of “indiscriminate killing” and stood by the phrase. Johnson also helped Haitians abroad to organise: Millery Polyné credits him with a part in founding a branch of the Union Patriotique in the United States.",
+     "fr": "La brochure qui reprend les articles dit dans son avant-propos, daté d'octobre 1920, que le rapport du général George Barnett, « qui vient de paraître, confirme de façon frappante les faits exposés par The Nation ». Barnett déclare l'année suivante aux sénateurs qu'il avait parlé de « tueries sans discernement » et qu'il maintenait l'expression. Johnson aide aussi les Haïtiens de l'étranger à s'organiser : Millery Polyné lui attribue un rôle dans la fondation d'une section de l'Union Patriotique aux États-Unis.",
+     "ht": "Bwochi ki repibliye atik yo di nan avanpwopo l, ki gen dat oktòb 1920, rapò jeneral George Barnett la, « ki fèk parèt, konfime yon fason ki frape je tout fè The Nation te ekspoze ». Barnett di senatè yo lane apre li te pale de « touye san fè diferans » e li kenbe mo a. Johnson ede Ayisyen aletranje òganize tou: Millery Polyné ba li yon wòl nan fondasyon yon branch Union Patriotique Ozetazini."
+    }
+   ],
+   "hero": "jwjohnson",
+   "archive": [
+    "plu-self-determining-haiti-p5-1920",
+    "plu-self-determining-haiti-1920",
+    "plu-jwjohnson-1932"
+   ],
+   "disputed": [
+    3
+   ],
+   "credit": {
+    "en": "Image: the first page of “Self-Determining Haiti”, pamphlet of The Nation, 1920 (public domain; University of California, via Internet Archive).",
+    "fr": "Image : la première page de « Self-Determining Haiti », brochure de The Nation, 1920 (domaine public ; University of California, via Internet Archive).",
+    "ht": "Imaj: premye paj « Self-Determining Haiti », bwochi The Nation, 1920 (domèn piblik; University of California, atravè Internet Archive)."
+   },
+   "src": [
+    "johnson",
+    "hearings1",
+    "polyne"
+   ]
+  },
+  {
+   "art": "plu-04-union",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "22 November 1920 – 9 May 1921",
+    "fr": "22 novembre 1920 – 9 mai 1921",
+    "ht": "22 novanm 1920 – 9 me 1921"
+   },
+   "place": {
+    "en": "Port-au-Prince and Washington",
+    "fr": "Port-au-Prince et Washington",
+    "ht": "Pòtoprens ak Washington"
+   },
+   "title": {
+    "en": "The Union Patriotique goes to Washington",
+    "fr": "L'Union Patriotique va à Washington",
+    "ht": "Union Patriotique al Washington"
+   },
+   "lines": [
+    {
+     "en": "On 22 November 1920 the Union Patriotique is founded anew at Port-au-Prince, by a resolution that ends “Vive Haïti !”. Its signatories pledge to work “in close union and in peace” until Haitians “resume control over their destiny”.",
+     "fr": "Le 22 novembre 1920, l'Union Patriotique est refondée à Port-au-Prince par une résolution qui s'achève sur « Vive Haïti ! ». Ses signataires s'engagent à travailler « en étroite union et dans la paix » jusqu'à ce que les Haïtiens « reprennent la maîtrise de leur destin ».",
+     "ht": "22 novanm 1920, yo refonde Union Patriotique nan Pòtoprens ak yon rezolisyon ki fini sou « Vive Haïti ! ». Siyatè yo pran angajman pou yo travay « byen ini e nan lapè » jiskaske Ayisyen « reprann kontwòl desten yo »."
+    },
+    {
+     "en": "Among the names: Georges Sylvain, the historian Pauléus Sannon, the former senator Sténio Vincent, the diplomat Perceval Thoby, the physician Jean Price-Mars. A central committee of fifty-five sits in the capital; the Union will count forty-one committees across the country.",
+     "fr": "Parmi les noms : Georges Sylvain, l'historien Pauléus Sannon, l'ancien sénateur Sténio Vincent, le diplomate Perceval Thoby, le médecin Jean Price-Mars. Un comité central de cinquante-cinq membres siège dans la capitale ; l'Union comptera quarante et un comités à travers le pays.",
+     "ht": "Pami non yo: Georges Sylvain, istoryen Pauléus Sannon, ansyen senatè Stenio Vensan, diplomat Perceval Thoby, doktè Jean Price-Mars. Yon komite santral senkannsenk manm chita nan kapital la; Union an pral konte karanteyen komite nan tout peyi a."
+    },
+    {
+     "en": "Sannon, Vincent and Thoby sail for the United States with a memoir. On 9 May 1921 it is laid before the State Department and the Senate's Foreign Relations Committee, and The Nation prints it.",
+     "fr": "Sannon, Vincent et Thoby s'embarquent pour les États-Unis avec un mémoire. Le 9 mai 1921, il est remis au département d'État et à la commission des Affaires étrangères du Sénat, et The Nation le publie.",
+     "ht": "Sannon, Vensan ak Thoby anbake pou Etazini ak yon memwa. 9 me 1921, yo remèt li bay Depatman Deta ak komisyon Afè etranjè Sena a, e The Nation pibliye l."
+    },
+    {
+     "en": "It tells how the treaty of 1915 was imposed and the legislature shut by armed officers, and it lists twenty-five cases of “atrocities”, each with names and dates. It asks for the end of martial law and the withdrawal of the troops.",
+     "fr": "Il raconte comment le traité de 1915 a été imposé et le Parlement fermé par des officiers en armes, et il dresse la liste de vingt-cinq cas d'« atrocités », chacun avec des noms et des dates. Il demande la fin de la loi martiale et le retrait des troupes.",
+     "ht": "Li rakonte kijan yo te enpoze trete 1915 la e kijan ofisye ak zam te fèmen Palman an, e li bay lis vennsenk ka « atwosite », chak ak non ak dat. Li mande fen lwa masyal la ak retrè twoup yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The resolution gives the Union a bureau of fifteen members to deal with “other local organizations, as well as foreigners who concern themselves with Haiti”. The figure of forty-one committees comes from the editors of Sylvain's papers, who call the Union “une organisation telle qu'il n'en avait jamais existé chez nous auparavant”.",
+     "fr": "La résolution donne à l'Union un bureau de quinze membres pour traiter avec « les autres organisations locales, ainsi que les étrangers qui s'intéressent à Haïti ». Le chiffre de quarante et un comités vient des éditeurs des papiers de Sylvain, qui appellent l'Union « une organisation telle qu'il n'en avait jamais existé chez nous auparavant ».",
+     "ht": "Rezolisyon an bay Union an yon biwo kenz manm pou l trete ak « lòt òganizasyon lokal yo, ansanm ak etranje ki enterese nan Ayiti ». Chif karanteyen komite a soti nan moun ki pibliye papye Sylvain yo, ki rele Union an « une organisation telle qu'il n'en avait jamais existé chez nous auparavant » (yon òganizasyon jan nou pa t janm genyen anvan)."
+    },
+    {
+     "en": "The committee's lawyer summarised the memoir for the senators: it attacks “the motive of the intervention, the manner of the intervention, the imposition of a treaty upon Haiti… the suppression of the Haitian legislature by armed American officers, the régime of martial law and censorship”.",
+     "fr": "L'avocat de la commission résume le mémoire pour les sénateurs : il met en cause « le motif de l'intervention, la manière de l'intervention, l'imposition d'un traité à Haïti… la suppression du Parlement haïtien par des officiers américains en armes, le régime de loi martiale et de censure ».",
+     "ht": "Avoka komisyon an rezime memwa a pou senatè yo: li atake « motif entèvansyon an, fason entèvansyon an fèt, trete yo enpoze sou Ayiti a… Palman ayisyen ofisye ameriken ak zam fèmen an, rejim lwa masyal ak sansi a »."
+    }
+   ],
+   "hero": "sylvain",
+   "disputed": [
+    1
+   ],
+   "src": [
+    "resolution",
+    "sylvain",
+    "hearings1"
+   ]
+  },
+  {
+   "art": "plu-05-inquiry",
+   "motif": "bank",
+   "mood": "day",
+   "date": {
+    "en": "5 August 1921 – 1922",
+    "fr": "5 août 1921 – 1922",
+    "ht": "5 out 1921 – 1922"
+   },
+   "place": {
+    "en": "Washington and Port-au-Prince",
+    "fr": "Washington et Port-au-Prince",
+    "ht": "Washington ak Pòtoprens"
+   },
+   "title": {
+    "en": "The Senate listens",
+    "fr": "Le Sénat écoute",
+    "ht": "Sena a koute"
+   },
+   "lines": [
+    {
+     "en": "The Senate names a committee of inquiry under Medill McCormick. It opens on 5 August 1921, and its first witness is a Haitian: Sténio Vincent, for the Union Patriotique. An American lawyer, Ernest Angell, represents the Union and the NAACP at every sitting.",
+     "fr": "Le Sénat nomme une commission d'enquête présidée par Medill McCormick. Elle s'ouvre le 5 août 1921, et son premier témoin est un Haïtien : Sténio Vincent, pour l'Union Patriotique. Un avocat américain, Ernest Angell, représente l'Union et la NAACP à chaque séance.",
+     "ht": "Sena a nonmen yon komisyon ankèt, ak Medill McCormick alatèt. Li louvri 5 out 1921, e premye temwen l se yon Ayisyen: Stenio Vensan, pou Union Patriotique. Yon avoka ameriken, Ernest Angell, reprezante Union an ak NAACP nan chak seyans."
+    },
+    {
+     "en": "While the senators hear witnesses, martial law goes on. On 9 October 1921 the Union writes to them that two editors of the Courrier Haïtien, Joseph Lanoue and Joseph Jolibois fils, have been at hard labour for nearly six months “pour délit d'opinion”.",
+     "fr": "Pendant que les sénateurs entendent les témoins, la loi martiale continue. Le 9 octobre 1921, l'Union leur écrit que deux directeurs du Courrier Haïtien, Joseph Lanoue et Joseph Jolibois fils, subissent depuis près de six mois les travaux forcés « pour délit d'opinion ».",
+     "ht": "Pandan senatè yo ap koute temwen, lwa masyal la ap kontinye. 9 oktòb 1921, Union an ekri yo pou di de direktè Courrier Haïtien, Joseph Lanoue ak Joseph Jolibois fils, nan travo fòse depi prèske sis mwa « pour délit d'opinion » (pou opinyon yo)."
+    },
+    {
+     "en": "The paper's manager, Eugène Vieux, a man of sixty-seven, has just been arrested in his turn and brought before “le Tribunal militaire de l'Occupation” with the author of an article: Étienne Mathon, a former minister of justice.",
+     "fr": "L'administrateur du journal, Eugène Vieux, un vieillard de soixante-sept ans, vient d'être arrêté à son tour et traduit devant « le Tribunal militaire de l'Occupation » avec l'auteur d'un article : Étienne Mathon, ancien ministre de la Justice.",
+     "ht": "Administratè jounal la, Eugène Vieux, yon granmoun swasannsèt an, fèk arete tou, e yo mennen l devan « le Tribunal militaire de l'Occupation » (tribinal militè Okipasyon an) ak otè yon atik: Étienne Mathon, ansyen minis Lajistis."
+    },
+    {
+     "en": "The committee prints more than 1,800 pages of testimony. Its report of 1922 regrets the corvée and the deaths, and concludes that the Marines must stay. The peasants, it writes, “do not now wish for the withdrawal of the marines”.",
+     "fr": "La commission imprime plus de 1 800 pages de témoignages. Son rapport de 1922 regrette la corvée et les morts, et conclut que les Marines doivent rester. Les paysans, écrit-elle, « ne souhaitent pas à présent le retrait des Marines ».",
+     "ht": "Komisyon an enprime plis pase 1 800 paj temwayaj. Rapò 1922 li a regrèt kòve a ak mò yo, e li konkli Marin yo dwe rete. Peyizan yo, li ekri, « pa swete kounye a pou Marin yo retire kò yo »."
+    }
+   ],
+   "more": [
+    {
+     "en": "The Union's letter adds that the two men's “seul crime” is to be “des militants de notre cause nationale”. The committee, for its part, explained that much of what it heard in Haiti in favour of the occupation was said in confidence, because any Haitian who spoke well of it “would at once be marked for punishment” by “the then organized opposition”.",
+     "fr": "La lettre de l'Union ajoute que le « seul crime » des deux hommes est d'être « des militants de notre cause nationale ». La commission, de son côté, explique qu'une grande partie de ce qu'elle a entendu en Haïti en faveur de l'occupation lui a été dit en confidence, parce que tout Haïtien qui en dirait du bien « serait aussitôt désigné pour le châtiment » par « l'opposition alors organisée ».",
+     "ht": "Lèt Union an ajoute « seul crime » de mesye yo (sèl krim yo) se paske yo se « des militants de notre cause nationale » (militan kòz nasyonal nou an). Komisyon an, bò kote pa l, esplike anpil nan sa li tande ann Ayiti an favè okipasyon an, se an konfidans yo te di l, paske nenpòt Ayisyen ki ta pale byen de li « t ap make touswit pou pinisyon » anba men « opozisyon ki te òganize lè sa a »."
+    },
+    {
+     "en": "The inquiry changed the form of the occupation, not the fact. In 1922 the Marine general John Russell became American High Commissioner, and Louis Borno president. The hearings remain the largest printed record of the first seven years, and most of what historians know of the Caco war is in them.",
+     "fr": "L'enquête change la forme de l'occupation, non le fait. En 1922, le général des Marines John Russell devient haut-commissaire américain, et Louis Borno président. Les auditions restent le plus gros recueil imprimé sur les sept premières années, et l'essentiel de ce que les historiens savent de la guerre des Cacos s'y trouve.",
+     "ht": "Ankèt la chanje fòm okipasyon an, li pa chanje reyalite a. An 1922, jeneral Marin John Russell vin wo komisè ameriken, e Louis Borno prezidan. Odisyon yo rete pi gwo dosye enprime sou sèt premye ane yo, e pifò sa istoryen konnen sou lagè Kako yo ladan yo."
+    }
+   ],
+   "archive": [
+    "plu-senate-inquiry-1921"
+   ],
+   "disputed": [
+    1,
+    2
+   ],
+   "credit": {
+    "en": "Image: title page of the Senate hearings, part 1, 5 August 1921 (US Government Printing Office; public domain).",
+    "fr": "Image : page de titre des auditions du Sénat, 1re partie, 5 août 1921 (US Government Printing Office ; domaine public).",
+    "ht": "Imaj: paj tit odisyon Sena a, premye pati, 5 out 1921 (US Government Printing Office; domèn piblik)."
+   },
+   "src": [
+    "hearings1",
+    "report"
+   ]
+  },
+  {
+   "art": "plu-06-funeral",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "2–4 August 1925",
+    "fr": "2-4 août 1925",
+    "ht": "2-4 out 1925"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "“Mort au service de la Patrie”",
+    "fr": "« Mort au service de la Patrie »",
+    "ht": "« Mort au service de la Patrie »"
+   },
+   "lines": [
+    {
+     "en": "Georges Sylvain dies on 2 August 1925, ten years almost to the day after the meeting in the rue du Port. The shops of Port-au-Prince close for the funeral; a national subscription pays for it.",
+     "fr": "Georges Sylvain meurt le 2 août 1925, dix ans presque jour pour jour après la réunion de la rue du Port. Les magasins de Port-au-Prince ferment pour les funérailles ; une souscription nationale en paie les frais.",
+     "ht": "Georges Sylvain mouri 2 out 1925, dizan prèske jou pou jou apre reyinyon ri di Pò a. Magazen Pòtoprens fèmen pou fineray la; se yon souskripsyon nasyonal ki peye l."
+    },
+    {
+     "en": "On 4 August delegations come from nearly every town. “La masse paysanne au Marché se mit à genoux quand passa le cercueil”: at the market the country people kneel as the coffin passes. Gendarmes on duty along the route line up and salute.",
+     "fr": "Le 4 août, des délégations viennent de presque toutes les villes. « La masse paysanne au Marché se mit à genoux quand passa le cercueil. » Des gendarmes en service sur le parcours s'alignent et saluent.",
+     "ht": "4 out, delegasyon soti nan prèske tout vil. « La masse paysanne au Marché se mit à genoux quand passa le cercueil »: nan mache a, moun andeyò yo mete ajenou lè sèkèy la ap pase. Jandam ki an sèvis sou wout la fè liy epi yo salye."
+    },
+    {
+     "en": "The procession carries 101 wreaths. The workers' associations choose their humblest members to bear theirs; the Bel-Air quarter's reads “mort au service de la Patrie”, dead in the service of the country.",
+     "fr": "Le cortège compte 101 couronnes et bouquets. Les associations ouvrières choisissent leurs membres les plus humbles pour porter les leurs ; celle du quartier du Bel-Air porte : « mort au service de la Patrie ».",
+     "ht": "Kòtèj la gen 101 kouwòn ak bouke. Asosyasyon ouvriye yo chwazi manm ki pi piti nan mitan yo pou pote pa yo; kouwòn katye Bèlè a ekri: « mort au service de la Patrie », li mouri nan sèvis Patri a."
+    },
+    {
+     "en": "The next year six Americans sent by the Women's International League for Peace and Freedom come to study the country. Their report, edited by the economist Emily Greene Balch, announces its conclusion on the title page: they “favor the restoration of the independence of the Negro Republic”.",
+     "fr": "L'année suivante, six Américains envoyés par la Ligue internationale des femmes pour la paix et la liberté viennent étudier le pays. Leur rapport, dirigé par l'économiste Emily Greene Balch, annonce sa conclusion dès la page de titre : ils sont « favorables au rétablissement de l'indépendance de la République noire ».",
+     "ht": "Lane apre a, sis Ameriken Lig entènasyonal fanm pou lapè ak libète voye vin etidye peyi a. Rapò yo a, ekonomis Emily Greene Balch dirije, anonse konklizyon l depi sou paj tit la: yo « an favè pou yo retabli endepandans Repiblik nwa a »."
+    }
+   ],
+   "more": [
+    {
+     "en": "The account of the funeral is from Le Nouvelliste and the Courrier Haïtien of August 1925, reprinted with Sylvain's papers: “les plus imposantes qu'Haïti ait jamais vues”. American newspapers, the same pages note, saluted “l'adversaire du régime américain en Haïti”.",
+     "fr": "Le récit des funérailles vient du Nouvelliste et du Courrier Haïtien d'août 1925, repris avec les papiers de Sylvain : « les plus imposantes qu'Haïti ait jamais vues ». Les journaux américains, notent les mêmes pages, ont salué « l'adversaire du régime américain en Haïti ».",
+     "ht": "Istwa fineray la soti nan Le Nouvelliste ak Courrier Haïtien out 1925, yo repibliye ak papye Sylvain yo: « les plus imposantes qu'Haïti ait jamais vues » (pi gwo Ayiti janm wè). Jounal ameriken yo, menm paj yo note, te salye « l'adversaire du régime américain en Haïti » (advèsè rejim ameriken an ann Ayiti)."
+    },
+    {
+     "en": "Occupied Haiti was published in New York in 1927. Balch, who would receive the Nobel Peace Prize in 1946, edited it. We cite the book by its title and have not quoted its chapters.",
+     "fr": "Occupied Haiti paraît à New York en 1927. Balch, qui recevra le prix Nobel de la paix en 1946, en dirige la rédaction. Nous citons le livre par son titre et n'en avons pas cité les chapitres.",
+     "ht": "Occupied Haiti parèt nan Nouyòk an 1927. Balch, ki pral resevwa pri Nobèl lapè an 1946, se li ki dirije redaksyon an. Nou site liv la pa tit li; nou pa site chapit li yo."
+    }
+   ],
+   "hero": "sylvain",
+   "archive": [
+    "plu-balch"
+   ],
+   "src": [
+    "sylvain",
+    "balch",
+    "polyne"
+   ]
+  },
+  {
+   "art": "plu-07-oncle",
+   "motif": "dawn",
+   "mood": "day",
+   "date": {
+    "en": "1927–1928",
+    "fr": "1927–1928",
+    "ht": "1927–1928"
+   },
+   "place": {
+    "en": "Port-au-Prince and Pétionville",
+    "fr": "Port-au-Prince et Pétionville",
+    "ht": "Pòtoprens ak Petyonvil"
+   },
+   "title": {
+    "en": "“Ainsi parla l'oncle”",
+    "fr": "« Ainsi parla l'oncle »",
+    "ht": "« Ainsi parla l'oncle »"
+   },
+   "lines": [
+    {
+     "en": "In 1927 a few very young poets bring out La Revue indigène, “Les Arts et la Vie”: Émile Roumer, Jacques Roumain, Carl Brouard, Philippe Thoby-Marcelin, Normil Sylvain. Six numbers in six months, into 1928. They write of Haitian streets and hills, sometimes in Creole.",
+     "fr": "En 1927, quelques très jeunes poètes lancent La Revue indigène, « Les Arts et la Vie » : Émile Roumer, Jacques Roumain, Carl Brouard, Philippe Thoby-Marcelin, Normil Sylvain. Six numéros en six mois, jusqu'en 1928. Ils écrivent les rues et les mornes d'Haïti, parfois en créole.",
+     "ht": "An 1927, kèk powèt ki jenn anpil lanse La Revue indigène, « Les Arts et la Vie »: Émile Roumer, Jacques Roumain, Carl Brouard, Philippe Thoby-Marcelin, Normil Sylvain. Sis nimewo nan sis mwa, rive nan 1928. Yo ekri sou lari ak mòn Ayiti, pafwa an kreyòl."
+    },
+    {
+     "en": "On 15 December 1927, at Pétionville, Dr Jean Price-Mars signs the preface of a book of lectures on Haitian folklore: Ainsi parla l'oncle. He had put his name to the Union Patriotique's resolution of 1920.",
+     "fr": "Le 15 décembre 1927, à Pétionville, le docteur Jean Price-Mars signe la préface d'un recueil de conférences sur le folklore haïtien : Ainsi parla l'oncle. Il avait mis son nom au bas de la résolution de l'Union Patriotique en 1920.",
+     "ht": "15 desanm 1927, nan Petyonvil, doktè Jean Price-Mars siyen prefas yon liv konferans sou fòlklò ayisyen: Ainsi parla l'oncle. Li te mete non l anba rezolisyon Union Patriotique 1920 an."
+    },
+    {
+     "en": "His charge is against his own class. It suffers from “un bovarysme collectif”: the faculty of conceiving oneself other than one is. “Au fur et à mesure que nous nous efforcions de nous croire des Français « colorés », nous désapprenions à être des Haïtiens tout court.”",
+     "fr": "Son réquisitoire vise sa propre classe. Elle souffre d'« un bovarysme collectif » : la faculté de se concevoir autre qu'on n'est. « Au fur et à mesure que nous nous efforcions de nous croire des Français « colorés », nous désapprenions à être des Haïtiens tout court. »",
+     "ht": "Se pwòp klas li l ap akize. Li soufri « un bovarysme collectif »: kapasite pou yon moun wè tèt li lòt jan pase jan l ye. « Au fur et à mesure que nous nous efforcions de nous croire des Français « colorés », nous désapprenions à être des Haïtiens tout court »: tank nou t ap fòse tèt nou kwè nou se Fransè « koulè », nou t ap bliye kijan pou n Ayisyen tou senpleman."
+    },
+    {
+     "en": "So he studies what that class despised: the tales, the songs, the Creole language, Vodou treated as a religion, the African past. A people that copies, he warns, hands “le plus sûr prétexte” to nations “impatientes d'extension territoriale”.",
+     "fr": "Il étudie donc ce que cette classe méprisait : les contes, les chansons, la langue créole, le vodou traité comme une religion, le passé africain. Un peuple qui copie, prévient-il, fournit « le plus sûr prétexte » aux nations « impatientes d'extension territoriale ».",
+     "ht": "Kidonk li etidye sa klas sa a te meprize: kont yo, chante yo, lang kreyòl la, vodou li trete kòm yon relijyon, pase afriken an. Yon pèp k ap kopye, li avèti, bay « le plus sûr prétexte » (pi bon pretèks la) bay nasyon « impatientes d'extension territoriale », ki prese pou yo pran tè lòt moun."
+    }
+   ],
+   "more": [
+    {
+     "en": "The preface names the occupation only once, and sideways: Haitians live “au moment où les impérialismes de tous ordres camouflent leurs convoitises sous des dehors de philanthropie”. The book is published in 1928. J. Michael Dash notes that the Revue indigène was “mostly apolitical” and that its makers also founded a more political sheet, La Trouée, the same year.",
+     "fr": "La préface ne nomme l'occupation qu'une fois, et de biais : les Haïtiens vivent « au moment où les impérialismes de tous ordres camouflent leurs convoitises sous des dehors de philanthropie ». Le livre paraît en 1928. J. Michael Dash note que la Revue indigène est « pour l'essentiel apolitique » et que ses auteurs fondent aussi, la même année, une feuille plus politique, La Trouée.",
+     "ht": "Prefas la nonmen okipasyon an yon sèl fwa, e sou kote: Ayisyen ap viv « au moment où les impérialismes de tous ordres camouflent leurs convoitises sous des dehors de philanthropie » (nan moman tout kalite enperyalis ap kache anvi yo anba mask charite). Liv la parèt an 1928. J. Michael Dash note Revue indigène nan te « sitou apolitik » e moun ki te fè l yo te fonde tou, menm ane a, yon fèy ki pi politik, La Trouée."
+    },
+    {
+     "en": "One of the review's poets bears a name the reader already knows: Normil Sylvain. The word indigène, which the occupiers used for “native”, was taken back as a title.",
+     "fr": "L'un des poètes de la revue porte un nom que le lecteur connaît déjà : Normil Sylvain. Le mot « indigène », que les occupants employaient pour dire native, est repris comme un titre.",
+     "ht": "Youn nan powèt revi a pote yon non lektè a deja konnen: Normil Sylvain. Mo « indigène » la, okipan yo te konn sèvi pou di native, yo reprann li kòm yon tit."
+    }
+   ],
+   "hero": "pricemars",
+   "disputed": [
+    1
+   ],
+   "src": [
+    "oncle",
+    "dash",
+    "resolution"
+   ]
+  },
+  {
+   "art": "plu-08-prison",
+   "motif": "cell",
+   "mood": "night",
+   "date": {
+    "en": "1928–1929",
+    "fr": "1928–1929",
+    "ht": "1928–1929"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "The young men in prison",
+    "fr": "Les jeunes gens en prison",
+    "ht": "Jenn gason yo nan prizon"
+   },
+   "lines": [
+    {
+     "en": "Jacques Roumain is twenty when he comes home from his schooling in Europe in 1927. He is the grandson of a president, Tancrède Auguste. He writes for the Revue indigène, then for a fighting paper, Le Petit Impartial, with Georges Petit.",
+     "fr": "Jacques Roumain a vingt ans quand il rentre de ses études en Europe, en 1927. Il est le petit-fils d'un président, Tancrède Auguste. Il écrit dans la Revue indigène, puis dans un journal de combat, Le Petit Impartial, avec Georges Petit.",
+     "ht": "Jacques Roumain gen ven an lè li tounen sot lekòl ann Ewòp, an 1927. Li se pitit pitit yon prezidan, Tancrède Auguste. Li ekri nan Revue indigène, apre sa nan yon jounal konba, Le Petit Impartial, ak Georges Petit."
+    },
+    {
+     "en": "The two of them bring together young Haitians of different classes against the occupation. After an article in Le Petit Impartial that attacks the French clergy, Roumain and Petit are arrested and held for seven months.",
+     "fr": "À eux deux, ils rassemblent contre l'occupation des jeunes Haïtiens de classes différentes. Après un article du Petit Impartial qui s'en prend au clergé français, Roumain et Petit sont arrêtés et détenus sept mois.",
+     "ht": "Yo de a rasanble kont okipasyon an jenn Ayisyen ki soti nan klas diferan. Apre yon atik nan Le Petit Impartial ki atake klèje fransè a, yo arete Roumain ak Petit epi yo kenbe yo sèt mwa."
+    },
+    {
+     "en": "He will know prison again. Under President Borno there has been no elected legislature since 1917, and prison is the government's answer to its newspapers.",
+     "fr": "Il connaîtra de nouveau la prison. Sous le président Borno, il n'y a plus de Parlement élu depuis 1917, et la prison est la réponse du gouvernement à ses journaux.",
+     "ht": "Li pral konn prizon ankò. Anba prezidan Borno, pa gen Palman eli depi 1917, e prizon se repons gouvènman an bay jounal li yo."
+    },
+    {
+     "en": "The generation of 1915 petitioned in the language of law. This one is younger, angrier and less patient, and it has learned from Price-Mars where to look for the country. Fifteen years on, Roumain will write Gouverneurs de la rosée.",
+     "fr": "La génération de 1915 pétitionnait dans la langue du droit. Celle-ci est plus jeune, plus en colère, moins patiente, et elle a appris de Price-Mars où chercher le pays. Quinze ans plus tard, Roumain écrira Gouverneurs de la rosée.",
+     "ht": "Jenerasyon 1915 la te konn fè petisyon nan lang lalwa. Sa a pi jenn, pi fache, li gen mwens pasyans, e li aprann nan men Price-Mars ki kote pou l chèche peyi a. Kenz an apre, Roumain pral ekri Gouverneurs de la rosée."
+    }
+   ],
+   "more": [
+    {
+     "en": "The arrest and its seven months are from the Gale encyclopedia entry on Roumain, which gives no day. Other accounts date it to December 1928 and add a League of Patriotic Haitian Youth founded that year and a second arrest in the autumn of 1929; we could not check them against a source we had opened and leave them out. Roumain was imprisoned again in 1932.",
+     "fr": "L'arrestation et ses sept mois viennent de la notice de l'encyclopédie Gale sur Roumain, qui ne donne pas de jour. D'autres récits la datent de décembre 1928 et ajoutent une Ligue de la jeunesse patriote haïtienne fondée cette année-là et une seconde arrestation à l'automne 1929 ; nous n'avons pas pu les vérifier sur une source que nous avions ouverte, et nous les laissons de côté. Roumain est de nouveau emprisonné en 1932.",
+     "ht": "Arestasyon an ak sèt mwa yo soti nan atik ansiklopedi Gale sou Roumain, ki pa bay jou a. Lòt istwa mete l an desanm 1928 e yo ajoute yon Ligue de la jeunesse patriote haïtienne ki fonde ane sa a ak yon dezyèm arestasyon nan otòn 1929; nou pa t ka verifye yo sou yon sous nou te louvri, kidonk nou kite yo sou kote. Yo mete Roumain nan prizon ankò an 1932."
+    }
+   ],
+   "hero": "roumain",
+   "archive": [
+    "plu-roumain-1942"
+   ],
+   "disputed": [
+    2
+   ],
+   "src": [
+    "roumain",
+    "dash",
+    "hearings1"
+   ]
+  },
+  {
+   "art": "plu-09-damien",
+   "motif": "march",
+   "mood": "dawn",
+   "date": {
+    "en": "31 October 1929 – 21 August 1934",
+    "fr": "31 octobre 1929 – 21 août 1934",
+    "ht": "31 oktòb 1929 – 21 out 1934"
+   },
+   "place": {
+    "en": "Damien, near Port-au-Prince",
+    "fr": "Damien, près de Port-au-Prince",
+    "ht": "Damyen, toupre Pòtoprens"
+   },
+   "title": {
+    "en": "The students walk out",
+    "fr": "Les étudiants s'en vont",
+    "ht": "Etidyan yo leve ale"
+   },
+   "lines": [
+    {
+     "en": "On Thursday 31 October 1929 a delegation of students at the school of agriculture at Damien goes to George Freeman, the American who directs the Service Technique, to protest a cut in their scholarships. He hears them through an interpreter, from his armchair, and shows them out.",
+     "fr": "Le jeudi 31 octobre 1929, une délégation d'étudiants de l'école d'agriculture de Damien va trouver George Freeman, l'Américain qui dirige le Service technique, pour protester contre la réduction de leurs bourses. Il les écoute par interprète, de son fauteuil, et les congédie.",
+     "ht": "Jedi 31 oktòb 1929, yon delegasyon etidyan lekòl agrikilti Damyen al kote George Freeman, Ameriken ki dirije Service Technique la, pou pwoteste paske yo koupe nan bous yo. Li koute yo ak yon entèprèt, chita nan fotèy li, epi li mete yo deyò."
+    },
+    {
+     "en": "They refuse the buses and walk the eight kilometres back to Port-au-Prince. It is ten years to the day since the night Charlemagne Péralte was killed.",
+     "fr": "Ils refusent les autobus et rentrent à pied à Port-au-Prince, à huit kilomètres. Il y a dix ans jour pour jour que Charlemagne Péralte a été tué.",
+     "ht": "Yo refize otobis yo epi yo tounen Pòtoprens a pye, uit kilomèt. Sa fè dizan jou pou jou depi nuit yo te touye Chalmay Peral la."
+    },
+    {
+     "en": "Within a week the other schools of the capital are on strike, then the customs employees. On 6 December Marines fire on a crowd of peasants at Marchaterre, near Les Cayes. President Hoover sends a commission; it recommends elections and withdrawal.",
+     "fr": "En une semaine, les autres écoles de la capitale sont en grève, puis les employés des douanes. Le 6 décembre, des Marines tirent sur une foule de paysans à Marchaterre, près des Cayes. Le président Hoover envoie une commission ; elle recommande des élections et le retrait.",
+     "ht": "Nan yon semèn, lòt lekòl kapital la an grèv, apre sa anplwaye ladwann yo. 6 desanm, Marin tire sou yon foul peyizan nan Machatè, toupre Okay. Prezidan Hoover voye yon komisyon; li rekòmande eleksyon ak retrè."
+    },
+    {
+     "en": "In 1930 Haitians vote for a legislature for the first time since 1917, and it elects as president Sténio Vincent, the Union Patriotique's witness of 1921. On 21 August 1934 the last Marines leave. Georges Sylvain's editors would write of the weapon his generation chose, “la parole imprimée et la parole écrite”, that it proved “pleinement efficace”.",
+     "fr": "En 1930, les Haïtiens élisent un Parlement pour la première fois depuis 1917, et celui-ci porte à la présidence Sténio Vincent, le témoin de l'Union Patriotique en 1921. Le 21 août 1934, les derniers Marines s'en vont. Les éditeurs de Georges Sylvain écriront de l'arme choisie par sa génération, « la parole imprimée et la parole écrite », qu'elle s'est révélée « pleinement efficace ».",
+     "ht": "An 1930, Ayisyen vote pou yon Palman pou premye fwa depi 1917, e Palman sa a eli kòm prezidan Stenio Vensan, temwen Union Patriotique nan 1921. 21 out 1934, dènye Marin yo ale. Moun ki pibliye Georges Sylvain yo pral ekri zam jenerasyon l lan te chwazi a, « la parole imprimée et la parole écrite » (pawòl enprime ak pawòl ekri), montre li « pleinement efficace »: li mache nèt."
+    }
+   ],
+   "more": [
+    {
+     "en": "Jennifer Greenburg calls the Damien revolt “a consolidation of years of anti-occupation mobilization”. At Marchaterre a dozen people were killed and twenty-three wounded out of a crowd of 1,500; chapter VIII tells that day. Roumain, just out of prison, was among the opposition delegates who met Hoover's commission and agreed on a provisional president, Eugène Roy.",
+     "fr": "Jennifer Greenburg voit dans la révolte de Damien « l'aboutissement d'années de mobilisation contre l'occupation ». À Marchaterre, une douzaine de personnes sont tuées et vingt-trois blessées dans une foule de 1 500 ; le chapitre VIII raconte cette journée. Roumain, tout juste sorti de prison, est parmi les délégués de l'opposition qui rencontrent la commission de Hoover et s'accordent sur un président provisoire, Eugène Roy.",
+     "ht": "Jennifer Greenburg wè nan revòlt Damyen an « rezilta plizyè ane mobilizasyon kont okipasyon an ». Nan Machatè, yon douzèn moun mouri e venntwa blese nan yon foul 1 500; chapit VIII rakonte jou sa a. Roumain, ki fèk sot nan prizon, te pami delege opozisyon ki rankontre komisyon Hoover a e ki tonbe dakò sou yon prezidan pwovizwa, Eugène Roy."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "greenburg",
+    "roumain",
+    "sylvain"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "Did the pen end the occupation?",
+    "fr": "La plume a-t-elle mis fin à l'occupation ?",
+    "ht": "Èske se plim ki fini ak okipasyon an?"
+   },
+   "note": {
+    "en": "The editors of Georges Sylvain's papers had no doubt: “cette arme de la parole écrite et parlée se révèle pleinement efficace”, since the last Marines left on 21 August 1934. But the withdrawal was decided in Washington, after the shooting at Marchaterre in December 1929, in the first months of the Depression, and it was completed by a new president with a new Latin American policy. What the written campaign certainly did was to make the occupation a public question in the United States from 1920, and to give Haiti, in 1930, elected men who had spent ten years demanding its end.",
+    "fr": "Les éditeurs des papiers de Georges Sylvain n'en doutent pas : « cette arme de la parole écrite et parlée se révèle pleinement efficace », puisque les derniers Marines partent le 21 août 1934. Mais le retrait se décide à Washington, après la fusillade de Marchaterre en décembre 1929, dans les premiers mois de la Grande Dépression, et il est achevé par un nouveau président, avec une nouvelle politique latino-américaine. Ce que la campagne écrite a fait à coup sûr, c'est de rendre l'occupation publique aux États-Unis dès 1920, et de donner à Haïti, en 1930, des élus qui réclamaient sa fin depuis dix ans.",
+    "ht": "Moun ki pibliye papye Georges Sylvain yo pa gen dout: « cette arme de la parole écrite et parlée se révèle pleinement efficace » (zam pawòl ekri ak pawòl pale a montre li mache nèt), piske dènye Marin yo pati 21 out 1934. Men se nan Washington yo deside retrè a, apre fiziyad Machatè an desanm 1929, nan premye mwa Gwo Depresyon an, e se yon nouvo prezidan ki fini l, ak yon nouvo politik pou Amerik Latin. Sa kanpay ekri a fè san mank, se fè okipasyon an tounen yon kesyon piblik Ozetazini depi 1920, e bay Ayiti, an 1930, eli ki t ap mande fen l depi dizan."
+   }
+  },
+  {
+   "claim": {
+    "en": "An elite's protest?",
+    "fr": "Une protestation d'élite ?",
+    "ht": "Yon pwotestasyon elit?"
+   },
+   "note": {
+    "en": "The men of 10 August 1915 were lawyers, doctors and former ministers, and they wrote in French in a country that spoke Creole. The Senate committee of 1922 treated them as an “organized opposition” and set against them peasants who, it said, did not wish the Marines to go. Yet the Union Patriotique claimed 41 committees across the country, the market women knelt as Sylvain's coffin passed, and Price-Mars, one of the Union's signatories, wrote his book of 1928 to tell that elite that it had unlearned how to be Haitian.",
+    "fr": "Les hommes du 10 août 1915 sont avocats, médecins, anciens ministres, et ils écrivent en français dans un pays qui parle créole. La commission du Sénat de 1922 les traite d'« opposition organisée » et leur oppose des paysans qui, dit-elle, ne souhaitent pas le départ des Marines. Pourtant l'Union Patriotique revendique 41 comités à travers le pays, les marchandes s'agenouillent au passage du cercueil de Sylvain, et Price-Mars, l'un des signataires de l'Union, écrit son livre de 1928 pour dire à cette élite qu'elle a désappris à être haïtienne.",
+    "ht": "Mesye 10 out 1915 yo se avoka, doktè, ansyen minis, e yo ekri an fransè nan yon peyi ki pale kreyòl. Komisyon Sena 1922 a trete yo kòm yon « opozisyon òganize » e li mete an fas yo peyizan ki, dapre li, pa vle Marin yo ale. Poutan Union Patriotique di li gen 41 komite nan tout peyi a, machann yo mete ajenou lè sèkèy Sylvain ap pase, e Price-Mars, youn nan siyatè Union an, ekri liv 1928 li a pou l di elit sa a li bliye kijan pou l ayisyen."
+   }
+  },
+  {
+   "claim": {
+    "en": "How free was the press?",
+    "fr": "La presse était-elle libre ?",
+    "ht": "Èske laprès te lib?"
+   },
+   "note": {
+    "en": "James Weldon Johnson wrote in 1920 of “the strictest censorship of the press”: every newspaper had received an order to print nothing critical of the occupation or of the Haitian government, “and the same order carried the injunction not to print the order”. Colonel Williams, who read the papers for the gendarmerie, told the senators that “there was not the slightest attempt made to stop criticism” and that only falsehood was punished. The Union Patriotique answered with names: in October 1921 two editors of the Courrier Haïtien had been at hard labour for nearly six months “pour délit d'opinion”.",
+    "fr": "James Weldon Johnson parle en 1920 de « la plus stricte censure de la presse » : chaque journal a reçu l'ordre de ne rien publier contre l'occupation ni contre le gouvernement haïtien, « et le même ordre portait l'injonction de ne pas publier l'ordre ». Le colonel Williams, qui lisait les journaux pour la gendarmerie, déclare aux sénateurs qu'« il n'y a pas eu la moindre tentative d'empêcher la critique » et que seul le mensonge était puni. L'Union Patriotique répond par des noms : en octobre 1921, deux directeurs du Courrier Haïtien sont aux travaux forcés depuis près de six mois « pour délit d'opinion ».",
+    "ht": "James Weldon Johnson pale an 1920 de « sansi ki pi sere sou laprès »: chak jounal te resevwa lòd pou l pa pibliye anyen kont okipasyon an ni kont gouvènman ayisyen an, « e menm lòd la te di pou yo pa pibliye lòd la ». Kolonèl Williams, ki te konn li jounal yo pou jandamri a, di senatè yo « pa t gen pi piti tantativ pou anpeche kritik » e se manti sèlman yo te pini. Union Patriotique reponn ak non moun: an oktòb 1921, de direktè Courrier Haïtien nan travo fòse depi prèske sis mwa « pour délit d'opinion » (pou opinyon yo)."
+   }
+  },
+  {
+   "claim": {
+    "en": "Johnson's “three thousand”",
+    "fr": "Les « trois mille » de Johnson",
+    "ht": "« Twa mil » Johnson an"
+   },
+   "note": {
+    "en": "The first sentence of “Self-Determining Haiti” speaks of “some three thousand Haitian men, women, and children” shot down. Six weeks later the commandant of the Marine Corps published 3,250, then corrected it to 2,250; the Senate committee wrote 1,500 for the second Caco war alone; Roger Gaillard later reached 15,000 for the whole occupation. The capsule on Charlemagne Péralte sets these counts side by side.",
+    "fr": "La première phrase de « Self-Determining Haiti » parle de « quelque trois mille Haïtiens, hommes, femmes et enfants » abattus. Six semaines plus tard, le commandant du corps des Marines publie 3 250, puis corrige en 2 250 ; la commission du Sénat écrit 1 500 pour la seule seconde guerre des Cacos ; Roger Gaillard arrive plus tard à 15 000 pour toute l'occupation. La capsule sur Charlemagne Péralte met ces comptes côte à côte.",
+    "ht": "Premye fraz « Self-Determining Haiti » pale de « anviwon twa mil Ayisyen, gason, fanm ak timoun » ki tonbe anba bal. Sis semèn apre, kòmandan kò Marin yo pibliye 3 250, apre sa li korije l an 2 250; komisyon Sena a ekri 1 500 pou dezyèm lagè Kako a sèlman; pita Roger Gaillard rive nan 15 000 pou tout okipasyon an. Kapsil sou Chalmay Peral la mete kont sa yo kòt a kòt."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "sylvain",
+   "short": "Sylvain, Dix années de lutte",
+   "label": "Georges Sylvain, Dix années de lutte pour la liberté, 1915–1925 (Port-au-Prince, Éditions Henri Deschamps, 2 vols.), vol. I: the editors' introduction; the minutes of the founding of the Union Patriotique, 10 August 1915; the articles of La Patrie, August–October 1915; the interview with the provost marshal; the press accounts of the funeral of 4 August 1925",
+   "url": "https://archive.org/details/dixanneesdelutte01sylv"
+  },
+  {
+   "id": "johnson",
+   "short": "Johnson, 1920",
+   "label": "James Weldon Johnson, Self-Determining Haiti: four articles reprinted from The Nation, embodying a report of an investigation made for the National Association for the Advancement of Colored People (New York, The Nation, 1920), foreword and pp. 5, 9, 12–14",
+   "url": "https://archive.org/details/selfdetermhaiti00johnrich"
+  },
+  {
+   "id": "hearings1",
+   "short": "Senate hearings, 1921–22, I",
+   "label": "Inquiry into Occupation and Administration of Haiti and Santo Domingo: Hearings before a Select Committee, United States Senate, 67th Congress (Washington, 1921–1922), vol. 1: p. 3 (the first sitting, 5 August 1921), pp. 5–33 (the Haitian memoir of the Union Patriotique; p. 26 on the order to the editors in 1917), p. 44 (its presentation on 9 May 1921), p. 624 (the Union's letter of 9 October 1921), p. 674 (Colonel Williams on the press)",
+   "url": "https://archive.org/details/inquiryintooccu00conggoog"
+  },
+  {
+   "id": "report",
+   "short": "Senate report, 1922",
+   "label": "Inquiry into Occupation and Administration of Haiti and the Dominican Republic, Senate Report no. 794, 67th Congress, 2nd session (1922): the committee's conclusions (text published by the Naval History and Heritage Command)",
+   "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/i/inquiry-occupation-administration-haiti-dominicanrepublic.html"
+  },
+  {
+   "id": "resolution",
+   "short": "Union Patriotique, 1920",
+   "label": "Union Patriotique, “Resolution”, Port-au-Prince, 22 November 1920, with its signatories; English translation in An Island Luminous (Digital Library of the Caribbean), part 8, slide 17",
+   "url": "https://islandluminous.fiu.edu/part08-slide17.html"
+  },
+  {
+   "id": "polyne",
+   "short": "Polyné, Island Luminous",
+   "label": "Millery Polyné, “African Americans, American Women, and the Occupation”, An Island Luminous, part 8, slide 18",
+   "url": "https://islandluminous.fiu.edu/part08-slide18.html"
+  },
+  {
+   "id": "balch",
+   "short": "Balch, 1927",
+   "label": "Emily Greene Balch (ed.), Occupied Haiti: being the report of a committee of six disinterested Americans representing organizations exclusively American, who, having personally studied conditions in Haiti in 1926, favor the restoration of the independence of the Negro Republic (New York, The Writers Publishing Company, 1927; cited here by its title page; to borrow on the Internet Archive)",
+   "url": "https://archive.org/details/occupiedhaitibei0000balc"
+  },
+  {
+   "id": "oncle",
+   "short": "Price-Mars, 1928",
+   "label": "Jean Price-Mars, Ainsi parla l'oncle: essais d'ethnographie (Compiègne, 1928), preface dated Pétionville, 15 December 1927; read here in the opening pages of the Mémoire d'encrier edition (Montréal)",
+   "url": "https://memoiredencrier.com/wp-content/uploads/2023/09/f7c35cd52153b3fa171b4b7b6718974d8574a7.pdf"
+  },
+  {
+   "id": "dash",
+   "short": "Dash, Island Luminous",
+   "label": "J. Michael Dash, “The Indigéniste Movement”, and the editorial board's “Price-Mars, the Peasants and the Elites”, An Island Luminous, part 8, slides 14 and 12",
+   "url": "https://islandluminous.fiu.edu/part08-slide14.html"
+  },
+  {
+   "id": "roumain",
+   "short": "Encyclopedia, “Roumain”",
+   "label": "“Roumain, Jacques”, Gale encyclopedias, online at Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/roumain-jacques"
+  },
+  {
+   "id": "greenburg",
+   "short": "Greenburg, Island Luminous",
+   "label": "Jennifer Greenburg, “The Student Strike at Damien”, An Island Luminous, part 8, slide 19",
+   "url": "https://islandluminous.fiu.edu/part08-slide19.html"
+  },
+  {
+   "id": "robertshaw",
+   "short": "Robertshaw, York University",
+   "label": "Matt Robertshaw, “Georges Sylvain”, Black Republic of Letters (York University Libraries, 2024), with a photograph of 1909",
+   "url": "https://scalar.library.yorku.ca/black-republic-of-letters/georges-sylvain"
+  }
+ ]
+}

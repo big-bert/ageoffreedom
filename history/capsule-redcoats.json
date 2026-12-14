@@ -1,0 +1,1330 @@
+{
+ "id": "redcoats",
+ "years": "1793–1798",
+ "from": 1793,
+ "to": 1798,
+ "icon": "fort",
+ "chapter": "4",
+ "title": {
+  "en": "Five years of the red coats",
+  "fr": "Cinq ans d'habits rouges",
+  "ht": "Senk an ak rad wouj yo"
+ },
+ "teaser": {
+  "en": "In 1793 planters hand Jérémie and the Môle to the King of England so that slavery may stand. Britain sends 20,000 soldiers; fever kills three in five. In 1798 a British general signs a secret convention with Toussaint Louverture and sails away.",
+  "fr": "En 1793, des planteurs livrent Jérémie et le Môle au roi d'Angleterre pour que l'esclavage tienne. La Grande-Bretagne envoie 20 000 soldats ; la fièvre en tue trois sur cinq. En 1798, un général britannique signe une convention secrète avec Toussaint Louverture et rembarque.",
+  "ht": "An 1793, plantè yo lage Jeremi ak Mòl la nan men wa Angletè pou esklavaj ka kenbe. Angletè voye 20 000 sòlda; lafyèv touye twa sou senk. An 1798, yon jeneral anglè siyen yon konvansyon sekrè ak Tousen Louvèti epi l rebake."
+ },
+ "heroes": [
+  "maitland",
+  "toussaint",
+  "kina",
+  "rigaud"
+ ],
+ "slides": [
+  {
+   "art": "red-01-capitulation",
+   "motif": "ledger",
+   "mood": "dusk",
+   "date": {
+    "en": "February – September 1793",
+    "fr": "Février – septembre 1793",
+    "ht": "Fevriye – septanm 1793"
+   },
+   "place": {
+    "en": "London, then Jamaica",
+    "fr": "Londres, puis la Jamaïque",
+    "ht": "Lonn, apre sa Jamayik"
+   },
+   "title": {
+    "en": "1793: planters offer Saint-Domingue to the King of England",
+    "fr": "1793 : des planteurs offrent Saint-Domingue au roi d'Angleterre",
+    "ht": "1793: plantè yo ofri wa Angletè Sendomeng"
+   },
+   "lines": [
+    {
+     "en": "From the end of 1791 planters of Saint-Domingue ask the governor of Jamaica for British troops. On 1 February 1793 France and Britain go to war. That month, in London, planters draw up “Propositions” for the minister Henry Dundas.",
+     "fr": "Dès la fin de 1791, des planteurs de Saint-Domingue demandent des troupes britanniques au gouverneur de la Jamaïque. Le 1er février 1793, la France et la Grande-Bretagne entrent en guerre. Ce mois-là, à Londres, des planteurs rédigent des « Propositions » pour le ministre Henry Dundas.",
+     "ht": "Depi fen 1791, plantè Sendomeng ap mande gouvènè Jamayik twoup anglè. 1ye fevriye 1793, Lafrans ak Angletè antre nan lagè. Mwa sa a, nan Lonn, plantè ekri « Pwopozisyon » pou minis Henry Dundas."
+    },
+    {
+     "en": "In the summer Venault de Charmilly, a planter of the Grande-Anse, carries Dundas's dispatches to General Adam Williamson, who governs Jamaica. The terms he signs for “the Inhabitants of La Grande Anse” have thirteen articles. Bryan Edwards, who prints them in 1797, thinks they were written in England.",
+     "fr": "À l'été, Venault de Charmilly, planteur de la Grande-Anse, porte les dépêches de Dundas au général Adam Williamson, qui gouverne la Jamaïque. La capitulation qu'il signe pour « les habitants de la Grande-Anse » a treize articles. Bryan Edwards, qui la publie en 1797, pense qu'elle a été rédigée en Angleterre.",
+     "ht": "Nan ete a, Venault de Charmilly, yon plantè Grandans, pote depèch Dundas yo bay jeneral Adam Williamson, k ap gouvène Jamayik. Kapitilasyon li siyen pou « abitan Grandans yo » gen trèz atik. Bryan Edwards, ki pibliye l an 1797, panse se ann Angletè yo te ekri l."
+    },
+    {
+     "en": "Article I: the proprietors “implore the protection of his Britannick Majesty, and take the oath of fidelity and allegiance to him”, until a general peace. Article V keeps the laws on property “in force in the said colony before the Revolution in France”. That means slavery.",
+     "fr": "Article I : les propriétaires « implorent la protection de Sa Majesté britannique et lui prêtent serment de fidélité et d'allégeance », jusqu'à la paix générale. L'article V maintient les lois sur la propriété « en vigueur dans ladite colonie avant la Révolution de France ». Cela veut dire l'esclavage.",
+     "ht": "Atik I: pwopriyetè yo « mande pwoteksyon Majeste britanik la e yo fè l sèman fidelite ak obeyisans », jiskaske lapè jeneral fèt. Atik V kenbe lwa sou pwopriyete yo ki te « an vigè nan koloni an anvan Revolisyon Lafrans lan ». Sa vle di esklavaj."
+    },
+    {
+     "en": "Article IV: “the Mulattoes shall have all the privileges enjoyed by that class of inhabitants in the British islands.” That is less than the equality French law has given free men of colour since April 1792. It will cost the British most of them.",
+     "fr": "Article IV : « les mulâtres auront tous les privilèges dont jouit cette classe d'habitants dans les îles britanniques ». C'est moins que l'égalité que la loi française reconnaît aux libres de couleur depuis avril 1792. Cela coûtera aux Britanniques la plupart d'entre eux.",
+     "ht": "Atik IV: « milat yo ap gen tout privilèj klas abitan sa a genyen nan zile anglè yo ». Sa pi piti pase egalite lwa fransè a rekonèt pou moun koulè lib yo depi avril 1792. Sa pral fè Anglè yo pèdi pifò ladan yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The other articles suspend the planters' debts for ten years, keep the Catholic religion, open the ports to American ships and reserve the powers of the British Parliament. The quotations are from the English text in Edwards (1797, additional notes, pp. 241–246); the French translations here are ours.",
+     "fr": "Les autres articles suspendent pour dix ans les dettes des planteurs, maintiennent la religion catholique, ouvrent les ports aux navires américains et réservent les pouvoirs du Parlement britannique. Les citations viennent du texte anglais publié par Edwards (1797, notes additionnelles, p. 241-246) ; les traductions françaises sont les nôtres.",
+     "ht": "Lòt atik yo sispann dèt plantè yo pou dizan, kenbe relijyon katolik la, louvri pò yo pou bato ameriken e rezève pouvwa Palman anglè a. Sitasyon yo soti nan tèks anglè Edwards pibliye a (1797, nòt anplis, p. 241-246); se nou ki tradui yo."
+    },
+    {
+     "en": "Sir John Fortescue, historian of the British army, calls the capitulation in 1906 “the first of a long series of blunders”. Why the planters turned to Britain (the rising of August 1791, the decree of 4 April 1792, the commissioners Sonthonax and Polverel) is told in chapter III.",
+     "fr": "Sir John Fortescue, historien de l'armée britannique, appelle la capitulation en 1906 « la première d'une longue série de bévues ». Pourquoi les planteurs se tournent vers la Grande-Bretagne (le soulèvement d'août 1791, le décret du 4 avril 1792, les commissaires Sonthonax et Polverel) est raconté au chapitre III.",
+     "ht": "Sir John Fortescue, istoryen lame anglè a, rele kapitilasyon an an 1906 « premye nan yon long seri gwo erè ». Poukisa plantè yo vire bò kote Angletè (soulèvman out 1791 la, dekrè 4 avril 1792 a, komisè Sontonaks ak Polverel), chapit III rakonte sa."
+    }
+   ],
+   "src": [
+    "edwards",
+    "geggus78",
+    "fortescue"
+   ]
+  },
+  {
+   "art": "red-02-jeremie",
+   "motif": "fleet",
+   "mood": "day",
+   "date": {
+    "en": "19–22 September 1793",
+    "fr": "19-22 septembre 1793",
+    "ht": "19-22 septanm 1793"
+   },
+   "place": {
+    "en": "Jérémie and the Môle Saint-Nicolas",
+    "fr": "Jérémie et le Môle Saint-Nicolas",
+    "ht": "Jeremi ak Mòl Sen Nikola"
+   },
+   "title": {
+    "en": "September 1793: Jérémie and the Môle taken without a shot",
+    "fr": "Septembre 1793 : Jérémie et le Môle pris sans un coup de feu",
+    "ht": "Septanm 1793: Jeremi ak Mòl la tonbe san yon kout fizi"
+   },
+   "lines": [
+    {
+     "en": "Three weeks earlier, on 29 August 1793, the commissioner Sonthonax has declared the enslaved of the North free. The planters of the West and South who call in the British are answering that.",
+     "fr": "Trois semaines plus tôt, le 29 août 1793, le commissaire Sonthonax a déclaré libres les esclaves du Nord. Les planteurs de l'Ouest et du Sud qui appellent les Britanniques répondent à cela.",
+     "ht": "Twa semèn anvan, 29 out 1793, komisè Sontonaks te deklare esklav Nò yo lib. Plantè Lwès ak Sid ki rele Anglè yo ap reponn sa."
+    },
+    {
+     "en": "Williamson has about 870 men to spare. The first division, 677 soldiers under Lieutenant-Colonel John Whitelocke, sails from Port Royal on 9 September and lands at Jérémie on the 19th. The British colours go up the next morning.",
+     "fr": "Williamson dispose d'environ 870 hommes. La première division, 677 soldats sous le lieutenant-colonel John Whitelocke, quitte Port Royal le 9 septembre et débarque à Jérémie le 19. Les couleurs britanniques montent le lendemain matin.",
+     "ht": "Williamson gen anviwon 870 gason li ka bay. Premye divizyon an, 677 sòlda anba lyetnan-kolonèl John Whitelocke, kite Port Royal 9 septanm e debake Jeremi 19 la. Drapo anglè a monte nan demen maten."
+    },
+    {
+     "en": "On 22 September Commodore John Ford receives the Môle Saint-Nicolas, the naval station that faces Cuba across the Windward Passage, from its garrison of the Dillon regiment. The British call it “the Gibraltar of the West Indies”.",
+     "fr": "Le 22 septembre, le commodore John Ford reçoit le Môle Saint-Nicolas, la station navale qui fait face à Cuba de l'autre côté du passage du Vent, des mains de sa garnison du régiment de Dillon. Les Britanniques l'appellent « le Gibraltar des Antilles ».",
+     "ht": "22 septanm, komodò John Ford resevwa Mòl Sen Nikola, estasyon naval ki anfas Kiba lòt bò Pasaj Van an, nan men ganizon rejiman Dillon an. Anglè yo rele l « Jibraltar Antiy yo »."
+    },
+    {
+     "en": "Through the winter the planters of Saint-Marc, Arcahaie and Léogane sign the same terms. Britain holds a string of ports on the west coast and almost nothing behind them. Until April 1795, Edwards writes, it never has more than 2,200 soldiers in the colony.",
+     "fr": "Pendant l'hiver, les planteurs de Saint-Marc, de l'Arcahaie et de Léogane signent les mêmes conditions. La Grande-Bretagne tient un chapelet de ports sur la côte ouest et presque rien derrière. Jusqu'en avril 1795, écrit Edwards, elle n'a jamais plus de 2 200 soldats dans la colonie.",
+     "ht": "Pandan ivè a, plantè Sen Mak, Lakayè ak Leyogàn siyen menm kondisyon yo. Angletè kenbe yon ranje pò sou kòt lwès la e prèske anyen dèyè yo. Jis avril 1795, Edwards ekri, li pa janm gen plis pase 2 200 sòlda nan koloni an."
+    }
+   ],
+   "more": [
+    {
+     "en": "In the same months Spain, also at war with France, advances from the east with Black auxiliaries, among them Toussaint. The French Republic holds Le Cap, Port-de-Paix and part of the South. Chapter IV follows Toussaint from the Spanish side to the French in the spring of 1794.",
+     "fr": "Dans les mêmes mois, l'Espagne, elle aussi en guerre contre la France, avance par l'est avec des auxiliaires noirs, dont Toussaint. La République française tient Le Cap, Port-de-Paix et une partie du Sud. Le chapitre IV suit Toussaint du camp espagnol au camp français au printemps 1794.",
+     "ht": "Nan menm mwa sa yo, Espay, ki nan lagè ak Lafrans tou, ap avanse bò lès ak oksilyè nwa, Tousen ladan yo. Repiblik fransè a kenbe Okap, Pòdpè ak yon pati nan Sid la. Chapit IV swiv Tousen depi kan espayòl la rive nan kan fransè a nan prentan 1794."
+    },
+    {
+     "en": "Fortescue, a century later, remarks that the Môle owed its name of Gibraltar to its position and not to its strength: it could not be defended from the land.",
+     "fr": "Fortescue, un siècle plus tard, remarque que le Môle devait son nom de Gibraltar à sa position et non à sa force : il ne pouvait pas être défendu du côté de la terre.",
+     "ht": "Fortescue, yon syèk pita, fè remake Mòl la te dwe non Jibraltar li a pozisyon l, pa fòs li: yo pa t ka defann li bò tè a."
+    }
+   ],
+   "archive": [
+    "mole-saint-nicolas-view-ponce-1791",
+    "mole-saint-nicolas-plan-phelipeau-1786"
+   ],
+   "credit": {
+    "en": "Pérignon and Ponce, view of the Môle Saint-Nicolas, 1791 (Recueil de vues des lieux principaux de la colonie françoise de Saint-Domingue).",
+    "fr": "Pérignon et Ponce, vue du Môle Saint-Nicolas, 1791 (Recueil de vues des lieux principaux de la colonie françoise de Saint-Domingue).",
+    "ht": "Pérignon ak Ponce, vi Mòl Sen Nikola, 1791 (Recueil de vues des lieux principaux de la colonie françoise de Saint-Domingue)."
+   },
+   "src": [
+    "edwards",
+    "fortescue"
+   ]
+  },
+  {
+   "art": "red-03-portauprince",
+   "motif": "fort",
+   "mood": "storm",
+   "date": {
+    "en": "4 June 1794",
+    "fr": "4 juin 1794",
+    "ht": "4 jen 1794"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "4 June 1794: Port-au-Prince falls, and the fever comes ashore",
+    "fr": "4 juin 1794 : Port-au-Prince tombe, et la fièvre débarque",
+    "ht": "4 jen 1794: Pòtoprens tonbe, e lafyèv la debake"
+   },
+   "lines": [
+    {
+     "en": "On 19 May 1794 Brigadier-General John Whyte reaches the Môle with about 1,600 men of reinforcement. With the squadron and the colonial corps he sails for Port-au-Prince.",
+     "fr": "Le 19 mai 1794, le brigadier-général John Whyte arrive au Môle avec environ 1 600 hommes de renfort. Avec l'escadre et les corps coloniaux, il fait voile vers Port-au-Prince.",
+     "ht": "19 me 1794, brigadye-jeneral John Whyte rive nan Mòl la ak anviwon 1 600 gason ranfò. Ak eskad la ak kò kolonyal yo, li pran lanmè pou Pòtoprens."
+    },
+    {
+     "en": "Fort Bizoton, which covers the town from the south, is stormed during a thunderstorm. The commissioners Sonthonax and Polverel leave with the Republic's troops, and on 4 June the British enter.",
+     "fr": "Le fort Bizoton, qui couvre la ville au sud, est emporté pendant un orage. Les commissaires Sonthonax et Polverel partent avec les troupes de la République, et le 4 juin les Britanniques entrent.",
+     "ht": "Fò Bizoton, ki pwoteje vil la bò sid, tonbe nan mitan yon loraj. Komisè Sontonaks ak Polverel pati ak twoup Repiblik la, e 4 jen Anglè yo antre."
+    },
+    {
+     "en": "In the harbour they find, by Fortescue's count, “one hundred and one pieces of ordnance and twenty-two ships, with cargoes worth nearly half a million sterling”. It is the largest prize of the five years.",
+     "fr": "Dans la rade ils trouvent, selon le compte de Fortescue, « cent une pièces d'artillerie et vingt-deux navires, avec des cargaisons valant près d'un demi-million de livres sterling ». C'est la plus grosse prise des cinq années.",
+     "ht": "Nan larad la yo jwenn, dapre kont Fortescue, « san en pyès kanon ak vennde bato, ak chajman ki vo prèske yon demi milyon liv estèlin ». Se pi gwo piyay senk ane yo."
+    },
+    {
+     "en": "Yellow fever comes with the reinforcements. Edwards: the soldiers “dropt like the leaves in autumn”, and “no less than forty officers and upwards of six hundred rank and file met an untimely death, without a contest with any other enemy than sickness, in the short space of two months after the surrender of the town”.",
+     "fr": "La fièvre jaune arrive avec les renforts. Edwards : les soldats « tombaient comme les feuilles en automne », et « pas moins de quarante officiers et plus de six cents hommes de troupe trouvèrent une mort prématurée, sans autre ennemi à combattre que la maladie, dans le court espace de deux mois après la reddition de la ville ».",
+     "ht": "Lafyèv jòn rive ak ranfò yo. Edwards: sòlda yo « t ap tonbe tankou fèy nan otòn », e « pa mwens pase karant ofisye ak plis pase sis san sòlda mouri anvan lè yo, san lòt lènmi pou yo goumen pase maladi, nan ti espas de mwa apre vil la fin rann tèt li »."
+    }
+   ],
+   "more": [
+    {
+     "en": "The week Port-au-Prince falls, the war is turning elsewhere. In May 1794 Toussaint leaves the Spanish for the Republic, and the Convention's decree of 4 February 1794 abolishing slavery reaches the colony (chapter IV). From now on the British face an army of freed men who know what the capitulation of 1793 keeps in force.",
+     "fr": "La semaine où Port-au-Prince tombe, la guerre tourne ailleurs. En mai 1794, Toussaint quitte les Espagnols pour la République, et le décret de la Convention du 4 février 1794 qui abolit l'esclavage parvient dans la colonie (chapitre IV). Les Britanniques ont désormais en face d'eux une armée d'hommes libérés, qui savent ce que la capitulation de 1793 maintient en vigueur.",
+     "ht": "Semèn Pòtoprens tonbe a, lagè a ap vire yon lòt kote. An me 1794, Tousen kite Espayòl yo pou Repiblik la, e dekrè Konvansyon an 4 fevriye 1794 ki aboli esklavaj la rive nan koloni an (chapit IV). Depi lè sa a, Anglè yo gen devan yo yon lame moun ki libere, ki konnen sa kapitilasyon 1793 la kenbe an vigè."
+    }
+   ],
+   "src": [
+    "fortescue",
+    "edwards"
+   ]
+  },
+  {
+   "art": "red-04-chasseurs",
+   "motif": "march",
+   "mood": "day",
+   "date": {
+    "en": "1793 – 1798",
+    "fr": "1793 – 1798",
+    "ht": "1793 – 1798"
+   },
+   "place": {
+    "en": "The occupied zone",
+    "fr": "La zone occupée",
+    "ht": "Zòn okipe a"
+   },
+   "title": {
+    "en": "Who fights for Britain: planters, émigrés and Black chasseurs promised freedom",
+    "fr": "Qui se bat pour la Grande-Bretagne : planteurs, émigrés et chasseurs noirs à qui l'on promet la liberté",
+    "ht": "Kiyès k ap goumen pou Angletè: plantè, emigre ak chasè nwa yo pwomèt libète"
+   },
+   "lines": [
+    {
+     "en": "There are never enough red coats. Beside them serve the planters' militias, corps of French émigrés and foreign regiments in British pay. In July 1796, at the peak, David Geggus counts 8,500 British soldiers, close on 4,000 from the Continent and about 10,000 colonial troops and militia.",
+     "fr": "Il n'y a jamais assez d'habits rouges. À leurs côtés servent les milices des planteurs, des corps d'émigrés français et des régiments étrangers à la solde britannique. En juillet 1796, au plus haut, David Geggus compte 8 500 soldats britanniques, près de 4 000 venus du continent et environ 10 000 hommes de troupes coloniales et de milice.",
+     "ht": "Pa janm gen ase rad wouj. Bò kote yo gen milis plantè yo, kò emigre fransè ak rejiman etranje Angletè ap peye. An jiyè 1796, nan pi wo nivo a, David Geggus konte 8 500 sòlda anglè, prèske 4 000 ki soti sou kontinan an ak anviwon 10 000 gason nan twoup kolonyal ak milis."
+    },
+    {
+     "en": "At Tiburon the planters had armed some of their slaves in 1792. Their leader is Jean Kina, enslaved on a cotton estate. Edwards: “three or four hundred blacks were embodied very early, under a black general named Jean Kina, who served well and faithfully”.",
+     "fr": "À Tiburon, les planteurs avaient armé une partie de leurs esclaves dès 1792. Leur chef est Jean Kina, esclave sur une cotonnerie. Edwards : « trois ou quatre cents Noirs furent enrégimentés très tôt, sous un général noir nommé Jean Kina, qui servit bien et fidèlement ».",
+     "ht": "Nan Tibiwon, plantè yo te bay kèk nan esklav yo zam depi 1792. Chèf yo se Jean Kina, yon esklav sou yon bitasyon koton. Edwards: « yo te mete twa oswa kat san Nwa nan rejiman byen bonè, anba yon jeneral nwa yo rele Jean Kina, ki te sèvi byen e ak fidelite »."
+    },
+    {
+     "en": "In November 1794 the British raise Chasseurs among the enslaved of the Cul-de-Sac. The bargain, in Geggus's words: “the slaves were to serve for five years and then be freed. Jean Kina's corps was placed on the same footing.” Their owners are compensated.",
+     "fr": "En novembre 1794, les Britanniques lèvent des Chasseurs parmi les esclaves du Cul-de-Sac. Le marché, dans les termes de Geggus : « les esclaves devaient servir cinq ans, puis être affranchis. Le corps de Jean Kina fut mis sur le même pied. » Leurs propriétaires sont indemnisés.",
+     "ht": "An novanm 1794, Anglè yo leve Chasè pami esklav Kildesak yo. Mache a, ak mo Geggus: « esklav yo te dwe sèvi senk an, apre sa yo t ap libere yo. Yo mete kò Jean Kina a sou menm pye a. » Yo dedomaje mèt yo."
+    },
+    {
+     "en": "By 1797 General Simcoe has “no more than 5,000 white troops (two-fifths of them foreign), 5,800 black Chasseurs and a militia capable of fielding 3–4,000”. An army sent to keep slavery standing is, for more than a third, made of slaves to whom it has promised freedom.",
+     "fr": "En 1797, le général Simcoe n'a « pas plus de 5 000 soldats blancs (dont deux cinquièmes d'étrangers), 5 800 Chasseurs noirs et une milice capable d'aligner 3 000 à 4 000 hommes ». Une armée envoyée pour maintenir l'esclavage est faite, pour plus d'un tiers, d'esclaves à qui elle a promis la liberté.",
+     "ht": "An 1797, jeneral Simcoe pa gen « plis pase 5 000 sòlda blan (de senkyèm ladan yo se etranje), 5 800 Chasè nwa ak yon milis ki ka mete 3 000 a 4 000 gason sou pye ». Yon lame yo voye pou kenbe esklavaj kanpe fèt, pou plis pase yon tyè, ak esklav li pwomèt libète."
+    }
+   ],
+   "more": [
+    {
+     "en": "The free men of colour mostly go the other way. André Rigaud, who commands for the Republic in the South, takes Tiburon in December 1794, after the Republic's forces have retaken Léogane, and holds the British to the Grande-Anse for the rest of the war. Opposite the British lines in 1797 Geggus puts about 20,000 men under Toussaint and 12,000 under Rigaud.",
+     "fr": "Les libres de couleur vont, pour la plupart, de l'autre côté. André Rigaud, qui commande pour la République dans le Sud, prend Tiburon en décembre 1794, après que les forces de la République ont repris Léogane, et tient les Britanniques dans la Grande-Anse jusqu'à la fin de la guerre. Face aux lignes britanniques, en 1797, Geggus place environ 20 000 hommes sous Toussaint et 12 000 sous Rigaud.",
+     "ht": "Moun koulè lib yo, pifò ladan yo, pran lòt bò a. Andre Rigo, k ap kòmande pou Repiblik la nan Sid, pran Tibiwon an desanm 1794, apre fòs Repiblik la fin repran Leyogàn, e kenbe Anglè yo nan Grandans jis lagè a fini. Anfas liy anglè yo, an 1797, Geggus mete anviwon 20 000 gason anba Tousen ak 12 000 anba Rigo."
+    },
+    {
+     "en": "The numbers and the terms of service are from Geggus's doctoral thesis (York, 1978), the basis of his book Slavery, War and Revolution (1982), which we did not have open. The French and Creole versions of his sentences are our translations.",
+     "fr": "Les effectifs et les conditions de service viennent de la thèse de doctorat de Geggus (York, 1978), base de son livre Slavery, War and Revolution (1982), que nous n'avions pas sous les yeux. Les versions françaises de ses phrases sont nos traductions.",
+     "ht": "Chif yo ak kondisyon sèvis yo soti nan tèz doktora Geggus la (York, 1978), ki se baz liv li Slavery, War and Revolution (1982), nou pa t genyen devan nou. Se nou ki tradui fraz li yo."
+    }
+   ],
+   "hero": "kina",
+   "src": [
+    "geggus78",
+    "edwards"
+   ]
+  },
+  {
+   "art": "red-05-fever",
+   "motif": "fever",
+   "mood": "night",
+   "date": {
+    "en": "1794 – 1798",
+    "fr": "1794 – 1798",
+    "ht": "1794 – 1798"
+   },
+   "place": {
+    "en": "The hospitals of Port-au-Prince, Saint-Marc and the Môle",
+    "fr": "Les hôpitaux de Port-au-Prince, de Saint-Marc et du Môle",
+    "ht": "Lopital Pòtoprens, Sen Mak ak Mòl la"
+   },
+   "title": {
+    "en": "Yellow fever: “not an enemy to vanquish, but a cemetery to conquer”",
+    "fr": "La fièvre jaune : « non un ennemi à vaincre, mais un cimetière à conquérir »",
+    "ht": "Lafyèv jòn: « se pa yon lènmi pou n bat, se yon simityè pou n konkeri »"
+   },
+   "lines": [
+    {
+     "en": "Geggus, who went through the regimental returns, concludes: “In five years, out of 20,200 British troops sent to Saint Domingue, about 12,700 lost their lives and nearly 1,500 had to be sent home as invalids.” About three in five.",
+     "fr": "Geggus, qui a dépouillé les états des régiments, conclut : « En cinq ans, sur 20 200 soldats britanniques envoyés à Saint-Domingue, environ 12 700 perdirent la vie et près de 1 500 durent être renvoyés chez eux comme invalides. » Environ trois sur cinq.",
+     "ht": "Geggus, ki te depouye rejis rejiman yo, konkli: « Nan senk an, sou 20 200 sòlda anglè yo voye Sendomeng, anviwon 12 700 pèdi lavi yo e prèske 1 500, yo te blije voye yo lakay yo kòm envalid. » Anviwon twa sou senk."
+    },
+    {
+     "en": "Few die fighting. Lieutenant-Colonel Thomas Maitland reckons that up to November 1795 only about 100 British soldiers had been killed in action. The rest die in hospital, of yellow fever above all, with malaria and dysentery.",
+     "fr": "Peu meurent au combat. Le lieutenant-colonel Thomas Maitland estime que, jusqu'en novembre 1795, une centaine de soldats britanniques seulement ont été tués à l'ennemi. Les autres meurent à l'hôpital, de la fièvre jaune surtout, avec le paludisme et la dysenterie.",
+     "ht": "Pa gen anpil ki mouri nan batay. Lyetnan-kolonèl Thomas Maitland estime, jis novanm 1795, se anviwon 100 sòlda anglè sèlman ki mouri nan konba. Rès yo mouri lopital, anba lafyèv jòn sitou, ak malarya ak dizantri."
+    },
+    {
+     "en": "The worst months follow each new arrival of men from Europe. From May to September 1796 more than 600 die every month. The 82nd Foot lands 989 strong and is reduced to about 31.",
+     "fr": "Les pires mois suivent chaque arrivée d'hommes d'Europe. De mai à septembre 1796, il en meurt plus de 600 par mois. Le 82e régiment d'infanterie débarque fort de 989 hommes et se trouve réduit à environ 31.",
+     "ht": "Pi move mwa yo vini apre chak fwa gason rive soti Ewòp. Depi me rive septanm 1796, plis pase 600 mouri chak mwa. 82yèm rejiman enfantri a debake ak 989 gason e li rete anviwon 31."
+    },
+    {
+     "en": "Edmund Burke writes in 1796: “In these adventures it was not an enemy we had to vanquish, but a cemetery to conquer. In carrying on the war in the West Indies, the hostile sword is merciful, the country in which we engage is the dreadful enemy.”",
+     "fr": "Edmund Burke écrit en 1796 : « Dans ces aventures, ce n'était pas un ennemi que nous avions à vaincre, mais un cimetière à conquérir. Dans la guerre des Antilles, l'épée de l'adversaire est clémente ; c'est le pays où nous combattons qui est l'ennemi redoutable. »",
+     "ht": "Edmund Burke ekri an 1796: « Nan avanti sa yo, se pa t yon lènmi nou te gen pou n bat, se te yon simityè pou n konkeri. Nan lagè Antiy yo, epe lènmi an gen pitye; se peyi kote n ap goumen an ki lènmi terib la. »"
+    }
+   ],
+   "more": [
+    {
+     "en": "Burke goes on: “Every advantage is but a new demand on England for recruits to the West Indian grave.” The passage is in his second Letter on a Regicide Peace; Geggus notes that Burke added these lines to a later printing, in November 1796.",
+     "fr": "Burke poursuit : « Chaque avantage n'est qu'une nouvelle demande faite à l'Angleterre de recrues pour la tombe des Antilles. » Le passage est dans sa deuxième Lettre sur une paix régicide ; Geggus note que Burke ajouta ces lignes à un tirage ultérieur, en novembre 1796.",
+     "ht": "Burke kontinye: « Chak avantaj se sèlman yon nouvo demann bay Angletè pou rekri pou tonm Antiy yo. » Pasaj la nan dezyèm Lèt li sou yon lapè rejisid; Geggus fè remake Burke te ajoute liy sa yo nan yon lòt tiraj, an novanm 1796."
+    },
+    {
+     "en": "Nobody in 1796 knows that a mosquito carries the fever. The army doctors blame the air of the marshes, the rum and the heat, and move the camps uphill when they can. Men born in the colony, Black and white, mostly had the disease as children and survive it. The same fever meets the French army of 1802 (chapter V).",
+     "fr": "Personne, en 1796, ne sait qu'un moustique porte la fièvre. Les médecins de l'armée accusent l'air des marais, le rhum et la chaleur, et déplacent les camps vers les hauteurs quand ils le peuvent. Les hommes nés dans la colonie, noirs et blancs, ont pour la plupart eu la maladie enfants et y survivent. La même fièvre attend l'armée française de 1802 (chapitre V).",
+     "ht": "Pèsonn, an 1796, pa konnen se yon moustik ki pote lafyèv la. Doktè lame a akize lè marekaj yo, wonm ak chalè a, e yo deplase kan yo sou wotè lè yo kapab. Moun ki fèt nan koloni an, nwa kou blan, pifò te fè maladi a lè yo te timoun e yo siviv li. Menm lafyèv sa a ap tann lame fransè 1802 a (chapit V)."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "geggus79",
+    "geggus78",
+    "burke"
+   ]
+  },
+  {
+   "art": "red-06-expedition",
+   "motif": "fleet",
+   "mood": "storm",
+   "date": {
+    "en": "November 1795 – December 1796",
+    "fr": "Novembre 1795 – décembre 1796",
+    "ht": "Novanm 1795 – desanm 1796"
+   },
+   "place": {
+    "en": "Portsmouth to the Môle",
+    "fr": "De Portsmouth au Môle",
+    "ht": "Soti Portsmouth rive nan Mòl la"
+   },
+   "title": {
+    "en": "1795–1796: the largest expedition yet to leave Britain, and where it goes",
+    "fr": "1795-1796 : la plus grande expédition jamais partie de Grande-Bretagne, et où elle va",
+    "ht": "1795-1796: pi gwo ekspedisyon ki te janm kite Angletè, ak kote l ale"
+   },
+   "lines": [
+    {
+     "en": "In 1795 Dundas gathers for the Caribbean, under General Sir Ralph Abercromby, what Geggus calls “an army of 30,000 men… the largest expedition ever to sail from Great Britain”. Gales scatter the convoys in the Channel through the winter.",
+     "fr": "En 1795, Dundas rassemble pour les Antilles, sous le général Sir Ralph Abercromby, ce que Geggus appelle « une armée de 30 000 hommes… la plus grande expédition jamais partie de Grande-Bretagne ». Les tempêtes dispersent les convois dans la Manche pendant tout l'hiver.",
+     "ht": "An 1795, Dundas rasanble pou Antiy yo, anba jeneral Sir Ralph Abercromby, sa Geggus rele « yon lame 30 000 gason… pi gwo ekspedisyon ki te janm pati kite Angletè ». Tanpèt gaye konvwa yo nan Lamanch pandan tout ivè a."
+    },
+    {
+     "en": "Abercromby himself goes to the Windward Islands, where Grenada, Saint Vincent and Saint Lucia are in revolt. Saint-Domingue receives 2,000 men in February 1796, more than 7,700 by 3 May and about 3,000 more before the end of July.",
+     "fr": "Abercromby lui-même va aux îles du Vent, où la Grenade, Saint-Vincent et Sainte-Lucie sont en révolte. Saint-Domingue reçoit 2 000 hommes en février 1796, plus de 7 700 au 3 mai et environ 3 000 de plus avant la fin de juillet.",
+     "ht": "Abercromby li menm ale nan zile Ovan yo, kote Grenad, Sen Vensan ak Sent Lisi nan revòlt. Sendomeng resevwa 2 000 gason an fevriye 1796, plis pase 7 700 rive 3 me e anviwon 3 000 anplis anvan fen jiyè."
+    },
+    {
+     "en": "They land at the start of the fever season. “In May and June alone, nearly 1,300 perished.” The army takes no town it did not already hold. An attack on Léogane in the spring fails.",
+     "fr": "Ils débarquent au début de la saison des fièvres. « En mai et juin seulement, près de 1 300 périrent. » L'armée ne prend aucune ville qu'elle ne tenait déjà. Une attaque contre Léogane, au printemps, échoue.",
+     "ht": "Yo debake nan kòmansman sezon lafyèv la. « Nan me ak jen sèlman, prèske 1 300 peri. » Lame a pa pran okenn vil li pa t deja kenbe. Yon atak sou Leyogàn, nan prentan, echwe."
+    },
+    {
+     "en": "On 1 December 1796 the commander, General Forbes, still has some 8,500 European troops on his rolls. The government in London limits what it will spend on the colony and begins to look for a way to hold less of it.",
+     "fr": "Le 1er décembre 1796, le commandant, le général Forbes, compte encore quelque 8 500 soldats européens sur ses états. Le gouvernement de Londres limite ce qu'il dépensera pour la colonie et commence à chercher comment en tenir moins.",
+     "ht": "1ye desanm 1796, kòmandan an, jeneral Forbes, gen toujou anviwon 8 500 sòlda ewopeyen sou lis li. Gouvènman Lonn nan limite sa l ap depanse pou koloni an e li kòmanse chèche ki jan pou l kenbe mwens ladan."
+    }
+   ],
+   "more": [
+    {
+     "en": "Fortescue, writing in 1906 of the whole Caribbean, has the army and fleet bury “thirty-five thousand men in all” between 1794 and 1796. His totals, and how far Geggus cuts them down for Saint-Domingue, are in the figures page.",
+     "fr": "Fortescue, écrivant en 1906 sur l'ensemble des Antilles, fait enterrer par l'armée et la flotte « trente-cinq mille hommes en tout » entre 1794 et 1796. Ses totaux, et ce que Geggus en retranche pour Saint-Domingue, sont dans la page de chiffres.",
+     "ht": "Fortescue, k ap ekri an 1906 sou tout Antiy yo, di lame a ak flòt la antere « trannsenk mil gason antou » ant 1794 ak 1796. Total li yo, ak sa Geggus retire ladan pou Sendomeng, nan paj chif yo."
+    }
+   ],
+   "src": [
+    "geggus78",
+    "fortescue"
+   ]
+  },
+  {
+   "art": "red-07-parliament",
+   "motif": "coin",
+   "mood": "dusk",
+   "date": {
+    "en": "February – July 1797",
+    "fr": "Février – juillet 1797",
+    "ht": "Fevriye – jiyè 1797"
+   },
+   "place": {
+    "en": "The Môle and Westminster",
+    "fr": "Le Môle et Westminster",
+    "ht": "Mòl la ak Westminster"
+   },
+   "title": {
+    "en": "1797: Simcoe holds the line while Parliament counts the bill",
+    "fr": "1797 : Simcoe tient la ligne pendant que le Parlement fait les comptes",
+    "ht": "1797: Simcoe kenbe liy lan pandan Palman an ap fè kont"
+   },
+   "lines": [
+    {
+     "en": "General John Graves Simcoe lands at the Môle on 20 February 1797 with orders to spend no more than £300,000 a year. He finds, Fortescue writes, British regiments too weak to act. He leaves in the middle of July and does not come back.",
+     "fr": "Le général John Graves Simcoe débarque au Môle le 20 février 1797 avec l'ordre de ne pas dépenser plus de 300 000 livres par an. Il trouve, écrit Fortescue, des régiments britanniques trop faibles pour agir. Il repart au milieu de juillet et ne revient pas.",
+     "ht": "Jeneral John Graves Simcoe debake nan Mòl la 20 fevriye 1797 ak lòd pou l pa depanse plis pase 300 000 liv pa ane. Li jwenn, Fortescue ekri, rejiman anglè ki twò fèb pou yo aji. Li pati nan mitan jiyè e li pa tounen."
+    },
+    {
+     "en": "In April a committee on finance reports to the House of Commons that the occupation has cost well over £4.3 million and, in its first three years, the lives of more than 7,500 British soldiers.",
+     "fr": "En avril, une commission des finances rapporte à la Chambre des communes que l'occupation a coûté bien plus de 4,3 millions de livres et, dans ses trois premières années, la vie de plus de 7 500 soldats britanniques.",
+     "ht": "An avril, yon komisyon finans rapòte bay Chanm Komin yo okipasyon an koute byen plis pase 4,3 milyon liv e, nan twa premye ane l yo, lavi plis pase 7 500 sòlda anglè."
+    },
+    {
+     "en": "On 18 May the opposition moves to withdraw the troops. Dundas defends the war as the defence of Jamaica: “Every soldier… every ship that was sent to St. Domingo was sent to Jamaica.” Bryan Edwards, now a member, is “persuaded that all Europe could not prevent St. Domingo from being a negro colony”.",
+     "fr": "Le 18 mai, l'opposition propose de retirer les troupes. Dundas défend la guerre comme la défense de la Jamaïque : « Chaque soldat… chaque navire envoyé à Saint-Domingue était envoyé à la Jamaïque. » Bryan Edwards, devenu député, est « persuadé que toute l'Europe ne pourrait empêcher Saint-Domingue d'être une colonie nègre ».",
+     "ht": "18 me, opozisyon an pwopoze pou yo retire twoup yo. Dundas defann lagè a kòm defans Jamayik: « Chak sòlda… chak bato yo voye Sendomeng, se Jamayik yo voye l. » Bryan Edwards, ki depite kounye a, « kwè tout Ewòp pa ta ka anpeche Sendomeng tounen yon koloni nèg »."
+    },
+    {
+     "en": "William Wilberforce says of the Black people of the French islands: “They were no longer like the inhabitants of India, too low for the storm that was passing over them: they stood erect, and influenced its direction.” The motion is lost by 116 votes to 31. The troops stay.",
+     "fr": "William Wilberforce dit des Noirs des îles françaises : « Ils n'étaient plus, comme les habitants de l'Inde, trop bas pour la tempête qui passait au-dessus d'eux : ils se tenaient debout, et pesaient sur sa direction. » La motion est rejetée par 116 voix contre 31. Les troupes restent.",
+     "ht": "William Wilberforce di sou Nwa zile fransè yo: « Yo pa t tankou moun peyi End ankò, twò ba pou tanpèt ki t ap pase sou tèt yo a: yo te kanpe dwat, e yo te peze sou direksyon l. » Yo rejte mosyon an pa 116 vwa kont 31. Twoup yo rete."
+    }
+   ],
+   "more": [
+    {
+     "en": "The mover, St John, reads out the bills drawn on the Treasury from the colony: £296,000 in 1794, £2,211,000 in 1796, £700,000 in January 1797 alone. Wilberforce thinks the attempt to subdue the island “unwise” and still sees no reason to give up what is held. Charles James Fox speaks for withdrawal. The speeches are in Cobbett's Parliamentary History, vol. 33; the division figures are from Geggus, because the scan we read is unclear at that place.",
+     "fr": "L'auteur de la motion, St John, lit les traites tirées de la colonie sur le Trésor : 296 000 livres en 1794, 2 211 000 en 1796, 700 000 pour le seul mois de janvier 1797. Wilberforce juge « imprudente » la tentative de soumettre l'île et ne voit pourtant aucune raison d'abandonner ce qu'on tient. Charles James Fox parle pour le retrait. Les discours sont dans la Parliamentary History de Cobbett, vol. 33 ; les chiffres du vote viennent de Geggus, la numérisation que nous avons lue étant peu lisible à cet endroit.",
+     "ht": "Moun ki fè mosyon an, St John, li trèt yo tire sou Trezò a depi nan koloni an: 296 000 liv an 1794, 2 211 000 an 1796, 700 000 pou mwa janvye 1797 sèlman. Wilberforce jije tantativ pou soumèt zile a « pa saj » e poutan li pa wè rezon pou yo lage sa yo kenbe. Charles James Fox pale pou yo retire twoup yo. Diskou yo nan Parliamentary History Cobbett la, vol. 33; chif vòt yo soti kay Geggus, paske eskanè nou li a pa klè kote sa a."
+    }
+   ],
+   "src": [
+    "fortescue",
+    "geggus78",
+    "parlhist"
+   ]
+  },
+  {
+   "art": "red-08-maitland",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "March – May 1798",
+    "fr": "Mars – mai 1798",
+    "ht": "Mas – me 1798"
+   },
+   "place": {
+    "en": "Port-au-Prince",
+    "fr": "Port-au-Prince",
+    "ht": "Pòtoprens"
+   },
+   "title": {
+    "en": "Spring 1798: Maitland decides to leave, and treats with Toussaint",
+    "fr": "Printemps 1798 : Maitland décide de partir, et traite avec Toussaint",
+    "ht": "Prentan 1798: Maitland deside pati, e li trete ak Tousen"
+   },
+   "lines": [
+    {
+     "en": "Thomas Maitland, thirty-eight, a lieutenant-colonel with the local rank of brigadier-general, reaches the Môle on 12 March 1798 and Port-au-Prince on the 20th. He finds matters worse, he writes, than he could have imagined.",
+     "fr": "Thomas Maitland, trente-huit ans, lieutenant-colonel avec le rang local de brigadier-général, arrive au Môle le 12 mars 1798 et à Port-au-Prince le 20. Il trouve la situation pire, écrit-il, que ce qu'il pouvait imaginer.",
+     "ht": "Thomas Maitland, trantuit an, lyetnan-kolonèl ak ran lokal brigadye-jeneral, rive nan Mòl la 12 mas 1798 e Pòtoprens 20 la. Li jwenn sitiyasyon an pi mal, li ekri, pase sa l te ka imajine."
+    },
+    {
+     "en": "On 23 April he writes to Toussaint, whose army stands in the plain of the Cul-de-Sac, and not to the Directory's new agent, General Hédouville, at Le Cap. He offers to evacuate Port-au-Prince, Saint-Marc and Arcahaie.",
+     "fr": "Le 23 avril, il écrit à Toussaint, dont l'armée est dans la plaine du Cul-de-Sac, et non au nouvel agent du Directoire, le général Hédouville, au Cap. Il offre d'évacuer Port-au-Prince, Saint-Marc et l'Arcahaie.",
+     "ht": "23 avril, li ekri Tousen, ki gen lame l nan plèn Kildesak, e non pa nouvo ajan Direktwa a, jeneral Hédouville, Okap. Li ofri pou l evakye Pòtoprens, Sen Mak ak Lakayè."
+    },
+    {
+     "en": "The convention is concluded on 30 April by Toussaint's envoy, Adjutant-General Huin. The three towns are to be evacuated on 9 May, with their forts standing. Toussaint binds himself to respect “la vie et les propriétés de tous les habitans qui resteraient”.",
+     "fr": "La convention est conclue le 30 avril par l'envoyé de Toussaint, l'adjudant-général Huin. Les trois villes seront évacuées le 9 mai, leurs forts intacts. Toussaint s'oblige à respecter « la vie et les propriétés de tous les habitans qui resteraient ».",
+     "ht": "Konvansyon an fèt 30 avril ak moun Tousen voye a, adjidan-jeneral Huin. Twa vil yo ap evakye 9 me, ak fò yo kanpe. Tousen angaje l pou l respekte « la vie et les propriétés de tous les habitans qui resteraient », lavi ak byen tout abitan ki ta rete."
+    },
+    {
+     "en": "On 23 May Maitland explains himself to Dundas: “if every shilling's worth of produce made and shipped in the island were placed to the credit of Government, it would not pay the cost of three months of British defence”. He keeps Jérémie and the Môle, for the moment.",
+     "fr": "Le 23 mai, Maitland s'explique auprès de Dundas : « si chaque shilling de denrées produites et embarquées dans l'île était porté au crédit du gouvernement, cela ne paierait pas trois mois de défense britannique ». Il garde Jérémie et le Môle, pour le moment.",
+     "ht": "23 me, Maitland esplike Dundas: « si yo ta mete chak chilin danre ki fèt e ki anbake nan zile a sou kont gouvènman an, sa pa ta peye twa mwa defans anglè ». Li kenbe Jeremi ak Mòl la, pou kounye a."
+    }
+   ],
+   "more": [
+    {
+     "en": "Ardouin (vol. 3, pp. 414–416) prints Hédouville's authorisation of 28 April and shows that the agent approved the terms, including the amnesty Toussaint extended on 7 May to colonists who had served in the British militia. Fortescue, from the British papers, has the armistice begin on 10 May and the last British leave the three towns by the 18th. Toussaint enters Port-au-Prince, where the mayor who receives him is Bernard Borgella (see the capsule on the Constitution of 1801).",
+     "fr": "Ardouin (t. 3, p. 414-416) publie l'autorisation d'Hédouville du 28 avril et montre que l'agent approuva les conditions, y compris l'amnistie que Toussaint étendit le 7 mai aux colons qui avaient servi dans la milice britannique. Fortescue, d'après les papiers britanniques, fait commencer l'armistice le 10 mai et partir les derniers Britanniques des trois villes au 18. Toussaint entre à Port-au-Prince, où le maire qui le reçoit est Bernard Borgella (voir la capsule sur la Constitution de 1801).",
+     "ht": "Ardouin (t. 3, p. 414-416) pibliye otorizasyon Hédouville 28 avril la e li montre ajan an te apwouve kondisyon yo, ansanm ak amnisti Tousen te bay 7 me pou kolon ki te sèvi nan milis anglè a. Fortescue, dapre papye anglè yo, fè trèv la kòmanse 10 me e dènye Anglè yo kite twa vil yo rive 18 la. Tousen antre Pòtoprens, kote majistra ki resevwa l la se Bernard Borgella (gade kapsil sou Konstitisyon 1801 an)."
+    },
+    {
+     "en": "The quarrel between Toussaint and Hédouville that these negotiations feed, and Hédouville's departure in October 1798, are told in chapter IV.",
+     "fr": "La querelle entre Toussaint et Hédouville que ces négociations nourrissent, et le départ d'Hédouville en octobre 1798, sont racontés au chapitre IV.",
+     "ht": "Kont ant Tousen ak Hédouville negosyasyon sa yo ap nouri a, ak depa Hédouville an oktòb 1798, chapit IV rakonte yo."
+    }
+   ],
+   "hero": "maitland",
+   "src": [
+    "fortescue",
+    "geggus78",
+    "ardouin3"
+   ]
+  },
+  {
+   "art": "red-09-convention",
+   "motif": "ledger",
+   "mood": "dusk",
+   "date": {
+    "en": "31 August 1798",
+    "fr": "31 août 1798",
+    "ht": "31 out 1798"
+   },
+   "place": {
+    "en": "Camp of Pointe Bourgeoise, near the Môle",
+    "fr": "Camp de la Pointe Bourgeoise, près du Môle",
+    "ht": "Kan Pwent Boujwaz, toupre Mòl la"
+   },
+   "title": {
+    "en": "31 August 1798: a secret convention between a British general and Toussaint",
+    "fr": "31 août 1798 : une convention secrète entre un général britannique et Toussaint",
+    "ht": "31 out 1798: yon konvansyon sekrè ant yon jeneral anglè ak Tousen"
+   },
+   "lines": [
+    {
+     "en": "In July 1798 Maitland has about 2,300 European soldiers and 6,000 colonial troops left. On 31 July he decides to give up the whole colony. Conventions for Jérémie and the Môle are signed on 13 and 16 August; hostilities cease on the 20th.",
+     "fr": "En juillet 1798, il reste à Maitland environ 2 300 soldats européens et 6 000 hommes de troupes coloniales. Le 31 juillet, il décide d'abandonner toute la colonie. Des conventions pour Jérémie et le Môle sont signées les 13 et 16 août ; les hostilités cessent le 20.",
+     "ht": "An jiyè 1798, Maitland rete ak anviwon 2 300 sòlda ewopeyen ak 6 000 gason nan twoup kolonyal. 31 jiyè, li deside lage tout koloni an. Konvansyon pou Jeremi ak Mòl la siyen 13 ak 16 out; batay yo sispann 20 la."
+    },
+    {
+     "en": "Toussaint insists that the Môle be handed to his officers and not to Hédouville's. Maitland agrees willingly: in Geggus's words he is “happy to drive a wedge between Toussaint and the Republic”.",
+     "fr": "Toussaint exige que le Môle soit remis à ses officiers et non à ceux d'Hédouville. Maitland y consent volontiers : selon les mots de Geggus, il est « heureux d'enfoncer un coin entre Toussaint et la République ».",
+     "ht": "Tousen egzije pou yo renmèt Mòl la bay ofisye pa l, pa bay ofisye Hédouville. Maitland dakò ak kè kontan: ak mo Geggus, li « kontan antre yon kwen ant Tousen ak Repiblik la »."
+    },
+    {
+     "en": "On 31 August, a league from the Môle, their envoys sign a second, secret paper. Britain will not attack Saint-Domingue or meddle in its internal affairs for the rest of the war; Toussaint will not attack Jamaica or meddle in its affairs.",
+     "fr": "Le 31 août, à une lieue du Môle, leurs envoyés signent un second papier, secret. La Grande-Bretagne n'attaquera pas Saint-Domingue et ne se mêlera pas de ses affaires intérieures jusqu'à la fin de la guerre ; Toussaint n'attaquera pas la Jamaïque et ne se mêlera pas des siennes.",
+     "ht": "31 out, a yon lye de Mòl la, moun yo voye yo siyen yon dezyèm papye, sekrè. Angletè p ap atake Sendomeng e li p ap foure kò l nan zafè anndan l jis lagè a fini; Tousen p ap atake Jamayik e li p ap foure kò l nan zafè pa l."
+    },
+    {
+     "en": "A fifth article lets provisions enter named ports of the colony, paid for in colonial produce and safe from British cruisers. A general of the French Republic has signed with the enemy, in his own name, an agreement on peace and trade.",
+     "fr": "Un cinquième article laisse entrer des vivres dans des ports désignés de la colonie, payés en denrées coloniales et à l'abri des croiseurs britanniques. Un général de la République française a signé avec l'ennemi, en son propre nom, un accord de paix et de commerce.",
+     "ht": "Yon senkyèm atik kite pwovizyon antre nan kèk pò yo nonmen nan koloni an, yo peye yo ak danre kolonyal e bato lagè anglè p ap manyen yo. Yon jeneral Repiblik fransè a siyen ak lènmi an, nan non pa l, yon akò lapè ak komès."
+    }
+   ],
+   "more": [
+    {
+     "en": "We describe the convention and do not quote it. The original is in the British archives (Colonial Office papers, CO 137/100, cited by Geggus). The text we read is the French version printed in 1945 by General Alfred Nemours, made from Rayford Logan's English translation of 1941: a translation of a translation. It is signed by Idlinger for Toussaint and Colonel Harcourt for Maitland, and ratified by both.",
+     "fr": "Nous décrivons la convention sans la citer. L'original est dans les archives britanniques (papiers du Colonial Office, CO 137/100, cités par Geggus). Le texte que nous avons lu est la version française publiée en 1945 par le général Alfred Nemours, faite sur la traduction anglaise de Rayford Logan (1941) : la traduction d'une traduction. Il est signé par Idlinger pour Toussaint et par le colonel Harcourt pour Maitland, et ratifié par les deux.",
+     "ht": "Nou dekri konvansyon an, nou pa site l. Orijinal la nan achiv anglè yo (papye Colonial Office, CO 137/100, Geggus site yo). Tèks nou li a se vèsyon fransè jeneral Alfred Nemours pibliye an 1945, ki fèt sou tradiksyon anglè Rayford Logan (1941): yon tradiksyon sou yon tradiksyon. Se Idlinger ki siyen pou Tousen ak kolonèl Harcourt pou Maitland, e toulède ratifye l."
+    },
+    {
+     "en": "General Pamphile de Lacroix, who came with the French army of 1802, writes that he saw in the archives at Port-au-Prince “les propositions secrètes” by which Maitland offered to have Toussaint recognised as “roi d'Haïti” in return for an exclusive treaty of commerce. Nothing of the kind is in the convention of 31 August.",
+     "fr": "Le général Pamphile de Lacroix, venu avec l'armée française de 1802, écrit avoir vu dans les archives de Port-au-Prince « les propositions secrètes » par lesquelles Maitland offrait de faire reconnaître Toussaint « roi d'Haïti » en échange d'un traité de commerce exclusif. Rien de tel ne figure dans la convention du 31 août.",
+     "ht": "Jeneral Pamphile de Lacroix, ki te vini ak lame fransè 1802 a, ekri li te wè nan achiv Pòtoprens « les propositions secrètes » kote Maitland te ofri pou fè rekonèt Tousen kòm « roi d'Haïti » an echanj yon trete komès pou Angletè sèl. Pa gen anyen konsa nan konvansyon 31 out la."
+    }
+   ],
+   "hero": "toussaint",
+   "archive": [
+    "toussaint-maitland-villain-1821"
+   ],
+   "disputed": [
+    3
+   ],
+   "src": [
+    "fortescue",
+    "geggus78",
+    "nemours",
+    "ardouin3",
+    "lacroix1"
+   ]
+  },
+  {
+   "art": "red-10-evacuation",
+   "motif": "fleet",
+   "mood": "dawn",
+   "date": {
+    "en": "September – October 1798",
+    "fr": "Septembre – octobre 1798",
+    "ht": "Septanm – oktòb 1798"
+   },
+   "place": {
+    "en": "The Môle Saint-Nicolas",
+    "fr": "Le Môle Saint-Nicolas",
+    "ht": "Mòl Sen Nikola"
+   },
+   "title": {
+    "en": "October 1798: the last ships leave the Môle, and what they leave behind",
+    "fr": "Octobre 1798 : les derniers navires quittent le Môle, et ce qu'ils laissent",
+    "ht": "Oktòb 1798: dènye bato yo kite Mòl la, ak sa yo kite dèyè"
+   },
+   "lines": [
+    {
+     "en": "At the Môle, Lacroix writes in 1819, the British troops line the road for Toussaint. Under a tent on the place d'armes Maitland gives him “un repas somptueux”, then presents, “au nom du roi d'Angleterre”, the silver from the table, two bronze culverins and the government house.",
+     "fr": "Au Môle, écrit Lacroix en 1819, les troupes britanniques font la haie pour Toussaint. Sous une tente dressée sur la place d'armes, Maitland lui donne « un repas somptueux », puis lui offre, « au nom du roi d'Angleterre », l'argenterie de la table, deux couleuvrines de bronze et la maison du gouvernement.",
+     "ht": "Nan Mòl la, Lacroix ekri an 1819, twoup anglè yo kanpe de bò wout la pou Tousen. Anba yon tant sou plas dam nan, Maitland ba li « un repas somptueux » (yon gwo manje), apre sa li ofri l, « au nom du roi d'Angleterre » (nan non wa Angletè), ajantri tab la, de kanon kwiv ak kay gouvènman an."
+    },
+    {
+     "en": "The last British troops sail from the Môle at the beginning of October 1798; Fortescue gives the 3rd. Five years and two weeks after Jérémie, Britain holds nothing in Saint-Domingue.",
+     "fr": "Les dernières troupes britanniques quittent le Môle au début d'octobre 1798 ; Fortescue donne le 3. Cinq ans et deux semaines après Jérémie, la Grande-Bretagne ne tient plus rien à Saint-Domingue.",
+     "ht": "Dènye twoup anglè yo kite Mòl la nan kòmansman oktòb 1798; Fortescue bay 3 oktòb. Senk an ak de semèn apre Jeremi, Angletè pa kenbe anyen ankò nan Sendomeng."
+    },
+    {
+     "en": "The Black Chasseurs are the hard question. The Republic distrusts them and the planters of Jamaica fear them. Dundas assumes they will stay; most do, Geggus writes, “including several thousand turned back from Jamaica”. The five years' service that was to free them is not complete.",
+     "fr": "Les Chasseurs noirs sont la question difficile. La République se méfie d'eux et les planteurs de la Jamaïque les craignent. Dundas suppose qu'ils resteront ; la plupart restent, écrit Geggus, « y compris plusieurs milliers refoulés de la Jamaïque ». Les cinq ans de service qui devaient les affranchir ne sont pas accomplis.",
+     "ht": "Chasè nwa yo se kesyon ki difisil la. Repiblik la pa fè yo konfyans e plantè Jamayik yo pè yo. Dundas sipoze y ap rete; pifò rete, Geggus ekri, « ansanm ak plizyè milye Jamayik voye tounen ». Senk an sèvis ki te dwe libere yo a pa fin fèt."
+    },
+    {
+     "en": "They stay in a colony where slavery is already abolished, under the amnesties that Toussaint and Rigaud grant. Jean Kina leaves with the British. In December 1800 he leads a revolt in Martinique against the planters, and is held in London, then in France.",
+     "fr": "Ils restent dans une colonie où l'esclavage est déjà aboli, sous les amnisties que Toussaint et Rigaud accordent. Jean Kina part avec les Britanniques. En décembre 1800, il mène en Martinique une révolte contre les planteurs, et il est détenu à Londres, puis en France.",
+     "ht": "Yo rete nan yon koloni kote esklavaj deja aboli, anba amnisti Tousen ak Rigo bay yo. Jean Kina pati ak Anglè yo. An desanm 1800, li mennen yon revòlt nan Matinik kont plantè yo, e yo kenbe l Lonn, apre sa an Frans."
+    }
+   ],
+   "more": [
+    {
+     "en": "Marcus Rainsford, a British officer who was in the colony, writes in 1805 that Maitland had “to perform the humiliations of his country, with the grace which that country demanded”. A lithograph printed in Paris in 1821 shows Toussaint receiving Maitland and dates the scene 30 March 1798, which matches none of the meetings we know; it was drawn twenty-three years later by an artist who was not there.",
+     "fr": "Marcus Rainsford, officier britannique qui se trouvait dans la colonie, écrit en 1805 que Maitland dut « accomplir les humiliations de son pays avec la grâce que ce pays exigeait ». Une lithographie imprimée à Paris en 1821 montre Toussaint recevant Maitland et date la scène du 30 mars 1798, ce qui ne correspond à aucune des rencontres que nous connaissons ; elle a été dessinée vingt-trois ans plus tard par un artiste qui n'y était pas.",
+     "ht": "Marcus Rainsford, yon ofisye anglè ki te nan koloni an, ekri an 1805 Maitland te blije « akonpli imilyasyon peyi l ak lagras peyi sa a te mande ». Yon litografi ki enprime Pari an 1821 montre Tousen k ap resevwa Maitland e li mete sèn nan 30 mas 1798, sa ki pa koresponn ak okenn nan rankont nou konnen yo; se venntwa an pita yon atis ki pa t la te desine l."
+    },
+    {
+     "en": "Kina's later life is from Geggus and from the English Wikipedia article that follows him: he sails from the Môle on 1 October 1798, is held at Newgate in 1801 and at the Fort de Joux in 1802, where Toussaint is also a prisoner; his last trace is of 1804. Maitland comes back in 1799 to renew the agreement with Toussaint, this time with the American consul (chapter IV).",
+     "fr": "La suite de la vie de Kina vient de Geggus et de l'article de Wikipédia en anglais qui le suit : il quitte le Môle le 1er octobre 1798, est détenu à Newgate en 1801 et au fort de Joux en 1802, où Toussaint est aussi prisonnier ; sa dernière trace est de 1804. Maitland revient en 1799 renouveler l'accord avec Toussaint, cette fois avec le consul américain (chapitre IV).",
+     "ht": "Rès lavi Kina soti kay Geggus ak nan atik Wikipedia ann angle ki swiv li a: li kite Mòl la 1ye oktòb 1798, yo kenbe l nan Newgate an 1801 e nan fò Joux an 1802, kote Tousen prizonye tou; dènye tras li se 1804. Maitland tounen an 1799 pou l renouvle akò a ak Tousen, fwa sa a ak konsil ameriken an (chapit IV)."
+    }
+   ],
+   "hero": "kina",
+   "archive": [
+    "mole-saint-nicolas-view-ponce-1791",
+    "toussaint-maitland-villain-1821"
+   ],
+   "src": [
+    "lacroix1",
+    "fortescue",
+    "geggus78",
+    "rainsford",
+    "wikipedia"
+   ]
+  },
+  {
+   "art": "red-11-london",
+   "motif": "coin",
+   "mood": "dusk",
+   "date": {
+    "en": "1792 – 1807",
+    "fr": "1792 – 1807",
+    "ht": "1792 – 1807"
+   },
+   "place": {
+    "en": "London",
+    "fr": "Londres",
+    "ht": "Lonn"
+   },
+   "title": {
+    "en": "What London made of it: from a lost colony to the end of the slave trade",
+    "fr": "Ce que Londres en a tiré : d'une colonie perdue à la fin de la traite",
+    "ht": "Sa Lonn tire ladan: soti nan yon koloni pèdi rive nan fen lavant moun"
+   },
+   "lines": [
+    {
+     "en": "The balance, by Geggus's count: 20,200 soldiers sent, about 12,700 dead. The agents of the occupation pay out some £5,765,000; the occupied zone yields about £495,000 in revenue. Britain keeps no town, no port and no treaty it can publish.",
+     "fr": "Le bilan, selon le compte de Geggus : 20 200 soldats envoyés, environ 12 700 morts. Les agents de l'occupation déboursent quelque 5 765 000 livres ; la zone occupée rapporte environ 495 000 livres de recettes. La Grande-Bretagne ne garde ni ville, ni port, ni traité qu'elle puisse publier.",
+     "ht": "Bilan an, dapre kont Geggus: 20 200 sòlda yo voye, anviwon 12 700 mouri. Ajan okipasyon an debouse anviwon 5 765 000 liv; zòn okipe a rapòte anviwon 495 000 liv. Angletè pa kenbe ni vil, ni pò, ni trete li ka pibliye."
+    },
+    {
+     "en": "In April 1792, before the war, the House of Commons had voted to end the British slave trade within four years. The bill stalls in the Lords, and the war buries it. Dundas, who runs the war in the Caribbean, opposes every later motion.",
+     "fr": "En avril 1792, avant la guerre, la Chambre des communes avait voté la fin de la traite britannique dans un délai de quatre ans. Le texte s'enlise à la Chambre des lords, et la guerre l'enterre. Dundas, qui dirige la guerre des Antilles, s'oppose à toutes les motions suivantes.",
+     "ht": "An avril 1792, anvan lagè a, Chanm Komin yo te vote pou lavant moun pa bato anglè fini nan kat an. Tèks la bloke nan Chanm Lò yo, e lagè a antere l. Dundas, k ap dirije lagè Antiy yo, kanpe kont tout mosyon ki vin apre."
+    },
+    {
+     "en": "The lost war gives the abolitionists an argument. James Stephen writes in 1802 that ending the trade would have been the surest way to make the islands safe: “Had this great measure been adopted, even at the period limited for it by the votes of the Commons in 1792, very different indeed would have probably been the present situation of our Islands.”",
+     "fr": "La guerre perdue donne un argument aux abolitionnistes. James Stephen écrit en 1802 que mettre fin à la traite aurait été le plus sûr moyen de mettre les îles en sécurité : « Si cette grande mesure avait été adoptée, même au terme que lui fixaient les votes des Communes en 1792, la situation présente de nos îles serait probablement bien différente. »",
+     "ht": "Lagè pèdi a bay abolisyonis yo yon agiman. James Stephen ekri an 1802 fini ak lavant moun nan ta pi bon mwayen pou mete zile yo an sekirite: « Si yo te adopte gwo mezi sa a, menm nan dat vòt Komin yo te fikse pou li an 1792, sitiyasyon zile nou yo jodi a ta pwobableman diferan anpil. »"
+    },
+    {
+     "en": "In March 1807 Parliament abolishes the British slave trade. Three years earlier the colony the red coats could not hold has become Haiti. How much the one weighed in the other is still argued.",
+     "fr": "En mars 1807, le Parlement abolit la traite britannique. Trois ans plus tôt, la colonie que les habits rouges n'ont pas pu tenir est devenue Haïti. Ce que l'un a pesé dans l'autre se discute encore.",
+     "ht": "An mas 1807, Palman an aboli lavant moun pa bato anglè. Twa an anvan, koloni rad wouj yo pa t ka kenbe a tounen Ayiti. Konbyen youn te peze nan lòt la, moun ap diskite sa toujou."
+    }
+   ],
+   "more": [
+    {
+     "en": "Stephen's pamphlet, The Crisis of the Sugar Colonies, is written against Bonaparte's expedition of 1802. It reads Toussaint's neutrality since 1798 as “the result of a compact made by him” with the British, known only by “general and uncontradicted report”: four years on, the secret convention is an open secret in London.",
+     "fr": "La brochure de Stephen, The Crisis of the Sugar Colonies, est écrite contre l'expédition de Bonaparte de 1802. Elle voit dans la neutralité de Toussaint depuis 1798 « le résultat d'un pacte conclu par lui » avec les Britanniques, connu seulement par « la rumeur générale et non démentie » : quatre ans après, la convention secrète est à Londres un secret de Polichinelle.",
+     "ht": "Bwochi Stephen an, The Crisis of the Sugar Colonies, ekri kont ekspedisyon Bonaparte 1802 a. Li wè netralite Tousen depi 1798 kòm « rezilta yon pak li te fè » ak Anglè yo, yo konnen sèlman pa « bri jeneral pèsonn pa demanti »: kat an apre, konvansyon sekrè a se yon sekrè tout moun konnen nan Lonn."
+    },
+    {
+     "en": "The British navy does come back in 1803: as a blockading fleet, against the French army (chapter V).",
+     "fr": "La marine britannique revient en 1803 : comme escadre de blocus, contre l'armée française (chapitre V).",
+     "ht": "Marin anglè a tounen an 1803: kòm eskad blokis, kont lame fransè a (chapit V)."
+    }
+   ],
+   "disputed": [
+    1,
+    2,
+    4
+   ],
+   "src": [
+    "geggus79",
+    "geggus78",
+    "stephen"
+   ]
+  }
+ ],
+ "figures": {
+  "after": 9,
+  "date": {
+   "en": "1793–1798",
+   "fr": "1793–1798",
+   "ht": "1793–1798"
+  },
+  "credit": {
+   "en": "Figures from the return laid before Parliament in 1797, from Bryan Edwards (1797), Marcus Rainsford (1805), Sir John Fortescue (1906) and David Geggus (1978, 1979).",
+   "fr": "Chiffres tirés de l'état remis au Parlement en 1797, de Bryan Edwards (1797), Marcus Rainsford (1805), Sir John Fortescue (1906) et David Geggus (1978, 1979).",
+   "ht": "Chif ki soti nan eta yo te remèt Palman an an 1797, kay Bryan Edwards (1797), Marcus Rainsford (1805), Sir John Fortescue (1906) ak David Geggus (1978, 1979)."
+  },
+  "method": {
+   "en": "These counts cover British and European soldiers only. No one counted the dead of the colonial corps, of the Black Chasseurs, of Toussaint's and Rigaud's armies, or of the people of the occupied towns. The official return stops in September 1796; Fortescue's totals are for the whole Caribbean and both services; Geggus's are a recount of Saint-Domingue from the regimental and hospital returns. Figures by Malenfant and Korngold are given as Geggus reports them. We did not open Michael Duffy's recount for the whole Caribbean (Soldiers, Sugar and Seapower, 1987) or Geggus's article “The Cost of Pitt's Caribbean Campaigns” (1983), so they are not here.",
+   "fr": "Ces comptes ne concernent que les soldats britanniques et européens. Personne n'a compté les morts des corps coloniaux, des Chasseurs noirs, des armées de Toussaint et de Rigaud, ni des habitants des villes occupées. L'état officiel s'arrête en septembre 1796 ; les totaux de Fortescue valent pour toutes les Antilles et pour l'armée et la marine ensemble ; ceux de Geggus sont un recomptage de Saint-Domingue d'après les états des régiments et des hôpitaux. Les chiffres de Malenfant et de Korngold sont donnés tels que Geggus les rapporte. Nous n'avons pas ouvert le recomptage de Michael Duffy pour l'ensemble des Antilles (Soldiers, Sugar and Seapower, 1987) ni l'article de Geggus « The Cost of Pitt's Caribbean Campaigns » (1983) : ils ne figurent donc pas ici.",
+   "ht": "Kont sa yo konsène sòlda anglè ak ewopeyen sèlman. Pèsonn pa t konte mò kò kolonyal yo, mò Chasè nwa yo, mò lame Tousen ak Rigo, ni mò moun vil okipe yo. Eta ofisyèl la kanpe an septanm 1796; total Fortescue yo se pou tout Antiy yo, lame ak marin ansanm; pa Geggus yo se yon rekont pou Sendomeng dapre rejis rejiman ak lopital yo. Chif Malenfant ak Korngold yo, nou bay yo jan Geggus rapòte yo. Nou pa t louvri rekont Michael Duffy fè pou tout Antiy yo (Soldiers, Sugar and Seapower, 1987) ni atik Geggus « The Cost of Pitt's Caribbean Campaigns » (1983): se sa k fè yo pa la."
+  },
+  "panels": [
+   {
+    "id": "dead",
+    "kind": "bars",
+    "src": [
+     "geggus79",
+     "geggus78",
+     "fortescue",
+     "rainsford"
+    ],
+    "tab": {
+     "en": "The dead",
+     "fr": "Les morts",
+     "ht": "Mò yo"
+    },
+    "title": {
+     "en": "British soldiers dead in Saint-Domingue, by who counted",
+     "fr": "Soldats britanniques morts à Saint-Domingue, selon qui compte",
+     "ht": "Sòlda anglè ki mouri Sendomeng, selon moun ki konte"
+    },
+    "lead": {
+     "en": "From 7,530 to 45,000. The low figure is an official return that stops two years early; the high ones were printed by people with no access to the rolls.",
+     "fr": "De 7 530 à 45 000. Le chiffre bas est un état officiel qui s'arrête deux ans trop tôt ; les chiffres hauts ont été imprimés par des gens qui n'avaient pas accès aux registres.",
+     "ht": "Soti 7 530 rive 45 000. Chif ba a se yon eta ofisyèl ki kanpe dezan twò bonè; chif wo yo, se moun ki pa t gen aksè ak rejis yo ki enprime yo."
+    },
+    "unit": {
+     "en": "soldiers dead",
+     "fr": "soldats morts",
+     "ht": "sòlda mouri"
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Return to Parliament, to September 1796",
+       "fr": "État remis au Parlement, jusqu'en septembre 1796",
+       "ht": "Eta pou Palman an, jis septanm 1796"
+      },
+      "value": 7530,
+      "tone": "ink",
+      "src": [
+       "geggus79",
+       "fortescue"
+      ],
+      "note": {
+       "en": "The official figure, covering the first three years only. Fortescue: it “should at the very least be doubled”.",
+       "fr": "Le chiffre officiel, pour les trois premières années seulement. Fortescue : il « devrait au bas mot être doublé ».",
+       "ht": "Chif ofisyèl la, pou twa premye ane yo sèlman. Fortescue: yo « ta dwe omwen double l »."
+      }
+     },
+     {
+      "label": {
+       "en": "Geggus, same period",
+       "fr": "Geggus, même période",
+       "ht": "Geggus, menm peryòd"
+      },
+      "value": 9000,
+      "tone": "gold",
+      "src": [
+       "geggus79"
+      ],
+      "note": {
+       "en": "“A close examination of the sources suggests that 9,000 is nearer to the truth.”",
+       "fr": "« Un examen attentif des sources suggère que 9 000 est plus près de la vérité. »",
+       "ht": "« Lè w egzaminen sous yo byen, 9 000 sanble pi pre verite a. »"
+      }
+     },
+     {
+      "label": {
+       "en": "Geggus, the five years",
+       "fr": "Geggus, les cinq années",
+       "ht": "Geggus, senk ane yo"
+      },
+      "value": 12700,
+      "tone": "gold",
+      "src": [
+       "geggus79",
+       "geggus78"
+      ],
+      "note": {
+       "en": "Of 20,200 sent. He adds perhaps 1,000 dead on the passage out and some 2,500 seamen, by the naval hospital statistics.",
+       "fr": "Sur 20 200 envoyés. Il ajoute peut-être 1 000 morts pendant la traversée et quelque 2 500 marins, d'après les statistiques des hôpitaux de la marine.",
+       "ht": "Sou 20 200 yo te voye. Li ajoute petèt 1 000 mò pandan travèse a ak anviwon 2 500 maren, dapre estatistik lopital marin yo."
+      }
+     },
+     {
+      "label": {
+       "en": "Fortescue, 1906 (the return doubled)",
+       "fr": "Fortescue, 1906 (l'état doublé)",
+       "ht": "Fortescue, 1906 (eta a double)"
+      },
+      "value": 15000,
+      "tone": "red",
+      "src": [
+       "fortescue"
+      ],
+      "note": {
+       "en": "Not a count: his correction of the official return, for the years to September 1796.",
+       "fr": "Ce n'est pas un compte : sa correction de l'état officiel, pour les années jusqu'en septembre 1796.",
+       "ht": "Se pa yon kont: se koreksyon li fè sou eta ofisyèl la, pou ane yo jis septanm 1796."
+      }
+     },
+     {
+      "label": {
+       "en": "In Rainsford, 1805",
+       "fr": "Chez Rainsford, 1805",
+       "ht": "Kay Rainsford, 1805"
+      },
+      "value": 20000,
+      "tone": "red",
+      "src": [
+       "rainsford"
+      ],
+      "note": {
+       "en": "“Above twenty thousand men”, in a piece Rainsford quotes.",
+       "fr": "« Plus de vingt mille hommes », dans un texte que Rainsford cite.",
+       "ht": "« Plis pase ven mil gason », nan yon tèks Rainsford site."
+      }
+     },
+     {
+      "label": {
+       "en": "Korngold, 1944 (as reported by Geggus)",
+       "fr": "Korngold, 1944 (rapporté par Geggus)",
+       "ht": "Korngold, 1944 (jan Geggus rapòte l)"
+      },
+      "value": 40000,
+      "tone": "red",
+      "src": [
+       "geggus78"
+      ]
+     },
+     {
+      "label": {
+       "en": "Malenfant, 1814 (as reported by Geggus)",
+       "fr": "Malenfant, 1814 (rapporté par Geggus)",
+       "ht": "Malenfant, 1814 (jan Geggus rapòte l)"
+      },
+      "value": 45000,
+      "tone": "red",
+      "src": [
+       "geggus79"
+      ],
+      "note": {
+       "en": "A French colonist's figure for the white soldiers lost: more than twice the number Britain sent.",
+       "fr": "Le chiffre d'un colon français pour les soldats blancs perdus : plus du double de ce que la Grande-Bretagne a envoyé.",
+       "ht": "Chif yon kolon fransè bay pou sòlda blan ki pèdi yo: plis pase de fwa sa Angletè te voye."
+      }
+     }
+    ]
+   },
+   {
+    "id": "lost",
+    "kind": "bars",
+    "src": [
+     "fortescue",
+     "geggus78",
+     "geggus79"
+    ],
+    "tab": {
+     "en": "The 100,000",
+     "fr": "Les 100 000",
+     "ht": "100 000 yo"
+    },
+    "title": {
+     "en": "Fortescue's 100,000 and Saint-Domingue's share",
+     "fr": "Les 100 000 de Fortescue et la part de Saint-Domingue",
+     "ht": "100 000 Fortescue yo ak pati Sendomeng"
+    },
+    "lead": {
+     "en": "The famous figure is for the whole Caribbean, army and navy, dead and disabled together. Geggus finds it “greatly inflated”, and most of the loss elsewhere than in Saint-Domingue.",
+     "fr": "Le chiffre célèbre vaut pour toutes les Antilles, armée et marine, morts et invalides ensemble. Geggus le juge « fortement gonflé », et l'essentiel des pertes ailleurs qu'à Saint-Domingue.",
+     "ht": "Chif tout moun konnen an se pou tout Antiy yo, lame ak marin, mò ak envalid ansanm. Geggus jije l « gonfle anpil », e pifò pèt yo se lòt kote pase Sendomeng."
+    },
+    "unit": {
+     "en": "men",
+     "fr": "hommes",
+     "ht": "gason"
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Fortescue: lost to the service, whole Caribbean",
+       "fr": "Fortescue : perdus pour le service, toutes les Antilles",
+       "ht": "Fortescue: pèdi pou sèvis la, tout Antiy yo"
+      },
+      "value": 100000,
+      "tone": "red",
+      "src": [
+       "fortescue"
+      ],
+      "note": {
+       "en": "The campaigns “cost England in Army and Navy little fewer than one hundred thousand men, about one-half of them dead, the remainder permanently unfitted for service”.",
+       "fr": "Les campagnes « coûtèrent à l'Angleterre, armée et marine, à peine moins de cent mille hommes, dont environ la moitié morts, les autres définitivement inaptes au service ».",
+       "ht": "Kanpay yo « koute Angletè, lame ak marin, prèske san mil gason, anviwon mwatye ladan yo mouri, rès yo pa t ka sèvi ankò pou tout tan »."
+      }
+     },
+     {
+      "label": {
+       "en": "Fortescue: of whom dead",
+       "fr": "Fortescue : dont morts",
+       "ht": "Fortescue: ladan yo, mouri"
+      },
+      "value": 50000,
+      "tone": "red",
+      "src": [
+       "fortescue"
+      ]
+     },
+     {
+      "label": {
+       "en": "Geggus: lost in Saint-Domingue, army and navy",
+       "fr": "Geggus : perdus à Saint-Domingue, armée et marine",
+       "ht": "Geggus: pèdi Sendomeng, lame ak marin"
+      },
+      "value": 20000,
+      "tone": "gold",
+      "src": [
+       "geggus78"
+      ],
+      "note": {
+       "en": "“Probably not more than 20,000 men were lost to the army and navy, dead, discharged or deserted.”",
+       "fr": "« Probablement pas plus de 20 000 hommes furent perdus pour l'armée et la marine, morts, réformés ou déserteurs. »",
+       "ht": "« Pwobableman pa plis pase 20 000 gason te pèdi pou lame a ak marin nan, mouri, revoke oswa dezète. »"
+      }
+     },
+     {
+      "label": {
+       "en": "Geggus: British troops sent to Saint-Domingue",
+       "fr": "Geggus : soldats britanniques envoyés à Saint-Domingue",
+       "ht": "Geggus: sòlda anglè yo voye Sendomeng"
+      },
+      "value": 20200,
+      "tone": "blue",
+      "src": [
+       "geggus79"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cost",
+    "kind": "bars",
+    "src": [
+     "geggus78",
+     "fortescue",
+     "rainsford"
+    ],
+    "tab": {
+     "en": "The cost",
+     "fr": "Le coût",
+     "ht": "Pri a"
+    },
+    "title": {
+     "en": "The cost of the occupation, in pounds sterling",
+     "fr": "Le coût de l'occupation, en livres sterling",
+     "ht": "Pri okipasyon an, an liv estèlin"
+    },
+    "lead": {
+     "en": "The colony was to pay for its own conquest. It returned less than a tenth of what its occupation drew from the Treasury.",
+     "fr": "La colonie devait payer sa propre conquête. Elle a rendu moins du dixième de ce que son occupation a tiré du Trésor.",
+     "ht": "Koloni an te dwe peye pwòp konkèt li. Li rann mwens pase yon dizyèm nan sa okipasyon l lan te tire nan Trezò a."
+    },
+    "unit": {
+     "en": "£ million",
+     "fr": "millions de livres",
+     "ht": "milyon liv"
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Revenue raised in the occupied zone (Geggus)",
+       "fr": "Recettes levées dans la zone occupée (Geggus)",
+       "ht": "Lajan yo ranmase nan zòn okipe a (Geggus)"
+      },
+      "value": 0.495,
+      "tone": "blue",
+      "src": [
+       "geggus78"
+      ]
+     },
+     {
+      "label": {
+       "en": "Acknowledged to the Commons, 1797",
+       "fr": "Reconnu devant les Communes, 1797",
+       "ht": "Sa yo rekonèt devan Komin yo, 1797"
+      },
+      "value": 4.3,
+      "tone": "ink",
+      "src": [
+       "geggus78",
+       "fortescue"
+      ],
+      "note": {
+       "en": "“Well over 4.3 million” by April 1797 (Geggus); Fortescue: “over four millions sterling”.",
+       "fr": "« Bien plus de 4,3 millions » en avril 1797 (Geggus) ; Fortescue : « plus de quatre millions de livres sterling ».",
+       "ht": "« Byen plis pase 4,3 milyon » an avril 1797 (Geggus); Fortescue: « plis pase kat milyon liv estèlin »."
+      }
+     },
+     {
+      "label": {
+       "en": "Geggus: paid out by the Agents General, 1793–1798",
+       "fr": "Geggus : déboursé par les agents généraux, 1793-1798",
+       "ht": "Geggus: sa ajan jeneral yo debouse, 1793-1798"
+      },
+      "value": 5.765,
+      "high": 7.0,
+      "tone": "gold",
+      "src": [
+       "geggus78"
+      ],
+      "note": {
+       "en": "To which he adds the pay of the British rank and file, about £500,000, and transport, “say £750,000”. The upper bound is our sum of his three figures.",
+       "fr": "À quoi il ajoute la solde de la troupe britannique, environ 500 000 livres, et le transport, « disons 750 000 livres ». La borne haute est notre addition de ses trois chiffres.",
+       "ht": "Li ajoute sou sa salè sòlda anglè yo, anviwon 500 000 liv, ak transpò, « ann di 750 000 liv ». Limit anwo a se nou ki adisyone twa chif li yo."
+      }
+     },
+     {
+      "label": {
+       "en": "Malenfant, Korngold (as reported by Geggus)",
+       "fr": "Malenfant, Korngold (rapportés par Geggus)",
+       "ht": "Malenfant, Korngold (jan Geggus rapòte yo)"
+      },
+      "value": 20,
+      "tone": "red",
+      "src": [
+       "geggus78"
+      ]
+     },
+     {
+      "label": {
+       "en": "In Rainsford, 1805",
+       "fr": "Chez Rainsford, 1805",
+       "ht": "Kay Rainsford, 1805"
+      },
+      "value": 30,
+      "tone": "red",
+      "src": [
+       "rainsford",
+       "geggus78"
+      ],
+      "note": {
+       "en": "“Expended thirty millions of money.” Geggus holds the cost “greatly exaggerated” in the older accounts.",
+       "fr": "« Dépensé trente millions. » Geggus tient le coût pour « fortement exagéré » dans les récits anciens.",
+       "ht": "« Depanse trant milyon. » Geggus konsidere pri a « egzajere anpil » nan ansyen resi yo."
+      }
+     }
+    ]
+   },
+   {
+    "id": "strength",
+    "kind": "bars",
+    "src": [
+     "edwards",
+     "geggus78",
+     "fortescue"
+    ],
+    "tab": {
+     "en": "The garrison",
+     "fr": "La garnison",
+     "ht": "Ganizon an"
+    },
+    "title": {
+     "en": "Who held the occupied zone",
+     "fr": "Qui tenait la zone occupée",
+     "ht": "Kiyès ki te kenbe zòn okipe a"
+    },
+    "lead": {
+     "en": "From 1796 the British soldiers are a minority of their own army.",
+     "fr": "À partir de 1796, les soldats britanniques sont une minorité de leur propre armée.",
+     "ht": "Depi 1796, sòlda anglè yo se yon minorite nan pwòp lame yo."
+    },
+    "unit": {
+     "en": "men under arms",
+     "fr": "hommes sous les armes",
+     "ht": "gason anba zam"
+    },
+    "data": [
+     {
+      "label": {
+       "en": "September 1793: the first landing",
+       "fr": "Septembre 1793 : le premier débarquement",
+       "ht": "Septanm 1793: premye debakman an"
+      },
+      "value": 870,
+      "tone": "red",
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "To April 1795: British, at most",
+       "fr": "Jusqu'en avril 1795 : Britanniques, au plus",
+       "ht": "Jis avril 1795: Anglè, pi plis"
+      },
+      "value": 2200,
+      "tone": "red",
+      "src": [
+       "edwards"
+      ]
+     },
+     {
+      "label": {
+       "en": "July 1796: British",
+       "fr": "Juillet 1796 : Britanniques",
+       "ht": "Jiyè 1796: Anglè"
+      },
+      "value": 8500,
+      "tone": "red",
+      "src": [
+       "geggus78"
+      ]
+     },
+     {
+      "label": {
+       "en": "July 1796: foreign corps, colonial troops and militia",
+       "fr": "Juillet 1796 : corps étrangers, troupes coloniales et milice",
+       "ht": "Jiyè 1796: kò etranje, twoup kolonyal ak milis"
+      },
+      "value": 14000,
+      "tone": "ink",
+      "src": [
+       "geggus78"
+      ],
+      "note": {
+       "en": "Close on 4,000 from the Continent and about 10,000 colonial troops and militia.",
+       "fr": "Près de 4 000 venus du continent et environ 10 000 hommes de troupes coloniales et de milice.",
+       "ht": "Prèske 4 000 ki soti sou kontinan an ak anviwon 10 000 gason nan twoup kolonyal ak milis."
+      }
+     },
+     {
+      "label": {
+       "en": "1797: white troops",
+       "fr": "1797 : troupes blanches",
+       "ht": "1797: twoup blan"
+      },
+      "value": 5000,
+      "tone": "red",
+      "src": [
+       "geggus78"
+      ],
+      "note": {
+       "en": "Two-fifths of them foreign.",
+       "fr": "Dont deux cinquièmes d'étrangers.",
+       "ht": "De senkyèm ladan yo se etranje."
+      }
+     },
+     {
+      "label": {
+       "en": "1797: Black Chasseurs",
+       "fr": "1797 : Chasseurs noirs",
+       "ht": "1797: Chasè nwa"
+      },
+      "value": 5800,
+      "tone": "gold",
+      "src": [
+       "geggus78"
+      ]
+     },
+     {
+      "label": {
+       "en": "July 1798: Europeans",
+       "fr": "Juillet 1798 : Européens",
+       "ht": "Jiyè 1798: Ewopeyen"
+      },
+      "value": 2300,
+      "tone": "red",
+      "src": [
+       "fortescue"
+      ]
+     },
+     {
+      "label": {
+       "en": "July 1798: colonial troops",
+       "fr": "Juillet 1798 : troupes coloniales",
+       "ht": "Jiyè 1798: twoup kolonyal"
+      },
+      "value": 6000,
+      "tone": "gold",
+      "src": [
+       "fortescue"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "disputed": [
+  {
+   "claim": {
+    "en": "How many British soldiers died?",
+    "fr": "Combien de soldats britanniques sont morts ?",
+    "ht": "Konbyen sòlda anglè ki mouri?"
+   },
+   "note": {
+    "en": "The return given to Parliament counts 7,530 dead to September 1796. Fortescue (1906) doubles it, and gives 100,000 men lost in the whole Caribbean, half of them dead. Geggus, from the regimental returns, counts about 12,700 soldiers dead in Saint-Domingue in five years, out of 20,200 sent, and calls Fortescue's figure “greatly inflated”. French writers of the time print 45,000. The figures page sets them side by side. We did not read Duffy's recount (1987).",
+    "fr": "L'état remis au Parlement compte 7 530 morts jusqu'en septembre 1796. Fortescue (1906) le double, et donne 100 000 hommes perdus dans toutes les Antilles, dont la moitié morts. Geggus, d'après les états des régiments, compte environ 12 700 soldats morts à Saint-Domingue en cinq ans, sur 20 200 envoyés, et juge le chiffre de Fortescue « fortement gonflé ». Des auteurs français de l'époque impriment 45 000. La page de chiffres les met côte à côte. Nous n'avons pas lu le recomptage de Duffy (1987).",
+    "ht": "Eta yo te remèt Palman an konte 7 530 mò jis septanm 1796. Fortescue (1906) double l, e li bay 100 000 gason pèdi nan tout Antiy yo, mwatye ladan yo mouri. Geggus, dapre rejis rejiman yo, konte anviwon 12 700 sòlda ki mouri Sendomeng nan senk an, sou 20 200 yo te voye, e li jije chif Fortescue a « gonfle anpil ». Otè fransè epòk la enprime 45 000. Paj chif yo mete yo kòt a kòt. Nou pa t li rekont Duffy a (1987)."
+   }
+  },
+  {
+   "claim": {
+    "en": "What did it cost?",
+    "fr": "Combien cela a-t-il coûté ?",
+    "ht": "Konbyen sa te koute?"
+   },
+   "note": {
+    "en": "The government acknowledges a little over £4 million in 1797, with a year of war still to run. Geggus arrives at about £5.8 million paid out in the colony, some £7 million with pay and transport. Rainsford (1805) prints £30 million, Malenfant £20 million. The low figures come from the accounts, the high ones from writers arguing that the war was a folly.",
+    "fr": "Le gouvernement reconnaît un peu plus de 4 millions de livres en 1797, alors qu'il reste un an de guerre. Geggus arrive à environ 5,8 millions déboursés dans la colonie, quelque 7 millions avec la solde et le transport. Rainsford (1805) imprime 30 millions, Malenfant 20 millions. Les chiffres bas viennent des comptes, les chiffres hauts d'auteurs qui plaident que la guerre fut une folie.",
+    "ht": "Gouvènman an rekonèt yon ti kras plis pase 4 milyon liv an 1797, pandan gen yon ane lagè ki rete. Geggus rive sou anviwon 5,8 milyon ki debouse nan koloni an, anviwon 7 milyon ak salè ak transpò. Rainsford (1805) enprime 30 milyon, Malenfant 20 milyon. Chif ba yo soti nan kont yo, chif wo yo soti kay otè k ap plede lagè a se te yon foli."
+   }
+  },
+  {
+   "claim": {
+    "en": "Why did Britain come: to take the richest colony, or to protect Jamaica?",
+    "fr": "Pourquoi la Grande-Bretagne est-elle venue : prendre la plus riche colonie, ou protéger la Jamaïque ?",
+    "ht": "Poukisa Angletè te vini: pou l pran koloni ki pi rich la, oswa pou l pwoteje Jamayik?"
+   },
+   "note": {
+    "en": "Dundas tells the Commons in 1797 that every soldier sent to Saint-Domingue was sent to defend Jamaica from the example of a slave revolution. Eric Williams (1944) argues that the occupation shows the material aim of Pitt's government, which dropped abolition to seize France's sugar. Geggus answers that this “does not, of course, necessarily follow”: Pitt could “have had Saint Domingue and Abolition as well”. The capitulation of 1793, which promises to restore the old laws of property, serves both aims.",
+    "fr": "Dundas dit aux Communes en 1797 que chaque soldat envoyé à Saint-Domingue l'était pour défendre la Jamaïque contre l'exemple d'une révolution d'esclaves. Eric Williams (1944) soutient que l'occupation montre le but matériel du gouvernement de Pitt, qui aurait abandonné l'abolition pour saisir le sucre de la France. Geggus répond que cela « ne s'ensuit évidemment pas » : Pitt aurait pu « avoir Saint-Domingue et l'abolition à la fois ». La capitulation de 1793, qui promet de rétablir les anciennes lois sur la propriété, sert les deux buts.",
+    "ht": "Dundas di Komin yo an 1797 chak sòlda yo te voye Sendomeng, se pou defann Jamayik kont egzanp yon revolisyon esklav. Eric Williams (1944) soutni okipasyon an montre bi materyèl gouvènman Pitt la, ki ta lage abolisyon pou l pran sik Lafrans. Geggus reponn sa « pa nesesèman vre »: Pitt te ka « gen Sendomeng ak abolisyon an menm tan ». Kapitilasyon 1793 la, ki pwomèt remete ansyen lwa sou pwopriyete yo, sèvi toulède bi yo."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did Maitland offer Toussaint a crown?",
+    "fr": "Maitland a-t-il offert une couronne à Toussaint ?",
+    "ht": "Èske Maitland te ofri Tousen yon kouwòn?"
+   },
+   "note": {
+    "en": "Pamphile de Lacroix (1819) says he and the officers of the French staff saw at Port-au-Prince secret proposals to recognise Toussaint as “roi d'Haïti” against an exclusive treaty of commerce. No such paper has been produced in what we read, and the secret convention of 31 August 1798, as Logan and Nemours give it, speaks only of non-aggression, non-interference and trade in provisions. Ardouin calls Lacroix mistaken on other points of these negotiations. We give it as Lacroix's claim.",
+    "fr": "Pamphile de Lacroix (1819) dit avoir vu à Port-au-Prince, avec les officiers de l'état-major français, des propositions secrètes tendant à faire reconnaître Toussaint « roi d'Haïti » contre un traité de commerce exclusif. Aucune pièce de ce genre n'est produite dans ce que nous avons lu, et la convention secrète du 31 août 1798, telle que la donnent Logan et Nemours, ne parle que de non-agression, de non-ingérence et de commerce de vivres. Ardouin relève des erreurs de Lacroix sur d'autres points de ces négociations. Nous le donnons comme une affirmation de Lacroix.",
+    "ht": "Pamphile de Lacroix (1819) di li te wè Pòtoprens, ansanm ak ofisye eta-majò fransè a, pwopozisyon sekrè pou fè rekonèt Tousen kòm « roi d'Haïti » an echanj yon trete komès pou Angletè sèl. Pa gen okenn papye konsa ki parèt nan sa nou li, e konvansyon sekrè 31 out 1798 la, jan Logan ak Nemours bay li, pale sèlman de pa atake, pa foure kò nan zafè lòt, ak komès pwovizyon. Ardouin jwenn erè kay Lacroix sou lòt pwen nan negosyasyon sa yo. Nou bay li kòm sa Lacroix di."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did Saint-Domingue hasten the end of the British slave trade, or delay it?",
+    "fr": "Saint-Domingue a-t-il hâté la fin de la traite britannique, ou l'a-t-il retardée ?",
+    "ht": "Èske Sendomeng te fè fen lavant moun pa Anglè yo rive pi vit, oswa pi ta?"
+   },
+   "note": {
+    "en": "Both are argued. The revolution and the war frightened Parliament away from the gradual abolition voted by the Commons in 1792, and the minister who ran the occupation fought every later bill. After 1798 abolitionists such as James Stephen turned the lost war into an argument: islands filled with newly enslaved Africans could not be defended. We read Geggus and Stephen on this, and not the historians of 1807 (Anstey, Drescher); we can show the argument was made, not how much it weighed in the vote.",
+    "fr": "Les deux thèses se soutiennent. La révolution et la guerre ont détourné le Parlement de l'abolition graduelle votée par les Communes en 1792, et le ministre qui dirigeait l'occupation a combattu tous les projets suivants. Après 1798, des abolitionnistes comme James Stephen ont fait de la guerre perdue un argument : des îles remplies d'Africains fraîchement réduits en esclavage ne pouvaient pas être défendues. Nous avons lu là-dessus Geggus et Stephen, et non les historiens de 1807 (Anstey, Drescher) ; nous pouvons montrer que l'argument a été avancé, non ce qu'il a pesé dans le vote.",
+    "ht": "De tèz yo gen moun ki soutni yo. Revolisyon an ak lagè a te fè Palman an vire do bay abolisyon gradyèl Komin yo te vote an 1792, e minis ki t ap dirije okipasyon an te goumen kont tout pwojè ki vin apre. Apre 1798, abolisyonis tankou James Stephen fè lagè pèdi a tounen yon agiman: zile ki plen Afriken yo fèk mete nan esklavaj pa t ka defann. Sou sa, nou li Geggus ak Stephen, pa istoryen 1807 yo (Anstey, Drescher); nou ka montre yo te bay agiman an, pa konbyen li te peze nan vòt la."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "edwards",
+   "short": "Edwards, Historical Survey, 1797",
+   "label": "Bryan Edwards, An Historical Survey of the French Colony in the Island of St. Domingo (London, 1797): chapters X–XI (the landing at Jérémie and the Môle, the strength of the force, Jean Kina, the fever after Port-au-Prince) and the additional notes, pp. 241–246 (the terms of capitulation of the Grande-Anse)",
+   "url": "https://archive.org/details/historicalsurvey00edwa"
+  },
+  {
+   "id": "fortescue",
+   "short": "Fortescue, British Army, vol. 4",
+   "label": "J. W. Fortescue, A History of the British Army, vol. 4, part 1 (London, 1906): pp. 325–340 (1793–1794), p. 496 (the dead of 1794–1796), pp. 545–565 (Simcoe, Maitland, the evacuation, the totals)",
+   "url": "https://archive.org/details/historyofbritish0004jwfo"
+  },
+  {
+   "id": "geggus78",
+   "short": "Geggus, thesis, 1978",
+   "label": "David Patrick Geggus, The British Occupation of Saint Domingue, 1793–98 (D.Phil. thesis, University of York, 1978), the basis of his Slavery, War and Revolution (Oxford, 1982): pp. 73–74 (Pitt, Dundas and abolition), p. 125 (the Chasseurs), p. 182 (the expedition of 1795–1796), pp. 199–200 (the debate of May 1797), pp. 355–357 (the evacuation and the reckoning)",
+   "url": "https://etheses.whiterose.ac.uk/14096/"
+  },
+  {
+   "id": "geggus79",
+   "short": "Geggus, Medical History, 1979",
+   "label": "David Geggus, “Yellow fever in the 1790s: the British army in occupied Saint Domingue”, Medical History 23 (1979), pp. 38–58",
+   "url": "https://www.cambridge.org/core/journals/medical-history/article/yellow-fever-in-the-1790s-the-british-army-in-occupied-saint-domingue/89199FC7FE981F69B1C7D132CE170DBB"
+  },
+  {
+   "id": "parlhist",
+   "short": "Parliamentary History, vol. 33",
+   "label": "The Parliamentary History of England (Cobbett), vol. 33 (London, 1818), cols 575–594: debate of 18 May 1797 on Mr St John's motion for withdrawing the troops from St Domingo (St John, Dundas, Wilberforce, Bryan Edwards, Fox)",
+   "url": "https://archive.org/details/10279141bsb"
+  },
+  {
+   "id": "burke",
+   "short": "Burke, Regicide Peace, 1796",
+   "label": "Edmund Burke, Letters on a Regicide Peace, Letter II (1796), in The Works of the Right Honourable Edmund Burke, vol. 5 (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/ebooks/15701"
+  },
+  {
+   "id": "ardouin3",
+   "short": "Ardouin, Études, vol. 3",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti, vol. 3 (Paris, 1853), pp. 414–416 (the convention of 30 April 1798, Hédouville's letters) and the chapters on August 1798 (the conventions for Jérémie and the Môle)",
+   "url": "https://archive.org/details/etudessurlhistoi03ardo"
+  },
+  {
+   "id": "lacroix1",
+   "short": "Lacroix, Mémoires, vol. 1",
+   "label": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 1 (Paris, 1819), pp. 344–346: Toussaint received at the Môle; the “propositions secrètes”",
+   "url": "https://archive.org/details/mmoirespourser01lacr"
+  },
+  {
+   "id": "nemours",
+   "short": "Nemours, 1945",
+   "label": "Alfred Nemours, Histoire des relations internationales de Toussaint Louverture (Port-au-Prince, 1945), pp. 168–169: the secret convention of 31 August 1798, in French after Rayford W. Logan's English translation (1941)",
+   "url": "https://archive.org/details/BSG_DELTA86843"
+  },
+  {
+   "id": "rainsford",
+   "short": "Rainsford, Black Empire, 1805",
+   "label": "Marcus Rainsford, An Historical Account of the Black Empire of Hayti (London, 1805), pp. 206–207 (Maitland) and the piece quoted near p. 413 (the cost)",
+   "url": "https://archive.org/details/historicalaccoun00rain"
+  },
+  {
+   "id": "stephen",
+   "short": "Stephen, Crisis, 1802",
+   "label": "[James Stephen], The Crisis of the Sugar Colonies; or, An Enquiry into the Objects and Probable Effects of the French Expedition to the West Indies (London, 1802), pp. 121–122 and the passage on Toussaint's neutrality",
+   "url": "https://archive.org/details/crisissugarcolo00stepgoog"
+  },
+  {
+   "id": "wikipedia",
+   "short": "Wikipedia (Kina, Maitland)",
+   "label": "Wikipedia (English): “Jean Kina” (after Geggus's study of him) and “Thomas Maitland (British Army officer)”, for dates",
+   "url": "https://en.wikipedia.org/wiki/Jean_Kina"
+  }
+ ]
+}

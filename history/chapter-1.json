@@ -1,0 +1,1799 @@
+{
+  "id": "1",
+  "heroes": [
+    "anacaona",
+    "caonabo",
+    "enriquillo",
+    "lascasas",
+    "ovando",
+    "dogeron"
+  ],
+  "sources": [
+    {
+      "id": "diario",
+      "short": "Columbus, Diario, 1492–1493",
+      "label": "Christopher Columbus, Diario de a bordo del primer viaje (1492–1493), as abridged by Bartolomé de las Casas (the original is lost); entries of 23 November and 5–9, 16 and 25–26 December 1492, and 2 January 1493 (Spanish text of the 1892 edition, on Wikisource)",
+      "url": "https://es.wikisource.org/wiki/Diario_de_a_bordo_del_primer_viaje_de_Crist%C3%B3bal_Col%C3%B3n"
+    },
+    {
+      "id": "martyr",
+      "short": "Peter Martyr, De Orbe Novo",
+      "label": "Peter Martyr d'Anghiera, De Orbe Novo (Decades written 1493–1525), translated by Francis A. MacNutt (New York, 1912), vol. 1: Decade I, books IV–V (Caonabo, Anacaona); Decade III, book VII (the names of the island)",
+      "url": "https://www.gutenberg.org/ebooks/12425"
+    },
+    {
+      "id": "lc1",
+      "short": "Las Casas, Historia, book I",
+      "label": "Bartolomé de las Casas, Historia de las Indias (written 1527–1561; first printed Madrid, 1875), book I, chs. 43 and 50 (the name Haytí), 57–62 (Guacanagarí, La Navidad), in vol. 1 of the 1875 edition",
+      "url": "https://www.gutenberg.org/ebooks/49298"
+    },
+    {
+      "id": "lc2",
+      "short": "Las Casas, Historia, book I (2)",
+      "label": "Las Casas, Historia de las Indias, book I, chs. 86 (La Navidad found burned), 102 (the capture and death of Caonabo; the slaves shipped in February 1495) and 105 (the tribute), in vol. 2 of the 1875 edition",
+      "url": "https://www.gutenberg.org/ebooks/50351"
+    },
+    {
+      "id": "lc3",
+      "short": "Las Casas, Historia, books II–III",
+      "label": "Las Casas, Historia de las Indias, book II, chs. 3 (Ovando's fleet), 9 (Jaragua), 12–14 (the royal letter of 20 December 1503), 42 and 51 (the count of 1508); book III, ch. 4 (the sermon of Montesinos), in vol. 3 of the 1875 edition",
+      "url": "https://www.gutenberg.org/ebooks/53171"
+    },
+    {
+      "id": "lc4",
+      "short": "Las Casas, Historia, book III",
+      "label": "Las Casas, Historia de las Indias, book III, chs. 36 (the counts of 1508, 1509 and 1514) and 102 (his advice to license Black slaves, and his regret), in vol. 4 of the 1875 edition",
+      "url": "https://www.gutenberg.org/ebooks/56283"
+    },
+    {
+      "id": "lc5",
+      "short": "Las Casas, Historia, book III (end)",
+      "label": "Las Casas, Historia de las Indias, book III, chs. 125–127 (Enriquillo), 128 (smallpox), 129 (sugar, and the Africans); and Apologética historia, ch. 197 (the five kings), in vol. 5 of the 1875 edition",
+      "url": "https://www.gutenberg.org/ebooks/53131"
+    },
+    {
+      "id": "oviedo",
+      "short": "Oviedo, 1535–1548",
+      "label": "Gonzalo Fernández de Oviedo, Historia general y natural de las Indias (part I printed Seville, 1535; revised to 1548), ed. J. Amador de los Ríos (Madrid, 1851), vol. 1: book III (the population; Jaragua, p. 90), book IV, ch. 4 (the rising of Christmas 1521, pp. 108–111) and ch. 8 (the sugar mills), book V (Enrique)",
+      "url": "https://archive.org/details/generalynatural01fernrich"
+    },
+    {
+      "id": "fb-1501",
+      "short": "Instruction to Ovando, 1501",
+      "label": "Instructions of the Catholic Monarchs to Nicolás de Ovando, Granada, 16 September 1501 (Archivo General de Indias, Indiferente 418, L.1, f. 41v), manuscript, transcription and translation: CUNY Dominican Studies Institute, First Blacks in the Americas, document 005",
+      "url": "https://firstblacks.org/en/manuscripts/fb-primary-005-manuscript/"
+    },
+    {
+      "id": "fb-1503",
+      "short": "Royal letter, 29 March 1503",
+      "label": "The King and Queen to Nicolás de Ovando, Zaragoza, 29 March 1503 (Archivo General de Indias, Indiferente 418, L.1, ff. 100r–102v), manuscript and transcription: First Blacks in the Americas, document 007",
+      "url": "https://firstblacks.org/en/manuscripts/fb-primary-007-manuscript/"
+    },
+    {
+      "id": "fb-time",
+      "short": "First Blacks, timeline",
+      "label": "CUNY Dominican Studies Institute, First Blacks in the Americas: The African Presence in the Dominican Republic, “Hispaniola Timeline, 1492–1613”, each entry with its archival document (the orders of 1505 and 1510; the contract of the free Black man Pedro, 1501; the reports of 1538 and 1544–1545)",
+      "url": "https://firstblacks.org/en/summaries/timeline/"
+    },
+    {
+      "id": "fb-1522",
+      "short": "Ordinances, 6 January 1522",
+      "label": "Diego Colón, ordinances on the enslaved Black people of La Española, 6 January 1522, the earliest that survive: First Blacks in the Americas, document 019 (manuscript, transcription, translation and commentary)",
+      "url": "https://firstblacks.org/en/manuscripts/fb-primary-019-manuscript/"
+    },
+    {
+      "id": "fb-lemba",
+      "short": "Testimony on Lemba, 1553",
+      "label": "Testimony of Juan de Lepe, Santo Domingo, 1553, on the war against “captain Lemba and his squad” (Archivo General de Indias, Justicia 76, f. 1593v): First Blacks in the Americas, document 062",
+      "url": "https://firstblacks.org/en/manuscripts/fb-primary-062-manuscript/"
+    },
+    {
+      "id": "fb-pop",
+      "short": "First Blacks, population",
+      "label": "CUNY Dominican Studies Institute, “The growth of the black population in La Española in the 1500s” and “A Black majority in La Española by the end of the 16th century” (the count of 1606), First Blacks in the Americas",
+      "url": "https://firstblacks.org/en/summaries/the-growth-of-the-black-population-in-la-espanola-in-the-1500s/"
+    },
+    {
+      "id": "livi",
+      "short": "Livi Bacci, 2003",
+      "label": "Massimo Livi Bacci, “Las múltiples causas de la catástrofe: consideraciones teóricas y empíricas”, Revista de Indias 63:227 (2003), pp. 31–48, section V on Hispaniola (open access)",
+      "url": "https://flore.unifi.it/retrieve/e398c37b-8e9c-179a-e053-3705fe0a4cff/550-1035-1-PB.pdf"
+    },
+    {
+      "id": "benzoni",
+      "short": "Benzoni, 1565",
+      "label": "Girolamo Benzoni, La historia del Mondo Nuovo (Venice, 1565), in W. H. Smyth's translation, History of the New World (Hakluyt Society, London, 1857), book II, on the “Cimaroni” of Hispaniola",
+      "url": "https://archive.org/details/historynewworld00smytgoog"
+    },
+    {
+      "id": "reichert",
+      "short": "Reichert, 2016",
+      "label": "Rafal Reichert, “Las Devastaciones de Osorio y los situados novohispanos para Santo Domingo durante los reinados de la casa de Habsburgo”, Iberoamericana 16:63 (2016), pp. 131–147 (open access), after Frank Moya Pons",
+      "url": "https://doi.org/10.18441/ibam.16.2016.63.131-147"
+    },
+    {
+      "id": "charlevoix1",
+      "short": "Charlevoix, 1730, I",
+      "label": "Pierre-François-Xavier de Charlevoix, Histoire de l'Isle Espagnole ou de S. Domingue, écrite particulièrement sur des mémoires manuscrits du P. Jean-Baptiste Le Pers (Paris, 1730), vol. 1, book VI, pp. 480–481 (Drake at Santo Domingo; Newport at Yaguana)",
+      "url": "https://archive.org/details/histoiredelislee11730char"
+    },
+    {
+      "id": "charlevoix2",
+      "short": "Charlevoix, 1731, II",
+      "label": "Charlevoix, Histoire de l'Isle Espagnole ou de S. Domingue (Paris, 1731), vol. 2, books VII–X: pp. 6–9 (the buccaneers, the engagés), 10 ff. (Levasseur), 36–44 (d'Ogeron, the island in 1665, matelotage), 122–124 (Padrejean), 124–128 (tobacco, the counts of about 1680), and the wars of 1691–1697",
+      "url": "https://archive.org/details/histoiredelislee21731char"
+    },
+    {
+      "id": "loc-drake",
+      "short": "Library of Congress, Drake",
+      "label": "Library of Congress, Sir Francis Drake collection, “The Caribbean Raid” (Santo Domingo, January 1586), with Baptista Boazio's coloured view of the attack (1589)",
+      "url": "https://www.loc.gov/collections/sir-francis-drake/articles-and-essays/drake-biography/the-caribbean-raid/"
+    },
+    {
+      "id": "moreau1",
+      "short": "Moreau de Saint-Méry, 1797",
+      "label": "M. L. E. Moreau de Saint-Méry, Description topographique, physique, civile, politique et historique de la partie française de l'isle Saint-Domingue (Philadelphia, 1797), vol. 1 (the census of 1687)",
+      "url": "https://archive.org/details/descriptiontopog00more"
+    },
+    {
+      "id": "codenoir",
+      "short": "Code Noir, 1685",
+      "label": "Édit du roi touchant la police des isles de l'Amérique française, mars 1685 (“Code Noir”), text of the 1744 printing, on Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Code_noir/1685"
+    },
+    {
+      "id": "laval-ryswick",
+      "short": "Treaty of Ryswick",
+      "label": "Traité de Ryswick (1697), extracts and commentary, Université Laval (CEFAN)",
+      "url": "https://axl.cefan.ulaval.ca/francophonie/Ryswick-1697.htm"
+    }
+  ],
+  "disputed": [
+    {
+      "claim": {
+        "en": "How many people lived on the island in 1492?",
+        "fr": "Combien d'habitants l'île comptait-elle en 1492 ?",
+        "ht": "Konbyen moun ki te rete sou zile a an 1492?"
+      },
+      "note": {
+        "en": "Nobody counted. Las Casas wrote “three or four millions”, Oviedo “a million or more”; modern estimates run from 60,000 to 8 million, more than 130 times apart. Massimo Livi Bacci, working from the land, the villages, the tribute and the gold, puts the most likely figure between 200,000 and 300,000. The first counts, made to share out the workers, begin in 1508.",
+        "fr": "Personne n'a compté. Las Casas écrit « trois ou quatre millions », Oviedo « un million ou plus » ; les estimations modernes vont de 60 000 à 8 millions, soit un écart de plus de 130 fois. Massimo Livi Bacci, à partir des terres, des villages, du tribut et de l'or, place le chiffre le plus probable entre 200 000 et 300 000. Les premiers comptages, faits pour répartir les travailleurs, commencent en 1508.",
+        "ht": "Pèsonn pa t konte. Las Casas ekri « twa oswa kat milyon », Oviedo « yon milyon oswa plis »; estimasyon modèn yo soti 60 000 rive 8 milyon, youn plis pase 130 fwa lòt la. Massimo Livi Bacci, ki pati sou tè a, vilaj yo, tribi a ak lò a, mete chif ki pi pwobab la ant 200 000 ak 300 000. Premye kontaj yo, ki fèt pou separe travayè yo, kòmanse an 1508."
+      }
+    },
+    {
+      "claim": {
+        "en": "What destroyed the Taíno: the conquest or the diseases?",
+        "fr": "Qu'est-ce qui a détruit les Taïnos : la conquête ou les maladies ?",
+        "ht": "Kisa ki detwi Tayino yo: konkèt la oswa maladi yo?"
+      },
+      "note": {
+        "en": "The first great epidemic on record, smallpox, comes in 1518–1519, when the counts had already fallen from 60,000 to about 26,000. Las Casas and Oviedo, who agree on little, both blame the mines, hunger and the breaking of families. Livi Bacci follows them: a third of the able men were sent to the gold for up to ten months a year, and in 1514 children under fourteen were only a tenth of those counted. Other historians hold that sicknesses nobody recorded were killing from 1493.",
+        "fr": "La première grande épidémie connue, la variole, arrive en 1518-1519, alors que les comptages sont déjà tombés de 60 000 à environ 26 000. Las Casas et Oviedo, d'accord sur presque rien, accusent tous deux les mines, la faim et la dislocation des familles. Livi Bacci les suit : un tiers des hommes valides était envoyé à l'or jusqu'à dix mois par an, et en 1514 les enfants de moins de quatorze ans ne formaient qu'un dixième des personnes comptées. D'autres historiens soutiennent que des maladies que personne n'a notées tuaient dès 1493.",
+        "ht": "Premye gwo epidemi yo konnen an, lavaryòl, rive an 1518-1519, lè kontaj yo te deja desann soti 60 000 rive anviwon 26 000. Las Casas ak Oviedo, ki prèske pa janm dakò, tou de akize min yo, grangou ak fanmi ki kraze. Livi Bacci suiv yo: yo te voye yon tyè gason ki gen fòs nan lò a jiska dis mwa pa ane, e an 1514 timoun ki poko gen katòz an te sèlman yon dizyèm nan moun yo konte yo. Lòt istoryen di maladi pèsonn pa t note t ap touye moun depi 1493."
+      }
+    },
+    {
+      "claim": {
+        "en": "Ayiti, Quisqueya, Bohío: what was the island called?",
+        "fr": "Ayiti, Quisqueya, Bohío : comment l'île s'appelait-elle ?",
+        "ht": "Ayiti, Kiskeya, Boyo: ki jan zile a te rele?"
+      },
+      "note": {
+        "en": "Las Casas, who lived there from 1502, is categorical: “it was called nothing but Haytí”; he adds that the name was first that of a mountain province, the Cibao. “Quizqueia” is written by one author only, Peter Martyr, who never crossed the ocean; some scholars doubt the word was Taíno at all. “Bohío”, which Columbus heard from his guides, meant a house. The names of the five kingdoms themselves are known only through the Spanish chroniclers.",
+        "fr": "Las Casas, qui y vit à partir de 1502, est catégorique : « elle ne s'appelait que Haytí » ; il ajoute que ce nom fut d'abord celui d'une province de montagnes, le Cibao. « Quizqueia » n'est écrit que par un seul auteur, Pierre Martyr, qui n'a jamais traversé l'océan ; certains chercheurs doutent même que le mot soit taïno. « Bohío », que Colomb entend de ses guides, voulait dire une maison. Les noms des cinq royaumes eux-mêmes ne sont connus que par les chroniqueurs espagnols.",
+        "ht": "Las Casas, ki viv la depi 1502, pale klè: « li pa t rele lòt jan pase Haytí »; li ajoute non sa a te dabò non yon pwovens mòn, Sibao. Se yon sèl otè ki ekri « Quizqueia », Pierre Martyr, ki pa t janm travèse lanmè a; gen chèchè ki menm doute mo a se yon mo tayino. « Bohío », Kolon te tande nan bouch gid li yo, te vle di yon kay. Non senk wayòm yo menm, se nan liv kwonikè espayòl yo sèlman nou jwenn yo."
+      }
+    },
+    {
+      "claim": {
+        "en": "Jaragua: a plot put down, or a massacre?",
+        "fr": "Jaragua : un complot réprimé, ou un massacre ?",
+        "ht": "Zaragwa: yon konplo yo kraze, oswa yon masak?"
+      },
+      "note": {
+        "en": "Oviedo, the king's chronicler, writes that Anacaona and the caciques had secretly agreed to rise, that “more than forty” were burned, and that she was hanged three months later “by justice”; he dates it 1503. Las Casas, who reached the island in 1502 and was later given one of the survivors as a slave, counts eighty lords burned and answers that seventy horsemen could have laid waste a hundred such islands: there was nothing to fear. No Taíno account exists. Later writers place her hanging at Santo Domingo; neither of the two says where.",
+        "fr": "Oviedo, chroniqueur du roi, écrit qu'Anacaona et les caciques s'étaient entendus en secret pour se soulever, que « plus de quarante » furent brûlés, et qu'elle fut pendue trois mois plus tard « par justice » ; il date l'affaire de 1503. Las Casas, arrivé dans l'île en 1502 et à qui l'on donna plus tard un des survivants comme esclave, compte quatre-vingts seigneurs brûlés et répond que soixante-dix cavaliers auraient suffi à ravager cent îles pareilles : il n'y avait rien à craindre. Aucun récit taïno n'existe. Des auteurs postérieurs situent sa pendaison à Santo Domingo ; aucun des deux ne dit où.",
+        "ht": "Oviedo, kwonikè wa a, ekri Anakaona ak kasik yo te antann yo an kachèt pou yo leve kanpe, yo boule « plis pase karant », e yo pann li twa mwa apre « pa lajistis »; li di sa pase an 1503. Las Casas, ki rive sou zile a an 1502 e yo te ba li pita youn nan sivivan yo kòm esklav, konte katreven chèf yo boule, e li reponn swasanndis kavalye te ase pou ravaje san zile konsa: pa t gen anyen pou yo pè. Pa gen okenn istwa Tayino yo menm rakonte. Otè ki vin apre di yo pann li Santo Domingo; okenn nan de yo pa di ki kote."
+      }
+    },
+    {
+      "claim": {
+        "en": "Did Las Casas bring African slavery to America?",
+        "fr": "Las Casas a-t-il introduit l'esclavage des Africains en Amérique ?",
+        "ht": "Èske se Las Casas ki mennen esklavaj Afriken yo nan Amerik?"
+      },
+      "note": {
+        "en": "No: enslaved Africans were on the island by 1503, when he was a young settler. But in 1516–1518 he did advise the Crown to let each colonist bring a dozen Black slaves so that the Indians might be freed, and he says so himself. He also wrote, of himself, that he later “found himself repentant”, having seen that the captivity of the Black people was “as unjust as that of the Indians”. That page stayed in manuscript until 1875.",
+        "fr": "Non : des Africains réduits en esclavage sont dans l'île dès 1503, quand il n'est qu'un jeune colon. Mais en 1516-1518 il conseille bien à la Couronne de laisser chaque colon faire venir une douzaine d'esclaves noirs pour que les Indiens soient libérés, et c'est lui qui le dit. Il écrit aussi, de lui-même, qu'il s'en trouva plus tard « repentant », ayant vu que la captivité des Noirs était « aussi injuste que celle des Indiens ». Cette page est restée manuscrite jusqu'en 1875.",
+        "ht": "Non: te gen Afriken nan esklavaj sou zile a depi 1503, lè li te yon jenn kolon sèlman. Men an 1516-1518 li konseye Lakouwòn pou kite chak kolon fè vini yon douzèn esklav nwa pou yo ka libere Endyen yo, e se li menm ki di sa. Li ekri tou, sou tèt pa l, pita li « twouve l ap repanti », paske li te wè kaptivite Nwa yo te « enjis menm jan ak pa Endyen yo ». Paj sa a rete nan maniskri jouk 1875."
+      }
+    },
+    {
+      "claim": {
+        "en": "Christmas 1521: the first revolt of enslaved Africans in America?",
+        "fr": "Noël 1521 : la première révolte d'Africains esclaves en Amérique ?",
+        "ht": "Nwèl 1521: premye revòlt Afriken esklav nan Amerik?"
+      },
+      "note": {
+        "en": "It is the first rising that the documents record, and the ordinances of 6 January 1522 that answer it are the earliest slave laws that survive. But the king's letter of 1503 shows that the first Africans brought to the island had already fled, and risings nobody wrote down cannot be ruled out. Oviedo, the only narrator, was a colonist and wrote to honour the horsemen. He dates it the second day of Christmas “at the beginning of 1522”, because the year then began at Christmas: by our calendar, 26 December 1521.",
+        "fr": "C'est le premier soulèvement que les documents consignent, et les ordonnances du 6 janvier 1522 qui y répondent sont les plus anciennes lois sur les esclaves qui subsistent. Mais la lettre du roi de 1503 montre que les premiers Africains amenés dans l'île s'étaient déjà enfuis, et l'on ne peut exclure des soulèvements que personne n'a notés. Oviedo, seul narrateur, était un colon et écrivait à l'honneur des cavaliers. Il le date du deuxième jour de Noël « au début de 1522 », parce que l'année commençait alors à Noël : dans notre calendrier, le 26 décembre 1521.",
+        "ht": "Se premye soulèvman dokiman yo anrejistre, e òdonans 6 janvye 1522 ki reponn li yo se pi ansyen lwa sou esklav ki rete. Men lèt wa a an 1503 montre premye Afriken yo te mennen sou zile a te deja sove, e nou pa ka di pa t gen soulèvman pèsonn pa t ekri. Oviedo, sèl moun ki rakonte l, te yon kolon e li t ap ekri pou fè lwanj kavalye yo. Li di sa pase dezyèm jou Nwèl « nan kòmansman 1522 », paske lè sa a ane a te kòmanse jou Nwèl: nan kalandriye pa nou, 26 desanm 1521."
+      }
+    },
+    {
+      "claim": {
+        "en": "Did the Taíno disappear?",
+        "fr": "Les Taïnos ont-ils disparu ?",
+        "ht": "Èske Tayino yo disparèt?"
+      },
+      "note": {
+        "en": "As chiefdoms and as a people counted by the Spaniards, yes: Las Casas writes that not a thousand were left after 1519, Oviedo not five hundred in 1548. But the same Oviedo adds that many Indians were then being brought from other islands and from the mainland, and Enriquillo's people were living free in 1533. Women and children lived on in the colonists' households. Their words did not die: hamaca and canoa are already in Columbus's journal, and bohío, cacique and casabe in Las Casas.",
+        "fr": "Comme chefferies et comme peuple compté par les Espagnols, oui : Las Casas écrit qu'il n'en reste pas mille après 1519, Oviedo pas cinq cents en 1548. Mais le même Oviedo ajoute qu'on amène alors beaucoup d'Indiens d'autres îles et de la terre ferme, et les gens d'Enriquillo vivent libres en 1533. Des femmes et des enfants ont continué à vivre dans les maisons des colons. Leurs mots ne sont pas morts : hamaca et canoa sont déjà dans le journal de Colomb, bohío, cacique et cassave chez Las Casas.",
+        "ht": "Kòm chèfri ak kòm pèp Espayòl yo te konte, wi: Las Casas ekri pa t rete mil apre 1519, Oviedo di pa menm senk san an 1548. Men menm Oviedo a ajoute lè sa a yo t ap mennen anpil Endyen soti nan lòt zile ak sou tè fèm, e moun Anrikiyo yo t ap viv lib an 1533. Fanm ak timoun kontinye viv lakay kolon yo. Mo yo pa mouri: hamaca (anmak) ak canoa (kannòt) deja nan jounal Kolon an, bohío, cacique (kasik) ak kasav nan liv Las Casas."
+      }
+    },
+    {
+      "claim": {
+        "en": "Padrejean: what do we know?",
+        "fr": "Padrejean : que sait-on ?",
+        "ht": "Padrejan: kisa nou konnen?"
+      },
+      "note": {
+        "en": "Almost everything comes from one page of the Jesuit Charlevoix, printed in 1731 from the papers of Father Le Pers, a missionary who came to the colony a generation after the event. He places it in 1679; some later authors write 1676. He calls the rebels a “rabble” and gives them one aim, to cut the throats of the French and return to the Spaniards. What the men and women who followed Padrejean wanted is not recorded, nor are their names.",
+        "fr": "Presque tout vient d'une page du jésuite Charlevoix, imprimée en 1731 d'après les papiers du père Le Pers, missionnaire arrivé dans la colonie une génération après les faits. Il la place en 1679 ; certains auteurs postérieurs écrivent 1676. Il traite les révoltés de « canaille » et leur prête un seul but, égorger les Français et retourner chez les Espagnols. Ce que voulaient les hommes et les femmes qui ont suivi Padrejean n'est pas consigné, ni leurs noms.",
+        "ht": "Prèske tout sa nou konnen soti nan yon sèl paj jezuit Charlevoix, ki enprime an 1731 dapre papye pè Le Pers, yon misyonè ki rive nan koloni an yon jenerasyon apre sa te pase. Li mete l an 1679; gen otè ki vin apre ki ekri 1676. Li rele revòlte yo « kanay » e li ba yo yon sèl bi, koupe kou Fransè yo epi tounen kay Espayòl yo. Sa gason ak fanm ki te suiv Padrejan yo te vle, pèsonn pa ekri l, ni non yo."
+      }
+    },
+    {
+      "claim": {
+        "en": "What did the Treaty of Ryswick do?",
+        "fr": "Qu'a fait le traité de Ryswick ?",
+        "ht": "Kisa trete Ryswick la te fè?"
+      },
+      "note": {
+        "en": "“Spain ceded the western third” is the usual wording. The treaty restores what each side took during the war and does not name the island; historians speak of a tacit recognition of a colony that had existed, with a royal governor, since 1665. As late as about 1680 the Spanish president of Santo Domingo still wrote that France had no right to a single district. The border dates from 1777.",
+        "fr": "« L'Espagne céda le tiers occidental » est la formule habituelle. Le traité rend ce que chacun a pris pendant la guerre et ne nomme pas l'île ; les historiens parlent d'une reconnaissance tacite d'une colonie qui existait, avec un gouverneur du roi, depuis 1665. Vers 1680 encore, le président espagnol de Santo Domingo écrivait que la France n'avait droit à aucun quartier. La frontière date de 1777.",
+        "ht": "« Lespay sede tyè lwès la » se fòmil yo abitye di. Trete a renmèt sa chak kan te pran pandan lagè a e li pa nonmen zile a; istoryen yo pale de yon rekonesans san pawòl pou yon koloni ki te la, ak yon gouvènè wa a, depi 1665. Anviwon 1680 toujou, prezidan espayòl Santo Domingo a te ekri Lafrans pa gen dwa sou okenn katye. Fwontyè a date 1777."
+      }
+    },
+    {
+      "claim": {
+        "en": "How did Caonabo die?",
+        "fr": "Comment Caonabo est-il mort ?",
+        "ht": "Ki jan Kaonabo mouri?"
+      },
+      "note": {
+        "en": "Las Casas, who came to the island six or seven years later and reports what was then “public and notorious”, has him drown in irons when a storm sank the ships in the harbour of La Isabela. Peter Martyr, writing in Spain from letters and travellers, says he and his brother “died of grief on the voyage”. That Alonso de Hojeda took him by a trick, with polished manacles offered as a gift, is in Las Casas alone, who admits that it may have happened otherwise.",
+        "fr": "Las Casas, arrivé dans l'île six ou sept ans plus tard et qui rapporte ce qui était alors « public et notoire », le fait se noyer aux fers quand une tempête coule les navires dans le port de La Isabela. Pierre Martyr, qui écrit en Espagne d'après des lettres et des voyageurs, dit que lui et son frère « moururent de chagrin pendant la traversée ». Qu'Alonso de Hojeda l'ait pris par ruse, avec des menottes polies offertes en cadeau, ne se lit que chez Las Casas, qui admet que cela a pu se passer autrement.",
+        "ht": "Las Casas, ki rive sou zile a sis oswa sèt an apre e ki rapòte sa tout moun te konn di lè sa a, di li neye nan chenn lè yon tanpèt koule bato yo nan pò La Isabela. Pierre Martyr, ki t ap ekri ann Espay dapre lèt ak vwayajè, di li menm ak frè l « mouri anba lapenn pandan vwayaj la ». Koze Alonso de Hojeda pran l nan pyèj, ak menòt klere li ofri l kòm kado, se nan Las Casas sèlman nou li l, e li menm rekonèt sa te ka pase yon lòt jan."
+      }
+    }
+  ],
+  "intro": [
+    {
+      "art": "ch1-01-ayiti",
+      "motif": "dawn",
+      "mood": "dawn",
+      "date": {
+        "en": "Before 1492",
+        "fr": "Avant 1492",
+        "ht": "Anvan 1492"
+      },
+      "place": {
+        "en": "The island",
+        "fr": "L'île",
+        "ht": "Zile a"
+      },
+      "title": {
+        "en": "Ayiti: an island with a name and five kingdoms",
+        "fr": "Ayiti : une île qui a un nom et cinq royaumes",
+        "ht": "Ayiti: yon zile ki gen non l ak senk wayòm"
+      },
+      "lines": [
+        {
+          "en": "The island has a name before any ship from Europe sees it. “It was called nothing but Haytí, the last syllable long and sharp,” writes Bartolomé de las Casas, who lives there from 1502.",
+          "fr": "L'île a un nom avant qu'aucun navire d'Europe ne la voie. « Elle ne s'appelait que Haytí, la dernière syllabe longue et aiguë », écrit Bartolomé de las Casas, qui y vit à partir de 1502.",
+          "ht": "Zile a gen non l anvan okenn bato Ewòp wè l. « Li pa t rele lòt jan pase Haytí, dènye silab la long e pwenti », se sa Bartolomé de las Casas ekri; li viv la depi 1502."
+        },
+        {
+          "en": "He knew “five principal kings”: Guarionex in the great plain of the Vega; Guacanagarí in Marién, on the north-west coast; Behechío in Jaragua, in the west, with his sister Anacaona; Caonabo in Maguana; and in Higüey, in the east, an old queen, Higuanamá. Under them, many lesser lords.",
+          "fr": "Il y a connu « cinq rois principaux » : Guarionex dans la grande plaine de la Vega ; Guacanagarí dans le Marién, sur la côte nord-ouest ; Behechío au Jaragua, à l'ouest, avec sa sœur Anacaona ; Caonabo dans la Maguana ; et au Higüey, à l'est, une vieille reine, Higuanamá. Sous eux, beaucoup de seigneurs moindres.",
+          "ht": "Li te konnen « senk wa prensipal »: Gwaryonèks nan gwo plèn Vega a; Gwakanagari nan Maryen, sou kòt nòdwès la; Beyechyo nan Zaragwa, nan lwès, ak sè l Anakaona; Kaonabo nan Magwana; e nan Igwey, nan lès, yon vye rèn, Igwanama. Anba yo, anpil chèf ki pi piti."
+        },
+        {
+          "en": "Their people grow cassava and bake it into bread, fish from canoes, sleep in hammocks, play a ball game, and dance and sing in gatherings called areítos. Their houses are bohíos: when Columbus's guides say the word, he takes it for the name of the country.",
+          "fr": "Leurs peuples cultivent le manioc et en font du pain, la cassave, pêchent en canot, dorment dans des hamacs, jouent à la balle, dansent et chantent dans des fêtes appelées areítos. Leurs maisons sont des bohíos : quand les guides de Colomb disent le mot, il le prend pour le nom du pays.",
+          "ht": "Pèp yo plante manyòk pou fè pen ak li, kasav, yo peche nan kannòt, yo dòmi nan anmak, yo jwe boul, yo danse e yo chante nan fèt yo rele areyto. Kay yo se bohío: lè gid Kolon yo di mo a, li pran l pou non peyi a."
+        },
+        {
+          "en": "How many they are, nobody knows: between 60,000 and 8 million, depending on the historian. Three centuries later the founders of a new state will take the old name back.",
+          "fr": "Combien sont-ils, nul ne le sait : entre 60 000 et 8 millions, selon l'historien. Trois siècles plus tard, les fondateurs d'un nouvel État reprendront le vieux nom.",
+          "ht": "Konbyen yo ye, pèsonn pa konnen: ant 60 000 ak 8 milyon, selon istoryen an. Twa syèk apre, moun ki fonde yon nouvo Eta pral reprann vye non an."
+        }
+      ],
+      "more": [
+        {
+          "en": "Las Casas says the name was first that of a mountain province, the Cibao, “from which the whole island was named”. Peter Martyr, who wrote in Spain from what travellers told him, gives two names: “Quizqueia”, which he explains as “something large”, and “Haiti”, which he explains as height, for its mountains. Quisqueya is found in no other writer of the time; it is today the Dominican name for the island.",
+          "fr": "Las Casas dit que ce nom fut d'abord celui d'une province de montagnes, le Cibao, « d'où toute l'île fut nommée ». Pierre Martyr, qui écrit en Espagne d'après ce que lui disent les voyageurs, donne deux noms : « Quizqueia », qu'il explique par « quelque chose de grand », et « Haiti », qu'il explique par la hauteur, à cause de ses montagnes. Quisqueya ne se trouve chez aucun autre auteur du temps ; c'est aujourd'hui le nom dominicain de l'île.",
+          "ht": "Las Casas di non sa a te dabò non yon pwovens mòn, Sibao, « kote tout zile a pran non l ». Pierre Martyr, ki t ap ekri ann Espay dapre sa vwayajè yo di l, bay de non: « Quizqueia », li esplike kòm « yon bagay ki gran », ak « Haiti », li esplike kòm wotè, poutèt mòn li yo. Nou pa jwenn Kiskeya nan okenn lòt otè nan epòk la; jodi a se non Dominiken yo bay zile a."
+        },
+        {
+          "en": "Everything written about this world was written by the men who destroyed it, or by the few among them who objected. The five kingdoms are Las Casas's list; other lords, he adds, may have obeyed no one.",
+          "fr": "Tout ce qui est écrit sur ce monde l'a été par les hommes qui l'ont détruit, ou par les rares d'entre eux qui s'y sont opposés. Les cinq royaumes sont la liste de Las Casas ; d'autres seigneurs, ajoute-t-il, n'obéissaient peut-être à personne.",
+          "ht": "Tout sa ki ekri sou monn sa a, se moun ki detwi l yo ki ekri l, oswa kèk grenn ladan yo ki pa t dakò. Senk wayòm yo, se lis Las Casas la; li ajoute gen lòt chèf ki petèt pa t obeyi pèsonn."
+        }
+      ],
+      "disputed": [
+        0,
+        2
+      ],
+      "archive": [
+        "taino-zemi-cohoba-stand-met",
+        "hispaniola-vingboons-1639"
+      ],
+      "src": [
+        "lc1",
+        "lc5",
+        "martyr",
+        "diario",
+        "livi"
+      ]
+    },
+    {
+      "art": "ch1-02-columbus",
+      "motif": "fleet",
+      "mood": "day",
+      "date": {
+        "en": "December 1492",
+        "fr": "Décembre 1492",
+        "ht": "Desanm 1492"
+      },
+      "place": {
+        "en": "The north-west coast",
+        "fr": "La côte nord-ouest",
+        "ht": "Kòt nòdwès la"
+      },
+      "title": {
+        "en": "December 1492: Columbus on the north coast",
+        "fr": "Décembre 1492 : Colomb sur la côte nord",
+        "ht": "Desanm 1492: Kolon sou kòt nò a"
+      },
+      "lines": [
+        {
+          "en": "On 6 December 1492 Christopher Columbus enters a bay he names Puerto de San Nicolás: the Môle Saint-Nicolas. On the 9th he finds the plains “almost like the lands of Castile” and names the island La Española.",
+          "fr": "Le 6 décembre 1492, Christophe Colomb entre dans une baie qu'il nomme Puerto de San Nicolás : le Môle Saint-Nicolas. Le 9, il trouve les plaines « presque semblables aux terres de Castille » et nomme l'île La Española.",
+          "ht": "6 desanm 1492, Kristòf Kolon antre nan yon bè li rele Puerto de San Nicolás: Mòl Sen Nikola. Jou 9 la, li twouve plèn yo « prèske tankou tè Kastiy » e li rele zile a La Española."
+        },
+        {
+          "en": "His journal for 16 December already says what he sees in its people: “They have no weapons… and so they are good to be ordered about and made to work, to sow and do whatever else is needed.”",
+          "fr": "Son journal du 16 décembre dit déjà ce qu'il voit en ses habitants : « Ils n'ont pas d'armes… et ainsi ils sont bons pour qu'on leur commande et qu'on les fasse travailler, semer et faire tout ce qu'il faudra. »",
+          "ht": "Jounal li pou 16 desanm deja di sa li wè nan moun yo: « Yo pa gen zam… konsa yo bon pou yo ba yo lòd e fè yo travay, simen ak fè tout lòt sa ki nesesè. »"
+        },
+        {
+          "en": "In the night of 24 to 25 December the Santa María runs aground on a reef off Marién, the north coast of today's Haiti. The cacique Guacanagarí sends his canoes to unload her; he and his people weep, and nothing is stolen. “I believe there is no better people nor better land in the world.”",
+          "fr": "Dans la nuit du 24 au 25 décembre, la Santa María s'échoue sur un récif devant le Marién, la côte nord de l'actuelle Haïti. Le cacique Guacanagarí envoie ses canots la décharger ; lui et les siens pleurent, et rien n'est volé. « Je crois qu'il n'y a pas au monde de meilleures gens ni de meilleure terre. »",
+          "ht": "Nan nuit 24 pou 25 desanm, Santa María echwe sou yon resif devan Maryen, kòt nò Ayiti jodi a. Kasik Gwakanagari voye kannòt li yo dechaje l; li menm ak moun li yo kriye, e pèsonn pa vòlè anyen. « Mwen kwè pa gen pi bon moun ni pi bon tè sou latè. »"
+        },
+        {
+          "en": "From her timbers he builds a fort, La Navidad, and on 4 January 1493 sails for Spain, leaving thirty-nine men behind.",
+          "fr": "De ses planches il bâtit un fort, La Navidad, et le 4 janvier 1493 il fait voile vers l'Espagne, laissant trente-neuf hommes.",
+          "ht": "Ak planch bato a li bati yon fò, La Navidad, epi 4 janvye 1493 li pran lanmè pou Lespay; li kite trannnèf gason dèyè."
+        }
+      ],
+      "more": [
+        {
+          "en": "The journal survives only in the summary Las Casas made of it, part quotation, part paraphrase; the quoted sentences are those he gives as Columbus's own words: “son buenos para les mandar y les hacer trabajar”; “en el mundo creo que no hay mejor gente ni mejor tierra”. Las Casas adds in his own history that the island was called Haytí and that Columbus had misunderstood his interpreters.",
+          "fr": "Le journal ne subsiste que dans le résumé qu'en a fait Las Casas, mi-citation, mi-paraphrase ; les phrases citées sont celles qu'il donne comme les propres mots de Colomb : « son buenos para les mandar y les hacer trabajar » ; « en el mundo creo que no hay mejor gente ni mejor tierra ». Las Casas ajoute dans sa propre histoire que l'île s'appelait Haytí et que Colomb avait mal compris ses interprètes.",
+          "ht": "Jounal la rete sèlman nan rezime Las Casas te fè l, mwatye sitasyon, mwatye ak pwòp mo pa l; fraz nou site yo se sa li bay kòm pawòl Kolon menm: « son buenos para les mandar y les hacer trabajar »; « en el mundo creo que no hay mejor gente ni mejor tierra ». Las Casas ajoute nan pwòp istwa pa l zile a te rele Haytí e Kolon te mal konprann entèprèt li yo."
+        }
+      ],
+      "archive": [
+        "columbus-letter-basel-1493"
+      ],
+      "src": [
+        "diario",
+        "lc1"
+      ]
+    },
+    {
+      "art": "ch1-03-caonabo",
+      "motif": "march",
+      "mood": "dusk",
+      "date": {
+        "en": "1493–1496",
+        "fr": "1493–1496",
+        "ht": "1493–1496"
+      },
+      "place": {
+        "en": "The Cibao and the Vega",
+        "fr": "Le Cibao et la Vega",
+        "ht": "Sibao ak Vega"
+      },
+      "title": {
+        "en": "Caonabo: the first war and the tribute in gold",
+        "fr": "Caonabo : la première guerre et le tribut en or",
+        "ht": "Kaonabo: premye lagè a ak tribi lò a"
+      },
+      "lines": [
+        {
+          "en": "Columbus comes back with seventeen ships and 1,500 men. On 28 November 1493 he finds La Navidad burned and its thirty-nine men dead. The settlers build a town, La Isabela, and march inland to the gold of the Cibao.",
+          "fr": "Colomb revient avec dix-sept navires et 1 500 hommes. Le 28 novembre 1493, il trouve La Navidad brûlée et ses trente-neuf hommes morts. Les colons bâtissent une ville, La Isabela, et marchent vers l'or du Cibao.",
+          "ht": "Kolon tounen ak disèt bato ak 1 500 gason. 28 novanm 1493, li jwenn La Navidad boule e trannnèf gason l yo mouri. Kolon yo bati yon vil, La Isabela, epi yo mache antre nan peyi a pou al chèche lò Sibao a."
+        },
+        {
+          "en": "The lord of that country is Caonabo, king of Maguana, “most valiant”, says Las Casas, and husband of Anacaona. Alonso de Hojeda takes him by a trick. In March 1495 two hundred Spanish foot soldiers, twenty horsemen and twenty hunting dogs break the army his brothers raise in the Vega.",
+          "fr": "Le maître de ce pays est Caonabo, roi de la Maguana, « très vaillant », dit Las Casas, et époux d'Anacaona. Alonso de Hojeda le prend par ruse. En mars 1495, deux cents fantassins espagnols, vingt cavaliers et vingt chiens de chasse brisent l'armée que ses frères lèvent dans la Vega.",
+          "ht": "Mèt peyi sa a se Kaonabo, wa Magwana, « vanyan anpil », dapre Las Casas, e mari Anakaona. Alonso de Hojeda pran l nan yon pyèj. An mas 1495, de san sòlda espayòl apye, ven kavalye ak ven chen lachas kraze lame frè l yo leve nan Vega a."
+        },
+        {
+          "en": "On 24 February 1495 four ships carry more than 500 captives to be sold in Castile. On those who remain Columbus lays a tribute: every person over fourteen living near the mines owes, every three months, a hawk's bell filled with gold; the others, an arroba of cotton.",
+          "fr": "Le 24 février 1495, quatre navires emportent plus de 500 captifs pour être vendus en Castille. À ceux qui restent, Colomb impose un tribut : toute personne de plus de quatorze ans vivant près des mines doit, tous les trois mois, un grelot rempli d'or ; les autres, une arrobe de coton.",
+          "ht": "24 fevriye 1495, kat bato pote plis pase 500 kaptif pou y al vann yo Kastiy. Sou sa ki rete yo, Kolon mete yon tribi: chak moun ki gen plis pase katòz an e ki rete toupre min yo dwe bay, chak twa mwa, yon ti klòch plen lò; lòt yo, yon arroba koton."
+        },
+        {
+          "en": "“An unreasonable burden, most hard, impossible and intolerable,” Las Casas writes. People stop sowing their fields and go up into the mountains; famine follows. Caonabo never reaches Spain.",
+          "fr": "« Charge déraisonnable, très dure, impossible et intolérable », écrit Las Casas. Les gens cessent de semer leurs champs et montent dans les montagnes ; la famine suit. Caonabo n'arrive jamais en Espagne.",
+          "ht": "« Yon chay ki pa gen rezon, ki di anpil, enposib e moun pa ka sipòte », se sa Las Casas ekri. Moun yo sispann plante jaden yo, yo monte nan mòn; grangou vin apre. Kaonabo pa janm rive Lespay."
+        }
+      ],
+      "more": [
+        {
+          "en": "The tribute is in Las Casas, book I, chapter 105: “de tres en tres meses un cascabel de los de Flandes… lleno de oro”. The figures of the battle of the Vega Real are his; the “hundred thousand Indians” he gives for the other side is a way of saying a multitude. An arroba is about eleven and a half kilograms.",
+          "fr": "Le tribut est chez Las Casas, livre I, chapitre 105 : « de tres en tres meses un cascabel de los de Flandes… lleno de oro ». Les chiffres de la bataille de la Vega Real sont les siens ; les « cent mille Indiens » qu'il donne pour l'autre camp sont une façon de dire une multitude. Une arrobe fait environ onze kilos et demi.",
+          "ht": "Tribi a nan Las Casas, liv I, chapit 105: « de tres en tres meses un cascabel de los de Flandes… lleno de oro ». Chif batay Vega Real la se pa l; « san mil Endyen » li bay pou lòt kan an se yon fason pou di yon foul moun. Yon arroba se anviwon onz kilo edmi."
+        }
+      ],
+      "disputed": [
+        9
+      ],
+      "hero": "caonabo",
+      "src": [
+        "lc2",
+        "martyr"
+      ]
+    },
+    {
+      "art": "ch1-04-encomienda",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "1502–1503",
+        "fr": "1502–1503",
+        "ht": "1502–1503"
+      },
+      "place": {
+        "en": "Santo Domingo",
+        "fr": "Santo Domingo",
+        "ht": "Santo Domingo"
+      },
+      "title": {
+        "en": "Ovando and the encomienda: people shared out",
+        "fr": "Ovando et l'encomienda : des gens répartis",
+        "ht": "Ovando ak encomienda a: yo separe moun yo"
+      },
+      "lines": [
+        {
+          "en": "In April 1502 a new governor, Nicolás de Ovando, lands at Santo Domingo with thirty-two ships and 2,500 people. A young man from Seville comes with the fleet: Bartolomé de las Casas.",
+          "fr": "En avril 1502, un nouveau gouverneur, Nicolás de Ovando, débarque à Santo Domingo avec trente-deux navires et 2 500 personnes. Un jeune homme de Séville vient avec la flotte : Bartolomé de las Casas.",
+          "ht": "An avril 1502, yon nouvo gouvènè, Nicolás de Ovando, debake Santo Domingo ak tranndè bato ak 2 500 moun. Yon jenn gason, moun Sevil, vini ak flòt la: Bartolomé de las Casas."
+        },
+        {
+          "en": "On 20 December 1503, at Medina del Campo, Queen Isabella signs the letter that gives the system its law. The governor is to “compel” the Indians to work on the Spaniards' buildings, in their fields and in the gold, each cacique supplying the number he is told, for a wage, “as free persons, which they are, and not as serfs”.",
+          "fr": "Le 20 décembre 1503, à Medina del Campo, la reine Isabelle signe la lettre qui donne au système sa loi. Le gouverneur doit « contraindre » les Indiens à travailler aux bâtiments des Espagnols, dans leurs champs et à l'or, chaque cacique fournissant le nombre qu'on lui fixe, contre un salaire, « comme des personnes libres, ce qu'ils sont, et non comme des serfs ».",
+          "ht": "20 desanm 1503, nan Medina del Campo, rèn Izabèl siyen lèt ki bay sistèm nan lwa li. Gouvènè a dwe « fòse » Endyen yo travay nan batiman Espayòl yo, nan jaden yo ak nan lò a; chak kasik dwe bay kantite moun yo di l la, pou yon salè, « tankou moun lib, sa yo ye a, e non tankou sèf »."
+        },
+        {
+          "en": "This is the encomienda. Each chief and his people are assigned to a Spaniard. A third of the able men are sent to the mines, sometimes for ten months of the year; the fields that fed them are left untended.",
+          "fr": "C'est l'encomienda. Chaque chef et les siens sont attribués à un Espagnol. Un tiers des hommes valides est envoyé aux mines, parfois dix mois par an ; les champs qui les nourrissaient restent sans soins.",
+          "ht": "Sa se encomienda a. Yo bay yon Espayòl chak chèf ak moun pa l yo. Yo voye yon tyè gason ki gen fòs nan min yo, pafwa pandan dis mwa nan ane a; jaden ki te ba yo manje yo rete san pèsonn."
+        },
+        {
+          "en": "The island now yields some 450,000 to 460,000 pesos of gold a year, by Las Casas's account. In 1508 a count of the Indians finds 60,000.",
+          "fr": "L'île donne alors 450 000 à 460 000 pesos d'or par an, selon Las Casas. En 1508, un comptage des Indiens en trouve 60 000.",
+          "ht": "Lè sa a zile a bay 450 000 a 460 000 peso lò pa ane, dapre Las Casas. An 1508, yon kontaj Endyen yo jwenn 60 000."
+        }
+      ],
+      "more": [
+        {
+          "en": "The words of the letter are quoted from Las Casas, who copies it whole: “como personas libres, como lo eran, y no como siervos”. He comments that nothing in it was kept except the compulsion. The share of the men sent to the mines and the length of the season are Massimo Livi Bacci's reading of the same sources.",
+          "fr": "Les mots de la lettre sont cités d'après Las Casas, qui la recopie en entier : « como personas libres, como lo eran, y no como siervos ». Il commente que rien n'en fut respecté, sauf la contrainte. La part des hommes envoyés aux mines et la durée de la saison sont la lecture que fait Massimo Livi Bacci des mêmes sources.",
+          "ht": "Mo lèt la, nou site yo dapre Las Casas, ki kopye l nèt: « como personas libres, como lo eran, y no como siervos ». Li fè kòmantè yo pa respekte anyen ladan l, sof fòse a. Pòsyon gason yo voye nan min yo ak longè sezon an, se jan Massimo Livi Bacci li menm sous yo."
+        }
+      ],
+      "hero": "ovando",
+      "src": [
+        "lc3",
+        "livi"
+      ]
+    },
+    {
+      "art": "ch1-05-first-africans",
+      "motif": "fleet",
+      "mood": "dusk",
+      "date": {
+        "en": "1501–1505",
+        "fr": "1501–1505",
+        "ht": "1501–1505"
+      },
+      "place": {
+        "en": "Santo Domingo",
+        "fr": "Santo Domingo",
+        "ht": "Santo Domingo"
+      },
+      "title": {
+        "en": "1501–1503: the first Africans, and the first who fled",
+        "fr": "1501–1503 : les premiers Africains, et les premiers qui s'enfuient",
+        "ht": "1501–1503: premye Afriken yo, ak premye ki sove yo"
+      },
+      "lines": [
+        {
+          "en": "On 16 September 1501, at Granada, the king and queen give Ovando his instructions. No Moors, Jews, heretics or new converts may go to the Indies, “except if they were Black slaves or other slaves born under the power of Christians”. It is the first royal text that sends enslaved Black people to America.",
+          "fr": "Le 16 septembre 1501, à Grenade, le roi et la reine donnent à Ovando ses instructions. Ni Maures, ni Juifs, ni hérétiques, ni nouveaux convertis ne doivent aller aux Indes, « sauf s'il s'agit d'esclaves noirs ou d'autres esclaves nés au pouvoir de chrétiens ». C'est le premier texte royal qui envoie en Amérique des Noirs réduits en esclavage.",
+          "ht": "16 septanm 1501, nan Grenad, wa a ak rèn nan bay Ovando enstriksyon l. Ni Mò, ni Jwif, ni eretik, ni moun ki fèk konvèti pa dwe ale Lèzenn, « sof si se esklav nwa oswa lòt esklav ki fèt anba pouvwa kretyen ». Se premye tèks wa a ki voye Nwa nan esklavaj nan Amerik."
+        },
+        {
+          "en": "They come from Spain, not yet straight from Africa. Within a year of landing, the governor asks that no more be sent. The monarchs answer him from Zaragoza on 29 March 1503:",
+          "fr": "Ils viennent d'Espagne, pas encore directement d'Afrique. Moins d'un an après son arrivée, le gouverneur demande qu'on n'en envoie plus. Les souverains lui répondent de Saragosse le 29 mars 1503 :",
+          "ht": "Yo soti Lespay, poko dirèkteman ann Afrik. Mwens pase yon ane apre li rive, gouvènè a mande pou yo pa voye lòt ankò. Wa a ak rèn nan reponn li depi Saragòs 29 mas 1503:"
+        },
+        {
+          "en": "“As to the Black slaves, whom you say should not be sent there because those who were there have fled, we shall order it done as you say.” The first thing the record says of the Africans brought to the island is that they left.",
+          "fr": "« Quant aux esclaves noirs, dont vous dites qu'on ne les envoie pas là-bas parce que ceux qui y étaient se sont enfuis, nous ordonnerons qu'il soit fait comme vous le dites. » La première chose que les archives disent des Africains amenés dans l'île, c'est qu'ils sont partis.",
+          "ht": "« Pou esklav nwa yo, ou di pou yo pa voye yo laba paske sa ki te la yo sove, n ap bay lòd pou sa fèt jan ou di a. » Premye bagay achiv yo di sou Afriken yo te mennen sou zile a, se yo pati."
+        },
+        {
+          "en": "The ban does not last two years. In 1505 the Crown sends twenty more at Ovando's own request, promises a hundred, and orders them all to the gold mines. In 1510 the king orders fifty more.",
+          "fr": "L'interdiction ne tient pas deux ans. En 1505, la Couronne en envoie vingt autres à la demande d'Ovando lui-même, en promet cent, et les destine tous aux mines d'or. En 1510, le roi en commande encore cinquante.",
+          "ht": "Entèdiksyon an pa dire dezan. An 1505, Lakouwòn voye ven lòt, se Ovando menm ki mande yo, li pwomèt san, e li bay lòd pou yo tout al nan min lò yo. An 1510, wa a kòmande senkant ankò."
+        }
+      ],
+      "more": [
+        {
+          "en": "The sentence is read in the register of the Archivo General de Indias, transcribed by the CUNY Dominican Studies Institute: “en quanto a lo de los negros esclavos que desis que no se enbien alla porque los que alla avian se han huydo en esto nos mandaremos se faga como lo desys”. Where they fled, and to whom, the letter does not say.",
+          "fr": "La phrase se lit dans le registre de l'Archivo General de Indias, transcrit par le CUNY Dominican Studies Institute : « en quanto a lo de los negros esclavos que desis que no se enbien alla porque los que alla avian se han huydo en esto nos mandaremos se faga como lo desys ». Où ils ont fui, et chez qui, la lettre ne le dit pas.",
+          "ht": "Fraz la nan rejis Archivo General de Indias la, CUNY Dominican Studies Institute transkri l: « en quanto a lo de los negros esclavos que desis que no se enbien alla porque los que alla avian se han huydo en esto nos mandaremos se faga como lo desys ». Ki kote yo sove ale, e kay ki moun, lèt la pa di."
+        },
+        {
+          "en": "Not every African on the island was enslaved. On 16 October 1501, in Seville, a free Black man named Pedro hired himself out for two years to dig for gold on La Española, for a wage, his lodging, food and drink.",
+          "fr": "Tous les Africains de l'île n'étaient pas esclaves. Le 16 octobre 1501, à Séville, un Noir libre nommé Pedro s'engage pour deux ans à chercher de l'or à La Española, contre un salaire, le logement, la nourriture et la boisson.",
+          "ht": "Se pa tout Afriken sou zile a ki te esklav. 16 oktòb 1501, nan Sevil, yon Nwa lib yo rele Pedro pran angajman pou dezan pou l al fouye lò La Española, pou yon salè, kote pou l dòmi, manje ak bwason."
+        }
+      ],
+      "src": [
+        "fb-1501",
+        "fb-1503",
+        "fb-time"
+      ]
+    },
+    {
+      "art": "ch1-06-jaragua",
+      "motif": "fire",
+      "mood": "dusk",
+      "date": {
+        "en": "1503",
+        "fr": "1503",
+        "ht": "1503"
+      },
+      "place": {
+        "en": "Jaragua, on the western gulf",
+        "fr": "Le Jaragua, sur le golfe de l'ouest",
+        "ht": "Zaragwa, sou gòf lwès la"
+      },
+      "title": {
+        "en": "Jaragua, 1503: Anacaona",
+        "fr": "Jaragua, 1503 : Anacaona",
+        "ht": "Zaragwa, 1503: Anakaona"
+      },
+      "lines": [
+        {
+          "en": "Jaragua, on the great gulf of the west, is, the Spaniards say, “the court of this island”. Since her brother Behechío's death it is governed by Anacaona, “a woman of great prudence and authority”, widow of Caonabo.",
+          "fr": "Le Jaragua, sur le grand golfe de l'ouest, est, disent les Espagnols, « la cour de cette île ». Depuis la mort de son frère Behechío, il est gouverné par Anacaona, « femme de grande prudence et autorité », veuve de Caonabo.",
+          "ht": "Zaragwa, sou gwo gòf lwès la, se, dapre Espayòl yo, « lakou zile sa a ». Depi frè l Beyechyo mouri, se Anakaona k ap gouvène l, « yon fanm ki gen anpil sajès ak otorite », vèv Kaonabo."
+        },
+        {
+          "en": "In 1503 Ovando comes to visit her with 300 foot soldiers and 70 horsemen. She calls in the lords of the kingdom to honour him; there are dances, feasts and ball games.",
+          "fr": "En 1503, Ovando vient lui rendre visite avec 300 fantassins et 70 cavaliers. Elle convoque les seigneurs du royaume pour l'honorer ; il y a des danses, des festins et des jeux de balle.",
+          "ht": "An 1503, Ovando vin rann li vizit ak 300 sòlda apye ak 70 kavalye. Li rele chèf wayòm nan pou fè l onè; gen dans, gwo manje ak jwèt boul."
+        },
+        {
+          "en": "One Sunday after dinner he gathers the lords in a great house to speak with them, and lays his hand on the gold jewel at his breast. It is the signal. They are bound, the house is set alight, and eighty of them, says Las Casas, burn alive; the horsemen ride down the people outside.",
+          "fr": "Un dimanche après le repas, il réunit les seigneurs dans une grande maison pour leur parler, et pose la main sur le joyau d'or qu'il porte sur la poitrine. C'est le signal. On les lie, on met le feu à la maison, et quatre-vingts d'entre eux, dit Las Casas, brûlent vifs ; les cavaliers chargent le peuple au-dehors.",
+          "ht": "Yon dimanch apre manje, li rasanble chèf yo nan yon gwo kay pou l pale ak yo, epi li mete men l sou bijou lò ki sou lestomak li. Se siyal la. Yo mare yo, yo met dife nan kay la, e katreven ladan yo, dapre Las Casas, boule tou vivan; kavalye yo fonse sou pèp la deyò."
+        },
+        {
+          "en": "“And the queen and lady Anacaona, to do her honour, they hanged.” Those who escape by canoe to the island of Guanabo, today's La Gonâve, are declared slaves. Ovando's reason: they meant to rise.",
+          "fr": "« Et la reine et dame Anacaona, pour lui faire honneur, ils la pendirent. » Ceux qui s'échappent en canot vers l'île du Guanabo, l'actuelle Gonâve, sont déclarés esclaves. La raison d'Ovando : ils voulaient se soulever.",
+          "ht": "« E rèn ak dam Anakaona, pou fè l onè, yo pann li. » Sa ki chape nan kannòt pou y al sou zile Gwanabo, Lagonav jodi a, yo deklare yo esklav. Rezon Ovando bay: yo te vle leve kanpe."
+        }
+      ],
+      "more": [
+        {
+          "en": "“Á la reina y señora Anacaona, por hacelle honra, la ahorcaron” (Las Casas, book II, chapter 9). Oviedo, the royal chronicler, gives 70 horsemen and 200 foot, “more than forty” caciques burned, and Anacaona hanged three months later “por justicia”; for him the plot was real. Las Casas was on the island and was later given one of the fugitives of Guanabo as a slave.",
+          "fr": "« Á la reina y señora Anacaona, por hacelle honra, la ahorcaron » (Las Casas, livre II, chapitre 9). Oviedo, chroniqueur du roi, donne 70 cavaliers et 200 fantassins, « plus de quarante » caciques brûlés, et Anacaona pendue trois mois plus tard « por justicia » ; pour lui le complot était réel. Las Casas était dans l'île et reçut plus tard comme esclave un des fugitifs du Guanabo.",
+          "ht": "« Á la reina y señora Anacaona, por hacelle honra, la ahorcaron » (Las Casas, liv II, chapit 9). Oviedo, kwonikè wa a, bay 70 kavalye ak 200 sòlda apye, « plis pase karant » kasik ki boule, ak Anakaona yo pann twa mwa apre « por justicia »; pou li, konplo a te vre. Las Casas te sou zile a e pita yo te ba li youn nan moun ki te sove al Gwanabo yo kòm esklav."
+        },
+        {
+          "en": "That Anacaona composed areítos, the sung dances of her people, is a later tradition; the chroniclers say only that her court was the most refined of the island. The cacique Hatuey, who crossed to Cuba and warned its people against the Spaniards, had fled from this island, Las Casas writes.",
+          "fr": "Qu'Anacaona ait composé des areítos, les danses chantées de son peuple, est une tradition postérieure ; les chroniqueurs disent seulement que sa cour était la plus raffinée de l'île. Le cacique Hatuey, passé à Cuba où il met les habitants en garde contre les Espagnols, avait fui cette île, écrit Las Casas.",
+          "ht": "Koze Anakaona te konn konpoze areyto, dans chante pèp li a, se yon tradisyon ki vin apre; kwonikè yo di sèlman lakou li te pi rafine sou zile a. Kasik Atwe, ki janbe Kiba e ki avèti moun la kont Espayòl yo, te sove kite zile sa a, dapre Las Casas."
+        }
+      ],
+      "disputed": [
+        3
+      ],
+      "hero": "anacaona",
+      "src": [
+        "lc3",
+        "lc5",
+        "oviedo",
+        "martyr"
+      ]
+    },
+    {
+      "art": "ch1-07-montesinos",
+      "motif": "dawn",
+      "mood": "day",
+      "date": {
+        "en": "21 December 1511",
+        "fr": "21 décembre 1511",
+        "ht": "21 desanm 1511"
+      },
+      "place": {
+        "en": "Santo Domingo",
+        "fr": "Santo Domingo",
+        "ht": "Santo Domingo"
+      },
+      "title": {
+        "en": "Advent 1511: “Are these not men?”",
+        "fr": "Avent 1511 : « Ceux-ci ne sont-ils pas des hommes ? »",
+        "ht": "Lavan 1511: « Èske moun sa yo pa moun? »"
+      },
+      "lines": [
+        {
+          "en": "On the fourth Sunday of Advent 1511, in the church of Santo Domingo, the Dominican friar Antón Montesino preaches to the governor and the colonists: “By what right and with what justice do you hold these Indians in so cruel and horrible a servitude?”",
+          "fr": "Le quatrième dimanche de l'Avent 1511, dans l'église de Santo Domingo, le dominicain Antón Montesino prêche devant le gouverneur et les colons : « De quel droit et en vertu de quelle justice tenez-vous ces Indiens dans une servitude si cruelle et si horrible ? »",
+          "ht": "Katriyèm dimanch Lavan 1511, nan legliz Santo Domingo, frè dominiken Antón Montesino preche devan gouvènè a ak kolon yo: « Ak ki dwa e ak ki jistis n ap kenbe Endyen sa yo nan yon esklavaj ki si kriyèl e si terib? »"
+        },
+        {
+          "en": "“¿Estos, no son hombres? ¿No tienen ánimas racionales?” Are these not men? Have they not rational souls? The colonists demand that he retract. The next Sunday he says it again.",
+          "fr": "« ¿Estos, no son hombres? ¿No tienen ánimas racionales? » Ceux-ci ne sont-ils pas des hommes ? N'ont-ils pas des âmes douées de raison ? Les colons exigent qu'il se rétracte. Le dimanche suivant, il le redit.",
+          "ht": "« ¿Estos, no son hombres? ¿No tienen ánimas racionales? » Èske moun sa yo pa moun? Èske yo pa gen nanm ki gen rezon? Kolon yo egzije pou l demanti pawòl li. Dimanch apre a, li redi l."
+        },
+        {
+          "en": "The king's answer is the Laws of Burgos of 1512: they regulate the encomienda and keep it. Among those who hold Indians is the priest Bartolomé de las Casas. In 1514 he gives his up, and spends the next fifty years writing and pleading against the conquest.",
+          "fr": "La réponse du roi, ce sont les lois de Burgos de 1512 : elles règlent l'encomienda et la maintiennent. Parmi ceux qui tiennent des Indiens figure le prêtre Bartolomé de las Casas. En 1514, il renonce aux siens, et passe les cinquante années suivantes à écrire et à plaider contre la conquête.",
+          "ht": "Repons wa a, se lwa Burgos 1512 yo: yo mete règ nan encomienda a e yo kenbe l. Pami moun ki gen Endyen yo, gen pè Bartolomé de las Casas. An 1514, li renonse ak pa l yo, epi li pase senkant an apre yo ap ekri e ap plede kont konkèt la."
+        },
+        {
+          "en": "To free the Indians, he advises the Crown to let each colonist bring a dozen Black slaves. He comes to regret it, and writes that the captivity of the Black people is “as unjust as that of the Indians”.",
+          "fr": "Pour libérer les Indiens, il conseille à la Couronne de laisser chaque colon faire venir une douzaine d'esclaves noirs. Il en vient à le regretter, et écrit que la captivité des Noirs est « aussi injuste que celle des Indiens ».",
+          "ht": "Pou libere Endyen yo, li konseye Lakouwòn kite chak kolon fè vini yon douzèn esklav nwa. Pita li regrèt sa, e li ekri kaptivite Nwa yo « enjis menm jan ak pa Endyen yo »."
+        }
+      ],
+      "more": [
+        {
+          "en": "The sermon is known only through Las Casas, who gives it as he remembered or was told it (book III, chapter 4). His regret is in his own words, in the third person: “Este aviso… dió primero el clérigo Casas, no advirtiendo la injusticia con que los portugueses los toman y hacen esclavos… porque la misma razon es dellos que de los indios” (book III, chapter 102); and again in chapter 129: “ser tan injusto el captiverio de los negros como el de los indios”.",
+          "fr": "Le sermon n'est connu que par Las Casas, qui le donne tel qu'il s'en souvenait ou qu'on le lui avait rapporté (livre III, chapitre 4). Son regret est dans ses propres mots, à la troisième personne : « Este aviso… dió primero el clérigo Casas, no advirtiendo la injusticia con que los portugueses los toman y hacen esclavos… porque la misma razon es dellos que de los indios » (livre III, chapitre 102) ; et encore au chapitre 129 : « ser tan injusto el captiverio de los negros como el de los indios ».",
+          "ht": "Se nan Las Casas sèlman nou konnen sèmon an; li bay li jan li te sonje l oswa jan yo te rakonte l li (liv III, chapit 4). Regrè li a nan pwòp mo pa l, nan twazyèm pèsonn: « Este aviso… dió primero el clérigo Casas, no advirtiendo la injusticia con que los portugueses los toman y hacen esclavos… porque la misma razon es dellos que de los indios » (liv III, chapit 102); e ankò nan chapit 129: « ser tan injusto el captiverio de los negros como el de los indios »."
+        },
+        {
+          "en": "His Historia de las Indias, finished about 1561, was not printed until 1875. His short Brevísima relación de la destrucción de las Indias was printed at Seville in 1552 and translated all over Europe.",
+          "fr": "Son Historia de las Indias, achevée vers 1561, n'a été imprimée qu'en 1875. Sa courte Brevísima relación de la destrucción de las Indias a été imprimée à Séville en 1552 et traduite dans toute l'Europe.",
+          "ht": "Historia de las Indias li a, li fini l anviwon 1561, e se an 1875 sèlman yo enprime l. Ti liv li a, Brevísima relación de la destrucción de las Indias, enprime Sevil an 1552 e yo tradui l toupatou ann Ewòp."
+        }
+      ],
+      "disputed": [
+        4
+      ],
+      "hero": "lascasas",
+      "archive": [
+        "montesinos-monument-2019",
+        "brevisima-las-casas-1552",
+        "las-casas-portrait-16c"
+      ],
+      "credit": {
+        "en": "Image: the monument to Antón Montesino at Santo Domingo (1982), photograph by Mariordo, 2019 (CC BY-SA 4.0).",
+        "fr": "Image : le monument à Antón Montesino à Santo Domingo (1982), photographie de Mariordo, 2019 (CC BY-SA 4.0).",
+        "ht": "Imaj: moniman Antón Montesino nan Santo Domingo (1982), foto Mariordo, 2019 (CC BY-SA 4.0)."
+      },
+      "src": [
+        "lc3",
+        "lc4",
+        "lc5"
+      ]
+    },
+    {
+      "art": "ch1-08-smallpox",
+      "motif": "fever",
+      "mood": "night",
+      "date": {
+        "en": "1508–1519",
+        "fr": "1508–1519",
+        "ht": "1508–1519"
+      },
+      "place": {
+        "en": "The whole island",
+        "fr": "Toute l'île",
+        "ht": "Tout zile a"
+      },
+      "title": {
+        "en": "1518–1519: smallpox, and an island emptied",
+        "fr": "1518–1519 : la variole, et une île vidée",
+        "ht": "1518–1519: lavaryòl, ak yon zile ki vid"
+      },
+      "lines": [
+        {
+          "en": "The counts made to share out the workers tell it in four figures. In 1508: 60,000 Indians, “small and great”. In 1509: 40,000. In 1510: fewer than 34,000. In 1514, when Rodrigo de Alburquerque divides them again among the colonists: about 26,000.",
+          "fr": "Les comptages faits pour répartir les travailleurs le disent en quatre chiffres. En 1508 : 60 000 Indiens, « petits et grands ». En 1509 : 40 000. En 1510 : moins de 34 000. En 1514, quand Rodrigo de Alburquerque les répartit de nouveau entre les colons : environ 26 000.",
+          "ht": "Kontaj yo fè pou separe travayè yo rakonte sa ak kat chif. An 1508: 60 000 Endyen, « piti kou gran ». An 1509: 40 000. An 1510: mwens pase 34 000. An 1514, lè Rodrigo de Alburquerque separe yo ankò bay kolon yo: anviwon 26 000."
+        },
+        {
+          "en": "That year the list names 362 caciques. Children under fourteen are only a tenth of the people counted: families have been broken up, and few children are born.",
+          "fr": "Cette année-là, la liste nomme 362 caciques. Les enfants de moins de quatorze ans ne sont qu'un dixième des personnes comptées : les familles ont été brisées, et il naît peu d'enfants.",
+          "ht": "Ane sa a, lis la nonmen 362 kasik. Timoun ki poko gen katòz an se sèlman yon dizyèm nan moun yo konte yo: fanmi yo kraze, e pa gen anpil timoun k ap fèt."
+        },
+        {
+          "en": "Then, “in the years 18 and 19”, smallpox, “which some person brought from Castile”. Las Casas: “I do not believe that a thousand souls were left alive.”",
+          "fr": "Puis, « dans les années 18 et 19 », la variole, « que quelqu'un apporta de Castille ». Las Casas : « Je ne crois pas qu'il soit resté mille âmes en vie. »",
+          "ht": "Apre sa, « nan ane 18 ak 19 », lavaryòl, « yon moun pote soti Kastiy ». Las Casas: « Mwen pa kwè te rete mil nanm vivan. »"
+        },
+        {
+          "en": "In 1548 Oviedo does not believe there are 500 left of the island's own people. A generation after Columbus, the colonists have gold mines, cattle and land, and almost no one to work them.",
+          "fr": "En 1548, Oviedo ne croit pas qu'il reste 500 personnes du peuple de l'île. Une génération après Colomb, les colons ont des mines d'or, du bétail et des terres, et presque personne pour y travailler.",
+          "ht": "An 1548, Oviedo pa kwè rete 500 moun nan pèp zile a menm. Yon jenerasyon apre Kolon, kolon yo gen min lò, bèt ak tè, e prèske pa gen moun pou travay ladan yo."
+        }
+      ],
+      "more": [
+        {
+          "en": "The figures of 1508, 1509 and 1514 are in Las Casas, who gives “13 or 14,000” for 1514 where the register of the distribution counts some 26,000; those of 1510 and 1514, the 362 caciques and the share of children are from Massimo Livi Bacci's study of the registers. Four pages of figures follow: the estimates for 1492, the counts, the Africans brought in their place, and the first French settlements.",
+          "fr": "Les chiffres de 1508, 1509 et 1514 sont chez Las Casas, qui donne « 13 ou 14 000 » pour 1514 là où le registre de la répartition en compte quelque 26 000 ; ceux de 1510 et de 1514, les 362 caciques et la part des enfants viennent de l'étude des registres par Massimo Livi Bacci. Quatre pages de chiffres suivent : les estimations pour 1492, les comptages, les Africains amenés à leur place, et les premiers établissements français.",
+          "ht": "Chif 1508, 1509 ak 1514 yo nan Las Casas, ki bay « 13 oswa 14 000 » pou 1514 alòske rejis separasyon an konte anviwon 26 000; chif 1510 ak 1514 yo, 362 kasik yo ak pòsyon timoun yo soti nan etid Massimo Livi Bacci fè sou rejis yo. Kat paj chif vin apre: estimasyon pou 1492, kontaj yo, Afriken yo mennen nan plas yo, ak premye tablisman fransè yo."
+        }
+      ],
+      "disputed": [
+        1,
+        6
+      ],
+      "src": [
+        "lc4",
+        "lc5",
+        "oviedo",
+        "livi"
+      ]
+    },
+    {
+      "art": "ch1-09-sugar",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "1516–1548",
+        "fr": "1516–1548",
+        "ht": "1516–1548"
+      },
+      "place": {
+        "en": "The south coast, from Santo Domingo to Azua",
+        "fr": "La côte sud, de Santo Domingo à Azua",
+        "ht": "Kòt sid la, soti Santo Domingo rive Azwa"
+      },
+      "title": {
+        "en": "Sugar: the first plantations of America",
+        "fr": "Le sucre : les premières plantations d'Amérique",
+        "ht": "Sik: premye plantasyon Amerik yo"
+      },
+      "lines": [
+        {
+          "en": "The gold gives out with the people who dug it. About 1516 a surgeon of Santo Domingo, Gonzalo de Vellosa, builds a horse-driven mill and makes good sugar. The friars who govern the island lend 500 gold pesos to any settler who will build one.",
+          "fr": "L'or s'épuise avec ceux qui le tiraient. Vers 1516, un chirurgien de Santo Domingo, Gonzalo de Vellosa, construit un moulin à chevaux et fait du bon sucre. Les moines qui gouvernent l'île prêtent 500 pesos d'or à tout colon qui en bâtira un.",
+          "ht": "Lò a fini ansanm ak moun ki t ap fouye l yo. Anviwon 1516, yon chirijyen Santo Domingo, Gonzalo de Vellosa, bati yon moulen chwal e li fè bon sik. Monn k ap gouvène zile a prete 500 peso lò nenpòt kolon ki va bati youn."
+        },
+        {
+          "en": "A mill needs hands. In 1518 the young king Charles grants a licence to carry 4,000 Africans to the four islands; his favourite sells it to Genoese merchants for 25,000 ducats. Other licences follow, year after year.",
+          "fr": "Un moulin veut des bras. En 1518, le jeune roi Charles accorde une licence pour transporter 4 000 Africains dans les quatre îles ; son favori la revend à des marchands génois pour 25 000 ducats. D'autres licences suivent, année après année.",
+          "ht": "Yon moulen mande bra. An 1518, jenn wa Chal bay yon lisans pou pote 4 000 Afriken nan kat zile yo; favori li a revann li bay machann Jèn pou 25 000 dika. Lòt lisans vin apre, ane apre ane."
+        },
+        {
+          "en": "Each water mill, Las Casas notes, needs at least 80 people, each horse mill 30 or 40. By the 1540s Oviedo counts twenty great mills and four horse mills, and writes that the land “seems an effigy or image of Ethiopia itself”.",
+          "fr": "Chaque moulin à eau, note Las Casas, demande au moins 80 personnes, chaque moulin à chevaux 30 ou 40. Dans les années 1540, Oviedo compte vingt grands moulins et quatre moulins à chevaux, et écrit que le pays « semble une effigie ou image de l'Éthiopie même ».",
+          "ht": "Chak moulen dlo, dapre Las Casas, mande omwen 80 moun, chak moulen chwal 30 oswa 40. Nan ane 1540 yo, Oviedo konte ven gwo moulen ak kat moulen chwal, e li ekri peyi a « sanble yon pòtre oswa yon imaj Etyopi menm »."
+        },
+        {
+          "en": "Las Casas, on what the mills do: “they found their death and pestilence, and so many of them die every day; for this they flee in bands when they can, and rise.” The plantation worked by enslaved Africans is tried here first. Two centuries later the French will perfect it on the other side of the island.",
+          "fr": "Las Casas, sur ce que font les moulins : « ils y trouvèrent leur mort et leur pestilence, et ainsi beaucoup meurent chaque jour ; pour cela ils s'enfuient en bandes quand ils le peuvent, et se soulèvent. » La plantation travaillée par des Africains esclaves est essayée ici d'abord. Deux siècles plus tard, les Français la porteront à son comble de l'autre côté de l'île.",
+          "ht": "Las Casas, sou sa moulen yo fè: « yo jwenn lanmò yo ak lapès yo ladan l, konsa anpil nan yo mouri chak jou; se pou sa yo sove an bann lè yo kapab, e yo leve kanpe. » Plantasyon kote Afriken esklav ap travay la, se isit yo eseye l an premye. De syèk apre, Fransè yo pral pouse l rive nan dènye bout li lòt bò zile a."
+        }
+      ],
+      "more": [
+        {
+          "en": "Las Casas, book III, chapter 129: “cada uno de los de agua há menester al ménos 80, y los trapiches 30 y 40”; “se huyen cuando pueden á cuadrillas, y se levantan”. Writing about 1560, he puts the Africans brought to the island so far at “over 30,000”, and the mills at thirty to forty. Oviedo's sentence: “paresçe esta tierra una efigie ó imagen de la misma Ethiopia”. The friars are the Jeronymites sent to govern in 1516; the favourite is Laurent de Gorrevod, governor of Bresse.",
+          "fr": "Las Casas, livre III, chapitre 129 : « cada uno de los de agua há menester al ménos 80, y los trapiches 30 y 40 » ; « se huyen cuando pueden á cuadrillas, y se levantan ». Vers 1560, il évalue à « plus de 30 000 » les Africains amenés dans l'île jusque-là, et les moulins à trente ou quarante. La phrase d'Oviedo : « paresçe esta tierra una efigie ó imagen de la misma Ethiopia ». Les moines sont les hiéronymites envoyés gouverner en 1516 ; le favori est Laurent de Gorrevod, gouverneur de Bresse.",
+          "ht": "Las Casas, liv III, chapit 129: « cada uno de los de agua há menester al ménos 80, y los trapiches 30 y 40 »; « se huyen cuando pueden á cuadrillas, y se levantan ». Anviwon 1560, li estime « plis pase 30 000 » Afriken yo te deja mennen sou zile a, ak trant a karant moulen. Fraz Oviedo a: « paresçe esta tierra una efigie ó imagen de la misma Ethiopia ». Monn yo se yewonimit yo voye gouvène an 1516; favori a se Laurent de Gorrevod, gouvènè Brès."
+        }
+      ],
+      "archive": [
+        "oviedo-historia-1535"
+      ],
+      "src": [
+        "lc5",
+        "oviedo",
+        "fb-pop"
+      ]
+    }
+  ],
+  "figures": {
+    "date": {
+      "en": "1492–1687",
+      "fr": "1492–1687",
+      "ht": "1492–1687"
+    },
+    "credit": {
+      "en": "Figures as given by the witnesses of the time (Las Casas, Oviedo, Benzoni, Charlevoix, the registers of the distributions of 1510 and 1514) and by the historians who have weighed them: Massimo Livi Bacci and the CUNY Dominican Studies Institute.",
+      "fr": "Chiffres tels que les donnent les témoins du temps (Las Casas, Oviedo, Benzoni, Charlevoix, les registres des répartitions de 1510 et 1514) et les historiens qui les ont pesés : Massimo Livi Bacci et le CUNY Dominican Studies Institute.",
+      "ht": "Chif yo jan temwen epòk la bay yo (Las Casas, Oviedo, Benzoni, Charlevoix, rejis separasyon 1510 ak 1514 yo) ak jan istoryen ki peze yo bay yo: Massimo Livi Bacci ak CUNY Dominican Studies Institute."
+    },
+    "method": {
+      "en": "No one counted the Taíno before the conquest, and no Taíno counted anything for us. Every figure on these pages was written by a Spaniard or a Frenchman: a friar who wanted to show the size of the crime, an official who was sharing out workers or asking for more, a traveller repeating what he was told. We put each witness on a line of their own and add nothing up. A hatched bar is a range. Where a modern historian's estimate stands beside a figure of the time, the label says so.",
+      "fr": "Personne n'a compté les Taïnos avant la conquête, et aucun Taïno n'a rien compté pour nous. Chaque chiffre de ces pages a été écrit par un Espagnol ou un Français : un moine qui voulait montrer la taille du crime, un officier qui répartissait des travailleurs ou en réclamait d'autres, un voyageur qui répétait ce qu'on lui disait. Nous mettons chaque témoin sur sa propre ligne et n'additionnons rien. Une barre hachurée est une fourchette. Quand l'estimation d'un historien d'aujourd'hui côtoie un chiffre du temps, l'étiquette le dit.",
+      "ht": "Pèsonn pa t konte Tayino yo anvan konkèt la, e okenn Tayino pa konte anyen pou nou. Chak chif nan paj sa yo, se yon Espayòl oswa yon Fransè ki ekri l: yon monn ki te vle montre gwosè krim nan, yon ofisye ki t ap separe travayè oswa ki t ap mande lòt, yon vwayajè ki t ap repete sa yo di l. Nou mete chak temwen sou liy pa l e nou pa adisyone anyen. Yon ba ki gen tras se yon chif ki ant de limit. Lè estimasyon yon istoryen jodi a kanpe bò kote yon chif epòk la, etikèt la di sa."
+    },
+    "panels": [
+      {
+        "id": "taino",
+        "kind": "bars",
+        "src": [
+          "lc3",
+          "oviedo",
+          "livi"
+        ],
+        "unit": {
+          "en": "people on the island in 1492, as estimated",
+          "fr": "habitants de l'île en 1492, selon l'estimation",
+          "ht": "moun sou zile a an 1492, dapre estimasyon an"
+        },
+        "tab": {
+          "en": "1492",
+          "fr": "1492",
+          "ht": "1492"
+        },
+        "title": {
+          "en": "How many people in 1492? Five answers",
+          "fr": "Combien d'habitants en 1492 ? Cinq réponses",
+          "ht": "Konbyen moun an 1492? Senk repons"
+        },
+        "lead": {
+          "en": "The highest estimate is more than 130 times the lowest. The two chroniclers who saw the island give millions; the historian who has tested the figures against the land and the registers gives a few hundred thousand.",
+          "fr": "L'estimation la plus haute vaut plus de 130 fois la plus basse. Les deux chroniqueurs qui ont vu l'île donnent des millions ; l'historien qui a confronté les chiffres aux terres et aux registres donne quelques centaines de milliers.",
+          "ht": "Estimasyon ki pi wo a plis pase 130 fwa sa ki pi ba a. De kwonikè ki te wè zile a bay milyon; istoryen ki konpare chif yo ak tè a e ak rejis yo bay kèk santèn milye."
+        },
+        "data": [
+          {
+            "label": {
+              "en": "Highest modern estimate (Cook and Borah, 1971)",
+              "fr": "Estimation moderne la plus haute (Cook et Borah, 1971)",
+              "ht": "Estimasyon modèn ki pi wo a (Cook ak Borah, 1971)"
+            },
+            "value": 8000000,
+            "tone": "ink",
+            "note": {
+              "en": "As reported by Livi Bacci, who judges the figures in millions far too high.",
+              "fr": "Telle que la rapporte Livi Bacci, qui juge les chiffres en millions beaucoup trop élevés.",
+              "ht": "Jan Livi Bacci rapòte l; li menm jije chif an milyon yo twò wo anpil."
+            },
+            "src": [
+              "livi"
+            ]
+          },
+          {
+            "label": {
+              "en": "Las Casas, about 1560",
+              "fr": "Las Casas, vers 1560",
+              "ht": "Las Casas, anviwon 1560"
+            },
+            "value": 3000000,
+            "high": 4000000,
+            "note": {
+              "en": "“Three or four cuentos” (millions) of souls: Historia, book II, chs. 42 and 51.",
+              "fr": "« Trois ou quatre cuentos » (millions) d'âmes : Historia, livre II, ch. 42 et 51.",
+              "ht": "« Twa oswa kat cuentos » (milyon) nanm: Historia, liv II, chap. 42 ak 51."
+            },
+            "src": [
+              "lc3"
+            ]
+          },
+          {
+            "label": {
+              "en": "Oviedo, 1548",
+              "fr": "Oviedo, 1548",
+              "ht": "Oviedo, 1548"
+            },
+            "value": 1000000,
+            "note": {
+              "en": "“A million Indians, men and women, or more”, the opinion “of many who saw it”.",
+              "fr": "« Un million d'Indiens et d'Indiennes, ou plus », l'opinion « de beaucoup qui l'ont vu ».",
+              "ht": "« Yon milyon Endyen, gason kou fanm, oswa plis », se opinyon « anpil moun ki te wè sa »."
+            },
+            "src": [
+              "oviedo"
+            ]
+          },
+          {
+            "label": {
+              "en": "Livi Bacci, 2003: the most likely range",
+              "fr": "Livi Bacci, 2003 : la fourchette la plus probable",
+              "ht": "Livi Bacci, 2003: chif ki pi pwobab yo"
+            },
+            "value": 200000,
+            "high": 300000,
+            "tone": "gold",
+            "note": {
+              "en": "From what the land could feed, the 362 chiefs of 1514, the tribute and the gold produced.",
+              "fr": "D'après ce que la terre pouvait nourrir, les 362 chefs de 1514, le tribut et l'or produit.",
+              "ht": "Dapre sa tè a te ka bay manje, 362 chèf 1514 yo, tribi a ak lò yo te pwodui."
+            },
+            "src": [
+              "livi"
+            ]
+          },
+          {
+            "label": {
+              "en": "Lowest modern estimate",
+              "fr": "Estimation moderne la plus basse",
+              "ht": "Estimasyon modèn ki pi ba a"
+            },
+            "value": 60000,
+            "tone": "ink",
+            "note": {
+              "en": "The lower bound of the estimates of the last half-century, as reported by Livi Bacci.",
+              "fr": "La borne basse des estimations du dernier demi-siècle, telle que la rapporte Livi Bacci.",
+              "ht": "Limit anba estimasyon dènye mwatye syèk la, jan Livi Bacci rapòte l."
+            },
+            "src": [
+              "livi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "counts",
+        "kind": "bars",
+        "src": [
+          "lc4",
+          "lc5",
+          "oviedo",
+          "livi"
+        ],
+        "unit": {
+          "en": "Taíno people counted or reported",
+          "fr": "Taïnos comptés ou signalés",
+          "ht": "Tayino yo konte oswa yo siyale"
+        },
+        "tab": {
+          "en": "The counts",
+          "fr": "Les comptages",
+          "ht": "Kontaj yo"
+        },
+        "title": {
+          "en": "From 60,000 to 500 in forty years",
+          "fr": "De 60 000 à 500 en quarante ans",
+          "ht": "Soti 60 000 rive 500 nan karant an"
+        },
+        "lead": {
+          "en": "From 1508 the Spaniards count the people they share out. Whatever the number was in 1492, these are the survivors.",
+          "fr": "À partir de 1508, les Espagnols comptent les gens qu'ils se répartissent. Quel qu'ait été le nombre en 1492, ce sont les survivants.",
+          "ht": "Depi 1508, Espayòl yo konte moun y ap separe ant yo. Kèlkeswa kantite a an 1492, sa yo se moun ki chape yo."
+        },
+        "data": [
+          {
+            "label": {
+              "en": "1508: the count of the treasurer Pasamonte",
+              "fr": "1508 : le comptage du trésorier Pasamonte",
+              "ht": "1508: kontaj trezorye Pasamonte"
+            },
+            "value": 60000,
+            "note": {
+              "en": "“60,000 Indians, not heads of household but small and great, women and children” (Las Casas).",
+              "fr": "« 60 000 Indiens, non pas des chefs de famille mais petits et grands, femmes et enfants » (Las Casas).",
+              "ht": "« 60 000 Endyen, pa chèf fanmi men piti kou gran, fanm ak timoun » (Las Casas)."
+            },
+            "src": [
+              "lc4"
+            ]
+          },
+          {
+            "label": {
+              "en": "1509: on the arrival of Diego Colón",
+              "fr": "1509 : à l'arrivée de Diego Colón",
+              "ht": "1509: lè Diego Colón rive"
+            },
+            "value": 40000,
+            "src": [
+              "lc4"
+            ]
+          },
+          {
+            "label": {
+              "en": "1510: the distribution of Diego Colón",
+              "fr": "1510 : la répartition de Diego Colón",
+              "ht": "1510: separasyon Diego Colón an"
+            },
+            "value": 34000,
+            "note": {
+              "en": "“Fewer than 34,000” in the register.",
+              "fr": "« Moins de 34 000 » dans le registre.",
+              "ht": "« Mwens pase 34 000 » nan rejis la."
+            },
+            "src": [
+              "livi"
+            ]
+          },
+          {
+            "label": {
+              "en": "1514: the distribution of Alburquerque",
+              "fr": "1514 : la répartition d'Alburquerque",
+              "ht": "1514: separasyon Alburquerque a"
+            },
+            "value": 14000,
+            "high": 26000,
+            "note": {
+              "en": "Las Casas remembers “13 or 14,000”; the register counts a little over 26,000, with 362 caciques.",
+              "fr": "Las Casas se souvient de « 13 ou 14 000 » ; le registre en compte un peu plus de 26 000, avec 362 caciques.",
+              "ht": "Las Casas sonje « 13 oswa 14 000 »; rejis la konte yon ti kras plis pase 26 000, ak 362 kasik."
+            },
+            "src": [
+              "lc4",
+              "livi"
+            ]
+          },
+          {
+            "label": {
+              "en": "1519: after the smallpox",
+              "fr": "1519 : après la variole",
+              "ht": "1519: apre lavaryòl la"
+            },
+            "value": 1000,
+            "tone": "ink",
+            "note": {
+              "en": "“I do not believe that 1,000 souls were left alive” (Las Casas); “a few thousand”, for Livi Bacci.",
+              "fr": "« Je ne crois pas qu'il soit resté 1 000 âmes en vie » (Las Casas) ; « quelques milliers », pour Livi Bacci.",
+              "ht": "« Mwen pa kwè te rete 1 000 nanm vivan » (Las Casas); « kèk milye », dapre Livi Bacci."
+            },
+            "src": [
+              "lc5",
+              "livi"
+            ]
+          },
+          {
+            "label": {
+              "en": "1548: Oviedo",
+              "fr": "1548 : Oviedo",
+              "ht": "1548: Oviedo"
+            },
+            "value": 500,
+            "tone": "ink",
+            "note": {
+              "en": "“It is not believed that there are at present 500 persons” of the island's own people; the others have been brought from elsewhere.",
+              "fr": "« On ne croit pas qu'il y ait à présent 500 personnes » du peuple de l'île ; les autres ont été amenées d'ailleurs.",
+              "ht": "« Yo pa kwè gen 500 moun kounye a » nan pèp zile a menm; lòt yo, se lòt kote yo mennen yo soti."
+            },
+            "src": [
+              "oviedo"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "africans",
+        "kind": "bars",
+        "src": [
+          "lc5",
+          "fb-pop",
+          "benzoni",
+          "oviedo"
+        ],
+        "unit": {
+          "en": "Africans and their descendants on the island, as reported",
+          "fr": "Africains et leurs descendants dans l'île, selon les témoins",
+          "ht": "Afriken ak pitit yo sou zile a, dapre temwen yo"
+        },
+        "tab": {
+          "en": "The Africans",
+          "fr": "Les Africains",
+          "ht": "Afriken yo"
+        },
+        "title": {
+          "en": "The Africans brought in their place",
+          "fr": "Les Africains amenés à leur place",
+          "ht": "Afriken yo mennen nan plas yo"
+        },
+        "lead": {
+          "en": "None of these is a census. They are licences, guesses by officials and things said to a traveller; together they show an island where, within fifty years, most people are African.",
+          "fr": "Aucun de ces chiffres n'est un recensement. Ce sont des licences, des évaluations d'officiers et des choses dites à un voyageur ; ensemble ils montrent une île où, en cinquante ans, la plupart des habitants sont africains.",
+          "ht": "Okenn nan chif sa yo pa yon resansman. Se lisans, estimasyon ofisye ak sa yo di yon vwayajè; ansanm, yo montre yon zile kote, nan senkant an, pifò moun se Afriken."
+        },
+        "data": [
+          {
+            "label": {
+              "en": "1518: the licence for the four islands",
+              "fr": "1518 : la licence pour les quatre îles",
+              "ht": "1518: lisans pou kat zile yo"
+            },
+            "value": 4000,
+            "tone": "gold",
+            "note": {
+              "en": "Sold to Genoese merchants for 25,000 ducats, and resold at eight ducats a head or more (Las Casas).",
+              "fr": "Vendue à des marchands génois pour 25 000 ducats, et revendue huit ducats par tête ou plus (Las Casas).",
+              "ht": "Yo vann li bay machann Jèn pou 25 000 dika, epi yo revann li uit dika pa tèt oswa plis (Las Casas)."
+            },
+            "src": [
+              "lc5"
+            ]
+          },
+          {
+            "label": {
+              "en": "Brought to the island by about 1560 (Las Casas)",
+              "fr": "Amenés dans l'île vers 1560 (Las Casas)",
+              "ht": "Yo mennen sou zile a rive anviwon 1560 (Las Casas)"
+            },
+            "value": 30000,
+            "tone": "gold",
+            "note": {
+              "en": "“Over 30,000 Blacks have been brought to this island, and to all these Indies more than 100,000, as I believe.”",
+              "fr": "« On a amené dans cette île plus de 30 000 Noirs, et dans toutes ces Indes plus de 100 000, à ce que je crois. »",
+              "ht": "« Yo mennen plis pase 30 000 Nwa sou zile sa a, e nan tout Lèzenn sa yo plis pase 100 000, dapre sa m kwè. »"
+            },
+            "src": [
+              "lc5"
+            ]
+          },
+          {
+            "label": {
+              "en": "Living on the island, early 1540s (officials' estimates)",
+              "fr": "Vivant dans l'île, début des années 1540 (évaluations d'officiers)",
+              "ht": "K ap viv sou zile a, kòmansman ane 1540 yo (estimasyon ofisye)"
+            },
+            "value": 40000,
+            "note": {
+              "en": "“Apparently exceeded 40,000”, in the summary of the CUNY Dominican Studies Institute, which warns that these are estimates from letters and reports.",
+              "fr": "« Dépassait apparemment 40 000 », dans la synthèse du CUNY Dominican Studies Institute, qui avertit qu'il s'agit d'évaluations tirées de lettres et de rapports.",
+              "ht": "« Sanble li te depase 40 000 », nan rezime CUNY Dominican Studies Institute la, ki avèti se estimasyon ki soti nan lèt ak rapò."
+            },
+            "src": [
+              "fb-pop"
+            ]
+          },
+          {
+            "label": {
+              "en": "Living on the island, late 1540s",
+              "fr": "Vivant dans l'île, fin des années 1540",
+              "ht": "K ap viv sou zile a, fen ane 1540 yo"
+            },
+            "value": 12000,
+            "note": {
+              "en": "A fall of more than half in a few years, which the scholars who report it cannot yet explain.",
+              "fr": "Une chute de plus de moitié en quelques années, que les chercheurs qui la rapportent ne savent pas encore expliquer.",
+              "ht": "Yon desann plis pase mwatye nan kèk ane, chèchè ki rapòte l yo poko ka esplike l."
+            },
+            "src": [
+              "fb-pop"
+            ]
+          },
+          {
+            "label": {
+              "en": "Maroons, 1545 (Benzoni)",
+              "fr": "Marrons, 1545 (Benzoni)",
+              "ht": "Mawon, 1545 (Benzoni)"
+            },
+            "value": 7000,
+            "tone": "ink",
+            "note": {
+              "en": "“It was asserted that there were upwards of seven thousand”: what an Italian traveller was told on the island.",
+              "fr": "« On assurait qu'ils étaient plus de sept mille » : ce qu'on a dit dans l'île à un voyageur italien.",
+              "ht": "« Yo t ap di yo te plis pase sèt mil »: sa yo te di yon vwayajè italyen sou zile a."
+            },
+            "src": [
+              "benzoni"
+            ]
+          },
+          {
+            "label": {
+              "en": "Enslaved, counted in 1606",
+              "fr": "Esclaves, comptés en 1606",
+              "ht": "Esklav, yo konte an 1606"
+            },
+            "value": 9600,
+            "note": {
+              "en": "“More than 9,600”, after the west had been emptied; they outnumber the whites by almost two to one.",
+              "fr": "« Plus de 9 600 », après que l'ouest a été vidé ; ils sont presque deux fois plus nombreux que les Blancs.",
+              "ht": "« Plis pase 9 600 », apre yo fin vide lwès la; yo prèske de fwa plis pase Blan yo."
+            },
+            "src": [
+              "fb-pop"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "west",
+        "kind": "bars",
+        "src": [
+          "charlevoix2",
+          "moreau1"
+        ],
+        "unit": {
+          "en": "people, as counted or reported",
+          "fr": "personnes, comptées ou signalées",
+          "ht": "moun, yo konte oswa yo siyale"
+        },
+        "tab": {
+          "en": "The west",
+          "fr": "L'ouest",
+          "ht": "Lwès la"
+        },
+        "title": {
+          "en": "The French west, 1665–1687",
+          "fr": "L'ouest français, 1665–1687",
+          "ht": "Lwès fransè a, 1665–1687"
+        },
+        "lead": {
+          "en": "In twenty years a coast of hunters becomes a colony of nearly eight thousand people, and almost half of them are enslaved. Beside it, the Spanish colony it is taking land from.",
+          "fr": "En vingt ans, une côte de chasseurs devient une colonie de près de huit mille personnes, dont presque la moitié sont esclaves. À côté, la colonie espagnole dont elle prend les terres.",
+          "ht": "Nan ven an, yon kòt chasè tounen yon koloni ki gen prèske uit mil moun, e prèske mwatye ladan yo se esklav. Bò kote l, koloni espayòl l ap pran tè nan men l lan."
+        },
+        "data": [
+          {
+            "label": {
+              "en": "Spanish side, 1665: free people",
+              "fr": "Côté espagnol, 1665 : personnes libres",
+              "ht": "Bò espayòl, 1665: moun lib"
+            },
+            "value": 14000,
+            "tone": "gold",
+            "note": {
+              "en": "“About 14,000 Spaniards, mestizos and free mulattoes, and the number of slaves was said to be greater” (Charlevoix).",
+              "fr": "« Environ 14 000 Espagnols, métis et mulâtres libres, et l'on prétendait que le nombre des esclaves était plus grand » (Charlevoix).",
+              "ht": "« Anviwon 14 000 Espayòl, metis ak milat lib, e yo t ap di kantite esklav yo te pi plis » (Charlevoix)."
+            },
+            "src": [
+              "charlevoix2"
+            ]
+          },
+          {
+            "label": {
+              "en": "Spanish side, 1665: maroons near the capital",
+              "fr": "Côté espagnol, 1665 : marrons près de la capitale",
+              "ht": "Bò espayòl, 1665: mawon toupre kapital la"
+            },
+            "value": 1200,
+            "tone": "ink",
+            "note": {
+              "en": "“About 1,200 fugitive Negroes, entrenched on an almost inaccessible mountain” seven leagues from Santo Domingo.",
+              "fr": "« Environ 1 200 Nègres fugitifs, retranchés sur une montagne presque inaccessible » à sept lieues de Santo Domingo.",
+              "ht": "« Anviwon 1 200 Nèg mawon, ki fè tranche sou yon mòn moun prèske pa ka monte » a sèt lye Santo Domingo."
+            },
+            "src": [
+              "charlevoix2"
+            ]
+          },
+          {
+            "label": {
+              "en": "French coast, about 1680: all persons",
+              "fr": "Côte française, vers 1680 : toutes personnes",
+              "ht": "Kòt fransè, anviwon 1680: tout moun"
+            },
+            "value": 7000,
+            "tone": "blue",
+            "note": {
+              "en": "“By the census… 7,000 persons”, at least 3,000 of them fit for “the hardest expeditions”.",
+              "fr": "« Par le recensement… 7 000 personnes », dont au moins 3 000 bonnes pour « les expéditions les plus difficiles ».",
+              "ht": "« Dapre resansman an… 7 000 moun », e omwen 3 000 ladan yo bon pou « ekspedisyon ki pi di yo »."
+            },
+            "src": [
+              "charlevoix2"
+            ]
+          },
+          {
+            "label": {
+              "en": "French coast, two years later",
+              "fr": "Côte française, deux ans plus tard",
+              "ht": "Kòt fransè, dezan apre"
+            },
+            "value": 7848,
+            "tone": "blue",
+            "src": [
+              "charlevoix2"
+            ]
+          },
+          {
+            "label": {
+              "en": "French coast, 1687: whites",
+              "fr": "Côte française, 1687 : Blancs",
+              "ht": "Kòt fransè, 1687: Blan"
+            },
+            "value": 4411,
+            "tone": "blue",
+            "note": {
+              "en": "The census reported by Moreau de Saint-Méry.",
+              "fr": "Le recensement rapporté par Moreau de Saint-Méry.",
+              "ht": "Resansman Moreau de Saint-Méry rapòte a."
+            },
+            "src": [
+              "moreau1"
+            ]
+          },
+          {
+            "label": {
+              "en": "French coast, 1687: enslaved",
+              "fr": "Côte française, 1687 : esclaves",
+              "ht": "Kòt fransè, 1687: esklav"
+            },
+            "value": 3358,
+            "note": {
+              "en": "Chapter II begins here: by 1715 they are 35,451.",
+              "fr": "Le chapitre II commence ici : en 1715, ils sont 35 451.",
+              "ht": "Chapit II kòmanse la a: an 1715, yo se 35 451."
+            },
+            "src": [
+              "moreau1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "outro": [
+    {
+      "art": "ch1-10-christmas-1521",
+      "motif": "march",
+      "mood": "night",
+      "date": {
+        "en": "26 December 1521",
+        "fr": "26 décembre 1521",
+        "ht": "26 desanm 1521"
+      },
+      "place": {
+        "en": "From the Isabela river to Ocoa",
+        "fr": "De la rivière Isabela à Ocoa",
+        "ht": "Soti larivyè Isabela rive Okoa"
+      },
+      "title": {
+        "en": "Christmas 1521: the first rising",
+        "fr": "Noël 1521 : le premier soulèvement",
+        "ht": "Nwèl 1521: premye soulèvman an"
+      },
+      "lines": [
+        {
+          "en": "On the second day of Christmas, about twenty men enslaved on the sugar estate of the governor himself, Diego Colón, son of the Admiral, walk out together. Most of them, Oviedo writes, are “of the tongue of the Jolofes”: Wolof, from Senegambia.",
+          "fr": "Le deuxième jour de Noël, une vingtaine d'hommes esclaves sur l'habitation sucrière du gouverneur lui-même, Diego Colón, fils de l'Amiral, s'en vont ensemble. La plupart, écrit Oviedo, sont « de la langue des Jolofes » : des Wolofs, de Sénégambie.",
+          "ht": "Dezyèm jou Nwèl, anviwon ven gason ki esklav sou bitasyon sik gouvènè a menm, Diego Colón, pitit Amiral la, pati ansanm. Pifò ladan yo, dapre Oviedo, se moun « lang Jolòf yo »: Wolòf, moun Seneganbi."
+        },
+        {
+          "en": "They join as many again who are waiting for them, about forty in all, and march west towards the town of Azua. They mean to raise the mills along the way, and at the next one alone there are 120 enslaved Africans.",
+          "fr": "Ils rejoignent autant d'autres qui les attendent, une quarantaine en tout, et marchent vers l'ouest, sur la ville d'Azua. Ils comptent soulever les moulins en chemin, et dans le suivant seulement il y a 120 Africains esclaves.",
+          "ht": "Yo jwenn menm kantite lòt ki t ap tann yo, anviwon karant antou, epi yo mache nan direksyon lwès, sou vil Azwa. Yo konte soulve moulen yo sou wout la, e nan sa ki vin apre a sèlman gen 120 Afriken esklav."
+        },
+        {
+          "en": "From Melchor de Castro's cattle ranch they take with them a Black man and twelve enslaved Indians. Nine Spaniards are dead when twelve horsemen catch up with them before dawn, a league from Ocoa. They stand two charges, “with much spirit”, throwing stones and fire-hardened stakes; six fall, the rest scatter.",
+          "fr": "Du hato de Melchor de Castro, ils emmènent un Noir et douze Indiens esclaves. Neuf Espagnols sont morts quand douze cavaliers les rattrapent avant l'aube, à une lieue d'Ocoa. Ils soutiennent deux charges, « avec beaucoup de cœur », en lançant des pierres et des épieux durcis au feu ; six tombent, les autres se dispersent.",
+          "ht": "Sou bitasyon bèf Melchor de Castro a, yo pran yon Nwa ak douz Endyen esklav ale ak yo. Nèf Espayòl mouri deja lè douz kavalye rive sou yo anvan solèy leve, a yon lye Okoa. Yo kenbe tèt devan de chaj, « ak anpil kè », y ap voye wòch ak bwa pwenti yo di nan dife; sis tonbe, rès yo gaye."
+        },
+        {
+          "en": "Within five or six days all are taken and hanged along the road. On 6 January 1522 Diego Colón signs ordinances on the movements of the enslaved: the oldest slave laws of America that survive.",
+          "fr": "En cinq ou six jours, tous sont pris et pendus le long du chemin. Le 6 janvier 1522, Diego Colón signe des ordonnances sur les déplacements des esclaves : les plus anciennes lois sur l'esclavage d'Amérique qui subsistent.",
+          "ht": "Nan senk oswa sis jou, yo pran yo tout e yo pann yo sou tout wout la. 6 janvye 1522, Diego Colón siyen òdonans sou deplasman esklav yo: pi ansyen lwa sou esklavaj nan Amerik ki rete."
+        }
+      ],
+      "more": [
+        {
+          "en": "Oviedo, book IV, chapter 4: “Hasta veynte negros del almirante, y los mas de la lengua de los jolophes, de un acuerdo, segundo dia de la Natividad de Chripsto…”. He tells it as the horsemen's victory; he names them, Melchor de Castro and Francisco Dávila first, and none of the forty. They “formed a squadron”, met the charge “with much spirit” and “with a great shout”: his own words describe soldiers.",
+          "fr": "Oviedo, livre IV, chapitre 4 : « Hasta veynte negros del almirante, y los mas de la lengua de los jolophes, de un acuerdo, segundo dia de la Natividad de Chripsto… ». Il le raconte comme la victoire des cavaliers ; il les nomme, Melchor de Castro et Francisco Dávila en tête, et aucun des quarante. Ils « formèrent un escadron », reçurent la charge « avec beaucoup de cœur » et « à grands cris » : ses propres mots décrivent des soldats.",
+          "ht": "Oviedo, liv IV, chapit 4: « Hasta veynte negros del almirante, y los mas de la lengua de los jolophes, de un acuerdo, segundo dia de la Natividad de Chripsto… ». Li rakonte l kòm viktwa kavalye yo; li bay non yo, Melchor de Castro ak Francisco Dávila an premye, e li pa bay non okenn nan karant yo. Yo « fòme yon eskadwon », yo resevwa chaj la « ak anpil kè » e « ak yon gwo rèl »: pwòp mo pa l yo dekri sòlda."
+        }
+      ],
+      "disputed": [
+        5
+      ],
+      "src": [
+        "oviedo",
+        "fb-1522"
+      ]
+    },
+    {
+      "art": "ch1-11-enriquillo",
+      "motif": "dawn",
+      "mood": "dawn",
+      "date": {
+        "en": "About 1519–1533",
+        "fr": "Vers 1519–1533",
+        "ht": "Anviwon 1519–1533"
+      },
+      "place": {
+        "en": "The Bahoruco mountains",
+        "fr": "Les montagnes du Bahoruco",
+        "ht": "Mòn Bawouko yo"
+      },
+      "title": {
+        "en": "Enriquillo: thirteen years free in the Bahoruco",
+        "fr": "Enriquillo : treize ans libre dans le Bahoruco",
+        "ht": "Anrikiyo: trèz an lib nan Bawouko"
+      },
+      "lines": [
+        {
+          "en": "A Taíno lord raised by the Franciscans of Verapaz, in Jaragua: he reads, writes and speaks Castilian. The friars have named him Enrique; the Spaniards say Enriquillo. His lands are in the Bahoruco, the mountains above the south coast.",
+          "fr": "Un seigneur taïno élevé par les franciscains de Verapaz, au Jaragua : il lit, écrit et parle castillan. Les moines l'ont nommé Enrique ; les Espagnols disent Enriquillo. Ses terres sont dans le Bahoruco, les montagnes au-dessus de la côte sud.",
+          "ht": "Yon chèf tayino fransisken Verapaz yo, nan Zaragwa, te leve: li li, li ekri e li pale kastiyan. Monn yo rele l Enrique; Espayòl yo di Enriquillo, Anrikiyo. Tè li nan Bawouko, mòn ki anwo kòt sid la."
+        },
+        {
+          "en": "He and his people are assigned to a young Spaniard named Valenzuela, who takes his mare, then assaults his wife. Enrique complains to the lieutenant governor, who jails him, then to the high court at Santo Domingo, which sends him back to the same judge.",
+          "fr": "Lui et les siens sont attribués à un jeune Espagnol nommé Valenzuela, qui lui prend sa jument, puis s'en prend à sa femme. Enrique se plaint au lieutenant du gouverneur, qui l'emprisonne, puis à l'Audience de Santo Domingo, qui le renvoie devant le même juge.",
+          "ht": "Yo bay yon jenn Espayòl yo rele Valenzuela li menm ak moun li yo; Valenzuela pran jiman l, apre sa li atake madanm li. Enrique pote plent bay lyetnan gouvènè a, ki mete l nan prizon, apre sa bay gwo tribinal Santo Domingo a, ki voye l tounen devan menm jij la."
+        },
+        {
+          "en": "About 1519 he goes up into the Bahoruco with his people. For “thirteen and fourteen years” no expedition can dislodge him.",
+          "fr": "Vers 1519, il monte dans le Bahoruco avec les siens. Pendant « treize et quatorze ans », aucune expédition ne peut le déloger.",
+          "ht": "Anviwon 1519, li monte nan Bawouko ak moun li yo. Pandan « trèz ak katòz an », okenn ekspedisyon pa ka dechouke l."
+        },
+        {
+          "en": "In 1533 the emperor Charles V sends Captain Francisco de Barrionuevo with a letter addressed to “Don Enrique”, and makes peace with him. The capsule “Enriquillo” tells the whole of it.",
+          "fr": "En 1533, l'empereur Charles Quint envoie le capitaine Francisco de Barrionuevo avec une lettre adressée à « Don Enrique », et fait la paix avec lui. La capsule « Enriquillo » raconte toute l'histoire.",
+          "ht": "An 1533, anperè Chal Ken voye kapitèn Francisco de Barrionuevo ak yon lèt ki adrese « Don Enrique », e li fè lapè ak li. Kapsil « Anrikiyo » rakonte tout istwa a."
+        }
+      ],
+      "more": [
+        {
+          "en": "The story of the mare and the complaint is Las Casas's (book III, chapter 125), who admired him; Oviedo, who did not, says the war lasted “almost thirteen years”.",
+          "fr": "L'histoire de la jument et de la plainte est celle de Las Casas (livre III, chapitre 125), qui l'admirait ; Oviedo, qui ne l'admirait pas, dit que la guerre dura « presque treize ans ».",
+          "ht": "Istwa jiman an ak plent lan, se Las Casas ki rakonte l (liv III, chapit 125), li te admire l; Oviedo, ki pa t admire l, di lagè a dire « prèske trèz an »."
+        }
+      ],
+      "hero": "enriquillo",
+      "src": [
+        "lc5",
+        "oviedo"
+      ]
+    },
+    {
+      "art": "ch1-12-lemba",
+      "motif": "march",
+      "mood": "dusk",
+      "date": {
+        "en": "1533–1547",
+        "fr": "1533–1547",
+        "ht": "1533–1547"
+      },
+      "place": {
+        "en": "The mountains of the centre",
+        "fr": "Les montagnes du centre",
+        "ht": "Mòn sant yo"
+      },
+      "title": {
+        "en": "Lemba and the maroons: “the island will be theirs”",
+        "fr": "Lemba et les marrons : « l'île sera à eux »",
+        "ht": "Lenmba ak mawon yo: « zile a pral pou yo »"
+      },
+      "lines": [
+        {
+          "en": "Enrique makes peace; the Africans in the mountains do not. From about 1533 a man named Sebastián Lemba leads a band through the centre of the island for some fourteen years.",
+          "fr": "Enrique fait la paix ; les Africains des montagnes, non. À partir de 1533 environ, un homme nommé Sebastián Lemba mène une bande à travers le centre de l'île pendant quelque quatorze ans.",
+          "ht": "Enrique fè lapè; Afriken ki nan mòn yo pa fè l. Depi anviwon 1533, yon nonm yo rele Sebastián Lemba mennen yon bann nan mitan zile a pandan anviwon katòz an."
+        },
+        {
+          "en": "In 1538 the officials write that in some country districts there are 600 Blacks and Indians for every 100 Spaniards. In 1545 the king approves a plan to deport or free every Spanish-speaking slave, held to be the ones who stir the others to seek their freedom.",
+          "fr": "En 1538, les officiers écrivent que dans certaines campagnes il y a 600 Noirs et Indiens pour 100 Espagnols. En 1545, le roi approuve un projet de déporter ou d'affranchir tous les esclaves qui parlent espagnol, tenus pour ceux qui poussent les autres à chercher leur liberté.",
+          "ht": "An 1538, ofisye yo ekri nan kèk zòn andeyò gen 600 Nwa ak Endyen pou chak 100 Espayòl. An 1545, wa a dakò ak yon plan pou depòte oswa libere tout esklav ki pale espayòl, paske yo di se yo ki pouse lòt yo chèche libète yo."
+        },
+        {
+          "en": "That year an Italian traveller, Girolamo Benzoni, is on the island. The maroons, he is told, are more than seven thousand: “Many Spaniards prophesy for certain, that the island in a short time will fall entirely into the hands of these blacks.”",
+          "fr": "Cette année-là, un voyageur italien, Girolamo Benzoni, est dans l'île. Les marrons, lui dit-on, sont plus de sept mille : « Beaucoup d'Espagnols prédisent comme chose certaine que l'île tombera bientôt tout entière aux mains de ces Noirs. »",
+          "ht": "Ane sa a, yon vwayajè italyen, Girolamo Benzoni, sou zile a. Yo di l mawon yo plis pase sèt mil: « Anpil Espayòl ap predi kòm bagay ki sèten zile a pral tonbe nèt nan men Nwa sa yo anvan lontan. »"
+        },
+        {
+          "en": "In 1547 the colony raises enough men to hunt Lemba down. A witness of 1553 calls it a “war” against “captain Lemba and his squad”, and remembers the head brought back to Santo Domingo.",
+          "fr": "En 1547, la colonie réunit assez d'hommes pour traquer Lemba. Un témoin de 1553 parle d'une « guerre » contre « le capitaine Lemba et sa troupe », et se souvient de la tête rapportée à Santo Domingo.",
+          "ht": "An 1547, koloni an rasanble ase gason pou l fè lachas dèyè Lemba. Yon temwen an 1553 pale de yon « lagè » kont « kapitèn Lemba ak twoup li », e li sonje tèt yo te pote tounen Santo Domingo a."
+        }
+      ],
+      "more": [
+        {
+          "en": "Benzoni is quoted in W. H. Smyth's translation of 1857; he calls the fugitives “Cimaroni”, the Spanish cimarrones, the word that will give marron and mawon. The witness of 1553 is Juan de Lepe, who had fought in the expedition. The officials' estimates put the Black population above 40,000 in the early 1540s, then at about 12,000 a few years later; nobody has yet explained the fall.",
+          "fr": "Benzoni est cité dans la traduction de W. H. Smyth (1857) ; il appelle les fugitifs « Cimaroni », les cimarrones espagnols, le mot qui donnera marron et mawon. Le témoin de 1553 est Juan de Lepe, qui avait combattu dans l'expédition. Les évaluations des officiers placent la population noire au-dessus de 40 000 au début des années 1540, puis vers 12 000 quelques années plus tard ; personne n'a encore expliqué cette chute.",
+          "ht": "Nou site Benzoni nan tradiksyon W. H. Smyth la (1857); li rele moun ki sove yo « Cimaroni », cimarrones an espayòl, mo ki pral bay marron ak mawon. Temwen 1553 la se Juan de Lepe, ki te goumen nan ekspedisyon an. Estimasyon ofisye yo mete popilasyon nwa a anwo 40 000 nan kòmansman ane 1540 yo, apre sa anviwon 12 000 kèk ane pita; pèsonn poko esplike desann sa a."
+        }
+      ],
+      "src": [
+        "fb-lemba",
+        "fb-time",
+        "fb-pop",
+        "benzoni"
+      ]
+    },
+    {
+      "art": "ch1-13-devastaciones",
+      "motif": "fire",
+      "mood": "dusk",
+      "date": {
+        "en": "1586–1606",
+        "fr": "1586–1606",
+        "ht": "1586–1606"
+      },
+      "place": {
+        "en": "The north and west coasts",
+        "fr": "Les côtes nord et ouest",
+        "ht": "Kòt nò ak lwès yo"
+      },
+      "title": {
+        "en": "1605–1606: Spain empties the west",
+        "fr": "1605–1606 : l'Espagne vide l'ouest",
+        "ht": "1605–1606: Lespay vide lwès la"
+      },
+      "lines": [
+        {
+          "en": "In January 1586 Francis Drake takes Santo Domingo, holds it for a month, pulls down part of it and sells the rest back to its people. Five years later the English ruin Yaguana, in the west.",
+          "fr": "En janvier 1586, Francis Drake prend Santo Domingo, l'occupe un mois, en abat une partie et revend le reste à ses habitants. Cinq ans plus tard, les Anglais ruinent Yaguana, à l'ouest.",
+          "ht": "An janvye 1586, Francis Drake pran Santo Domingo, li kenbe l yon mwa, li kraze yon pati ladan l epi li revann rès la bay moun li yo. Senk an apre, Anglè yo kraze Yagwana, nan lwès."
+        },
+        {
+          "en": "Far from the capital, the people of the north and west live by trading hides and dried meat with French, English and Dutch ships, against the law. In 1604 Philip III orders their towns removed.",
+          "fr": "Loin de la capitale, les habitants du nord et de l'ouest vivent en échangeant cuirs et viande séchée avec des navires français, anglais et hollandais, contre la loi. En 1604, Philippe III ordonne de déplacer leurs villes.",
+          "ht": "Lwen kapital la, moun nò ak lwès yo ap viv nan boukante kwi ak vyann seche ak bato fransè, anglè ak olandè, kont lalwa. An 1604, Filip III bay lòd pou deplase vil yo."
+        },
+        {
+          "en": "From February 1605 to the middle of 1606, Governor Antonio de Osorio and his soldiers empty and destroy Puerto Plata, Montecristi, Bayajá and Yaguana. Of more than 100,000 head of livestock on some 120 ranches, about 15 per cent reach the new villages near the capital.",
+          "fr": "De février 1605 au milieu de 1606, le gouverneur Antonio de Osorio et ses soldats vident et détruisent Puerto Plata, Montecristi, Bayajá et Yaguana. De plus de 100 000 têtes de bétail sur quelque 120 hatos, environ 15 pour cent arrivent dans les nouveaux villages près de la capitale.",
+          "ht": "Depi fevriye 1605 rive nan mitan 1606, gouvènè Antonio de Osorio ak sòlda l yo vide e detwi Puerto Plata, Montecristi, Bayaja ak Yagwana. Sou plis pase 100 000 tèt bèt nan anviwon 120 bitasyon, anviwon 15 pousan rive nan nouvo vilaj yo toupre kapital la."
+        },
+        {
+          "en": "He draws a line from Azua to the north coast and forbids Spaniards to cross it. Behind it he leaves an empty country, full of wild cattle. Runaways from three islands settle there first; the hunters and the smugglers follow.",
+          "fr": "Il trace une ligne d'Azua à la côte nord et interdit aux Espagnols de la franchir. Derrière, il laisse un pays vide, plein de bétail sauvage. Des fugitifs de trois îles s'y installent d'abord ; les chasseurs et les contrebandiers suivent.",
+          "ht": "Li trase yon liy soti Azwa rive sou kòt nò a e li defann Espayòl yo janbe l. Dèyè liy lan, li kite yon peyi vid, plen bèf mawon. Moun ki sove soti nan twa zile vin tabli la an premye; chasè yo ak kontrebandye yo vin apre."
+        }
+      ],
+      "more": [
+        {
+          "en": "These are the “devastaciones de Osorio”. The townspeople resisted, and Osorio had to call in 159 soldiers from Puerto Rico. Those of Bayajá and Yaguana were regrouped in a village named Bayaguana, those of Montecristi and Puerto Plata in Monte Plata. The escaped slaves who moved into the emptied country came from Hispaniola, Cuba and Puerto Rico, writes Rafal Reichert after Frank Moya Pons. In 1606 more than 9,600 enslaved Black people were counted in what was left of the colony.",
+          "fr": "Ce sont les « devastaciones de Osorio ». Les habitants résistèrent, et Osorio dut faire venir 159 soldats de Porto Rico. Ceux de Bayajá et de Yaguana furent regroupés dans un village nommé Bayaguana, ceux de Montecristi et de Puerto Plata à Monte Plata. Les esclaves évadés qui s'installèrent dans le pays vidé venaient d'Hispaniola, de Cuba et de Porto Rico, écrit Rafal Reichert d'après Frank Moya Pons. En 1606, on compte plus de 9 600 Noirs esclaves dans ce qui reste de la colonie.",
+          "ht": "Se sa yo rele « devastaciones de Osorio ». Moun vil yo te reziste, e Osorio te oblije fè 159 sòlda soti Pòtoriko. Yo regwoupe moun Bayaja ak Yagwana nan yon vilaj yo rele Bayaguana, moun Montecristi ak Puerto Plata nan Monte Plata. Esklav ki sove e ki vin tabli nan peyi yo vide a te soti Ispayola, Kiba ak Pòtoriko, dapre Rafal Reichert, ki suiv Frank Moya Pons. An 1606, yo konte plis pase 9 600 Nwa esklav nan sa ki rete nan koloni an."
+        }
+      ],
+      "archive": [
+        "santo-domingo-boazio-1589",
+        "hispaniola-vingboons-1639"
+      ],
+      "credit": {
+        "en": "Image: Baptista Boazio, the English fleet before Santo Domingo, coloured engraving, 1589 (Library of Congress).",
+        "fr": "Image : Baptista Boazio, la flotte anglaise devant Santo Domingo, gravure coloriée, 1589 (Library of Congress).",
+        "ht": "Imaj: Baptista Boazio, flòt anglè a devan Santo Domingo, gravi ak koulè, 1589 (Library of Congress)."
+      },
+      "src": [
+        "reichert",
+        "charlevoix1",
+        "loc-drake",
+        "fb-pop"
+      ]
+    },
+    {
+      "art": "ch1-14-boucaniers",
+      "motif": "fleet",
+      "mood": "day",
+      "date": {
+        "en": "About 1630–1665",
+        "fr": "Vers 1630–1665",
+        "ht": "Anviwon 1630–1665"
+      },
+      "place": {
+        "en": "Tortuga and the north coast",
+        "fr": "La Tortue et la côte nord",
+        "ht": "Latòti ak kòt nò a"
+      },
+      "title": {
+        "en": "Boucaniers and flibustiers: the Coast and Tortuga",
+        "fr": "Boucaniers et flibustiers : la Côte et la Tortue",
+        "ht": "Boukanye ak flibistye: Lakòt ak Latòti"
+      },
+      "lines": [
+        {
+          "en": "About 1630, French and English adventurers driven from the island of Saint Christopher find the north coast “almost entirely abandoned by the Castilians”, and woods “swarming with pigs and cattle”. Dutch ships promise to take their hides. They stay.",
+          "fr": "Vers 1630, des aventuriers français et anglais chassés de l'île de Saint-Christophe trouvent la côte nord « presque entièrement abandonnée par les Castillans », et des bois qui « fourmillent de cochons et de bœufs ». Des navires hollandais promettent de prendre leurs cuirs. Ils restent.",
+          "ht": "Anviwon 1630, avantirye fransè ak anglè yo te mete deyò sou zile Sen Kristòf jwenn kòt nò a « Kastiyan yo prèske abandone l nèt », ak bwa ki « plen kochon ak bèf ». Bato olandè pwomèt pou yo pran kwi yo. Yo rete."
+        },
+        {
+          "en": "Most are Normans. They smoke their meat “in the manner of the savages” on a grill called a boucan, a word the French took for Indian; hence boucaniers. Two hunters put their goods in common and inherit from each other: that is matelotage.",
+          "fr": "La plupart sont normands. Ils fument leur viande « à la manière des sauvages » sur un gril appelé boucan, un mot que les Français tiennent pour indien ; d'où boucaniers. Deux chasseurs mettent leurs biens en commun et héritent l'un de l'autre : c'est le matelotage.",
+          "ht": "Pifò se Nòman. Yo boukannen vyann yo « jan sovaj yo fè l » sou yon gri yo rele boukan, yon mo Fransè yo pran pou yon mo endyen; se sa ki bay boukanye. De chasè mete byen yo ansanm e youn eritye lòt: se sa yo rele matlotaj."
+        },
+        {
+          "en": "Their harbour and refuge is the island of Tortuga, which changes hands several times. A Huguenot engineer, Levasseur, sent from Saint Christopher, takes it from the English and fortifies it. Charlevoix counts four kinds of men there: boucaniers who hunt, flibustiers who “roam the seas”, habitants who plant tobacco, and engagés.",
+          "fr": "Leur port et leur refuge est l'île de la Tortue, qui change de mains plusieurs fois. Un ingénieur huguenot, Levasseur, envoyé de Saint-Christophe, la prend aux Anglais et la fortifie. Charlevoix y compte quatre sortes d'hommes : les boucaniers qui chassent, les flibustiers qui « courent les mers », les habitants qui plantent du tabac, et les engagés.",
+          "ht": "Pò yo ak kote yo kache, se zile Latòti, ki chanje men plizyè fwa. Yon enjenyè igno, Levasseur, yo voye soti Sen Kristòf, pran l nan men Anglè yo e li fòtifye l. Charlevoix konte kat kalite moun la: boukanye k ap fè lachas, flibistye k ap « kouri lanmè », abitan k ap plante tabak, ak angaje."
+        },
+        {
+          "en": "The engagés are poor men of France, sold by the ship's captain for three years, “from whom one drew the same service as one could have drawn from slaves”. The capsule “Tortuga” tells this world in full.",
+          "fr": "Les engagés sont de pauvres gens de France, vendus par le capitaine du navire pour trois ans, « dont on tirait les mêmes services qu'on aurait pu tirer des esclaves ». La capsule « La Tortue » raconte ce monde en entier.",
+          "ht": "Angaje yo se pòv malere Lafrans, kapitèn bato a vann yo pou twazan, e « yo te tire nan yo menm sèvis yo ta ka tire nan esklav ». Kapsil « Latòti » rakonte tout monn sa a."
+        }
+      ],
+      "more": [
+        {
+          "en": "Charlevoix, a Jesuit, wrote a century later from the papers of the missionary Le Pers; he says himself that Father du Tertre called “boucan” an Indian word without saying from which Indians. He adds that the boucaniers lived without women or law, and that each kept “more or fewer engagés” and a pack of twenty or thirty dogs. The timeline of this site places the first settlement on Tortuga in 1625; Charlevoix places it about 1630, after the Spanish attack on Saint Christopher.",
+          "fr": "Charlevoix, jésuite, écrit un siècle plus tard d'après les papiers du missionnaire Le Pers ; il dit lui-même que le père du Tertre tenait « boucan » pour un mot indien sans dire de quels Indiens. Il ajoute que les boucaniers vivaient sans femmes ni lois, et que chacun avait « plus ou moins d'engagés » et une meute de vingt ou trente chiens. La frise de ce site place le premier établissement à la Tortue en 1625 ; Charlevoix le place vers 1630, après l'attaque espagnole de Saint-Christophe.",
+          "ht": "Charlevoix, yon jezuit, ekri yon syèk apre dapre papye misyonè Le Pers; li menm di pè du Tertre te pran « boucan » pou yon mo endyen san l pa di ki Endyen. Li ajoute boukanye yo t ap viv san fanm ni lwa, e chak te gen « plis oswa mwens angaje » ak yon bann ven oswa trant chen. Liy tan sit sa a mete premye tablisman Latòti a an 1625; Charlevoix mete l anviwon 1630, apre Espayòl yo fin atake Sen Kristòf."
+        }
+      ],
+      "src": [
+        "charlevoix2"
+      ]
+    },
+    {
+      "art": "ch1-15-ogeron",
+      "motif": "ledger",
+      "mood": "day",
+      "date": {
+        "en": "1665–1687",
+        "fr": "1665–1687",
+        "ht": "1665–1687"
+      },
+      "place": {
+        "en": "Tortuga, Port-de-Paix, Léogâne",
+        "fr": "La Tortue, Port-de-Paix, Léogâne",
+        "ht": "Latòti, Pòdpè, Leyogàn"
+      },
+      "title": {
+        "en": "D'Ogeron: tobacco, engagés and the first captives",
+        "fr": "D'Ogeron : le tabac, les engagés et les premiers captifs",
+        "ht": "D'Ogeron: tabak, angaje ak premye kaptif yo"
+      },
+      "lines": [
+        {
+          "en": "On 6 June 1665 Bertrand d'Ogeron, a former captain from Anjou, lands on Tortuga as governor for the king and the West India Company. Charlevoix calls him the “father and true founder” of the French colony.",
+          "fr": "Le 6 juin 1665, Bertrand d'Ogeron, ancien capitaine angevin, débarque à la Tortue comme gouverneur pour le roi et la Compagnie des Indes occidentales. Charlevoix l'appelle le « père et véritable fondateur » de la colonie française.",
+          "ht": "6 jen 1665, Bertrand d'Ogeron, yon ansyen kapitèn moun Anjou, debake Latòti kòm gouvènè pou wa a ak Konpayi Lèzenn oksidantal. Charlevoix rele l « papa ak vrè fondatè » koloni fransè a."
+        },
+        {
+          "en": "The Spanish colony he faces has about 14,000 free people, more slaves than that, and 1,200 maroons entrenched on a mountain seven leagues from its capital. His own people are hunters and sea-rovers. He wants planters.",
+          "fr": "La colonie espagnole qu'il a en face compte environ 14 000 personnes libres, davantage d'esclaves, et 1 200 marrons retranchés sur une montagne à sept lieues de sa capitale. Ses gens à lui sont des chasseurs et des coureurs de mer. Il veut des planteurs.",
+          "ht": "Koloni espayòl ki anfas li a gen anviwon 14 000 moun lib, plis esklav pase sa, ak 1 200 mawon ki fè tranche sou yon mòn a sèt lye kapital li. Moun pa l yo se chasè ak moun k ap kouri lanmè. Li vle plantè."
+        },
+        {
+          "en": "The crop is tobacco, grown by small habitants and their engagés. When peace comes in 1678, many adventurers settle down as habitants: “that is properly the moment when the French colony of Saint-Domingue took root.” A census of about 1680 finds 7,000 people; two years later, 7,848.",
+          "fr": "La culture, c'est le tabac, planté par de petits habitants et leurs engagés. À la paix de 1678, beaucoup d'aventuriers se fixent comme habitants : « c'est là proprement l'époque de l'affermissement de la colonie française de Saint-Domingue ». Un recensement des environs de 1680 trouve 7 000 personnes ; deux ans plus tard, 7 848.",
+          "ht": "Sa yo plante, se tabak; se ti abitan ak angaje yo ki plante l. Lè lapè rive an 1678, anpil avantirye chita kòm abitan: « se lè sa a menm koloni fransè Sendomeng lan pran rasin ». Yon resansman anviwon 1680 jwenn 7 000 moun; dezan apre, 7 848."
+        },
+        {
+          "en": "There are still “rather few Negroes in the colony, and those who were there had almost all been carried off from the Spaniards”: the first Africans enslaved in the French west are prizes of war. By 1687 they are 3,358, beside 4,411 whites.",
+          "fr": "Il y a encore « assez peu de Nègres dans la colonie, et ceux qui y étaient avaient été presque tous enlevés aux Espagnols » : les premiers Africains esclaves de l'ouest français sont des prises de guerre. En 1687, ils sont 3 358, à côté de 4 411 Blancs.",
+          "ht": "Toujou gen « pa anpil Nèg nan koloni an, e sa ki te la yo, prèske tout se nan men Espayòl yo te pran yo »: premye Afriken esklav nan lwès fransè a se piyay lagè. An 1687, yo se 3 358, bò kote 4 411 Blan."
+        }
+      ],
+      "more": [
+        {
+          "en": "About 1680 tobacco, the main crop of the coast, was put under a monopoly that bought it cheap; Charlevoix speaks of “movements” among the planters and of their misery. D'Ogeron's commission is dated February 1665; Charlevoix describes him as a gentleman of Anjou and a former captain in the Régiment de la Marine.",
+          "fr": "Vers 1680, le tabac, principale culture de la côte, est mis en ferme, un monopole qui l'achète à bas prix ; Charlevoix parle de « mouvements » chez les planteurs et de leurs misères. La commission de d'Ogeron est datée de février 1665 ; Charlevoix le décrit comme un « gentilhomme angevin, ancien capitaine dans le régiment de la Marine ».",
+          "ht": "Anviwon 1680, yo mete tabak, pi gwo kilti kòt la, anba yon monopòl ki achte l bon mache; Charlevoix pale de « mouvman » nan mitan plantè yo ak mizè yo. Komisyon d'Ogeron an date fevriye 1665; Charlevoix dekri l kòm yon jantiyòm moun Anjou, ansyen kapitèn nan rejiman Lamarin."
+        }
+      ],
+      "hero": "dogeron",
+      "src": [
+        "charlevoix2",
+        "moreau1"
+      ]
+    },
+    {
+      "art": "ch1-16-padrejean",
+      "motif": "fort",
+      "mood": "storm",
+      "date": {
+        "en": "1679",
+        "fr": "1679",
+        "ht": "1679"
+      },
+      "place": {
+        "en": "Near Port-de-Paix",
+        "fr": "Près de Port-de-Paix",
+        "ht": "Toupre Pòdpè"
+      },
+      "title": {
+        "en": "1679: Padrejean, the first rising in the French colony",
+        "fr": "1679 : Padrejean, le premier soulèvement de la colonie française",
+        "ht": "1679: Padrejan, premye soulèvman nan koloni fransè a"
+      },
+      "lines": [
+        {
+          "en": "His name reaches us as the French wrote it: Padrejan, probably Pedro Juan. Enslaved for years to a Spaniard, he kills his master and escapes to Tortuga, where he is given his freedom. He clears a piece of land on the coast facing the island.",
+          "fr": "Son nom nous arrive tel que les Français l'ont écrit : Padrejan, sans doute Pedro Juan. Esclave pendant des années d'un Espagnol, il tue son maître et se réfugie à la Tortue, où on lui donne la liberté. Il défriche un terrain sur la côte en face de l'île.",
+          "ht": "Non li rive jwenn nou jan Fransè yo te ekri l: Padrejan, san dout Pedro Juan. Li te esklav yon Espayòl pandan plizyè ane; li touye mèt li epi li sove al Latòti, kote yo ba li libète l. Li defriche yon moso tè sou kòt ki anfas zile a."
+        },
+        {
+          "en": "In 1679 he gathers twenty-five enslaved men on the first day, arms them with what is at hand and crosses the country as far as Port-Margot. Then he fortifies a high mountain, Tarare, with felled trees, and from there calls the enslaved of the plantations to him.",
+          "fr": "En 1679, il rassemble vingt-cinq esclaves dès le premier jour, les arme de ce qu'il trouve et parcourt le pays jusqu'au Port-Margot. Puis il fortifie avec des arbres abattus une haute montagne, Tarare, et de là appelle à lui les esclaves des habitations.",
+          "ht": "An 1679, li rasanble vennsenk esklav depi premye jou a, li ba yo zam ak sa l jwenn, epi li travèse peyi a rive Pòmago. Apre sa, li fòtifye yon mòn ki wo, Tarare, ak pyebwa li koupe, e depi la li rele esklav bitasyon yo vin jwenn li."
+        },
+        {
+          "en": "The governor, Pouancey, cannot find men willing to attack. “Every day was marked by the defection of some slaves or the death of some habitant.” At last a band of twenty boucaniers passing through Port-de-Paix climbs the mountain and storms the stockade. Seven are killed, Padrejean among them.",
+          "fr": "Le gouverneur, Pouancey, ne trouve personne pour attaquer. « Chaque jour était marqué par la défection de quelques esclaves ou par le meurtre de quelque habitant. » Enfin, une bande de vingt boucaniers de passage à Port-de-Paix gravit la montagne et force le retranchement. Sept sont tués, dont Padrejean.",
+          "ht": "Gouvènè a, Pouancey, pa jwenn moun ki vle atake. « Chak jou, te gen kèk esklav ki pati oswa kèk abitan ki mouri. » Alafen, yon bann ven boukanye ki t ap pase Pòdpè monte mòn nan e yo fòse tranche a. Yo touye sèt, Padrejan ladan yo."
+        },
+        {
+          "en": "The others “reached the Spanish lands, where they were well received.” It is the first rising of the enslaved that the French colony records: 112 years before the night of August 1791, in the same North.",
+          "fr": "Les autres « gagnèrent les terres espagnoles, où ils furent bien reçus ». C'est le premier soulèvement d'esclaves que consigne la colonie française : 112 ans avant la nuit d'août 1791, dans le même Nord.",
+          "ht": "Lòt yo « rive sou tè espayòl yo, kote yo resevwa yo byen ». Se premye soulèvman esklav koloni fransè a anrejistre: 112 an anvan nuit out 1791 la, nan menm Nò a."
+        }
+      ],
+      "more": [
+        {
+          "en": "Everything here is from Charlevoix (vol. 2, pp. 122–124), who calls Padrejean “perverse” and his companions a “rabble”, and says their aim was to kill the French and go back to the Spaniards. He also explains why they followed: “those who were there had almost all been carried off from the Spaniards. Several still had some wish to return to their former masters.” The boucaniers took the job, he writes, “with pleasure”.",
+          "fr": "Tout ici vient de Charlevoix (t. 2, p. 122-124), qui traite Padrejean de « pervers » et ses compagnons de « canaille », et dit que leur but était de tuer les Français et de retourner chez les Espagnols. Il explique aussi pourquoi ils l'ont suivi : « ceux qui y étaient avaient été presque tous enlevés aux Espagnols. Il restait à plusieurs quelque envie de retourner chez leurs anciens maîtres. » Les boucaniers acceptèrent la commission, écrit-il, « avec plaisir ».",
+          "ht": "Tout sa ki la a soti nan Charlevoix (t. 2, p. 122-124), ki trete Padrejan de « pèvès » ak konpayon l yo de « kanay », e ki di bi yo se te touye Fransè yo epi tounen kay Espayòl yo. Li esplike tou poukisa yo te suiv li: « sa ki te la yo, prèske tout se nan men Espayòl yo te pran yo. Plizyè te toujou gen anvi tounen kay ansyen mèt yo. » Boukanye yo te asepte misyon an, li ekri, « ak plezi »."
+        }
+      ],
+      "disputed": [
+        7
+      ],
+      "archive": [
+        "charlevoix-padrejean-1731"
+      ],
+      "src": [
+        "charlevoix2"
+      ]
+    },
+    {
+      "art": "ch1-17-ryswick",
+      "motif": "flag",
+      "mood": "dawn",
+      "date": {
+        "en": "1685–1697",
+        "fr": "1685–1697",
+        "ht": "1685–1697"
+      },
+      "place": {
+        "en": "Versailles, Le Cap, Ryswick",
+        "fr": "Versailles, le Cap, Ryswick",
+        "ht": "Vèsay, Okap, Ryswick"
+      },
+      "title": {
+        "en": "1685–1697: a law, a war, a treaty",
+        "fr": "1685–1697 : une loi, une guerre, un traité",
+        "ht": "1685–1697: yon lwa, yon lagè, yon trete"
+      },
+      "lines": [
+        {
+          "en": "In March 1685, when the French coast holds perhaps three thousand enslaved people, Louis XIV signs the edict later called the Code Noir. Article 44: “We declare slaves to be movable property.” The law is ready before the plantations are.",
+          "fr": "En mars 1685, quand la côte française compte peut-être trois mille esclaves, Louis XIV signe l'édit qu'on appellera le Code noir. Article 44 : « Déclarons les esclaves être meubles. » La loi est prête avant les plantations.",
+          "ht": "An mas 1685, lè kòt fransè a gen petèt twa mil esklav, Lwi XIV siyen edi yo pral rele Kòd Nwa a. Atik 44: « Nou deklare esklav yo se byen mèb. » Lwa a pare anvan plantasyon yo."
+        },
+        {
+          "en": "From 1689 France is at war with Spain and England. In 1691 and again in 1695 their forces ravage the north; Le Cap and Port-de-Paix are pillaged and burned. In 1694 the governor, Jean-Baptiste Ducasse, raids Jamaica and brings back captives, indigo and “a quantity of sugar cauldrons”.",
+          "fr": "À partir de 1689, la France est en guerre avec l'Espagne et l'Angleterre. En 1691 puis en 1695, leurs forces ravagent le nord ; le Cap et Port-de-Paix sont pillés et brûlés. En 1694, le gouverneur, Jean-Baptiste Ducasse, razzie la Jamaïque et en rapporte des captifs, de l'indigo et « quantité de chaudières à sucre ».",
+          "ht": "Depi 1689, Lafrans nan lagè ak Lespay ak Angletè. An 1691 epi ankò an 1695, lame yo ravaje nò a; yo piye e yo boule Okap ak Pòdpè. An 1694, gouvènè a, Jean-Baptiste Ducasse, atake Jamayik e li tounen ak kaptif, digo ak « yon bann chodyè sik »."
+        },
+        {
+          "en": "In 1697 the last great venture of the flibustiers sacks Cartagena for the king: with them go 110 habitants, 170 soldiers and 180 Black men of the colony.",
+          "fr": "En 1697, la dernière grande entreprise des flibustiers met à sac Carthagène pour le roi : avec eux partent 110 habitants, 170 soldats et 180 Noirs de la colonie.",
+          "ht": "An 1697, dènye gwo kou flibistye yo sakaje Katajèn pou wa a: 110 abitan, 170 sòlda ak 180 Nwa koloni an pati ak yo."
+        },
+        {
+          "en": "On 20 September 1697, at Ryswick in Holland, France and Spain make peace. The treaty gives back what was taken during the war and does not name the island; the French colony is left where it is. It has a law, a governor and a coast. It does not yet have its sugar. That is the next chapter.",
+          "fr": "Le 20 septembre 1697, à Ryswick, en Hollande, la France et l'Espagne font la paix. Le traité rend ce qui a été pris pendant la guerre et ne nomme pas l'île ; la colonie française reste où elle est. Elle a une loi, un gouverneur et une côte. Elle n'a pas encore son sucre. C'est le chapitre suivant.",
+          "ht": "20 septanm 1697, nan Ryswick, an Oland, Lafrans ak Lespay fè lapè. Trete a renmèt sa yo te pran pandan lagè a e li pa nonmen zile a; koloni fransè a rete kote l ye a. Li gen yon lwa, yon gouvènè ak yon kòt. Li poko gen sik li. Sa se pwochen chapit la."
+        }
+      ],
+      "more": [
+        {
+          "en": "The estimate of three thousand enslaved people in 1685 rests on the census of 1687 (3,358). The figures of the Cartagena expedition are Charlevoix's, from the commander's own account; the sugar cauldrons from Jamaica are in the memoir he follows, which also says that the raid “decided nothing”. The Code Noir is told in chapter II.",
+          "fr": "L'évaluation de trois mille esclaves en 1685 repose sur le recensement de 1687 (3 358). Les chiffres de l'expédition de Carthagène sont ceux de Charlevoix, d'après le récit du commandant lui-même ; les chaudières à sucre de la Jamaïque sont dans le mémoire qu'il suit, qui dit aussi que la razzia « ne décida de rien ». Le Code noir est raconté au chapitre II.",
+          "ht": "Estimasyon twa mil esklav an 1685 la chita sou resansman 1687 la (3 358). Chif ekspedisyon Katajèn nan se pa Charlevoix, dapre sa kòmandan an menm rakonte; chodyè sik Jamayik yo nan memwa l ap suiv la, ki di tou atak la « pa deside anyen ». Nou rakonte Kòd Nwa a nan chapit II."
+        }
+      ],
+      "disputed": [
+        8
+      ],
+      "archive": [
+        "code-noir-girard-1735"
+      ],
+      "src": [
+        "codenoir",
+        "charlevoix2",
+        "laval-ryswick",
+        "moreau1"
+      ]
+    }
+  ]
+}

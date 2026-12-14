@@ -1,0 +1,1556 @@
+{
+ "id": "2",
+ "intro": [
+  {
+   "art": "ch2-01-ryswick",
+   "motif": "fleet",
+   "mood": "dawn",
+   "date": {
+    "en": "20 September 1697",
+    "fr": "20 septembre 1697",
+    "ht": "20 septanm 1697"
+   },
+   "place": {
+    "en": "The west of Hispaniola",
+    "fr": "L'ouest d'Hispaniola",
+    "ht": "Lwès Ispayola"
+   },
+   "title": {
+    "en": "A colony gets its papers",
+    "fr": "Une colonie reçoit ses papiers",
+    "ht": "Yon koloni jwenn papye l"
+   },
+   "lines": [
+    {
+     "en": "In June 1665 Bertrand d'Ogeron takes possession of the island of Tortuga as the king's governor. It counts 400 men bearing arms, buccaneers and freebooters. He turns them towards farming, brings over hundreds of indentured servants, and obtains from France “wives for his colonists”.",
+     "fr": "En juin 1665, Bertrand d'Ogeron prend possession de l'île de la Tortue comme gouverneur du roi. Elle compte 400 hommes portant armes, boucaniers et flibustiers. Il les tourne vers la culture, fait venir des centaines d'engagés, et obtient de France « des épouses pour ses colons ».",
+     "ht": "An jen 1665, Bertrand d'Ogeron pran zile Latòti nan non wa a, kòm gouvènè. Zile a gen 400 gason ki pote zam, boukanye ak flibistye. Li vire yo sou travay tè, li fè plizyè santèn angaje vini, e li jwenn Lafrans voye « madanm pou kolon li yo »."
+    },
+    {
+     "en": "In 1670 twelve Frenchmen cross from Tortuga to farm the plain of Le Cap. The French are settling the west of the island that the Taíno called Ayiti, and that Spain claims whole.",
+     "fr": "En 1670, douze Français passent de la Tortue pour cultiver la plaine du Cap. Les Français s'installent dans l'ouest de l'île que les Taïnos appelaient Ayiti, et que l'Espagne revendique tout entière.",
+     "ht": "An 1670, douz Fransè kite Latòti pou vin travay tè nan plèn Okap. Fransè yo ap tabli nan lwès zile Tayino yo te rele Ayiti a, e Lespay di tout zile a se pa l."
+    },
+    {
+     "en": "On 20 September 1697, by the peace of Ryswick, Spain stops contesting it. The treaty does not even name the island: it accepts a colony that already exists. The border will be drawn only in 1777.",
+     "fr": "Le 20 septembre 1697, à la paix de Ryswick, l'Espagne cesse de la leur disputer. Le traité ne nomme même pas l'île : il accepte une colonie qui existe déjà. La frontière ne sera tracée qu'en 1777.",
+     "ht": "20 septanm 1697, ak lapè Ryswick la, Lespay sispann diskite sa ak yo. Trete a pa menm nonmen zile a: li aksepte yon koloni ki la deja. Se an 1777 sèlman yo pral trase fwontyè a."
+    },
+    {
+     "en": "In 1687 the French settlements count 4,411 whites and 3,358 enslaved people. In 1715: 6,668 and 35,451. The census of 1789 counts 30,831 whites and 434,429 people in slavery. Saint-Domingue has become the most profitable colony on earth, and one of the deadliest.",
+     "fr": "En 1687, les établissements français comptent 4 411 Blancs et 3 358 esclaves. En 1715 : 6 668 et 35 451. Le recensement de 1789 compte 30 831 Blancs et 434 429 personnes en esclavage. Saint-Domingue est devenue la colonie la plus rentable de la terre, et l'une des plus meurtrières.",
+     "ht": "An 1687, tablisman fransè yo gen 4 411 Blan ak 3 358 esklav. An 1715: 6 668 ak 35 451. Resansman 1789 la konte 30 831 Blan ak 434 429 moun nan esklavaj. Sendomeng tounen koloni ki rapòte plis sou latè, e youn nan sa ki touye plis moun."
+    }
+   ],
+   "more": [
+    {
+     "en": "Textbooks say Spain “ceded” the west of the island at Ryswick; historians speak of a tacit recognition. The census understates: masters paid a tax on each person they declared. The commission that later shared out the indemnity put the true figure for 1789 at 470,000 to 480,000, and David Geggus estimates “fewer than 510,000” for mid-1791.",
+     "fr": "Les manuels disent que l'Espagne « céda » l'ouest de l'île à Ryswick ; les historiens parlent d'une reconnaissance tacite. Le recensement sous-estime : les maîtres payaient un impôt sur chaque personne déclarée. La commission qui répartit plus tard l'indemnité estimait le vrai chiffre de 1789 entre 470 000 et 480 000, et David Geggus compte « moins de 510 000 » personnes au milieu de 1791.",
+     "ht": "Liv lekòl yo di Lespay te « sede » lwès zile a nan Ryswick; istoryen yo pale de yon rekonesans san pawòl. Resansman an bay mwens pase sa ki te genyen: mèt yo te peye yon taks pou chak moun yo deklare. Komisyon ki pita pataje endamnite a te mete vrè chif 1789 la ant 470 000 ak 480 000, e David Geggus konte « mwens pase 510 000 » moun nan mitan 1791."
+    }
+   ],
+   "disputed": [
+    5
+   ],
+   "src": [
+    "moreau1",
+    "popkin",
+    "laval-ryswick",
+    "geggus-kongo"
+   ]
+  },
+  {
+   "art": "ch2-02-code-noir",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "March 1685",
+    "fr": "Mars 1685",
+    "ht": "Mas 1685"
+   },
+   "place": {
+    "en": "Versailles",
+    "fr": "Versailles",
+    "ht": "Vèsay"
+   },
+   "title": {
+    "en": "The law is already written",
+    "fr": "La loi est déjà écrite",
+    "ht": "Lwa a deja ekri"
+   },
+   "lines": [
+    {
+     "en": "The law of the colony is older than its treaty. In March 1685, at Versailles, Louis XIV signs an edict of sixty articles for his islands, later called the Code Noir. Article 44: “We declare slaves to be movable property.”",
+     "fr": "La loi de la colonie est plus ancienne que son traité. En mars 1685, à Versailles, Louis XIV signe pour ses îles un édit de soixante articles, qu'on appellera le Code noir. Article 44 : « Déclarons les Esclaves être meubles. »",
+     "ht": "Lwa koloni an pi ansyen pase trete l la. An mas 1685, nan Vèsay, Lwi XIV siyen pou zile li yo yon edi ki gen swasant atik, yo pral rele Kòd Nwa a. Atik 44: « Nou deklare Esklav yo se byen mèb. »"
+    },
+    {
+     "en": "They can own nothing (article 28), and their children “follow the condition of their mother” (13). The same text orders baptism, rest on Sundays and a weekly ration, forbids masters to mutilate, and grants the freed “the same rights” as the free-born (59). In the colony, what serves the master is applied.",
+     "fr": "Ils ne peuvent rien posséder (article 28), et leurs enfants « suivent la condition de leur mère » (13). Le même texte ordonne le baptême, le repos du dimanche et une ration par semaine, interdit aux maîtres de mutiler, et accorde aux affranchis « les mêmes droits » qu'aux personnes nées libres (59). Dans la colonie, on applique ce qui sert le maître.",
+     "ht": "Yo pa ka posede anyen (atik 28), e pitit yo « swiv kondisyon manman yo » (13). Menm tèks la bay lòd pou batize yo, pou yo repoze dimanch e pou yo jwenn yon rasyon chak semèn, li entèdi mèt yo mitile yo, e li bay afranchi yo « menm dwa » ak moun ki fèt lib (59). Nan koloni an, se sa ki sèvi mèt la yo aplike."
+    },
+    {
+     "en": "A century later the king tries again. The ordinance of 3 December 1784 fines an owner or a manager 2,000 livres for more than fifty lashes. The managers protest that their “honour is compromised”, some threaten to give up their posts, and the text has to be issued again a year later.",
+     "fr": "Un siècle plus tard, le roi essaie encore. L'ordonnance du 3 décembre 1784 punit de 2 000 livres d'amende le propriétaire ou le gérant qui fait donner plus de cinquante coups de fouet. Les gérants protestent que « leur honneur est compromis », certains menacent d'abandonner leur gestion, et il faut republier le texte un an plus tard.",
+     "ht": "Yon syèk apre, wa a eseye ankò. Òdonans 3 desanm 1784 la bay 2 000 liv amann pou pwopriyetè oswa jeran ki fè bay plis pase senkant kout fwèt. Jeran yo pwoteste « onè yo konpwomèt », gen ladan yo ki menase kite pòs yo, e yo oblije repibliye tèks la yon ane apre."
+    },
+    {
+     "en": "In 1788 fourteen enslaved people walk to Le Cap to denounce the coffee planter Nicolas Lejeune, who has tortured two women, Zabeth and Marie-Rose, with fire; both die. The governor and the intendant want an example made. The planters protest, and Lejeune is never punished.",
+     "fr": "En 1788, quatorze esclaves marchent jusqu'au Cap pour dénoncer le planteur de café Nicolas Lejeune, qui a torturé par le feu deux femmes, Zabeth et Marie-Rose ; toutes deux meurent. Le gouverneur et l'intendant veulent un exemple. Les colons protestent, et Lejeune n'est jamais puni.",
+     "ht": "An 1788, katòz esklav mache rive Okap pou denonse plantè kafe Nicolas Lejeune, ki te tòtire de fanm ak dife, Zabeth ak Marie-Rose; toude mouri. Gouvènè a ak entandan an vle fè yon egzanp. Kolon yo pwoteste, e Lejeune pa janm pini."
+    }
+   ],
+   "more": [
+    {
+     "en": "The words of the managers are in the preamble of the ordinance of 23 December 1785, which reissued that of 1784. The same ordinance of 1784 forbade work before daybreak and after nightfall, except in the sugar works at harvest, and ordered that each man and woman be given “a small portion of land” to grow food for themselves.",
+     "fr": "Les mots des gérants figurent dans le préambule de l'ordonnance du 23 décembre 1785, qui reprend celle de 1784. La même ordonnance de 1784 interdisait le travail avant le jour et après la nuit tombante, sauf dans les sucreries au temps de la roulaison, et ordonnait de distribuer à chaque nègre et négresse « une petite portion de terre » à cultiver à leur profit.",
+     "ht": "Pawòl jeran yo nan kòmansman òdonans 23 desanm 1785 la, ki reprann pa 1784 la. Menm òdonans 1784 la te entèdi travay anvan jou louvri ak apre solèy kouche, sof nan sikreri yo nan tan rekòt, e li te bay lòd pou yo bay chak gason ak chak fanm « yon ti moso tè » pou yo plante pou tèt yo."
+    }
+   ],
+   "disputed": [
+    6
+   ],
+   "src": [
+    "codenoir",
+    "loix",
+    "popkin",
+    "ghachem"
+   ],
+   "archive": [
+    "code-noir-girard-1735"
+   ]
+  },
+  {
+   "art": "ch2-03-plain",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "1700–1789",
+    "fr": "1700–1789",
+    "ht": "1700–1789"
+   },
+   "place": {
+    "en": "The Northern Plain and the Cul-de-Sac",
+    "fr": "La Plaine du Nord et le Cul-de-Sac",
+    "ht": "Plèn di Nò ak Kildesak"
+   },
+   "title": {
+    "en": "Sugar takes the plains, coffee the hills",
+    "fr": "Le sucre prend les plaines, le café les mornes",
+    "ht": "Sik pran plèn yo, kafe pran mòn yo"
+   },
+   "lines": [
+    {
+     "en": "After 1700 sugar cane covers the plains, first in the North, then in the West, where canals carry the rivers to dry land: in the Cul-de-Sac the planters agree in 1758 to share the water of the Grande-Rivière.",
+     "fr": "Après 1700, la canne à sucre couvre les plaines, d'abord au Nord, puis à l'Ouest, où des canaux portent les rivières vers les terres sèches : dans le Cul-de-Sac, les colons conviennent en 1758 de partager l'eau de la Grande-Rivière.",
+     "ht": "Apre 1700, kann kouvri plèn yo, an premye nan Nò, apre sa nan Lwès, kote kanal pote dlo rivyè yo sou tè sèk yo: nan Kildesak, kolon yo dakò an 1758 pou pataje dlo Grann Rivyè a."
+    },
+    {
+     "en": "After 1763 coffee climbs the hills. By 1789 the colony counts 793 sugar estates, 3,117 coffee estates and 3,150 indigo works.",
+     "fr": "Après 1763, le café monte dans les mornes. En 1789, la colonie compte 793 sucreries, 3 117 caféières et 3 150 indigoteries.",
+     "ht": "Apre 1763, kafe monte nan mòn yo. An 1789, koloni an gen 793 sikreri, 3 117 bitasyon kafe ak 3 150 bitasyon digo."
+    },
+    {
+     "en": "In one year it sends to France 163 million pounds of sugar and 68 million of coffee: some 80,000 and 33,000 tonnes.",
+     "fr": "En un an, elle envoie en France 163 millions de livres de sucre et 68 millions de café : quelque 80 000 et 33 000 tonnes.",
+     "ht": "Nan yon sèl ane, li voye an Frans 163 milyon liv sik ak 68 milyon liv kafe: anviwon 80 000 ak 33 000 tòn."
+    },
+    {
+     "en": "Its port, Cap-Français, has 15,000 inhabitants, 10,000 of them enslaved, and on an ordinary day some 170 ships in the roadstead. Its theatre seats 1,500; women of colour are allowed only the ten boxes at the back of the third tier.",
+     "fr": "Son port, le Cap-Français, a 15 000 habitants, dont 10 000 esclaves, et, un jour ordinaire, quelque 170 navires en rade. Son théâtre contient 1 500 personnes ; les femmes de couleur n'y ont droit qu'aux dix loges du fond du troisième rang.",
+     "ht": "Pò li a, Okap, gen 15 000 moun, 10 000 ladan yo se esklav, e yon jou òdinè gen anviwon 170 bato nan rad la. Teyat li a ka pran 1 500 moun; fanm koulè gen dwa chita sèlman nan dis lòj ki nan fon twazyèm ran an."
+    }
+   ],
+   "more": [
+    {
+     "en": "The counts of estates and the description of Le Cap are Moreau de Saint-Méry's; the exports are those of the intendant's tables for 1788, which the capsule “Saint-Domingue in 1789” sets out. The earthquake of 3 June 1770 threw down the houses and the sugar works of the Cul-de-Sac plain.",
+     "fr": "Les comptes d'habitations et la description du Cap sont de Moreau de Saint-Méry ; les exportations sont celles des tableaux de l'intendant pour 1788, que détaille la capsule « Saint-Domingue en 1789 ». Le tremblement de terre du 3 juin 1770 renversa les maisons et les sucreries de la plaine du Cul-de-Sac.",
+     "ht": "Kont bitasyon yo ak deskripsyon Okap la se pa Moreau de Saint-Méry; ekspòtasyon yo soti nan tablo entandan an pou 1788, kapsil « Sendomeng an 1789 » la montre yo an detay. Tranblemanntè 3 jen 1770 la te jete kay ak sikreri plèn Kildesak la atè."
+    }
+   ],
+   "src": [
+    "popkin",
+    "moreau1",
+    "moreau2",
+    "marbois",
+    "edwards"
+   ]
+  },
+  {
+   "art": "ch2-04-nantes",
+   "motif": "fleet",
+   "mood": "day",
+   "date": {
+    "en": "1707–1793",
+    "fr": "1707–1793",
+    "ht": "1707–1793"
+   },
+   "place": {
+    "en": "Nantes, Bordeaux, La Rochelle, Le Havre",
+    "fr": "Nantes, Bordeaux, La Rochelle, Le Havre",
+    "ht": "Nant, Bòdo, La Wochèl, Lehav"
+   },
+   "title": {
+    "en": "The ports of France",
+    "fr": "Les ports de France",
+    "ht": "Pò Lafrans yo"
+   },
+   "lines": [
+    {
+     "en": "On the plantations more people die than are born. The colony replaces them by ship, and the ships are fitted out in the ports of France: Nantes first, then La Rochelle, Le Havre and Bordeaux.",
+     "fr": "Sur les habitations, il meurt plus de monde qu'il n'en naît. La colonie les remplace par bateau, et les navires sont armés dans les ports de France : Nantes d'abord, puis La Rochelle, Le Havre et Bordeaux.",
+     "ht": "Sou bitasyon yo, gen plis moun ki mouri pase sa ki fèt. Koloni an ranplase yo ak bato, e se nan pò Lafrans yo prepare bato yo: Nant an premye, apre sa La Wochèl, Lehav ak Bòdo."
+    },
+    {
+     "en": "They carry cloth, guns, brandy and tools to the coast of Africa, people to Saint-Domingue, and sugar and coffee home. Of the French slaving voyages bound for France's colonies, more than three in four end in this one.",
+     "fr": "Ils portent des étoffes, des fusils, de l'eau-de-vie et des outils à la côte d'Afrique, des êtres humains à Saint-Domingue, et rapportent du sucre et du café. Des expéditions négrières françaises destinées aux colonies de la France, plus de trois sur quatre finissent dans celle-ci.",
+     "ht": "Yo pote twal, fizi, tafya ak zouti sou kòt Afrik, moun Sendomeng, epi yo tounen ak sik ak kafe. Nan vwayaj negriye fransè ki t apral nan koloni Lafrans yo, plis pase twa sou kat fini nan sa a."
+    },
+    {
+     "en": "Jean Mettas's register of French slaving voyages in the 18th century counts 1,427 from Nantes, 427 from La Rochelle, 399 from Le Havre and 393 from Bordeaux. Later counts are higher.",
+     "fr": "Le répertoire des expéditions négrières françaises au XVIIIe siècle de Jean Mettas en compte 1 427 pour Nantes, 427 pour La Rochelle, 399 pour Le Havre et 393 pour Bordeaux. Les comptages ultérieurs sont plus élevés.",
+     "ht": "Rejis Jean Mettas fè sou vwayaj negriye fransè nan 18yèm syèk la konte 1 427 pou Nant, 427 pou La Wochèl, 399 pou Lehav ak 393 pou Bòdo. Kont ki fèt apre yo pi wo."
+    },
+    {
+     "en": "The king pays for it. The trade is opened to private merchants in 1716; from 1784 the Crown pays a bounty on every ton fitted out, and from 1786 another 200 livres for each captive landed in the south of Saint-Domingue.",
+     "fr": "Le roi paie. La traite est ouverte aux négociants privés en 1716 ; à partir de 1784, la Couronne verse une prime par tonneau armé et, à partir de 1786, 200 livres de plus par captif débarqué dans le sud de Saint-Domingue.",
+     "ht": "Se wa a ki peye. Trèt la louvri pou negosyan prive an 1716; depi 1784, Kouwòn nan peye yon prim pou chak tono yo prepare e, depi 1786, 200 liv anplis pou chak kaptif ki debake nan sid Sendomeng."
+    }
+   ],
+   "more": [
+    {
+     "en": "Slaving is only part of these ports' colonial trade: Le Havre sends eight ships straight to the islands for every one by way of Africa, and Bordeaux is first of all the port of sugar and coffee. Today Nantes has a Memorial to the Abolition of Slavery (2012) on the quay the ships left from; Bordeaux and La Rochelle have museum rooms on the trade.",
+     "fr": "La traite n'est qu'une part du commerce colonial de ces ports : Le Havre envoie huit navires en droiture aux îles pour un par l'Afrique, et Bordeaux est d'abord le port du sucre et du café. Aujourd'hui, Nantes a un Mémorial de l'abolition de l'esclavage (2012) sur le quai d'où partaient les navires ; Bordeaux et La Rochelle ont des salles de musée sur la traite.",
+     "ht": "Trèt la se yon pati sèlman nan komès kolonyal pò sa yo: Lehav voye uit bato dirèk nan zile yo pou chak youn ki pase pa Afrik, e Bòdo se anvan tout bagay pò sik ak kafe. Jodi a, Nant gen yon Memoryal abolisyon esklavaj (2012) sou waf kote bato yo te konn pati; Bòdo ak La Wochèl gen sal mize sou trèt la."
+    }
+   ],
+   "src": [
+    "delobette",
+    "geggus-trade",
+    "bounty-1786",
+    "memorial-nantes",
+    "voyages"
+   ],
+   "archive": [
+    "nantes-port-ozanne-1776",
+    "la-rochelle-port-vernet-1762",
+    "le-havre-port-ozanne-1776",
+    "bordeaux-port-vernet-1758"
+   ]
+  },
+  {
+   "art": "ch2-05-coast",
+   "motif": "dawn",
+   "mood": "dusk",
+   "date": {
+    "en": "1700–1791",
+    "fr": "1700–1791",
+    "ht": "1700–1791"
+   },
+   "place": {
+    "en": "Ouidah and the Loango coast",
+    "fr": "Ouidah et la côte de Loango",
+    "ht": "Wida ak kòt Loango"
+   },
+   "title": {
+    "en": "Where they came from",
+    "fr": "D'où ils venaient",
+    "ht": "Ki kote yo te soti"
+   },
+   "lines": [
+    {
+     "en": "They were farmers, smiths, soldiers, traders, mothers. They were taken in wars and raids far inland and sold on the coast: at Ouidah, on the Bight of Benin, and at Malembo, Cabinda and Loango, north of the Congo river.",
+     "fr": "Ils étaient cultivateurs, forgerons, soldats, marchandes, mères. Ils ont été pris dans des guerres et des razzias loin dans les terres et vendus sur la côte : à Ouidah, dans le golfe du Bénin, et à Malembo, Cabinda et Loango, au nord du fleuve Congo.",
+     "ht": "Yo te kiltivatè, fòjwon, sòlda, machann, manman. Yo te pran yo nan lagè ak razya byen lwen anndan tè a epi yo vann yo sou kòt la: Wida, nan gòlf Benen, ak Malembo, Kabinda ak Loango, nan nò larivyè Kongo."
+    },
+    {
+     "en": "Ouidah is the single port French ships use most. The kingdom of Dahomey takes it in 1727; the French keep a fort there. After mid-century the Loango coast leads: in the last ten years before 1791, nearly half of those landed in Saint-Domingue come from West Central Africa.",
+     "fr": "Ouidah est le port le plus fréquenté par les navires français. Le royaume du Dahomey s'en empare en 1727 ; les Français y gardent un fort. Après le milieu du siècle, la côte de Loango l'emporte : dans les dix dernières années avant 1791, près de la moitié des personnes débarquées à Saint-Domingue viennent d'Afrique centrale de l'Ouest.",
+     "ht": "Wida se pò bato fransè yo itilize plis. Wayòm Dawome pran l an 1727; Fransè yo kenbe yon fò la. Apre mitan syèk la, se kòt Loango ki devan: nan dis dènye ane anvan 1791, prèske mwatye moun ki debake Sendomeng soti nan Afrik santral lwès."
+    },
+    {
+     "en": "In Saint-Domingue the planters write a “nation” beside each name: Congo, Arada, Nago, Ibo, Bambara. In a sample of 31,704 enslaved people (1770–1791), David Geggus finds that just over half were born in Africa, and that the “Congos” were about a quarter of all.",
+     "fr": "À Saint-Domingue, les colons écrivent une « nation » à côté de chaque nom : Congo, Arada, Nago, Ibo, Bambara. Dans un échantillon de 31 704 esclaves (1770–1791), David Geggus trouve qu'un peu plus de la moitié étaient nés en Afrique, et que les « Congos » formaient environ un quart de l'ensemble.",
+     "ht": "Sendomeng, kolon yo ekri yon « nasyon » bò kote chak non: Kongo, Arada, Nago, Ibo, Banbara. Nan yon echantiyon 31 704 esklav (1770–1791), David Geggus jwenn yon ti kras plis pase mwatye te fèt ann Afrik, e « Kongo » yo te anviwon yon ka nan tout."
+    },
+    {
+     "en": "The names in the registers are the masters'. The memory, the gods and the songs are theirs: both shores are heard in Vodou, the Bight of Benin in the Rada rite, Kongo in the Petwo rite.",
+     "fr": "Les noms des registres sont ceux des maîtres. La mémoire, les dieux et les chants sont les leurs : on entend les deux rivages dans le vodou, le golfe du Bénin dans le rite Rada, le Kongo dans le rite Petwo.",
+     "ht": "Non ki nan rejis yo se non mèt yo bay. Memwa, lwa ak chante yo se pa yo: yo tande toude rivaj yo nan Vodou, gòlf Benen nan rit Rada a, Kongo nan rit Petwo a."
+    }
+   ],
+   "more": [
+    {
+     "en": "The French fort at Ouidah is Saint-Louis de Grégoy. A “nation” is the buyer's label, not a people's own name: it usually points to a coast or a port of sale, so that “Congo” covers many peoples of West Central Africa.",
+     "fr": "Le fort français de Ouidah est Saint-Louis de Grégoy. Une « nation » est l'étiquette de l'acheteur, non le nom qu'un peuple se donne : elle désigne le plus souvent une côte ou un port de vente, si bien que « Congo » recouvre bien des peuples d'Afrique centrale de l'Ouest.",
+     "ht": "Fò fransè ki Wida a rele Saint-Louis de Grégoy. Yon « nasyon » se etikèt achtè a, se pa non yon pèp bay tèt li: pi souvan li montre yon kòt oswa yon pò kote yo vann moun, kidonk « Kongo » kouvri anpil pèp nan Afrik santral lwès."
+    }
+   ],
+   "disputed": [
+    3
+   ],
+   "src": [
+    "geggus-trade",
+    "geggus-kongo",
+    "kowalski",
+    "voyages"
+   ],
+   "archive": [
+    "ouidah-savi-comptoirs-labat-1731"
+   ]
+  },
+  {
+   "art": "ch2-06-crossing",
+   "motif": "fleet",
+   "mood": "storm",
+   "date": {
+    "en": "About two months at sea",
+    "fr": "Environ deux mois de mer",
+    "ht": "Anviwon de mwa sou lanmè"
+   },
+   "place": {
+    "en": "The Atlantic",
+    "fr": "L'Atlantique",
+    "ht": "Atlantik la"
+   },
+   "title": {
+    "en": "The crossing",
+    "fr": "La traversée",
+    "ht": "Travèse a"
+   },
+   "lines": [
+    {
+     "en": "A ship of some 250 tons carries about 340 people below its deck. In the voyages to Saint-Domingue that are documented, the crossing lasts 70 days at the median.",
+     "fr": "Un navire d'environ 250 tonneaux emporte quelque 340 personnes sous son pont. Dans les expéditions documentées vers Saint-Domingue, la traversée dure 70 jours en valeur médiane.",
+     "ht": "Yon bato anviwon 250 tono pote kèk 340 moun anba pon li. Nan vwayaj pou Sendomeng ki gen dokiman sou yo, travèse medyàn nan dire 70 jou."
+    },
+    {
+     "en": "About one in eight dies before land: some 104,000 people over the century, by the database's estimate.",
+     "fr": "Environ une personne sur huit meurt avant la terre : quelque 104 000 personnes sur le siècle, selon l'estimation de la base de données.",
+     "ht": "Anviwon yon moun sou uit mouri anvan yo rive atè: kèk 104 000 moun sou tout syèk la, dapre estimasyon baz done a."
+    },
+    {
+     "en": "They resist. Philippe Haudrère counts 138 revolts in 3,134 French voyages, most often while the coast of Africa is still in sight. Twelve succeeded.",
+     "fr": "Ils résistent. Philippe Haudrère compte 138 révoltes sur 3 134 expéditions françaises, le plus souvent quand la côte d'Afrique est encore en vue. Douze ont réussi.",
+     "ht": "Yo reziste. Philippe Haudrère konte 138 revòlt sou 3 134 vwayaj fransè, pi souvan lè yo wè kòt Afrik la toujou. Douz reyisi."
+    },
+    {
+     "en": "One ship is known in detail: the Marie-Séraphique of Nantes made four voyages from Loango to Cap-Français between 1769 and 1773, with 302 to 361 captives each time, sold on board in the roadstead. No account of the crossing in the words of someone carried to Saint-Domingue is known to survive.",
+     "fr": "Un navire est connu dans le détail : la Marie-Séraphique de Nantes a fait quatre voyages de Loango au Cap-Français entre 1769 et 1773, avec 302 à 361 captifs chaque fois, vendus à bord dans la rade. On ne connaît aucun récit de la traversée dans les mots de quelqu'un qui fut emmené à Saint-Domingue.",
+     "ht": "Gen yon bato yo konnen an detay: Marie-Séraphique, bato Nant, fè kat vwayaj soti Loango rive Okap ant 1769 ak 1773, ak 302 a 361 kaptif chak fwa, yo vann yo abò nan rad la. Yo pa konnen okenn istwa travèse a nan pawòl yon moun yo te mennen Sendomeng."
+    }
+   ],
+   "more": [
+    {
+     "en": "Landing is not the end of it. At Le Cap the dead of the ships are buried at La Fossette. In 1784, 15% of those landed at Le Cap and Port-au-Prince died before they could be sold; of those who reach an estate, between a third and a half die within three to eight years.",
+     "fr": "Débarquer n'est pas la fin. Au Cap, les morts des navires sont enterrés à La Fossette. En 1784, 15 % des personnes débarquées au Cap et à Port-au-Prince meurent avant d'avoir pu être vendues ; de celles qui arrivent sur une habitation, entre un tiers et la moitié meurent en trois à huit ans.",
+     "ht": "Debake pa lafen. Okap, yo antere mò bato yo La Fossette. An 1784, 15 % nan moun ki debake Okap ak Pòtoprens mouri anvan yo gentan vann yo; nan sa ki rive sou yon bitasyon, ant yon tyè ak mwatye mouri nan twa a uit an."
+    }
+   ],
+   "disputed": [
+    7
+   ],
+   "src": [
+    "voyages",
+    "geggus-trade",
+    "haudrere",
+    "michon-ms",
+    "moreau1"
+   ]
+  }
+ ],
+ "figures": {
+  "date": {
+   "en": "1679–1793",
+   "fr": "1679–1793",
+   "ht": "1679–1793"
+  },
+  "credit": {
+   "en": "Counts: SlaveVoyages, Trans-Atlantic Slave Trade Database (slavevoyages.org), 2020 release: the 2,336 documented voyages that landed their captives in Saint-Domingue. Coastlines: Natural Earth.",
+   "fr": "Décomptes : SlaveVoyages, Trans-Atlantic Slave Trade Database (slavevoyages.org), version 2020 : les 2 336 expéditions documentées qui ont débarqué leurs captifs à Saint-Domingue. Côtes : Natural Earth.",
+   "ht": "Chif yo: SlaveVoyages, Trans-Atlantic Slave Trade Database (slavevoyages.org), vèsyon 2020: 2 336 vwayaj ki gen dokiman e ki debake kaptif yo Sendomeng. Kòt yo: Natural Earth."
+  },
+  "method": {
+   "en": "Every figure on these pages is counted from the SlaveVoyages database, voyage by voyage; nothing is added. A voyage is kept when the database gives Saint-Domingue as the main place where its captives were landed. “Embarked” and “landed” are the database's own figure for each voyage: the number written down at the time where it survives, otherwise an estimate its authors make from similar voyages. These are documented voyages only: ships that left no trace in the archives are not here, so the true totals are higher. The coast of purchase is unknown for about one voyage in seven. The strokes on the map are schematic: they join a coast to the colony, they are not the ships' tracks. The list of voyages is in content/campaign/datasets/slavevoyages-saint-domingue.csv.",
+   "fr": "Chaque chiffre de ces pages est compté dans la base SlaveVoyages, expédition par expédition ; rien n'est ajouté. Une expédition est retenue quand la base donne Saint-Domingue comme principal lieu de débarquement de ses captifs. « Embarqués » et « débarqués » sont le chiffre de la base pour chaque expédition : le nombre noté à l'époque quand il subsiste, sinon une estimation de ses auteurs d'après des expéditions comparables. Ce sont les seules expéditions documentées : les navires qui n'ont pas laissé de trace dans les archives n'y sont pas, les totaux réels sont donc plus élevés. La côte d'achat est inconnue pour environ une expédition sur sept. Les traits de la carte sont schématiques : ils relient une côte à la colonie, ce ne sont pas les routes des navires. La liste des expéditions est dans content/campaign/datasets/slavevoyages-saint-domingue.csv.",
+   "ht": "Chak chif nan paj sa yo konte nan baz done SlaveVoyages, vwayaj pa vwayaj; nou pa ajoute anyen. Nou kenbe yon vwayaj lè baz la bay Sendomeng kòm prensipal kote kaptif yo debake. « Anbake » ak « debake » se chif baz la bay pou chak vwayaj: kantite yo te ekri lè sa a si li la toujou, sinon yon estimasyon otè yo fè dapre vwayaj ki sanble. Se sèlman vwayaj ki gen dokiman: bato ki pa kite tras nan achiv yo pa la, kidonk vrè total yo pi wo. Yo pa konnen kòt kote yo achte moun yo pou anviwon yon vwayaj sou sèt. Tras ki sou kat la se yon chema: yo mare yon kòt ak koloni an, se pa wout bato yo. Lis vwayaj yo nan content/campaign/datasets/slavevoyages-saint-domingue.csv."
+  },
+  "panels": [
+   {
+    "id": "map",
+    "kind": "atlantic",
+    "src": [
+     "voyages"
+    ],
+    "tab": {
+     "en": "The Atlantic",
+     "fr": "L'Atlantique",
+     "ht": "Atlantik la"
+    },
+    "title": {
+     "en": "From the ports of France to the coast of Africa to Saint-Domingue",
+     "fr": "Des ports de France à la côte d'Afrique, puis à Saint-Domingue",
+     "ht": "Soti nan pò Lafrans, rive sou kòt Afrik, epi Sendomeng"
+    },
+    "lead": {
+     "en": "Each red stroke is a coast of Africa; its width is the number of people carried from there to Saint-Domingue. Play the decades and watch the trade swell until 1790.",
+     "fr": "Chaque trait rouge est une côte d'Afrique ; sa largeur est le nombre de personnes emmenées de là à Saint-Domingue. Déroulez les décennies et voyez la traite enfler jusqu'en 1790.",
+     "ht": "Chak tras wouj se yon kòt Afrik; lajè li se kantite moun yo pote soti la pou Sendomeng. Fè deseni yo defile epi gade trèt la gonfle jouk 1790."
+    },
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    }
+   },
+   {
+    "id": "years",
+    "kind": "series",
+    "dataset": "years",
+    "src": [
+     "voyages"
+    ],
+    "tab": {
+     "en": "Year by year",
+     "fr": "Année par année",
+     "ht": "Ane pa ane"
+    },
+    "title": {
+     "en": "Year by year, 1700–1793",
+     "fr": "Année par année, 1700–1793",
+     "ht": "Ane pa ane, 1700–1793"
+    },
+    "lead": {
+     "en": "War at sea empties the chart; each peace fills it higher than before. The last full decade is the heaviest of all.",
+     "fr": "La guerre sur mer vide le graphique ; chaque paix le remplit plus haut qu'avant. La dernière décennie complète est la plus lourde de toutes.",
+     "ht": "Lagè sou lanmè vide grafik la; chak lapè plen l pi wo pase anvan. Dènye deseni konplè a se sa ki pi lou nan tout."
+    },
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "notes": [
+     {
+      "year": 1744,
+      "to": 1748,
+      "label": {
+       "en": "War of the Austrian Succession: the British navy shuts the sea.",
+       "fr": "Guerre de Succession d'Autriche : la marine britannique ferme la mer.",
+       "ht": "Lagè Siksesyon Otrich: marin britanik la fèmen lanmè a."
+      },
+      "src": [
+       "voyages",
+       "geggus-trade"
+      ]
+     },
+     {
+      "year": 1756,
+      "to": 1763,
+      "label": {
+       "en": "Seven Years' War: almost no French slaver sails.",
+       "fr": "Guerre de Sept Ans : presque aucun négrier français ne sort.",
+       "ht": "Lagè Sètan: prèske okenn negriye fransè pa soti."
+      },
+      "src": [
+       "voyages",
+       "geggus-trade"
+      ]
+     },
+     {
+      "year": 1779,
+      "to": 1782,
+      "label": {
+       "en": "War of American Independence. The peace of 1783 opens the heaviest years of all.",
+       "fr": "Guerre d'Indépendance américaine. La paix de 1783 ouvre les années les plus lourdes de toutes.",
+       "ht": "Lagè Endepandans Etazini. Lapè 1783 la louvri ane ki pi lou nan tout."
+      },
+      "src": [
+       "voyages",
+       "geggus-trade"
+      ]
+     },
+     {
+      "year": 1784,
+      "to": 1786,
+      "label": {
+       "en": "The king pays bounties: per ton fitted out (1784), then 200 livres per captive landed in the South (1786).",
+       "fr": "Le roi verse des primes : par tonneau armé (1784), puis 200 livres par captif débarqué dans le Sud (1786).",
+       "ht": "Wa a peye prim: pou chak tono yo prepare (1784), epi 200 liv pou chak kaptif ki debake nan Sid (1786)."
+      },
+      "src": [
+       "voyages",
+       "geggus-trade"
+      ]
+     },
+     {
+      "year": 1790,
+      "to": 1790,
+      "label": {
+       "en": "The peak: 144 documented voyages. More than 19,000 people are landed at Cap-Français alone, a record for any port of the Americas to that date (Geggus).",
+       "fr": "Le sommet : 144 expéditions documentées. Plus de 19 000 personnes sont débarquées au seul Cap-Français, un record pour un port des Amériques à cette date (Geggus).",
+       "ht": "Somè a: 144 vwayaj ki gen dokiman. Plis pase 19 000 moun debake Okap sèlman, yon rekò pou yon pò nan Amerik yo jouk dat sa a (Geggus)."
+      },
+      "src": [
+       "voyages",
+       "geggus-trade"
+      ]
+     },
+     {
+      "year": 1791,
+      "to": 1793,
+      "label": {
+       "en": "The North rises in August 1791; war with Britain follows in 1793. The trade to Saint-Domingue ends.",
+       "fr": "Le Nord se soulève en août 1791 ; la guerre avec l'Angleterre suit en 1793. La traite vers Saint-Domingue s'arrête.",
+       "ht": "Nò a leve an out 1791; lagè ak Angletè vini an 1793. Trèt pou Sendomeng lan sispann."
+      },
+      "src": [
+       "voyages",
+       "geggus-trade"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ports",
+    "kind": "bars",
+    "dataset": "ports",
+    "src": [
+     "voyages"
+    ],
+    "tab": {
+     "en": "Ports of France",
+     "fr": "Ports de France",
+     "ht": "Pò Lafrans"
+    },
+    "title": {
+     "en": "Where the ships were fitted out",
+     "fr": "Où l'on armait les navires",
+     "ht": "Kote yo te prepare bato yo"
+    },
+    "lead": {
+     "en": "Four ports sent out four in every five of these voyages. Nantes alone sent more than two in five.",
+     "fr": "Quatre ports ont armé quatre de ces expéditions sur cinq. Nantes, à elle seule, plus de deux sur cinq.",
+     "ht": "Kat pò voye kat sou chak senk vwayaj sa yo. Nant pou kont li voye plis pase de sou senk."
+    },
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    }
+   },
+   {
+    "id": "coasts",
+    "kind": "bars",
+    "dataset": "regions",
+    "src": [
+     "voyages"
+    ],
+    "tab": {
+     "en": "Coasts of Africa",
+     "fr": "Côtes d'Afrique",
+     "ht": "Kòt Afrik"
+    },
+    "title": {
+     "en": "Where the people were taken from",
+     "fr": "D'où l'on a arraché ces personnes",
+     "ht": "Ki kote yo te rache moun sa yo"
+    },
+    "lead": {
+     "en": "Where the coast is known, nearly half of the people came from West Central Africa (the Loango coast and the Kongo), and more than a quarter from the Bight of Benin.",
+     "fr": "Quand la côte est connue, près de la moitié des personnes venaient d'Afrique centrale de l'Ouest (la côte de Loango et le Kongo), et plus d'un quart du golfe du Bénin.",
+     "ht": "Lè yo konnen kòt la, prèske mwatye moun yo te soti nan Afrik santral lwès (kòt Loango ak Kongo), e plis pase yon ka te soti nan gòlf Benen."
+    },
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    }
+   },
+   {
+    "id": "landings",
+    "kind": "bars",
+    "dataset": "landings",
+    "src": [
+     "voyages"
+    ],
+    "tab": {
+     "en": "Ports of arrival",
+     "fr": "Ports d'arrivée",
+     "ht": "Pò kote yo rive"
+    },
+    "title": {
+     "en": "Where they were landed",
+     "fr": "Où on les a débarqués",
+     "ht": "Ki kote yo te debake yo"
+    },
+    "lead": {
+     "en": "Half of all the voyages ended at Cap-Français. Port-au-Prince, Léogâne, Les Cayes and Saint-Marc took most of the rest.",
+     "fr": "La moitié des expéditions s'achevaient au Cap-Français. Port-au-Prince, Léogâne, Les Cayes et Saint-Marc recevaient l'essentiel du reste.",
+     "ht": "Mwatye nan tout vwayaj yo te fini Okap. Pòtoprens, Leyogàn, Okay ak Sen Mak te resevwa pi fò nan rès la."
+    },
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    }
+   }
+  ]
+ },
+ "outro": [
+  {
+   "art": "ch2-07-mill",
+   "motif": "fire",
+   "mood": "night",
+   "date": {
+    "en": "January to July, every year",
+    "fr": "De janvier à juillet, chaque année",
+    "ht": "Janvye rive jiyè, chak ane"
+   },
+   "place": {
+    "en": "The Northern Plain",
+    "fr": "La Plaine du Nord",
+    "ht": "Plèn di Nò"
+   },
+   "title": {
+    "en": "A factory in the fields",
+    "fr": "Une usine dans les champs",
+    "ht": "Yon izin nan jaden"
+   },
+   "lines": [
+    {
+     "en": "A sugar estate is a factory set down in the fields, worked on average by 170 to 190 people. Cut cane spoils within hours, and the harvest runs from January to July.",
+     "fr": "Une habitation sucrière est une usine posée dans les champs, où travaillent en moyenne 170 à 190 personnes. La canne coupée se gâte en quelques heures, et la récolte va de janvier à juillet.",
+     "ht": "Yon bitasyon sik se yon izin yo mete nan mitan jaden, kote an mwayèn 170 a 190 moun ap travay. Kann koupe gate nan kèk èdtan, e rekòt la soti janvye rive jiyè."
+    },
+    {
+     "en": "The king's ordinance of 1784 forbids work before daybreak and after nightfall, “except in the time of harvest, in the sugar works”. Then the mill turns day and night, in shifts; some sleep as little as four hours.",
+     "fr": "L'ordonnance du roi de 1784 interdit le travail avant le jour et après la nuit tombante, « si ce n'est pour les temps de roulaison seulement, dans les sucreries ». Alors le moulin tourne jour et nuit, par quarts ; certains ne dorment que quatre heures.",
+     "ht": "Òdonans wa a fè an 1784 la entèdi travay anvan jou louvri ak apre solèy kouche, « sof nan tan rekòt sèlman, nan sikreri yo ». Lè sa a moulen an vire lajounen kou lannuit, ekip apre ekip; gen moun ki dòmi katrè sèlman."
+    },
+    {
+     "en": "Much of the field work is done by women; the children go to a “small gang”. The driver, the commandeur, is himself enslaved. Food is a plot of ground and the time left to work it, and hunger is common.",
+     "fr": "Une grande part du travail des champs est faite par des femmes ; les enfants vont au « petit atelier ». Le commandeur, qui mène l'atelier, est lui-même esclave. La nourriture, c'est un lopin de terre et le temps qui reste pour le cultiver, et la faim est courante.",
+     "ht": "Se fanm ki fè yon gwo pati nan travay jaden an; timoun yo ale nan « ti atelye » a. Kòmandè a, ki mennen atelye a, se yon esklav li menm. Manje a, se yon ti moso tè ak tan ki rete pou travay li, e grangou komen."
+    },
+    {
+     "en": "The arithmetic is simple. In an ordinary year five people in a hundred die and one is born. Those who land from Africa can expect, Jeremy Popkin writes, no more than seven to ten years. The ships make up the difference.",
+     "fr": "Le calcul est simple. Dans une année ordinaire, cinq personnes sur cent meurent et une naît. Ceux qui débarquent d'Afrique, écrit Jeremy Popkin, ne peuvent espérer plus de sept à dix ans. Les navires comblent la différence.",
+     "ht": "Kalkil la senp. Nan yon ane òdinè, senk moun sou san mouri e yon sèl fèt. Moun ki debake sot ann Afrik, dapre Jeremy Popkin, pa ka espere plis pase sèt a dizan. Se bato yo ki ranpli twou a."
+    }
+   ],
+   "more": [
+    {
+     "en": "The cane takes 12 to 18 months to ripen; its juice is pressed between rollers, boiled down in a row of ever smaller cauldrons, then drained for weeks in clay moulds. The average workforces and the vital rates are David Geggus's (2024). Moreau de Saint-Méry reports a saying of the colonists, for happiness: “happy as a Negro at Gallifet”, after the three sugar estates of the Marquis de Gallifet near Le Cap. It is the masters' saying.",
+     "fr": "La canne met 12 à 18 mois à mûrir ; son jus est pressé entre des rouleaux, cuit dans une rangée de chaudières de plus en plus petites, puis égoutté des semaines dans des formes de terre. Les effectifs moyens et les taux de mortalité et de natalité sont ceux de David Geggus (2024). Moreau de Saint-Méry rapporte un dicton des colons pour peindre le bonheur : « heureux comme un nègre à Galifet », d'après les trois sucreries du marquis de Gallifet, près du Cap. C'est le dicton des maîtres.",
+     "ht": "Kann nan pran 12 a 18 mwa pou li mi; yo prese ji a ant woulo, yo bouyi l nan yon ranje chodyè ki pi piti youn apre lòt, epi yo kite l degoute pandan plizyè semèn nan fòm tè. Kantite moun an mwayèn ak to lanmò ak nesans yo se pa David Geggus (2024). Moreau de Saint-Méry rapòte yon pawòl kolon yo te konn di pou pale de kè kontan: « kontan tankou yon nèg kay Galifet », dapre twa sikreri mawki de Gallifet te genyen bò Okap. Se pawòl mèt yo."
+    }
+   ],
+   "src": [
+    "edwards",
+    "popkin",
+    "loix",
+    "eddins",
+    "geggus-kongo",
+    "moreau1"
+   ]
+  },
+  {
+   "art": "ch2-08-market",
+   "motif": "dawn",
+   "mood": "day",
+   "date": {
+    "en": "Sundays",
+    "fr": "Le dimanche",
+    "ht": "Dimanch"
+   },
+   "place": {
+    "en": "Place Clugny, Cap-Français",
+    "fr": "Place Clugny, Cap-Français",
+    "ht": "Plas Clugny, Okap"
+   },
+   "title": {
+    "en": "What they made",
+    "fr": "Ce qu'ils ont créé",
+    "ht": "Sa yo te kreye"
+   },
+   "lines": [
+    {
+     "en": "Out of a hundred peoples and languages, the enslaved make a world of their own: a language, Creole; gardens and a market; music, dance and healing; a faith.",
+     "fr": "De cent peuples et cent langues, les esclaves font un monde à eux : une langue, le créole ; des jardins et un marché ; la musique, la danse, les soins ; une foi.",
+     "ht": "Ak san pèp e san lang, esklav yo fè yon monn pa yo: yon lang, kreyòl; jaden ak mache; mizik, dans, swen; yon lafwa."
+    },
+    {
+     "en": "On some Sundays, the colonist Moreau de Saint-Méry writes, 15,000 Black men and women come to the Clugny market at Le Cap, “to sell or to buy”.",
+     "fr": "Certains dimanches, écrit le colon Moreau de Saint-Méry, 15 000 Noirs viennent au marché Clugny, au Cap, « soit pour y vendre soit pour y acheter ».",
+     "ht": "Gen dimanch, kolon Moreau de Saint-Méry ekri, 15 000 Nwa vin nan mache Clugny, Okap, « swa pou vann swa pou achte »."
+    },
+    {
+     "en": "Their language is already sung and written down. “Lisette quitté la plaine, / Mon perdi bonher à moué”: Lisette has left the plain, I have lost my happiness. A colonist wrote the song about 1757, in the language the enslaved had made.",
+     "fr": "Leur langue se chante et s'écrit déjà. « Lisette quitté la plaine, / Mon perdi bonher à moué » : une chanson composée vers 1757 par un colon, dans la langue que les esclaves ont créée.",
+     "ht": "Lang yo a deja ap chante e l ap ekri. « Lisette quitté la plaine, / Mon perdi bonher à moué »: Lizèt kite plèn nan, mwen pèdi kè kontan m. Se yon kolon ki ekri chante a vè 1757, nan lang esklav yo te kreye a."
+    },
+    {
+     "en": "Moreau also describes a rite he calls “Vaudoux”: for the Aradas, he says, the word means “an all-powerful and supernatural being”. He prints a chant, “Eh! eh! Bomba, hen! hen! / Canga bafio té”, without knowing its language. It is Kikongo.",
+     "fr": "Moreau décrit aussi un rite qu'il appelle « Vaudoux » : pour les Aradas, dit-il, le mot signifie « un être tout-puissant et surnaturel ». Il imprime un chant, « Eh ! eh ! Bomba, hen ! hen ! / Canga bafio té », sans savoir en quelle langue. C'est du kikongo.",
+     "ht": "Moreau dekri tou yon rit li rele « Vaudoux »: pou Arada yo, li di, mo a vle di « yon èt ki gen tout pouvwa e ki sinatirèl ». Li enprime yon chan, « Eh! eh! Bomba, hen! hen! / Canga bafio té », san l pa konnen nan ki lang li ye. Se kikongo."
+    }
+   ],
+   "more": [
+    {
+     "en": "Moreau is a lawyer and a slave owner, and a defender of the colour line: a precious witness and a hostile one, who regards the rite as a danger to public order. He attributes “Lisette” to Duvivier de la Mahautière, a magistrate of Port-au-Prince, “about forty years” before he writes. Historians read the roots of Vodou both on the Bight of Benin (the Arada, hence the Rada rite) and in Kongo, where many people were already Christians.",
+     "fr": "Moreau est juriste, propriétaire d'esclaves et défenseur de la barrière de couleur : un témoin précieux et hostile, qui tient le rite pour un danger pour l'ordre public. Il attribue « Lisette » à Duvivier de la Mahautière, magistrat de Port-au-Prince, « il y a environ quarante ans ». Les historiens cherchent les racines du vodou à la fois dans le golfe du Bénin (les Arada, d'où le rite Rada) et au Kongo, où beaucoup étaient déjà chrétiens.",
+     "ht": "Moreau se yon avoka, yon mèt esklav e yon defansè baryè koulè a: yon temwen ki gen anpil valè, men ki ostil, e ki konsidere rit la kòm yon danje pou lòd piblik. Li di se Duvivier de la Mahautière, yon majistra Pòtoprens, ki ekri « Lisette », « anviwon karant an » anvan. Istoryen yo chèche rasin Vodou ni nan gòlf Benen (Arada yo, kote rit Rada a soti) ni nan Kongo, kote anpil moun te deja kretyen."
+    }
+   ],
+   "src": [
+    "moreau1",
+    "popkin",
+    "geggus-kongo"
+   ]
+  },
+  {
+   "art": "ch2-09-mawon",
+   "motif": "march",
+   "mood": "dawn",
+   "date": {
+    "en": "From the first years of the colony",
+    "fr": "Dès les premières années de la colonie",
+    "ht": "Depi premye ane koloni an"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "Marronnage: taking oneself back",
+    "fr": "Le marronnage : se reprendre soi-même",
+    "ht": "Mawonaj: reprann tèt ou"
+   },
+   "lines": [
+    {
+     "en": "To go maroon is to leave: to walk off the estate and take back one's own person. In Creole the word is mawon; the act is mawonaj.",
+     "fr": "Partir marron, c'est s'en aller : quitter l'habitation et reprendre possession de soi. En créole on dit mawon ; l'acte, c'est le mawonaj.",
+     "ht": "Pati mawon, se ale: kite bitasyon an epi reprann tèt ou. An kreyòl yo di mawon; zak la rele mawonaj."
+    },
+    {
+     "en": "Some leave for a few days or weeks and come back: petit marronnage. Others never return and live free in the hills or hidden in the towns: grand marronnage.",
+     "fr": "Certains partent quelques jours ou quelques semaines et reviennent : c'est le petit marronnage. D'autres ne reviennent jamais et vivent libres dans les mornes ou cachés en ville : c'est le grand marronnage.",
+     "ht": "Gen moun ki pati kèk jou oswa kèk semèn epi ki tounen: se ti mawonaj. Gen lòt ki pa janm tounen, ki viv lib nan mòn oswa kache nan vil: se gran mawonaj."
+    },
+    {
+     "en": "People leave to escape a punishment or hunger, to see a wife, a child or a friend on another estate, to sell their work in town as if free, or to be free for good.",
+     "fr": "On part pour fuir un châtiment ou la faim, pour voir une femme, un enfant ou un ami sur une autre habitation, pour louer ses bras en ville comme si l'on était libre, ou pour être libre pour de bon.",
+     "ht": "Moun pati pou chape anba yon pinisyon oswa grangou, pou wè yon madanm, yon pitit oswa yon zanmi sou yon lòt bitasyon, pou vann travay yo lavil tankou moun lib, oswa pou yo lib nèt."
+    },
+    {
+     "en": "Almost nothing survives in their own words. What we know comes from those who hunted them.",
+     "fr": "Presque rien ne subsiste de leur propre parole. Ce que l'on sait vient de ceux qui les poursuivaient.",
+     "ht": "Prèske pa gen anyen ki rete nan pwòp pawòl yo. Sa nou konnen soti nan men moun ki t ap kouri dèyè yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The word comes from the Spanish cimarrón, first used on this very island in the early 1500s. The linguist José Arrom argued in 1983 that it is a Taíno word, from a root meaning an arrow in flight; the older explanation derives it from the Spanish cima, a summit. Arrom offers his as a hypothesis.",
+     "fr": "Le mot vient de l'espagnol cimarrón, employé pour la première fois sur cette île même au début du XVIe siècle. Le linguiste José Arrom a soutenu en 1983 qu'il s'agit d'un mot taïno, d'une racine désignant la flèche en vol ; l'explication plus ancienne le tire de l'espagnol cima, le sommet. Arrom présente la sienne comme une hypothèse.",
+     "ht": "Mo a soti nan panyòl cimarrón, yo te itilize l pou premye fwa sou zile sa a menm nan kòmansman ane 1500 yo. Lengwis José Arrom te defann an 1983 se yon mo tayino, ki soti nan yon rasin ki vle di yon flèch k ap vole; ansyen esplikasyon an fè l soti nan panyòl cima, tèt mòn. Arrom prezante pa l la kòm yon ipotèz."
+    }
+   ],
+   "src": [
+    "eddins",
+    "arrom",
+    "fouchard"
+   ]
+  },
+  {
+   "art": "ch2-10-notices",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "1766–1791",
+    "fr": "1766–1791",
+    "ht": "1766–1791"
+   },
+   "place": {
+    "en": "Cap-Français and Port-au-Prince",
+    "fr": "Cap-Français et Port-au-Prince",
+    "ht": "Okap ak Pòtoprens"
+   },
+   "title": {
+    "en": "Wanted: the newspaper's list",
+    "fr": "Avis de recherche : la liste du journal",
+    "ht": "Avi rechèch: lis jounal la"
+   },
+   "lines": [
+    {
+     "en": "Every week the colony's newspaper, founded in 1764 and called the Affiches américaines from 1766, prints the notices of masters looking for those who have left: a name, an age, a “nation”, a brand, a scar.",
+     "fr": "Chaque semaine, le journal de la colonie, fondé en 1764 et appelé Affiches américaines à partir de 1766, imprime les avis des maîtres qui recherchent ceux qui sont partis : un nom, un âge, une « nation », une étampe, une cicatrice.",
+     "ht": "Chak semèn, jounal koloni an, ki fonde an 1764 e ki rele Affiches américaines depi 1766, enprime avi mèt k ap chèche moun ki pati yo: yon non, yon laj, yon « nasyon », yon etanp, yon mak blese."
+    },
+    {
+     "en": "20 April 1785: “Jean-Louis, Congo, aged 34, short, Magdelene, Congo, of ordinary height, aged 30, maroons with their two children in the night of the 4th to the 5th of this month… the man is branded FB, the woman IB, the children unbranded.”",
+     "fr": "20 avril 1785 : « Jean-Louis, Congo, âgé de 34 ans, petite taille, Magdelene, Congo, taille ordinaire, âgée de 30 ans, marrons avec leurs deux enfans dans la nuit du 4 au 5 du courant… le negre est étampé FB, la negresse IB, les enfans sans étampe. »",
+     "ht": "20 avril 1785: « Jean-Louis, Kongo, 34 an, ti tay, Magdelene, Kongo, tay òdinè, 30 an, mawon ak de pitit yo nan nuit 4 pou 5 mwa sa a… nèg la gen etanp FB, nègès la IB, timoun yo san etanp. »"
+    },
+    {
+     "en": "7 February 1789: “Franchette, Mondongue, branded FREGERE, has been a maroon for three years; she keeps below Maribaroux, on the edge of the Massacre river, and trades with the Spaniards.”",
+     "fr": "7 février 1789 : « Franchette, Mondongue, étampée FREGERE, est marrone depuis trois ans ; elle se tient en bas de Maribaroux, à la lisière du Massacre, & fait commerce avec les Espagnols. »",
+     "ht": "7 fevriye 1789: « Franchette, Mondong, ki gen etanp FREGERE, mawon depi twa zan; li rete anba Maribawou, bò larivyè Masak, e l ap fè komès ak Panyòl yo. »"
+    },
+    {
+     "en": "More than ten thousand of these notices survive. Written to catch people, they are today the largest portrait we have of them: of 12,857 people named, about four in five are men, and about 62% were born in Africa.",
+     "fr": "Plus de dix mille de ces avis subsistent. Écrits pour reprendre des gens, ils sont aujourd'hui le plus grand portrait que nous ayons d'eux : sur 12 857 personnes nommées, environ quatre sur cinq sont des hommes, et environ 62 % sont nées en Afrique.",
+     "ht": "Plis pase di mil nan avi sa yo la toujou. Yo te ekri yo pou kenbe moun; jodi a se pi gwo pòtre nou genyen de moun sa yo: sou 12 857 moun ki nonmen, anviwon kat sou senk se gason, e anviwon 62 % fèt ann Afrik."
+    }
+   ],
+   "more": [
+    {
+     "en": "The Université de Sherbrooke database “Le marronnage dans le monde atlantique”, free to search, held 10,772 notices from Saint-Domingue (1765–1791) when the sociologist Crystal Eddins built her data set from it: about 80% men, 14% women and 6% children; more than half of the African-born “Congo”; six in ten left alone, the others in groups.",
+     "fr": "La base de l'Université de Sherbrooke « Le marronnage dans le monde atlantique », en libre consultation, réunissait 10 772 avis de Saint-Domingue (1765–1791) quand la sociologue Crystal Eddins en a tiré son jeu de données : environ 80 % d'hommes, 14 % de femmes et 6 % d'enfants ; plus de la moitié des personnes nées en Afrique « Congo » ; six sur dix sont partis seuls, les autres en groupe.",
+     "ht": "Baz done Inivèsite Sherbrooke la, « Le marronnage dans le monde atlantique », tout moun ka chèche ladan l gratis; li te gen 10 772 avi Sendomeng (1765–1791) lè sosyològ Crystal Eddins rale ansanm done pa l la ladan l: anviwon 80 % gason, 14 % fanm ak 6 % timoun; plis pase mwatye nan moun ki fèt ann Afrik yo « Kongo »; sis sou dis pati pou kont yo, lòt yo an gwoup."
+    },
+    {
+     "en": "The notices count only those a master paid to advertise. Jean Fouchard counted 48,000 maroons named in the press between 1764 and 1793, a figure later historians think mixes notices with jail lists. Whether flight was rising before 1791 is disputed: Eddins finds peaks in 1785 and 1789, Jason Daniels a steady or falling curve.",
+     "fr": "Les avis ne comptent que ceux qu'un maître a payé pour faire rechercher. Jean Fouchard a compté 48 000 marrons nommés dans la presse entre 1764 et 1793, chiffre qui, selon des historiens plus récents, mêle les avis et les listes de geôle. La hausse des fuites avant 1791 est débattue : Eddins trouve des pics en 1785 et 1789, Jason Daniels une courbe stable ou en baisse.",
+     "ht": "Avi yo konte sèlman moun yon mèt te peye pou fè chèche. Jean Fouchard te konte 48 000 mawon ki nonmen nan laprès ant 1764 ak 1793; istoryen ki vin apre panse chif sa a melanje avi yo ak lis prizon yo. Si mawonaj t ap monte anvan 1791, sa se yon deba: Eddins jwenn pik an 1785 ak 1789, Jason Daniels yon koub ki rete menm jan oswa k ap desann."
+    }
+   ],
+   "disputed": [
+    1
+   ],
+   "src": [
+    "marronnage",
+    "eddins",
+    "eddins-data",
+    "fouchard",
+    "moreau1"
+   ],
+   "archive": [
+    "affiches-americaines-1791"
+   ]
+  },
+  {
+   "art": "ch2-11-chase",
+   "motif": "march",
+   "mood": "dusk",
+   "date": {
+    "en": "1685–1785",
+    "fr": "1685–1785",
+    "ht": "1685–1785"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "The law of the hunt",
+    "fr": "La loi de la chasse",
+    "ht": "Lwa lachas la"
+   },
+   "lines": [
+    {
+     "en": "The Code Noir, article 38: “The fugitive slave who has been in flight for one month from the day his master has denounced him to justice shall have his ears cut off and shall be branded with a fleur-de-lys on one shoulder.” The second time, a hamstring is cut. The third, death.",
+     "fr": "Le Code noir, article 38 : « L'esclave fugitif qui aura été en fuite pendant un mois, à compter du jour que son maître l'aura dénoncé en justice, aura les oreilles coupées et sera marqué d'une fleur de lys sur une épaule. » La deuxième fois, le jarret coupé. La troisième, la mort.",
+     "ht": "Kòd Nwa a, atik 38: « Esklav ki sove epi ki rete deyò pandan yon mwa, apati jou mèt li denonse l lajistis, y ap koupe zòrèy li epi y ap make l ak yon flè lis sou yon zepòl. » Dezyèm fwa a, yo koupe jarèt li. Twazyèm fwa a, se lanmò."
+    },
+    {
+     "en": "From 1741 repeat runaways are more often branded on the face and put in chains than killed: sugar needs their labour.",
+     "fr": "À partir de 1741, les récidivistes sont plus souvent marqués au visage et mis à la chaîne que tués : le sucre a besoin de leurs bras.",
+     "ht": "Depi 1741, moun ki resove yo, yo pi souvan make yo nan figi epi mete yo nan chenn pase touye yo: sik la bezwen bra yo."
+    },
+    {
+     "en": "From 1721 a rural police, the maréchaussée, hunts the maroons. It never has more than about 300 men for the whole colony, and most of them are free men of colour; a man can earn his own freedom by serving in it. The colony sets the free against the fugitive.",
+     "fr": "À partir de 1721, une police rurale, la maréchaussée, pourchasse les marrons. Elle n'a jamais plus d'environ 300 hommes pour toute la colonie, et la plupart sont des libres de couleur ; on peut y gagner sa propre liberté en servant. La colonie dresse les libres contre les fugitifs.",
+     "ht": "Depi 1721, yon lapolis andeyò, marechose a, ap kouri dèyè mawon yo. Li pa janm gen plis pase anviwon 300 gason pou tout koloni an, e pifò ladan yo se moun koulè lib; yon gason ka genyen pwòp libète l lè li sèvi ladan l. Koloni an mete moun lib yo kont moun ki sove yo."
+    },
+    {
+     "en": "In 1777 France and Spain fix their border by the Treaty of Aranjuez, and promise to hand back each other's fugitives.",
+     "fr": "En 1777, la France et l'Espagne fixent leur frontière par le traité d'Aranjuez, et se promettent de se rendre leurs fugitifs.",
+     "ht": "An 1777, Lafrans ak Lespay fikse fwontyè yo ak trete Aranjuez la, epi yo pwomèt youn ap remèt lòt moun ki sove."
+    }
+   ],
+   "src": [
+    "codenoir",
+    "eddins",
+    "eddins-johnson"
+   ]
+  },
+  {
+   "art": "ch2-12-maniel",
+   "motif": "fort",
+   "mood": "dawn",
+   "date": {
+    "en": "1702–1785",
+    "fr": "1702–1785",
+    "ht": "1702–1785"
+   },
+   "place": {
+    "en": "The Bahoruco mountains, on the Spanish border",
+    "fr": "Les montagnes du Bahoruco, à la frontière espagnole",
+    "ht": "Mòn Bawouko, sou fwontyè panyòl la"
+   },
+   "title": {
+    "en": "The Maniel: eighty-five years free",
+    "fr": "Le Maniel : quatre-vingt-cinq ans de liberté",
+    "ht": "Manyèl: katrevensenk an libète"
+   },
+   "lines": [
+    {
+     "en": "In the Bahoruco mountains, on the Spanish border, a community of maroons, the Maniel, holds out for more than eighty-five years.",
+     "fr": "Dans les montagnes du Bahoruco, à la frontière espagnole, une communauté de marrons, le Maniel, tient plus de quatre-vingt-cinq ans.",
+     "ht": "Nan mòn Bawouko, sou fwontyè panyòl la, yon kominote mawon, Manyèl, kenbe plis pase katrevensenk an."
+    },
+    {
+     "en": "Moreau de Saint-Méry lists the expeditions sent to break it: 1702, 1717, 1728, 1733, 1740, 1761, 1777. All fail. Fear, he notes, had swollen the Maniel to 1,800 people in the colonists' minds.",
+     "fr": "Moreau de Saint-Méry énumère les expéditions envoyées pour le briser : 1702, 1717, 1728, 1733, 1740, 1761, 1777. Toutes échouent. La peur, note-t-il, avait grossi le Maniel jusqu'à 1 800 personnes dans l'esprit des colons.",
+     "ht": "Moreau de Saint-Méry bay lis ekspedisyon yo voye pou kraze l: 1702, 1717, 1728, 1733, 1740, 1761, 1777. Yo tout echwe. Laperèz, li ekri, te fè Manyèl la gonfle rive 1 800 moun nan tèt kolon yo."
+    },
+    {
+     "en": "In the 1780s the French and the Spanish give up and negotiate. The maroons' chief, Santiago, born on the Spanish side and taken forty-five years earlier, counts his people for them with kernels of corn: 137. A second chief, Philippe, was born in the forest and has never been a slave.",
+     "fr": "Dans les années 1780, Français et Espagnols renoncent et négocient. Le chef des marrons, Santiago, né du côté espagnol et enlevé quarante-cinq ans plus tôt, compte les siens devant eux avec des grains de maïs : 137. Un second chef, Philippe, est né dans la forêt et n'a jamais été esclave.",
+     "ht": "Nan ane 1780 yo, Fransè ak Panyòl yo bay legen epi yo negosye. Chèf mawon yo, Santiago, ki te fèt bò kote panyòl la e yo te pran l karannsenk an anvan, konte moun pa l yo devan yo ak grenn mayi: 137. Yon dezyèm chèf, Philippe, fèt nan forè a e li pa janm esklav."
+    },
+    {
+     "en": "By the agreement of 1785 the Maniel is to be recognised as free and given land, in exchange for ending its raids. Many of its people distrust the French and settle instead on the Spanish side, at Neiba.",
+     "fr": "Par l'accord de 1785, le Maniel doit être reconnu libre et recevoir des terres, en échange de la fin de ses raids. Beaucoup des siens se méfient des Français et s'établissent plutôt du côté espagnol, à Neiba.",
+     "ht": "Dapre akò 1785 la, yo dwe rekonèt Manyèl la lib epi ba l tè, an echanj pou li sispann atak li yo. Anpil nan moun li yo pa fè Fransè yo konfyans epi yo pito al tabli bò kote panyòl la, nan Neyba."
+    }
+   ],
+   "more": [
+    {
+     "en": "The Maniel is the exception. Elsewhere the maroon bands of Polydor (destroyed in 1734), Noël (1775) and Thélémaque Canga (1777) are hunted down; none is ever bought off.",
+     "fr": "Le Maniel est l'exception. Ailleurs, les bandes de Polydor (détruite en 1734), de Noël (1775) et de Thélémaque Canga (1777) sont traquées ; aucune n'est jamais achetée.",
+     "ht": "Manyèl la se eksepsyon an. Lòt kote, yo kouri dèyè bann Polydor (yo kraze l an 1734), Noël (1775) ak Thélémaque Canga (1777); yo pa janm achte okenn."
+    }
+   ],
+   "src": [
+    "moreau-maniel",
+    "eddins"
+   ]
+  },
+  {
+   "art": "ch2-13-makandal",
+   "motif": "fire",
+   "mood": "dusk",
+   "date": {
+    "en": "20 January 1758",
+    "fr": "20 janvier 1758",
+    "ht": "20 janvye 1758"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Makandal",
+    "fr": "Makandal",
+    "ht": "Makandal"
+   },
+   "lines": [
+    {
+     "en": "François Makandal, born in Africa, a maroon for ten years or more in the hills of the North, is a healer and a maker of sacred packets.",
+     "fr": "François Makandal, né en Afrique, marron depuis dix ans ou plus dans les mornes du Nord, est un guérisseur et un faiseur de paquets sacrés.",
+     "ht": "François Makandal, ki fèt ann Afrik, mawon depi dizan oswa plis nan mòn Nò yo, se yon gerisè e yon moun ki fè pakèt sakre."
+    },
+    {
+     "en": "In years of drought and blockade, people and cattle die suddenly across the North. The colonists see poison, and a vast plot with Makandal at its head: the officials speak of 6,000 dead in three years, and dozens of people are burned.",
+     "fr": "Dans des années de sécheresse et de blocus, des gens et du bétail meurent subitement dans tout le Nord. Les colons y voient le poison, et un vaste complot dont Makandal serait le chef : les autorités parlent de 6 000 morts en trois ans, et des dizaines de personnes sont brûlées.",
+     "ht": "Nan ane sechrès ak blokis, moun ak bèt ap mouri sibit toupatou nan Nò a. Kolon yo wè pwazon ladan l, ak yon gwo konplo Makandal ta alatèt li: otorite yo pale de 6 000 mò nan twa zan, e yo boule plizyè dizèn moun."
+    },
+    {
+     "en": "On 20 January 1758 he is burned on the square of Le Cap. The chain tears from the post and he comes out of the fire, “his body partly burned”; he is thrown back. “The Negroes cried: Macandal saved!”, writes Moreau de Saint-Méry. Many will always say that he got away.",
+     "fr": "Le 20 janvier 1758, il est brûlé sur la place du Cap. La chaîne s'arrache du poteau et il sort du feu, « le corps en partie brûlé » ; on l'y rejette. « Les nègres crièrent : Macandal sauvé », écrit Moreau de Saint-Méry. Beaucoup diront toujours qu'il s'est échappé.",
+     "ht": "20 janvye 1758, yo boule l sou plas Okap. Chenn nan rache nan poto a e li soti nan dife a, « ak kò l mwatye boule »; yo voye l tounen ladan l. « Nèg yo rele: Macandal sove », Moreau de Saint-Méry ekri. Anpil moun ap toujou di li te chape."
+    },
+    {
+     "en": "Was there a plot? The historian John Garrigus (2023) argues that Makandal was wrongly convicted, and that the deaths are better explained by disease, probably anthrax from tainted meat. His name became the word for the protective packets themselves.",
+     "fr": "Y a-t-il eu complot ? L'historien John Garrigus (2023) soutient que Makandal a été condamné à tort, et que ces morts s'expliquent mieux par la maladie, sans doute le charbon transmis par de la viande avariée. Son nom est devenu le mot qui désigne les paquets protecteurs eux-mêmes.",
+     "ht": "Èske te gen yon konplo? Istoryen John Garrigus (2023) defann yo te kondane Makandal san rezon, e lanmò sa yo pi byen esplike ak maladi, petèt chabon ki soti nan vyann gate. Non l tounen mo ki deziyen pakèt pwoteksyon yo menm."
+    }
+   ],
+   "more": [
+    {
+     "en": "The scene at the stake is told in a letter from Le Cap printed that same year, in which the crowd cries that he is a sorcerer who will turn into a mosquito. It says he had been a fugitive for eighteen years; the governor's report says ten. Forty years later Moreau de Saint-Méry adds that he had lost a hand in a sugar mill. Christina Mobley sees in him a Kongo ritual expert, a nganga.",
+     "fr": "La scène du bûcher est racontée dans une lettre du Cap imprimée la même année, où la foule crie que c'est un sorcier qui va se changer en maringouin. Elle le dit fugitif depuis dix-huit ans ; le rapport du gouverneur dit dix. Quarante ans plus tard, Moreau de Saint-Méry ajoute qu'il avait perdu une main dans un moulin à sucre. Christina Mobley voit en lui un spécialiste rituel kongo, un nganga.",
+     "ht": "Se yon lèt Okap yo enprime menm ane a ki rakonte sa ki pase nan dife a; ladan l foul la rele se yon sòsye ki pral tounen marengwen. Lèt la di li te mawon depi dizwit an; rapò gouvènè a di dis. Karant an apre, Moreau de Saint-Méry ajoute li te pèdi yon men nan yon moulen sik. Christina Mobley wè nan li yon espesyalis rityèl kongo, yon nganga."
+    }
+   ],
+   "hero": "makandal",
+   "disputed": [
+    2
+   ],
+   "src": [
+    "relation1758",
+    "moreau-makandal",
+    "garrigus-secret",
+    "mobley",
+    "eddins"
+   ],
+   "archive": [
+    "relation-makandal-1758"
+   ]
+  },
+  {
+   "art": "ch2-14-debate",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "1791, and after",
+    "fr": "1791, et après",
+    "ht": "1791, ak apre"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "Did the maroons make the revolution?",
+    "fr": "Les marrons ont-ils fait la révolution ?",
+    "ht": "Èske se mawon yo ki fè revolisyon an?"
+   },
+   "lines": [
+    {
+     "en": "Haitian historians, Jean Fouchard first among them, see one unbroken line from the maroons to the insurgents of 1791.",
+     "fr": "Les historiens haïtiens, Jean Fouchard en tête, voient une ligne continue des marrons aux insurgés de 1791.",
+     "ht": "Istoryen ayisyen yo, Jean Fouchard an premye, wè yon sèl liy ki pa kase soti nan mawon yo rive nan ensije 1791 yo."
+    },
+    {
+     "en": "Others answer that most of the rebels of 1791 had never left their plantations. David Geggus: a few leaders had been maroons, but the insurrection “was organized from within the system more than from outside it”.",
+     "fr": "D'autres répondent que la plupart des révoltés de 1791 n'avaient jamais quitté leur habitation. David Geggus : quelques chefs avaient été marrons, mais l'insurrection « a été organisée de l'intérieur du système plus que de l'extérieur ».",
+     "ht": "Gen lòt ki reponn pifò revòlte 1791 yo pa t janm kite bitasyon yo. David Geggus: kèk chèf te mawon, men ensireksyon an « te òganize anndan sistèm nan plis pase deyò l »."
+    },
+    {
+     "en": "Between the two, a third reading, that of Carolyn Fick and Crystal Eddins: the short flights, the visits by night, the rites and the Sunday market wove the ties between estates without which no rising was possible.",
+     "fr": "Entre les deux, une troisième lecture, celle de Carolyn Fick et de Crystal Eddins : les fuites brèves, les visites de nuit, les rites et le marché du dimanche ont tissé entre les habitations les liens sans lesquels aucun soulèvement n'était possible.",
+     "ht": "Nan mitan toude, yon twazyèm lekti, pa Carolyn Fick ak Crystal Eddins: ti sove kout yo, vizit lannuit yo, rit yo ak mache dimanch la te mare lyen ant bitasyon yo, e san lyen sa yo pa t ap gen okenn soulèvman."
+    },
+    {
+     "en": "Haiti has made the maroon its emblem of freedom. Since 1967–1968 the bronze Nèg Mawon by Albert Mangonès, a man blowing a conch with a broken chain at his ankle, has stood before the National Palace in Port-au-Prince.",
+     "fr": "Haïti a fait du marron son emblème de la liberté. Depuis 1967-1968, le Nèg Mawon de bronze d'Albert Mangonès, un homme soufflant dans un lambi, une chaîne brisée à la cheville, se dresse devant le Palais national à Port-au-Prince.",
+     "ht": "Ayiti fè mawon an tounen senbòl libète l. Depi 1967-1968, Nèg Mawon an bwonz Albert Mangonès fè a, yon nonm k ap soufle yon lanbi ak yon chenn kase nan pye l, kanpe devan Palè Nasyonal Pòtoprens."
+    }
+   ],
+   "more": [
+    {
+     "en": "The sociologist Jean Casimir calls the world the maroons and the freed people made the “counter-plantation”: family land, food crops, Vodou. And 23 August, the night the North rose in 1791, is UNESCO's day of remembrance of the slave trade and its abolition.",
+     "fr": "Le sociologue Jean Casimir appelle « contre-plantation » le monde bâti par les marrons et les affranchis : la terre familiale, les vivres, le vodou. Et le 23 août, nuit du soulèvement du Nord en 1791, est pour l'UNESCO la journée du souvenir de la traite négrière et de son abolition.",
+     "ht": "Sosyològ Jean Casimir rele « kont-plantasyon » monn mawon yo ak afranchi yo te bati a: tè fanmi, manje, Vodou. Epi 23 out, nuit Nò a leve an 1791, se jounen UNESCO chwazi pou sonje trèt esklav la ak abolisyon li."
+    }
+   ],
+   "disputed": [
+    0
+   ],
+   "src": [
+    "fouchard",
+    "geggus-review",
+    "eddins",
+    "unesco-23aug",
+    "monuments"
+   ]
+  },
+  {
+   "art": "ch2-15-free",
+   "motif": "flag",
+   "mood": "day",
+   "date": {
+    "en": "1763–1789",
+    "fr": "1763–1789",
+    "ht": "1763–1789"
+   },
+   "place": {
+    "en": "The South and the West",
+    "fr": "Le Sud et l'Ouest",
+    "ht": "Sid ak Lwès"
+   },
+   "title": {
+    "en": "Free, but not equal",
+    "fr": "Libres, mais pas égaux",
+    "ht": "Lib, men pa egal"
+   },
+   "lines": [
+    {
+     "en": "The census of 1789 counts 24,848 free people of colour beside 30,831 whites; the true number is higher. Most are artisans and small farmers; some own coffee and indigo estates, and slaves.",
+     "fr": "Le recensement de 1789 compte 24 848 libres de couleur à côté de 30 831 Blancs ; le nombre réel est plus élevé. La plupart sont artisans ou petits cultivateurs ; certains possèdent des caféières et des indigoteries, et des esclaves.",
+     "ht": "Resansman 1789 la konte 24 848 moun koulè lib bò kote 30 831 Blan; vrè kantite a pi wo. Pifò se atizan oswa ti kiltivatè; gen ladan yo ki gen bitasyon kafe ak digo, ak esklav."
+    },
+    {
+     "en": "After 1763 law after law shuts them out. 1764: no medicine or surgery. 1773: no white family's name, but one “drawn from the African idiom”. 1779: a regulation “on the luxury of people of colour” forbids them to dress like whites. The government calls it “this insurmountable barrier”.",
+     "fr": "Après 1763, loi après loi les écarte. 1764 : ni médecine ni chirurgie. 1773 : pas le nom d'une famille blanche, mais un surnom « tiré de l'idiome africain ». 1779 : un règlement « concernant le luxe des gens de couleur » leur interdit de s'habiller comme les Blancs. Le gouvernement appelle cela « cette barrière insurmontable ».",
+     "ht": "Apre 1763, lwa apre lwa mete yo sou kote. 1764: ni medsin ni chiriji. 1773: pa gen non fanmi blan, men yon non « ki soti nan lang afriken ». 1779: yon règleman « sou liks moun koulè » entèdi yo abiye tankou Blan. Gouvènman an rele sa « baryè sa a pèsonn pa ka janbe »."
+    },
+    {
+     "en": "That same year, 750 of them embark as Chasseurs-Volontaires to fight at Savannah for the independence of the United States. Tradition names future leaders of the Haitian Revolution among them; the documents are lacking.",
+     "fr": "La même année, 750 d'entre eux embarquent comme Chasseurs-Volontaires pour se battre à Savannah, pour l'indépendance des États-Unis. La tradition nomme parmi eux de futurs chefs de la révolution haïtienne ; les documents manquent.",
+     "ht": "Menm ane sa a, 750 ladan yo anbake kòm Chasseurs-Volontaires pou al goumen Savannah, pou endepandans Etazini. Tradisyon nonmen pami yo chèf ki pral mennen revolisyon ayisyen an; dokiman yo manke."
+    },
+    {
+     "en": "Julien Raimond, an indigo planter of the South who owns nearly a hundred slaves, goes to France in the 1780s to plead their cause. They also staff the maréchaussée that hunts the maroons. Freedom here has many ranks.",
+     "fr": "Julien Raimond, planteur d'indigo du Sud, propriétaire de près de cent esclaves, part en France dans les années 1780 plaider leur cause. Ce sont eux aussi qui fournissent la maréchaussée qui traque les marrons. La liberté, ici, a bien des rangs.",
+     "ht": "Julien Raimond, yon plantè digo nan Sid ki gen prèske san esklav, ale an Frans nan ane 1780 yo pou plede kòz yo. Se yo menm tou ki nan marechose k ap kouri dèyè mawon yo. Libète isit la gen anpil ran."
+    }
+   ],
+   "more": [
+    {
+     "en": "David Geggus estimates 32,000 free people of colour by 1791. Raimond claimed that they held a third of the land and a quarter of the slaves: historians treat the figure as a lobbyist's estimate. Why the colour line hardens after 1763 is debated: John Garrigus sees a deliberate policy after the Seven Years' War to bind the white colonists to France. At Savannah, desertion and sickness left 545 of the 750 in the ranks.",
+     "fr": "David Geggus estime les libres de couleur à 32 000 en 1791. Raimond affirmait qu'ils détenaient un tiers des terres et un quart des esclaves : les historiens y voient l'estimation d'un plaideur. Les raisons du durcissement après 1763 sont débattues : John Garrigus y voit une politique délibérée, après la guerre de Sept Ans, pour attacher les colons blancs à la France. À Savannah, les désertions et les maladies laissent 545 hommes sur 750 dans les rangs.",
+     "ht": "David Geggus estime moun koulè lib yo te 32 000 an 1791. Raimond te di yo te gen yon tyè tè yo ak yon ka esklav yo: istoryen yo wè sa kòm estimasyon yon moun k ap plede. Poukisa baryè koulè a vin pi di apre 1763, sa se yon deba: John Garrigus wè ladan l yon politik ki fèt esprè, apre Lagè Sètan an, pou mare kolon blan yo ak Lafrans. Savannah, dezèsyon ak maladi kite 545 gason sou 750 nan ran yo."
+    }
+   ],
+   "disputed": [
+    4
+   ],
+   "src": [
+    "popkin",
+    "garrigus-2008",
+    "loix",
+    "geggus-kongo",
+    "savannah"
+   ]
+  },
+  {
+   "art": "ch2-16-oge",
+   "motif": "cell",
+   "mood": "storm",
+   "date": {
+    "en": "October 1790 – February 1791",
+    "fr": "Octobre 1790 – février 1791",
+    "ht": "Oktòb 1790 – fevriye 1791"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Ogé and Chavannes",
+    "fr": "Ogé et Chavannes",
+    "ht": "Ogé ak Chavannes"
+   },
+   "lines": [
+    {
+     "en": "The French Revolution declares men equal and leaves the colonies to decide who is a man. Its instructions of 28 March 1790 give the vote to “all persons” of twenty-five who own property. The whites of Saint-Domingue read: all white persons.",
+     "fr": "La Révolution française proclame les hommes égaux et laisse les colonies décider qui est un homme. Ses instructions du 28 mars 1790 donnent le vote à « toutes les personnes » de vingt-cinq ans qui sont propriétaires. Les Blancs de Saint-Domingue lisent : toutes les personnes blanches.",
+     "ht": "Revolisyon fransè a deklare tout moun egal epi li kite koloni yo deside kiyès ki moun. Enstriksyon 28 mas 1790 yo bay « tout moun » ki gen vennsenk an e ki gen byen dwa vote. Blan Sendomeng yo li: tout moun blan."
+    },
+    {
+     "en": "In October 1790 Vincent Ogé, a merchant of colour back from Paris, takes up arms with Jean-Baptiste Chavannes: three hundred men at most. To the governor he writes: “No, no, Count, we shall not remain under the yoke, as we have been for two centuries: the rod of iron that struck us is broken.”",
+     "fr": "En octobre 1790, Vincent Ogé, négociant de couleur revenu de Paris, prend les armes avec Jean-Baptiste Chavannes : trois cents hommes au plus. Au gouverneur, il écrit : « Non, non, monsieur le comte, nous ne resterons point sous le joug, comme nous avons été depuis deux siècles : la verge de fer qui nous a frappés est rompue. »",
+     "ht": "An oktòb 1790, Vincent Ogé, yon machann koulè ki sot Pari, pran zam ak Jean-Baptiste Chavannes: twa san gason pou pi plis. Li ekri gouvènè a: « Non, non, mesye kont, nou p ap rete anba jouk la, jan nou te ye depi de syèk: baton fè ki te frape nou an kase. »"
+    },
+    {
+     "en": "He does not ask for the end of slavery. “I shall not raise the work gangs; such a means is unworthy of me… I did not include in my claims the fate of the Negroes who live in slavery.”",
+     "fr": "Il ne demande pas la fin de l'esclavage. « Je ne ferai pas soulever les ateliers ; ce moyen est indigne de moi… je n'ai point compris, dans mes réclamations, le sort des nègres qui vivent dans l'esclavage. »",
+     "ht": "Li pa mande pou esklavaj fini. « Mwen p ap fè atelye yo leve; mwayen sa a pa diy pou mwen… mwen pa t mete nan reklamasyon m yo sò nèg k ap viv nan esklavaj. »"
+    },
+    {
+     "en": "Beaten, they cross into Spanish territory and are handed back on 21 December. On 25 February 1791 Ogé and Chavannes are broken on the wheel on the parade ground of Le Cap. Two days later another man is broken alive and twenty-one are hanged; thirteen go to the galleys for life.",
+     "fr": "Vaincus, ils passent en territoire espagnol et sont livrés le 21 décembre. Le 25 février 1791, Ogé et Chavannes sont roués sur la place d'armes du Cap. Deux jours après, un autre est rompu vif et vingt et un sont pendus ; treize sont condamnés aux galères perpétuelles.",
+     "ht": "Lè yo bat yo, yo janbe sou tè panyòl, e Panyòl yo renmèt yo 21 desanm. 25 fevriye 1791, yo kraze Ogé ak Chavannes sou wou sou plas dam Okap. De jou apre, yo kraze yon lòt tou vivan e yo pann venteyen; trèz kondane nan galè pou tout lavi."
+    }
+   ],
+   "more": [
+    {
+     "en": "The day Ogé landed is given as 16, 17 or 23 October 1790, depending on the witness. In Paris the news of the executions turns opinion: on 15 May 1791 the National Assembly grants political rights to free men of colour born of free parents, a few hundred men. The colony's whites refuse to apply it.",
+     "fr": "Le jour du débarquement d'Ogé est donné comme le 16, le 17 ou le 23 octobre 1790, selon le témoin. À Paris, la nouvelle des exécutions retourne l'opinion : le 15 mai 1791, l'Assemblée nationale accorde les droits politiques aux libres de couleur nés de père et mère libres, soit quelques centaines d'hommes. Les Blancs de la colonie refusent de l'appliquer.",
+     "ht": "Jou Ogé debake a se 16, 17 oswa 23 oktòb 1790, selon temwen an. Nan Pari, nouvèl egzekisyon yo chanje opinyon an: 15 me 1791, Asanble nasyonal la bay dwa politik a moun koulè lib ki fèt ak papa ak manman lib, sa vle di kèk santèn gason. Blan koloni an refize aplike l."
+    }
+   ],
+   "src": [
+    "popkin",
+    "garrigus-oge",
+    "ardouin1",
+    "garran2"
+   ],
+   "archive": [
+    "oge-quenedey-1790"
+   ]
+  },
+  {
+   "art": "ch2-17-eve",
+   "motif": "fire",
+   "mood": "night",
+   "date": {
+    "en": "August 1791",
+    "fr": "Août 1791",
+    "ht": "Out 1791"
+   },
+   "place": {
+    "en": "The Northern Plain",
+    "fr": "La Plaine du Nord",
+    "ht": "Plèn di Nò"
+   },
+   "title": {
+    "en": "The eve",
+    "fr": "La veille",
+    "ht": "Lavèy"
+   },
+   "lines": [
+    {
+     "en": "Summer 1791. About half a million people are held in slavery by some 35,000 whites, beside 32,000 free people of colour.",
+     "fr": "Été 1791. Environ un demi-million de personnes sont tenues en esclavage par quelque 35 000 Blancs, à côté de 32 000 libres de couleur.",
+     "ht": "Ete 1791. Anviwon yon demi milyon moun anba esklavaj anba men kèk 35 000 Blan, bò kote 32 000 moun koulè lib."
+    },
+    {
+     "en": "The ships have never brought so many: some 84,300 Africans are landed between July 1789 and August 1791. More than half of the enslaved were born in Africa.",
+     "fr": "Jamais les navires n'en ont tant amené : quelque 84 300 Africains sont débarqués entre juillet 1789 et août 1791. Plus de la moitié des esclaves sont nés en Afrique.",
+     "ht": "Bato yo pa t janm mennen tout kantite sa a: yo debake kèk 84 300 Afriken ant jiyè 1789 ak out 1791. Plis pase mwatye esklav yo fèt ann Afrik."
+    },
+    {
+     "en": "In the North, 170,000 people work 288 sugar estates and 2,009 coffee estates for 16,000 whites. The garrison of Le Cap counts about a thousand soldiers.",
+     "fr": "Dans le Nord, 170 000 personnes travaillent sur 288 sucreries et 2 009 caféières pour 16 000 Blancs. La garnison du Cap compte environ mille soldats.",
+     "ht": "Nan Nò, 170 000 moun ap travay sou 288 sikreri ak 2 009 bitasyon kafe pou 16 000 Blan. Ganizon Okap la gen anviwon mil sòlda."
+    },
+    {
+     "en": "The whites quarrel with France, the free men of colour with the whites. In the cabins of the Northern Plain, people listen, and talk at night.",
+     "fr": "Les Blancs se querellent avec la France, les libres de couleur avec les Blancs. Dans les cases de la plaine du Nord, on écoute, et on parle la nuit.",
+     "ht": "Blan yo nan kont ak Lafrans, moun koulè lib yo nan kont ak Blan yo. Nan kay plèn dinò yo, moun ap koute, epi y ap pale lannuit."
+    }
+   ],
+   "more": [
+    {
+     "en": "The estimates for 1791 and the count of landings are David Geggus's (2024); the figures for the North are Moreau de Saint-Méry's. How large the African-born majority was, and how many were “Congos”, is debated between Geggus and John Thornton.",
+     "fr": "Les estimations pour 1791 et le compte des débarquements sont de David Geggus (2024) ; les chiffres du Nord sont ceux de Moreau de Saint-Méry. L'ampleur de la majorité née en Afrique, et la part des « Congos », font débat entre Geggus et John Thornton.",
+     "ht": "Estimasyon pou 1791 yo ak kont moun ki debake yo se pa David Geggus (2024); chif Nò yo se pa Moreau de Saint-Méry. Ki gwosè majorite ki fèt ann Afrik la te ye, ak ki pati ladan l ki te « Kongo », se yon deba ant Geggus ak John Thornton."
+    }
+   ],
+   "src": [
+    "voyages",
+    "popkin",
+    "geggus-kongo",
+    "moreau1"
+   ],
+   "disputed": [
+    3
+   ]
+  }
+ ],
+ "heroes": [
+  "makandal"
+ ],
+ "disputed": [
+  {
+   "claim": {
+    "en": "Did the maroons make the revolution of 1791?",
+    "fr": "Les marrons ont-ils fait la révolution de 1791 ?",
+    "ht": "Èske se mawon yo ki fè revolisyon 1791 la?"
+   },
+   "note": {
+    "en": "Jean Fouchard and the Haitian school see a continuous struggle from the first maroons to 1791. Gabriel Debien and David Geggus see mostly short, individual flights, and a rising organised from inside the plantations by drivers and coachmen. Carolyn Fick and Crystal Eddins hold that the short flights built the networks the rising needed.",
+    "fr": "Jean Fouchard et l'école haïtienne voient une lutte continue des premiers marrons à 1791. Gabriel Debien et David Geggus voient surtout des fuites brèves et individuelles, et un soulèvement organisé de l'intérieur des habitations par des commandeurs et des cochers. Carolyn Fick et Crystal Eddins soutiennent que les fuites brèves ont bâti les réseaux dont le soulèvement avait besoin.",
+    "ht": "Jean Fouchard ak lekòl ayisyen an wè yon batay ki pa janm sispann depi premye mawon yo rive 1791. Gabriel Debien ak David Geggus wè sitou ti sove kout, chak moun pou kont li, ak yon soulèvman kòmandè ak kochè òganize anndan bitasyon yo. Carolyn Fick ak Crystal Eddins di ti sove kout yo te bati rezo soulèvman an te bezwen."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many maroons, and was flight rising before 1791?",
+    "fr": "Combien de marrons, et les fuites augmentaient-elles avant 1791 ?",
+    "ht": "Konbyen mawon, e èske mawonaj t ap monte anvan 1791?"
+   },
+   "note": {
+    "en": "Fouchard counted 48,000 in the press of 1764–1793; the Sherbrooke database holds 10,772 notices; Eddins's data set names 12,857 people. Notices record only those a master advertised for. Eddins finds peaks in 1785 and 1789; Jason Daniels finds flight steady or declining.",
+    "fr": "Fouchard en comptait 48 000 dans la presse de 1764–1793 ; la base de Sherbrooke réunit 10 772 avis ; le jeu de données d'Eddins nomme 12 857 personnes. Les avis ne retiennent que ceux qu'un maître a fait rechercher. Eddins trouve des pics en 1785 et 1789 ; Jason Daniels, des fuites stables ou en baisse.",
+    "ht": "Fouchard te konte 48 000 nan laprès 1764–1793; baz Sherbrooke la gen 10 772 avi; done Eddins yo nonmen 12 857 moun. Avi yo kenbe sèlman moun yon mèt te fè chèche. Eddins jwenn pik an 1785 ak 1789; Jason Daniels jwenn mawonaj ki rete menm jan oswa k ap bese."
+   }
+  },
+  {
+   "claim": {
+    "en": "Was there a Makandal poison plot?",
+    "fr": "Y a-t-il eu un complot d'empoisonnement de Makandal ?",
+    "ht": "Èske te gen yon konplo pwazon Makandal?"
+   },
+   "note": {
+    "en": "The colony's officials believed in a vast conspiracy and burned dozens of people. John Garrigus argues the deaths came from disease, probably anthrax, and that Makandal was a healer wrongly convicted. Christina Mobley finds no evidence of a plot against the whites. His owner, the length of his flight (10 or 18 years) and his birthplace (Kongo, “Guinea”, Mesurade) all differ between sources.",
+    "fr": "Les autorités de la colonie ont cru à une vaste conspiration et brûlé des dizaines de personnes. John Garrigus soutient que les morts venaient de la maladie, sans doute le charbon, et que Makandal était un guérisseur condamné à tort. Christina Mobley ne trouve aucune preuve d'un complot contre les Blancs. Son maître, la durée de sa fuite (10 ou 18 ans) et son lieu de naissance (Kongo, « Guinée », Mesurade) varient selon les sources.",
+    "ht": "Otorite koloni an te kwè nan yon gwo konplo e yo boule plizyè dizèn moun. John Garrigus defann lanmò yo te soti nan maladi, petèt chabon, e Makandal te yon gerisè yo kondane san rezon. Christina Mobley pa jwenn okenn prèv yon konplo kont Blan yo. Mèt li, kantite tan li pase mawon (10 oswa 18 an) ak kote li fèt (Kongo, « Ginen », Mesurade) chanje selon sous yo."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many were born in Africa, and how many were “Congos”?",
+    "fr": "Combien étaient nés en Afrique, et combien de « Congos » ?",
+    "ht": "Konbyen ki te fèt ann Afrik, e konbyen « Kongo »?"
+   },
+   "note": {
+    "en": "Moreau de Saint-Méry wrote that two thirds of the enslaved came from Africa. Geggus's sample gives 53.5% African-born in 1789 and “Congos” about 24% of all; John Thornton, Christina Mobley and James Sweet argue for higher figures. The exchange was published in The Americas in 2024.",
+    "fr": "Moreau de Saint-Méry écrivait que les deux tiers des esclaves venaient d'Afrique. L'échantillon de Geggus donne 53,5 % de natifs d'Afrique en 1789 et des « Congos » formant environ 24 % de l'ensemble ; John Thornton, Christina Mobley et James Sweet défendent des chiffres plus élevés. L'échange a paru dans The Americas en 2024.",
+    "ht": "Moreau de Saint-Méry te ekri de tyè esklav yo te soti ann Afrik. Echantiyon Geggus la bay 53,5 % ki fèt ann Afrik an 1789 e « Kongo » yo anviwon 24 % nan tout; John Thornton, Christina Mobley ak James Sweet defann chif ki pi wo. Deba a parèt nan The Americas an 2024."
+   }
+  },
+  {
+   "claim": {
+    "en": "How rich were the free people of colour?",
+    "fr": "Quelle était la richesse des libres de couleur ?",
+    "ht": "Ki richès moun koulè lib yo te genyen?"
+   },
+   "note": {
+    "en": "Julien Raimond claimed a third of the land and a quarter of the slaves; other estimates give a fifth of the land. Stewart King shows that most were working people, with a small planter and military elite.",
+    "fr": "Julien Raimond revendiquait un tiers des terres et un quart des esclaves ; d'autres estimations donnent un cinquième des terres. Stewart King montre que la plupart étaient des travailleurs, avec une petite élite de planteurs et de militaires.",
+    "ht": "Julien Raimond te di yo te gen yon tyè tè yo ak yon ka esklav yo; lòt estimasyon bay yon senkyèm tè yo. Stewart King montre pifò te travayè, ak yon ti elit plantè ak militè."
+   }
+  },
+  {
+   "claim": {
+    "en": "What did the Treaty of Ryswick do?",
+    "fr": "Qu'a fait le traité de Ryswick ?",
+    "ht": "Kisa trete Ryswick la te fè?"
+   },
+   "note": {
+    "en": "“Ceded the western third” is the usual wording. The treaty does not name the island; historians speak of a tacit recognition of a colony that already existed. The border dates from 1777.",
+    "fr": "« Céda le tiers occidental » est la formule habituelle. Le traité ne nomme pas l'île ; les historiens parlent d'une reconnaissance tacite d'une colonie qui existait déjà. La frontière date de 1777.",
+    "ht": "« Sede tyè lwès la » se fòmil yo abitye di. Trete a pa nonmen zile a; istoryen yo pale de yon rekonesans san pawòl pou yon koloni ki te deja la. Fwontyè a date 1777."
+   }
+  },
+  {
+   "claim": {
+    "en": "How should the Code Noir be read?",
+    "fr": "Comment lire le Code noir ?",
+    "ht": "Kijan pou li Kòd Nwa a?"
+   },
+   "note": {
+    "en": "For Louis Sala-Molins it is the most monstrous legal text of modern times. Jean-François Niort reads it as royal law placed between master and slave, without calling that a benefit. Malick Ghachem shows that officials did sometimes prosecute masters, for the colony's safety; the Lejeune case of 1788 shows how that ended.",
+    "fr": "Pour Louis Sala-Molins, c'est le texte juridique le plus monstrueux des Temps modernes. Jean-François Niort y lit l'interposition de la loi royale entre le maître et l'esclave, sans y voir un bienfait. Malick Ghachem montre que les autorités ont parfois poursuivi des maîtres, pour la sûreté de la colonie ; l'affaire Lejeune de 1788 montre comment cela finissait.",
+    "ht": "Pou Louis Sala-Molins, se tèks lalwa ki pi terib nan tan modèn yo. Jean-François Niort li l kòm lwa wa a ki mete ant mèt ak esklav, san li pa wè sa kòm yon byenfè. Malick Ghachem montre otorite yo te konn pousuiv mèt pafwa, pou sekirite koloni an; zafè Lejeune 1788 la montre kijan sa te konn fini."
+   }
+  },
+  {
+   "claim": {
+    "en": "How many died after landing?",
+    "fr": "Combien mouraient après le débarquement ?",
+    "ht": "Konbyen ki te mouri apre yo debake?"
+   },
+   "note": {
+    "en": "Contemporaries wrote of a third dead in the first year. Modern estimates run from a quarter in eighteen months to a half in three to eight years. In 1784, 15% of those landed at Le Cap and Port-au-Prince died before they could be sold.",
+    "fr": "Les contemporains parlaient d'un tiers de morts la première année. Les estimations modernes vont d'un quart en dix-huit mois à la moitié en trois à huit ans. En 1784, 15 % des personnes débarquées au Cap et à Port-au-Prince sont mortes avant d'avoir pu être vendues.",
+    "ht": "Moun epòk la te ekri yon tyè mouri nan premye ane a. Estimasyon modèn yo soti nan yon ka nan dizwit mwa rive mwatye nan twa a uit an. An 1784, 15 % moun ki debake Okap ak Pòtoprens mouri anvan yo te ka vann yo."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "voyages",
+   "short": "SlaveVoyages",
+   "label": "The Trans-Atlantic Slave Trade Database. 2020. SlaveVoyages. https://www.slavevoyages.org (accessed December 10, 2026). Counts by Age of Freedom from the 2,336 voyages landing in Saint-Domingue; imputed figures under CC BY-NC 3.0 US",
+   "url": "https://www.slavevoyages.org"
+  },
+  {
+   "id": "geggus-trade",
+   "short": "Geggus, 2001",
+   "label": "David Geggus, “The French Slave Trade: An Overview”, William and Mary Quarterly 58:1 (2001), pp. 119–138",
+   "url": "https://www.jstor.org/stable/2674421"
+  },
+  {
+   "id": "geggus-kongo",
+   "short": "Geggus, 2024",
+   "label": "David Geggus, “Kongomania and the Haitian Revolution”, The Americas 81:2 (2024), pp. 219–247 (open access, CC BY 4.0)",
+   "url": "https://doi.org/10.1017/tam.2023.85"
+  },
+  {
+   "id": "popkin",
+   "short": "Popkin, 2012",
+   "label": "Jeremy D. Popkin, A Concise History of the Haitian Revolution (Wiley-Blackwell, 2012), ch. 1, pp. 10–34",
+   "url": "https://catalogimages.wiley.com/images/db/pdf/9781405198202.excerpt.pdf"
+  },
+  {
+   "id": "moreau1",
+   "short": "Moreau de Saint-Méry, 1797",
+   "label": "M. L. E. Moreau de Saint-Méry, Description topographique, physique, civile, politique et historique de la partie française de l'isle Saint-Domingue (Philadelphia, 1797), vol. 1 (John Carter Brown Library copy)",
+   "url": "https://archive.org/details/descriptiontopog00more"
+  },
+  {
+   "id": "moreau2",
+   "short": "Moreau de Saint-Méry, 1797, vol. 2",
+   "label": "Moreau de Saint-Méry, Description… de la partie française de l'isle Saint-Domingue (Philadelphia, 1797), vol. 2",
+   "url": "https://archive.org/details/descriptiontopog01more"
+  },
+  {
+   "id": "moreau-maniel",
+   "short": "Moreau, on the Maniel",
+   "label": "Moreau de Saint-Méry on the maroons of the Bahoruco, in Ivor Spencer's translation, A Civilization That Perished (1985), pp. 247–256 (Roy Rosenzweig Center for History and New Media)",
+   "url": "https://www.revolution.chnm.org/d/572"
+  },
+  {
+   "id": "moreau-makandal",
+   "short": "Moreau, on Makandal",
+   "label": "Moreau de Saint-Méry, Description, vol. 1, pp. 651–653, translated in the Early Caribbean Digital Archive, “Makandal in Saint-Domingue”",
+   "url": "https://ecda.northeastern.edu/makandal-in-saint-domingue/"
+  },
+  {
+   "id": "codenoir",
+   "short": "Code Noir, 1685",
+   "label": "Édit du roi touchant la police des isles de l'Amérique française, mars 1685 (“Code Noir”), text of the 1744 printing, on Wikisource",
+   "url": "https://fr.wikisource.org/wiki/Code_noir/1685"
+  },
+  {
+   "id": "eddins",
+   "short": "Eddins, 2022",
+   "label": "Crystal Nicole Eddins, Rituals, Runaways, and the Haitian Revolution: Collective Action in the African Diaspora (Cambridge University Press, 2022; open access)",
+   "url": "https://www.cambridge.org/core/books/rituals-runaways-and-the-haitian-revolution/2FCBF92A767FD8DE3615602F589C326E"
+  },
+  {
+   "id": "eddins-data",
+   "short": "Eddins, data set",
+   "label": "Crystal Eddins, “Marronnage in Colonial Haiti, 1766–1791”, Journal of Slavery and Data Preservation 4:3 (2023); data on Harvard Dataverse (CC BY-NC-SA 4.0)",
+   "url": "https://doi.org/10.7910/DVN/R7YSRB"
+  },
+  {
+   "id": "eddins-johnson",
+   "short": "Eddins & Johnson",
+   "label": "Crystal Eddins and Amy Johnson, “Repression, Revolt, and Racial Politics: Maroons in Early Eighteenth-Century Jamaica and Saint-Domingue”, Revue haïtienne d'histoire",
+   "url": "https://www.revuehh.org/index.php/rhh/article/download/34/29"
+  },
+  {
+   "id": "marronnage",
+   "short": "marronnage.info",
+   "label": "Jean-Pierre Le Glaunec and Léon Robichaud, Le marronnage dans le monde atlantique, 1760–1848 (Université de Sherbrooke, 2009–; CC BY-NC 2.5 Canada)",
+   "url": "http://www.marronnage.info/fr/index.html"
+  },
+  {
+   "id": "fouchard",
+   "short": "Fouchard, 1972",
+   "label": "Jean Fouchard, Les Marrons de la liberté (1972); in English, The Haitian Maroons: Liberty or Death (Blyden Press, 1981), pp. 106, 118–119",
+   "url": "https://archive.org/details/Fouchard-Maroons"
+  },
+  {
+   "id": "arrom",
+   "short": "Arrom, 1983",
+   "label": "José Juan Arrom, “Cimarrón: apuntes sobre sus primeras documentaciones y su probable origen”, Revista Española de Antropología Americana 13 (1983), pp. 47–57",
+   "url": "https://revistas.ucm.es/index.php/REAA/article/viewFile/REAA8383110047A/25067"
+  },
+  {
+   "id": "relation1758",
+   "short": "Relation, 1758",
+   "label": "Relation d'une conspiration tramée par les Nègres dans l'Isle de S. Domingue (1758), letter from Cap-Français of 24 June 1758 (John Carter Brown Library)",
+   "url": "https://archive.org/details/relationdunecons00pari"
+  },
+  {
+   "id": "garrigus-secret",
+   "short": "Garrigus, 2023",
+   "label": "John D. Garrigus, A Secret among the Blacks: Slave Resistance before the Haitian Revolution (Harvard University Press, 2023); and “‘Like an epidemic one could only stop with the most violent remedies’”, William and Mary Quarterly 78:4 (2021), pp. 617–652",
+   "url": "https://muse.jhu.edu/article/835803"
+  },
+  {
+   "id": "mobley",
+   "short": "Mobley, 2015",
+   "label": "Christina Frances Mobley, “The Kongolese Atlantic: Central African Slavery & Culture from Mayombe to Haiti” (PhD dissertation, Duke University, 2015), ch. 5–6",
+   "url": "https://hdl.handle.net/10161/9951"
+  },
+  {
+   "id": "geggus-review",
+   "short": "Geggus, 2002",
+   "label": "David Geggus, “Marronage, Vodou, and the Slave Revolt of 1791”, in Haitian Revolutionary Studies (Indiana University Press, 2002), pp. 69–80, as quoted in Laurent Dubois's review, H-France Review 3 (2003), no. 7",
+   "url": "https://www.h-france.net/vol3reviews/vol3no7dubois.pdf"
+  },
+  {
+   "id": "unesco-23aug",
+   "short": "UNESCO",
+   "label": "UNESCO, International Day for the Remembrance of the Slave Trade and its Abolition, 23 August",
+   "url": "https://www.unesco.org/en/days/slave-trade-remembrance"
+  },
+  {
+   "id": "monuments",
+   "short": "Slavery Monuments",
+   "label": "Renée Ater, Contemporary Monuments to the Slave Past: “Le Marron Inconnu” (Albert Mangonès, Port-au-Prince)",
+   "url": "https://slaverymonuments.org/items/show/1141"
+  },
+  {
+   "id": "garrigus-2008",
+   "short": "Garrigus, 2008",
+   "label": "John D. Garrigus, “‘Buccaneers Became Ballet Masters’: The Emergence of New Racial Identities in Saint-Domingue, 1763–1777” (conference paper, The Historical Society, 2008)",
+   "url": "https://www.bu.edu/historic/conference08/Garrigus.pdf"
+  },
+  {
+   "id": "garrigus-oge",
+   "short": "Garrigus, 2011",
+   "label": "John D. Garrigus, “Vincent Ogé jeune (1757–91): Social Class and Free Colored Mobilization on the Eve of the Haitian Revolution”, The Americas 68:1 (2011), pp. 33–62",
+   "url": "https://www.cambridge.org/core/journals/americas/article/vincent-oge-jeune-175791-social-class-and-free-colored-mobilization-on-the-eve-of-the-haitian-revolution/1F6F8D0E1BFC7712251D727936808694"
+  },
+  {
+   "id": "michon-ms",
+   "short": "Michon, 2023",
+   "label": "Bernard Michon, “The Marie-Séraphique, a slave-trading ship from Nantes in the 18th century”, Project Manifest (2023), after Bertrand Guillet, La Marie-Séraphique, navire négrier (2009)",
+   "url": "https://www.projectmanifest.eu/the-marie-seraphique-a-slave-trading-ship-from-nantes-in-the-18th-century-en-fr/"
+  },
+  {
+   "id": "haudrere",
+   "short": "Haudrère, 2004",
+   "label": "Philippe Haudrère, on revolts aboard French slave ships, in M. Augeron and M. Tranchant (eds.), La violence et la mer dans l'espace atlantique (Presses universitaires de Rennes, 2004), pp. 191–200",
+   "url": "https://books.openedition.org/pur/19550"
+  },
+  {
+   "id": "delobette",
+   "short": "Delobette, 2008",
+   "label": "Édouard Delobette, “La traite négrière dans la croissance atlantique havraise du XVIIIe siècle” (2008), pp. 38–39, after Jean Mettas, Répertoire des expéditions négrières françaises au XVIIIe siècle (1978–1984)",
+   "url": "https://www.leboucan.fr/images/Revuephilanthrope/2008/Pages31-55.pdf"
+  },
+  {
+   "id": "kowalski",
+   "short": "Kowalski, 2008",
+   "label": "Bérénice Kowalski, “Acquérir le bois d'ébène : les comptoirs de traite sur la Côte des Esclaves” (2008), pp. 99–119",
+   "url": "https://leboucan.fr/images/Revuephilanthrope/2008/Pages%2099-119.pdf"
+  },
+  {
+   "id": "memorial-nantes",
+   "short": "Mémorial de Nantes",
+   "label": "Mémorial de l'abolition de l'esclavage, Nantes: “Nantes, la traite atlantique et l'esclavage”",
+   "url": "https://memorial.nantes.fr/nantes-la-traite-atlantique-et-l-esclavage/"
+  },
+  {
+   "id": "laval-ryswick",
+   "short": "Treaty of Ryswick",
+   "label": "Traité de Ryswick (1697), extracts, Université Laval (CEFAN)",
+   "url": "https://axl.cefan.ulaval.ca/francophonie/Ryswick-1697.htm"
+  },
+  {
+   "id": "edwards",
+   "short": "Edwards, 1797",
+   "label": "Bryan Edwards, An Historical Survey of the French Colony in the Island of St. Domingo (London, 1797), ch. IX, pp. 130–137",
+   "url": "https://archive.org/details/historicalsurvey00edwa"
+  },
+  {
+   "id": "marbois",
+   "short": "Barbé-Marbois, 1788",
+   "label": "“État général de la population noire, des manufactures, bestiaux, cultures et des denrées exportées en France” for 1788, table XIX drawn from the finance account of the intendant Barbé de Marbois, deposited 14 July 1789 (Bibliothèque municipale de Bordeaux, via Manioc)",
+   "url": "https://beta-omk.manioc.org/files/original/22020/BBX19011.pdf"
+  },
+  {
+   "id": "bounty-1786",
+   "short": "Arrêt, 10 Sept 1786",
+   "label": "Arrêt du Conseil d'État du roi of 10 September 1786 on the bounties of the slave trade, translated in A Colony in Crisis (University of Maryland)",
+   "url": "https://colonyincrisis.lib.umd.edu/1786/09/10/judgment-from-the-state-council-of-the-king-september-10-1786/"
+  },
+  {
+   "id": "ghachem",
+   "short": "Ghachem, 2011",
+   "label": "Malick W. Ghachem, “Prosecuting Torture: The Strategic Ethics of Slavery in Pre-Revolutionary Saint-Domingue (Haiti)”, Law and History Review 29:4 (2011), pp. 985–1029",
+   "url": "https://www.cambridge.org/core/journals/law-and-history-review/article/prosecuting-torture-the-strategic-ethics-of-slavery-in-prerevolutionary-saintdomingue-haiti/B0F37D9ACE3757BFB3B5E5D4C41FEECC"
+  },
+  {
+   "id": "loix",
+   "short": "Loix et constitutions",
+   "label": "M. L. E. Moreau de Saint-Méry, Loix et constitutions des colonies françoises de l'Amérique sous le Vent, vol. 4, p. 724 (medicine, 1764); vol. 5, pp. 448–450 (names, 1773) and 855–856 (dress, 1779); vol. 6, pp. 655–667 (ordinance of 3 December 1784) and 918 ff. (ordinance of 23 December 1785)",
+   "url": "https://archive.org/details/loixetconstituti06fran"
+  },
+  {
+   "id": "ardouin1",
+   "short": "Ardouin, 1853, I",
+   "label": "Beaubrun Ardouin, Études sur l'histoire d'Haïti (Paris, 1853), vol. 1, pp. 128–129, 136–140, 148, 156–159 (the instructions of 28 March 1790; Ogé's letters, extradition and execution)",
+   "url": "https://archive.org/details/tudessurlhisto01ardo"
+  },
+  {
+   "id": "garran2",
+   "short": "Garran-Coulon, 1797, II",
+   "label": "Jean-Philippe Garran-Coulon, Rapport sur les troubles de Saint-Domingue (Paris, an VI [1797–1798]), vol. II, pp. 48–54 (Ogé's rising and the sentences)",
+   "url": "https://archive.org/details/rapportsurlestro01fran"
+  },
+  {
+   "id": "savannah",
+   "short": "Burrows, 2021",
+   "label": "Robert Burrows, “Black Haitian Soldiers at the Siege of Savannah”, Journal of the American Revolution (2021), after Alexander Lawrence, Storm over Savannah, and John Garrigus, Before Haiti, pp. 208–210",
+   "url": "https://allthingsliberty.com/2021/02/black-haitian-soldiers-at-the-siege-of-savannah/"
+  }
+ ]
+}

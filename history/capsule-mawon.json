@@ -1,0 +1,1513 @@
+{
+ "id": "mawon",
+ "years": "1766–1791",
+ "from": 1766,
+ "to": 1791,
+ "chapter": "2",
+ "icon": "quill",
+ "title": {
+  "en": "Mawon: the people in the newspaper",
+  "fr": "Mawon : les gens du journal",
+  "ht": "Mawon: moun ki nan jounal la"
+ },
+ "teaser": {
+  "en": "For twenty-six years the colony's newspaper printed the names of those who left. Read today, the masters' notices are a register of 12,861 people who refused.",
+  "fr": "Pendant vingt-six ans, le journal de la colonie imprime les noms de ceux qui sont partis. Lus aujourd'hui, les avis des maîtres sont un registre de 12 861 personnes qui ont refusé.",
+  "ht": "Pandan vennsizan, jounal koloni an enprime non moun ki pati yo. Lè nou li yo jodi a, avi mèt yo se yon rejis 12 861 moun ki te refize."
+ },
+ "heroes": [],
+ "slides": [
+  {
+   "art": "mawon-01-press",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "1 January 1766",
+    "fr": "1er janvier 1766",
+    "ht": "1ye janvye 1766"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "A newspaper that hunts",
+    "fr": "Un journal qui traque",
+    "ht": "Yon jounal k ap chase moun"
+   },
+   "lines": [
+    {
+     "en": "On 1 January 1766 the colony's weekly paper takes the name Affiches américaines. Between the ships in port, the price of sugar and the houses for sale, it prints this: “A new Negro, of the Congo nation, branded Ch, has been a maroon for three weeks.” He is given no name.",
+     "fr": "Le 1er janvier 1766, l'hebdomadaire de la colonie prend le nom d'Affiches américaines. Entre les navires en rade, le prix du sucre et les maisons à vendre, il imprime ceci : « Un Negre nouveau, nation Congo, étampé Ch, est maron depuis trois semaines. » On ne lui donne pas de nom.",
+     "ht": "1ye janvye 1766, jounal koloni an, ki parèt chak semèn, pran non Affiches américaines. Nan mitan bato ki nan rad la, pri sik la ak kay ki pou vann, li enprime sa a: « Yon Nèg nouvo, nasyon Kongo, ki gen etanp Ch, mawon depi twa semèn. » Yo pa ba l non."
+    },
+    {
+     "en": "His owner, a M. Chabanon, “asks those who recognise him to have him arrested, and to send him word”. Every reader of the paper is asked to turn catcher.",
+     "fr": "Son propriétaire, un M. Chabanon, « prie ceux qui le reconnoîtront, de le faire arrêter, & de lui en donner avis ». Chaque lecteur du journal est prié de se faire chasseur.",
+     "ht": "Mèt li, yon msye Chabanon, « mande moun ki rekonèt li fè arete l, epi ba l nouvèl ». Jounal la mande chak moun k ap li l tounen chasè."
+    },
+    {
+     "en": "The notices run for twenty-six years, printed at Le Cap, at Port-au-Prince and later at Saint-Marc. The sociologist Crystal Eddins has counted the people in them one by one: 12,861 in the list given here, in some 9,200 notices.",
+     "fr": "Les avis paraissent pendant vingt-six ans, imprimés au Cap, à Port-au-Prince, plus tard à Saint-Marc. La sociologue Crystal Eddins a compté une à une les personnes qui y figurent : 12 861 dans la liste donnée ici, dans quelque 9 200 avis.",
+     "ht": "Avi yo parèt pandan vennsizan; yo enprime yo Okap, Pòtoprens, epi pita Sen Mak. Sosyològ Crystal Eddins konte moun ki ladan yo youn pa youn: 12 861 nan lis nou bay isit la, nan anviwon 9 200 avi."
+    },
+    {
+     "en": "They were written to take people back. They are now the nearest thing we have to a register of those who refused.",
+     "fr": "Ils ont été écrits pour reprendre des gens. Ils sont aujourd'hui ce que nous avons de plus proche d'un registre de ceux qui ont refusé.",
+     "ht": "Yo te ekri yo pou reprann moun. Jodi a, se sa nou genyen ki pi pre yon rejis moun ki te refize yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "The texts were transcribed by the Université de Sherbrooke project Le marronnage dans le monde atlantique, which shows the printed page beside each one. Eddins's data set adds, for every person, a sex, an origin, a parish, and whether they left alone. She counts 12,857 people; her file holds 12,870 rows, nine of them without a usable date. The button below opens the whole list.",
+     "fr": "Les textes ont été transcrits par le projet de l'Université de Sherbrooke Le marronnage dans le monde atlantique, qui montre la page imprimée à côté de chacun. Le jeu de données d'Eddins ajoute, pour chaque personne, un sexe, une origine, une paroisse, et si elle est partie seule. Elle compte 12 857 personnes ; son fichier contient 12 870 lignes, dont neuf sans date utilisable. Le bouton ci-dessous ouvre toute la liste.",
+     "ht": "Se pwojè Inivèsite Sherbrooke la, Le marronnage dans le monde atlantique, ki transkri tèks yo; li montre paj enprime a bò kote chak avi. Done Eddins yo ajoute, pou chak moun, si se gason oswa fanm, yon orijin, yon pawas, e si li te pati pou kont li. Li konte 12 857 moun; fichye li a gen 12 870 liy, nèf ladan yo pa gen yon dat nou ka sèvi. Bouton ki anba a ouvri tout lis la."
+    }
+   ],
+   "src": [
+    "marronnage",
+    "eddins-data",
+    "eddins"
+   ],
+   "notices": true,
+   "archive": [
+    "affiches-americaines-1791"
+   ]
+  },
+  {
+   "art": "mawon-02-names",
+   "motif": "ledger",
+   "mood": "dusk",
+   "date": {
+    "en": "1766–1791",
+    "fr": "1766–1791",
+    "ht": "1766–1791"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "A name, a “nation”, a brand",
+    "fr": "Un nom, une « nation », une étampe",
+    "ht": "Yon non, yon « nasyon », yon etanp"
+   },
+   "lines": [
+    {
+     "en": "A notice gives what a master knows: a name he has chosen, an age, a height, a “nation”, a brand, the marks on a body. In the list 122 people are called César, 121 Cupidon, 105 Télémaque. 2,833 people, more than one in five, are given no name at all.",
+     "fr": "Un avis donne ce qu'un maître sait : un nom qu'il a choisi, un âge, une taille, une « nation », une étampe, les marques d'un corps. Dans la liste, 122 personnes s'appellent César, 121 Cupidon, 105 Télémaque. 2 833 personnes, plus d'une sur cinq, n'ont aucun nom.",
+     "ht": "Yon avi bay sa yon mèt konnen: yon non li menm li chwazi, yon laj, yon wotè, yon « nasyon », yon etanp, mak ki sou yon kò. Nan lis la, 122 moun rele César, 121 Cupidon, 105 Télémaque. 2 833 moun, plis pase youn sou senk, pa gen non ditou."
+    },
+    {
+     "en": "The brand is the master's name or initials burned into the chest. Nearly nine notices in ten speak of one, if only to say “sans étampe”, unbranded.",
+     "fr": "L'étampe, c'est le nom ou les initiales du maître marqués au fer sur la poitrine. Près de neuf avis sur dix en parlent, ne serait-ce que pour dire « sans étampe ».",
+     "ht": "Etanp lan, se non mèt la oswa premye lèt non l yo boule ak fè cho sou lestomak moun nan. Prèske nèf avi sou dis pale de sa, menm si se pou di « sans étampe », san etanp."
+    },
+    {
+     "en": "11 November 1786: “César, Mondongue… having the marks of his country down his back, the teeth of his upper jaw filed, about six months in the country, not able to speak French.”",
+     "fr": "11 novembre 1786 : « César, Mondongue… ayant des marques de son pays le long du dos, les dents de la mâchoire supérieure limées, depuis environ six mois dans le pays, ne sachant pas parler français. »",
+     "ht": "11 novanm 1786: « César, Mondong… ki gen mak peyi l sou tout do l, dan machwè anwo l yo lime, anviwon sis mwa depi li nan peyi a, li pa konn pale fransè. »"
+    },
+    {
+     "en": "Read against its purpose, the notice says what the master could not erase. Under the name César there is a man from somewhere, who carries the marks of his own people. More than 600 notices speak of “the marks of their country”.",
+     "fr": "Lu à rebours, l'avis dit ce que le maître n'a pas pu effacer. Sous le nom de César, il y a un homme qui vient de quelque part, et qui porte les marques des siens. Plus de 600 avis parlent des « marques de leur pays ».",
+     "ht": "Lè ou li l nan sans kontrè, avi a di sa mèt la pa t ka efase. Anba non César a, gen yon nonm ki soti yon kote, e ki pote mak pèp pa l. Plis pase 600 avi pale de « mak peyi yo »."
+    }
+   ],
+   "more": [
+    {
+     "en": "The “nations” are the colonists' labels, and often name a coast or a port of embarkation, not a people. “Congo” covers the many peoples shipped from the Loango coast and the mouth of the Congo river; “Arada” comes from Allada, on the Bight of Benin; “Nago” was said of Yoruba speakers. “New” (nouveau) means newly landed.",
+     "fr": "Les « nations » sont les étiquettes des colons, et désignent souvent une côte ou un port d'embarquement plutôt qu'un peuple. « Congo » recouvre les nombreux peuples embarqués sur la côte de Loango et à l'embouchure du fleuve Congo ; « Arada » vient d'Allada, dans le golfe du Bénin ; « Nago » se disait de ceux qui parlaient yoruba. « Nouveau » veut dire fraîchement débarqué.",
+     "ht": "« Nasyon » yo se etikèt kolon yo; souvan yo nonmen yon kòt oswa yon pò kote yo te anbake moun yo, pa yon pèp. « Kongo » kouvri anpil pèp yo te anbake sou kòt Lwango ak nan bouch flèv Kongo a; « Arada » soti nan Allada, nan gòlf Benen; yo te di « Nago » pou moun ki pale yoruba. « Nouvo » vle di moun ki fèk debake."
+    }
+   ],
+   "src": [
+    "eddins-data",
+    "marronnage",
+    "geggus-kongo"
+   ],
+   "disputed": [
+    3
+   ]
+  },
+  {
+   "art": "mawon-03-together",
+   "motif": "march",
+   "mood": "night",
+   "date": {
+    "en": "1767–1789",
+    "fr": "1767–1789",
+    "ht": "1767–1789"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "Leaving together",
+    "fr": "Partir ensemble",
+    "ht": "Pati ansanm"
+   },
+   "lines": [
+    {
+     "en": "Four in ten of the people in the notices did not leave alone.",
+     "fr": "Quatre personnes sur dix, dans les avis, ne sont pas parties seules.",
+     "ht": "Kat moun sou dis, nan avi yo, pa t pati pou kont yo."
+    },
+    {
+     "en": "4 February 1767: “A Creole Negress named Rose, aged about 30, has been a maroon for more than two months, with her child at the breast, ten months old, named Germain.”",
+     "fr": "4 février 1767 : « Une Négresse Créole, nommé Rose, âgé d'environ 30 ans, est marone depuis plus de deux mois, avec son enfant à la mamelle âgé de 10 mois, nommé Germain. »",
+     "ht": "4 fevriye 1767: « Yon Nègès kreyòl ki rele Rose, ki gen anviwon 30 an, mawon depi plis pase de mwa, ak pitit li k ap tete, ki gen 10 mwa, ki rele Germain. »"
+    },
+    {
+     "en": "10 February 1768, Les Cayes: two women, one of them with a child of two months, left in the night of the 15th to the 16th, “and in the same night a boat was taken which it is presumed served them”.",
+     "fr": "10 février 1768, aux Cayes : deux femmes, dont l'une a un enfant de deux mois, sont parties dans la nuit du 15 au 16, « & dans la même nuit il a été enlevé un canot qu'on présume leur avoir servi ».",
+     "ht": "10 fevriye 1768, Okay: de fanm, youn ladan yo ak yon pitit ki gen de mwa, pati nan nuit 15 pou 16, « e menm nuit sa a yo pran yon kannòt, yo sipoze se li ki sèvi yo »."
+    },
+    {
+     "en": "17 October 1789: “Nine Negroes and four Negresses, of the Congo nation”, all branded MONTÉNÉGRO, left together in the night of the 10th to the 11th. Thirteen people of one nation, in one night; the notice prints none of their names.",
+     "fr": "17 octobre 1789 : « Neuf Nègres & quatre Négresses, de nation Congo », tous étampés MONTÉNÉGRO, sont partis ensemble dans la nuit du 10 au 11. Treize personnes d'une même nation, en une nuit ; l'avis n'imprime aucun de leurs noms.",
+     "ht": "17 oktòb 1789: « Nèf Nèg ak kat Nègès, nasyon Kongo », yo tout ak etanp MONTÉNÉGRO, pati ansanm nan nuit 10 pou 11. Trèz moun yon sèl nasyon, nan yon sèl nuit; avi a pa enprime non youn ladan yo."
+    }
+   ],
+   "more": [
+    {
+     "en": "In the list, 5,069 people left with others and 7,767 alone. Men left in company more often than women: 41% of the men, 31% of the women. Of 729 children, a third are named with adults. The largest group is seventeen people of Mme de Baupoil's work gang, “most of them Creoles”, gone on 11 May 1769; word of them was to be sent to Gonaïves. The owner of the thirteen of 1789 was the commandant of San Rafael, on the Spanish side of the border.",
+     "fr": "Dans la liste, 5 069 personnes sont parties à plusieurs et 7 767 seules. Les hommes partent plus souvent accompagnés que les femmes : 41 % des hommes, 31 % des femmes. Sur 729 enfants, un tiers sont nommés avec des adultes. Le plus grand groupe compte dix-sept personnes de l'atelier de Mme de Baupoil, « la plûpart créoles », parties le 11 mai 1769 ; on devait en donner avis aux Gonaïves. Le propriétaire des treize de 1789 était le commandant de Saint-Raphaël, du côté espagnol de la frontière.",
+     "ht": "Nan lis la, 5 069 moun pati ak lòt moun e 7 767 pou kont yo. Gason pati ak lòt moun pi souvan pase fanm: 41 % gason yo, 31 % fanm yo. Sou 729 timoun, yon tyè nonmen ansanm ak granmoun. Pi gwo gwoup la gen disèt moun nan atelye madan de Baupoil, « pifò se kreyòl », ki pati 11 me 1769; se Gonayiv pou yo te voye nouvèl yo. Mèt trèz moun 1789 yo se te kòmandan Sen Rafayèl, sou bò panyòl fwontyè a."
+    }
+   ],
+   "src": [
+    "eddins-data",
+    "marronnage"
+   ]
+  },
+  {
+   "art": "mawon-04-free",
+   "motif": "dawn",
+   "mood": "day",
+   "date": {
+    "en": "1766–1791",
+    "fr": "1766–1791",
+    "ht": "1766–1791"
+   },
+   "place": {
+    "en": "Cap-Français",
+    "fr": "Cap-Français",
+    "ht": "Okap"
+   },
+   "title": {
+    "en": "Passing for free",
+    "fr": "Se dire libre",
+    "ht": "Fè tankou moun lib"
+   },
+   "lines": [
+    {
+     "en": "29 January 1766: “A Creole Negro named Sosie, belonging to the Marquis de Chastenoye, a good violinist, knowing music, reading and writing, has been a maroon for nearly three months.”",
+     "fr": "29 janvier 1766 : « Un Negre Créole, nommé Sosie, appartenant à M. le Marquis de Chastenoye, bon violon, sçachant la musique, lire & écrire, est maron depuis près de trois mois. »",
+     "ht": "29 janvye 1766: « Yon Nèg kreyòl ki rele Sosie, ki pou msye mawki de Chastenoye, bon vyolonis, ki konn mizik, ki konn li ak ekri, mawon depi prèske twa mwa. »"
+    },
+    {
+     "en": "A week earlier Apollon, Congo, aged 22 or 23, who plays the horn and the trumpet, left Le Cap “the bearer of a letter which he says is from his master”.",
+     "fr": "Une semaine plus tôt, Apollon, Congo, 22 ou 23 ans, « donnant du cor & sonnant de la trompette », a quitté le Cap « porteur d'une lettre qu'il dit être de son maître ».",
+     "ht": "Yon semèn anvan, Apollon, Kongo, 22 oswa 23 an, ki jwe kòn ak twonpèt, kite Okap « ak yon lèt nan men l, li di se mèt li ki ba li l »."
+    },
+    {
+     "en": "Nearly three hundred notices describe someone as “se disant libre”: saying they are free. A town helps. Le Cap has 15,000 inhabitants, 10,000 of them enslaved and 1,400 free people of colour: one can hire out a trade there, sell at the market, show a paper, and not be asked more.",
+     "fr": "Près de trois cents avis décrivent quelqu'un comme « se disant libre ». Une ville aide. Le Cap a 15 000 habitants, dont 10 000 esclaves et 1 400 libres de couleur : on peut y louer son métier, vendre au marché, montrer un papier, et ne pas être questionné davantage.",
+     "ht": "Prèske twa san avi dekri yon moun kòm « se disant libre »: l ap di li lib. Yon vil ede. Okap gen 15 000 moun, 10 000 ladan yo se esklav e 1 400 se moun koulè lib: yon moun ka lwe metye l la, vann nan mache, montre yon papye, san yo pa mande l plis."
+    },
+    {
+     "en": "27 July 1791: “Alerte, Congo… aged 50 to 60… acting the free Negro, speaking good French, having long been a pedlar”, and well known, the notice adds, at Jacmel and Baynet.",
+     "fr": "27 juillet 1791 : « Alerte, Congo… age de 50 a 60 ans… faisant le negre libre, parlant bon Francais, ayant fait long-temps la pacotille », et bien connu, ajoute l'avis, à Jacmel et à Baynet.",
+     "ht": "27 jiyè 1791: « Alerte, Kongo… 50 a 60 an… k ap fè tankou nèg lib, ki pale bon fransè, ki fè lontan ap fè ti komès », e yo konnen l byen, avi a ajoute, Jakmèl ak Benè."
+    }
+   ],
+   "more": [
+    {
+     "en": "The notices of 1791 are quoted as the transcription gives them, without accents. Those who could pass for free were more often born in the colony, spoke French or Creole, and had a trade: carpenters, masons, wigmakers, cooks, sailors, musicians. The same skills that made a person valuable to a master made that person hard to find.",
+     "fr": "Les avis de 1791 sont cités tels que la transcription les donne, sans accents. Ceux qui pouvaient se dire libres étaient plus souvent nés dans la colonie, parlaient français ou créole, et avaient un métier : charpentiers, maçons, perruquiers, cuisiniers, matelots, musiciens. Le savoir-faire qui faisait le prix d'une personne pour un maître la rendait aussi difficile à retrouver.",
+     "ht": "Nou site avi 1791 yo jan transkripsyon an bay yo, san aksan. Moun ki te ka fè tankou yo lib, pi souvan se moun ki fèt nan koloni an, ki pale fransè oswa kreyòl, e ki gen yon metye: chapant, mason, pèrikye, kizinye, matlo, mizisyen. Menm konesans ki te fè yon moun gen valè pou yon mèt te fè l difisil pou jwenn tou."
+    }
+   ],
+   "src": [
+    "eddins-data",
+    "marronnage",
+    "moreau1"
+   ]
+  },
+  {
+   "art": "mawon-05-years",
+   "motif": "dawn",
+   "mood": "dawn",
+   "date": {
+    "en": "1768–1788",
+    "fr": "1768–1788",
+    "ht": "1768–1788"
+   },
+   "place": {
+    "en": "The hills and the border",
+    "fr": "Les mornes et la frontière",
+    "ht": "Mòn yo ak fwontyè a"
+   },
+   "title": {
+    "en": "Gone for years",
+    "fr": "Partis depuis des années",
+    "ht": "Pati depi plizyè ane"
+   },
+   "lines": [
+    {
+     "en": "When a notice says how long, it is usually short: half of these people had been gone three weeks or less. The colonists called it petit marronnage: a few days away, a visit, a refusal.",
+     "fr": "Quand un avis dit depuis quand, c'est le plus souvent court : la moitié de ces personnes étaient parties depuis trois semaines ou moins. Les colons appelaient cela le petit marronnage : quelques jours d'absence, une visite, un refus.",
+     "ht": "Lè yon avi di depi kilè, pi souvan se pa lontan: mwatye moun sa yo te pati depi twa semèn oswa mwens. Kolon yo te rele sa ti mawonaj: kèk jou deyò, yon vizit, yon refi."
+    },
+    {
+     "en": "But 263 people had been gone a year or more when the master paid for the notice, and 100 of them two years or more.",
+     "fr": "Mais 263 personnes étaient parties depuis un an ou plus quand le maître a payé l'avis, dont 100 depuis deux ans ou plus.",
+     "ht": "Men 263 moun te pati depi yon ane oswa plis lè mèt la peye avi a, e 100 ladan yo depi dezan oswa plis."
+    },
+    {
+     "en": "1 June 1768: Marion, a Creole woman of about forty, “saying she is free, has been a maroon for about eleven years”. 12 May 1784: “Léveillé Buisson, Congo, and a carpenter by trade… has been a maroon since 12 July 1774.” Ten years on, the master still knows the day.",
+     "fr": "1er juin 1768 : Marion, créole, environ quarante ans, « se disant libre, est marone depuis environ onze ans ». 12 mai 1784 : « Léveillé Buisson, Congo, & charpentier de son métier… est maron depuis le 12 juillet 1774. » Dix ans après, le maître sait encore le jour.",
+     "ht": "1ye jen 1768: Marion, yon fanm kreyòl ki gen anviwon karant an, « k ap di li lib, mawon depi anviwon onz an ». 12 me 1784: « Léveillé Buisson, Kongo, ki chapant kòm metye… mawon depi 12 jiyè 1774. » Dizan apre, mèt la toujou konnen jou a."
+    },
+    {
+     "en": "6 November 1788: Franchette, Mondongue, three years gone, lives below Maribaroux on the border river and “trades with the Spaniards”; with her is Catherine, “saying she is free, selling fish”. Their owner asks that they be arrested “even if they carry a pass”.",
+     "fr": "6 novembre 1788 : Franchette, Mondongue, partie depuis trois ans, vit en bas de Maribaroux, sur la rivière frontière, et « fait commerce avec les Espagnols » ; avec elle, Catherine, « se disant libre, vendant du poisson ». Leur propriétaire demande qu'on les arrête, « même munies d'un billet ».",
+     "ht": "6 novanm 1788: Franchette, Mondong, ki pati depi twa zan, ap viv anba Maribawou, sou rivyè fwontyè a, e l ap « fè komès ak Panyòl yo »; avèk li gen Catherine, « k ap di li lib, k ap vann pwason ». Mèt yo mande pou yo arete yo, « menm si yo gen yon biyè »."
+    }
+   ],
+   "more": [
+    {
+     "en": "How long a person had been gone is known for 9,880 of the 12,861. The notice for Franchette was printed again on 7 February 1789, the date given in chapter II. A master who advertises after ten years is not expecting a quick return: he is probably keeping a claim alive, on a person and, for a woman, on the children born since.",
+     "fr": "On sait depuis quand la personne est partie pour 9 880 des 12 861. L'avis de Franchette est réimprimé le 7 février 1789, date donnée au chapitre II. Un maître qui fait paraître un avis après dix ans n'attend pas un retour rapide : il entretient sans doute un droit, sur une personne et, pour une femme, sur les enfants nés depuis.",
+     "ht": "Nou konnen depi kilè moun nan pati pou 9 880 sou 12 861 yo. Yo reenprime avi Franchette la 7 fevriye 1789, se dat sa a ki nan chapit II a. Yon mèt ki fè parèt yon avi apre dizan pa tann moun nan tounen vit: gen lè l ap kenbe yon dwa vivan, sou yon moun e, si se yon fanm, sou pitit ki fèt depi lè a."
+    }
+   ],
+   "src": [
+    "eddins-data",
+    "marronnage",
+    "eddins"
+   ]
+  },
+  {
+   "art": "mawon-06-count",
+   "motif": "ledger",
+   "mood": "day",
+   "date": {
+    "en": "1764–1793",
+    "fr": "1764–1793",
+    "ht": "1764–1793"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "What the notices cannot count",
+    "fr": "Ce que les avis ne peuvent pas compter",
+    "ht": "Sa avi yo pa ka konte"
+   },
+   "lines": [
+    {
+     "en": "A notice cost money and admitted a loss. Masters did not pay for one when a person came back within days, or had already been caught: the jails printed their own lists in the same newspaper.",
+     "fr": "Un avis coûtait de l'argent et avouait une perte. Les maîtres n'en payaient pas quand la personne revenait en quelques jours, ou avait déjà été reprise : les geôles imprimaient leurs propres listes dans le même journal.",
+     "ht": "Yon avi te koute lajan e li te rekonèt yon pèt. Mèt yo pa t peye youn lè moun nan tounen nan kèk jou, oswa lè yo te deja kenbe l: prizon yo te enprime pwòp lis pa yo nan menm jounal la."
+    },
+    {
+     "en": "Reading those newspapers, the Haitian historian Jean Fouchard counted 48,000 maroons between 1764 and 1793. The notices alone name fewer than 13,000 people in twenty-six years, in a colony that held nearly half a million in slavery in 1789.",
+     "fr": "En lisant ces journaux, l'historien haïtien Jean Fouchard a compté 48 000 marrons entre 1764 et 1793. Les avis seuls nomment moins de 13 000 personnes en vingt-six ans, dans une colonie qui tenait près d'un demi-million de personnes en esclavage en 1789.",
+     "ht": "Lè li li jounal sa yo, istoryen ayisyen Jean Fouchard konte 48 000 mawon ant 1764 ak 1793. Avi yo pou kont yo nonmen mwens pase 13 000 moun nan vennsizan, nan yon koloni ki te kenbe prèske yon demi milyon moun nan esklavaj an 1789."
+    },
+    {
+     "en": "Were more and more people leaving? The list rises from about 420 people a year before 1780 to about 700 a year from 1783 to 1790, with peaks in 1785 (826) and 1789 (817). But the enslaved population grew as fast, and the newspaper came out more often.",
+     "fr": "Les départs augmentaient-ils ? La liste passe d'environ 420 personnes par an avant 1780 à environ 700 par an de 1783 à 1790, avec des pics en 1785 (826) et en 1789 (817). Mais la population esclave a grandi aussi vite, et le journal paraissait plus souvent.",
+     "ht": "Èske plis moun t ap pati chak ane? Lis la soti anviwon 420 moun pa ane anvan 1780 pou l rive anviwon 700 pa ane ant 1783 ak 1790, ak pik an 1785 (826) e an 1789 (817). Men kantite esklav yo te grandi menm vitès la, e jounal la te parèt pi souvan."
+    },
+    {
+     "en": "The notices are a sample, and the masters drew it. What they establish is not a total. It is that in every parish, in every year, people left.",
+     "fr": "Les avis sont un échantillon, et ce sont les maîtres qui l'ont tiré. Ce qu'ils établissent n'est pas un total. C'est que dans chaque paroisse, chaque année, des gens sont partis.",
+     "ht": "Avi yo se yon echantiyon, e se mèt yo ki rale l. Sa yo montre se pa yon total. Se nan chak pawas, chak ane, gen moun ki te pati."
+    }
+   ],
+   "more": [
+    {
+     "en": "Our own division, to be taken as an order of size: from 1774 to 1778 the list names 471 people a year, when the census of 1779 counted 249,098 enslaved people, about 1.9 per thousand; from 1786 to 1790 it names 692 a year against 434,429 counted in 1789, about 1.6 per thousand. In 1766 notices appear on 30 dates; in 1790, with papers in two towns, on 136. Eddins reads the peaks of 1785 and 1789 as a rising tide; Jason Daniels finds flight steady or falling.",
+     "fr": "Notre propre division, à prendre comme un ordre de grandeur : de 1774 à 1778, la liste nomme 471 personnes par an, quand le recensement de 1779 compte 249 098 esclaves, soit environ 1,9 pour mille ; de 1786 à 1790, 692 par an pour 434 429 esclaves recensés en 1789, soit environ 1,6 pour mille. En 1766, des avis paraissent à 30 dates ; en 1790, avec des journaux dans deux villes, à 136. Eddins lit les pics de 1785 et de 1789 comme une marée montante ; Jason Daniels trouve des fuites stables ou en baisse.",
+     "ht": "Se pwòp divizyon pa nou, pou bay yon lide sèlman: ant 1774 ak 1778, lis la nonmen 471 moun pa ane, lè resansman 1779 la konte 249 098 esklav, anviwon 1,9 sou mil; ant 1786 ak 1790, li nonmen 692 pa ane pou 434 429 esklav yo konte an 1789, anviwon 1,6 sou mil. An 1766, avi parèt nan 30 dat; an 1790, ak jounal nan de vil, nan 136. Eddins wè pik 1785 ak 1789 yo tankou yon lanmè k ap monte; Jason Daniels jwenn mawonaj la rete menm jan oswa l ap bese."
+    }
+   ],
+   "src": [
+    "eddins-data",
+    "fouchard",
+    "eddins",
+    "popkin",
+    "geggus-kongo"
+   ],
+   "disputed": [
+    0,
+    1
+   ]
+  },
+  {
+   "art": "mawon-07-last",
+   "motif": "fire",
+   "mood": "dusk",
+   "date": {
+    "en": "Summer 1791",
+    "fr": "Été 1791",
+    "ht": "Ete 1791"
+   },
+   "place": {
+    "en": "Saint-Domingue",
+    "fr": "Saint-Domingue",
+    "ht": "Sendomeng"
+   },
+   "title": {
+    "en": "Summer 1791: the last notices",
+    "fr": "Été 1791 : les derniers avis",
+    "ht": "Ete 1791: dènye avi yo"
+   },
+   "lines": [
+    {
+     "en": "20 July 1791: “a Negro named Rousseau, Senegalese, unbranded, aged about 12 to 14, burned on the arm in the fire of Port-au-Prince of 1784”, left the Bagatelle estate on Sunday 26 June. He used to be called Blaise. He has had three masters.",
+     "fr": "20 juillet 1791 : « un negre nomme Rousseau, Senegalais, sans etampe, age d'environ 12 a 14 ans, ayant ete brule au bras au feu du Port-au-Prince de 1784 », est parti de l'habitation Bagatelle le dimanche 26 juin. Il s'appelait autrefois Blaise. Il a eu trois maîtres.",
+     "ht": "20 jiyè 1791: « yon nèg ki rele Rousseau, Senegalè, san etanp, anviwon 12 a 14 an, ki te boule nan bra nan dife Pòtoprens 1784 la », kite bitasyon Bagatelle dimanch 26 jen. Lontan yo te rele l Blaise. Li pase nan men twa mèt."
+    },
+    {
+     "en": "23 July: Elenore, a Creole woman of 23 or 24, “having the marks of lashes on her shoulders, has been gone for three weeks”.",
+     "fr": "23 juillet : Elenore, créole, 23 ou 24 ans, « ayant des marques de coups de fouet sur les epaules, est partie maronne depuis trois semaines ».",
+     "ht": "23 jiyè: Elenore, yon fanm kreyòl ki gen 23 oswa 24 an, « ki gen mak kout fwèt sou zepòl li, pati mawon depi twa semèn »."
+    },
+    {
+     "en": "In June 1791 the list names 41 people. In August, 18; in September, 7; in November, 3. On the night of 22 August the Northern Plain has risen, and within weeks tens of thousands are gone at once.",
+     "fr": "En juin 1791, la liste nomme 41 personnes. En août, 18 ; en septembre, 7 ; en novembre, 3. Dans la nuit du 22 août, la plaine du Nord s'est soulevée, et en quelques semaines des dizaines de milliers de personnes sont parties d'un coup.",
+     "ht": "An jen 1791, lis la nonmen 41 moun. An out, 18; an septanm, 7; an novanm, 3. Nan nuit 22 out la, plèn dinò a leve kanpe, e nan kèk semèn plizyè dizèn milye moun pati yon sèl kou."
+    },
+    {
+     "en": "Did the maroons make the revolution? Historians disagree. What the notices record is a long habit: the paths, the hiding places, the friends on other estates, the nerve to go. In 1791 it is no longer one person at a time that the newspaper would have to describe.",
+     "fr": "Les marrons ont-ils fait la révolution ? Les historiens ne s'accordent pas. Ce que les avis consignent, c'est une longue habitude : les chemins, les cachettes, les amis sur d'autres habitations, le courage de partir. En 1791, ce n'est plus une personne à la fois que le journal aurait à décrire.",
+     "ht": "Èske se mawon yo ki fè revolisyon an? Istoryen yo pa dakò. Sa avi yo anrejistre, se yon abitid ki la depi lontan: chemen yo, kote pou kache yo, zanmi sou lòt bitasyon, kouraj pou pati. An 1791, se pa yon moun alafwa ankò jounal la ta gen pou l dekri."
+    }
+   ],
+   "more": [
+    {
+     "en": "Jean Fouchard and the Haitian school see one struggle from the first maroons to 1791. Gabriel Debien and David Geggus see mostly short, individual flights, and a rising organised from inside the estates by drivers and coachmen. Carolyn Fick and Crystal Eddins hold that the short flights built the networks the rising needed. Chapter III takes up the story on the night of 22 August.",
+     "fr": "Jean Fouchard et l'école haïtienne voient une seule lutte, des premiers marrons à 1791. Gabriel Debien et David Geggus voient surtout des fuites brèves et individuelles, et un soulèvement organisé de l'intérieur des habitations par des commandeurs et des cochers. Carolyn Fick et Crystal Eddins soutiennent que les fuites brèves ont bâti les réseaux dont le soulèvement avait besoin. Le chapitre III reprend le récit dans la nuit du 22 août.",
+     "ht": "Jean Fouchard ak lekòl ayisyen an wè yon sèl batay, depi premye mawon yo rive 1791. Gabriel Debien ak David Geggus wè sitou mawonaj kout, yon moun alafwa, ak yon soulèvman kòmandè ak kochè òganize anndan bitasyon yo. Carolyn Fick ak Crystal Eddins di se mawonaj kout yo ki bati rezo soulèvman an te bezwen an. Chapit III reprann istwa a nan nuit 22 out la."
+    }
+   ],
+   "src": [
+    "eddins-data",
+    "marronnage",
+    "fouchard",
+    "geggus-review",
+    "eddins"
+   ],
+   "disputed": [
+    2
+   ]
+  }
+ ],
+ "figures": {
+  "after": 4,
+  "date": {
+   "en": "1766–1791",
+   "fr": "1766–1791",
+   "ht": "1766–1791"
+  },
+  "credit": {
+   "en": "Figures: counted from Crystal Eddins's data set “Marronnage in Colonial Haiti, 1766–1791” (Harvard Dataverse, CC BY-NC-SA 4.0), built on the transcriptions of the Université de Sherbrooke project Le marronnage dans le monde atlantique (CC BY-NC).",
+   "fr": "Chiffres : comptés à partir du jeu de données de Crystal Eddins « Marronnage in Colonial Haiti, 1766–1791 » (Harvard Dataverse, CC BY-NC-SA 4.0), établi sur les transcriptions du projet de l'Université de Sherbrooke Le marronnage dans le monde atlantique (CC BY-NC).",
+   "ht": "Chif yo: nou konte yo apati done Crystal Eddins yo, « Marronnage in Colonial Haiti, 1766–1791 » (Harvard Dataverse, CC BY-NC-SA 4.0), ki bati sou transkripsyon pwojè Inivèsite Sherbrooke la, Le marronnage dans le monde atlantique (CC BY-NC)."
+  },
+  "method": {
+   "en": "These are our own counts from the published file, one row per person named in a notice; they are close to the figures Eddins prints but not identical. The file gives sex, origin, parish and the rest as number codes without a key: we read each code from the wording of the notices that carry it, and left as “other” the ones we could not read. A notice printed twice is counted twice if both printings are in the file. The notices count only people a master paid to advertise, so every figure here describes the notices, not all those who left.",
+   "fr": "Ce sont nos propres comptes à partir du fichier publié, une ligne par personne nommée dans un avis ; ils sont proches des chiffres qu'imprime Eddins sans être identiques. Le fichier donne le sexe, l'origine, la paroisse et le reste sous forme de codes chiffrés sans clé : nous avons lu chaque code d'après les mots des avis qui le portent, et laissé en « autre » ceux que nous ne pouvions pas lire. Un avis imprimé deux fois est compté deux fois si les deux impressions sont dans le fichier. Les avis ne comptent que les personnes qu'un maître a payé pour faire rechercher : chaque chiffre décrit donc les avis, et non tous ceux qui sont partis.",
+   "ht": "Se pwòp kont pa nou apati fichye ki pibliye a, yon liy pou chak moun ki nonmen nan yon avi; yo pre chif Eddins enprime yo, men yo pa menm egzakteman. Fichye a bay sèks, orijin, pawas ak rès la an kòd chif san kle: nou li chak kòd dapre mo ki nan avi ki pote l yo, e nou kite kòm « lòt » sa nou pa t ka li yo. Yon avi yo enprime de fwa konte de fwa si toude enpresyon yo nan fichye a. Avi yo konte sèlman moun yon mèt te peye pou fè chèche: kidonk chak chif dekri avi yo, pa tout moun ki te pati."
+  },
+  "panels": [
+   {
+    "id": "years",
+    "kind": "series",
+    "src": [
+     "eddins-data"
+    ],
+    "unit": {
+     "en": "people named in notices",
+     "fr": "personnes nommées dans les avis",
+     "ht": "moun ki nonmen nan avi yo"
+    },
+    "tab": {
+     "en": "Year by year",
+     "fr": "Année par année",
+     "ht": "Ane pa ane"
+    },
+    "title": {
+     "en": "People in the notices, 1766–1791",
+     "fr": "Les personnes des avis, 1766–1791",
+     "ht": "Moun ki nan avi yo, 1766–1791"
+    },
+    "lead": {
+     "en": "Each bar is a year of the newspaper. The count follows the paper as much as the people: notices appear on 30 dates in 1766, and on 136 in 1790.",
+     "fr": "Chaque barre est une année du journal. Le compte suit le journal autant que les gens : des avis paraissent à 30 dates en 1766, à 136 en 1790.",
+     "ht": "Chak ba se yon ane jounal la. Kont lan swiv jounal la menm jan li swiv moun yo: avi parèt nan 30 dat an 1766, nan 136 an 1790."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "1766",
+       "fr": "1766",
+       "ht": "1766"
+      },
+      "value": 296,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "The first year of the Affiches américaines under that name.",
+       "fr": "Première année des Affiches américaines sous ce nom.",
+       "ht": "Premye ane Affiches américaines anba non sa a."
+      }
+     },
+     {
+      "label": {
+       "en": "1767",
+       "fr": "1767",
+       "ht": "1767"
+      },
+      "value": 292,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1768",
+       "fr": "1768",
+       "ht": "1768"
+      },
+      "value": 408,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1769",
+       "fr": "1769",
+       "ht": "1769"
+      },
+      "value": 422,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1770",
+       "fr": "1770",
+       "ht": "1770"
+      },
+      "value": 399,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1771",
+       "fr": "1771",
+       "ht": "1771"
+      },
+      "value": 410,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1772",
+       "fr": "1772",
+       "ht": "1772"
+      },
+      "value": 439,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1773",
+       "fr": "1773",
+       "ht": "1773"
+      },
+      "value": 509,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1774",
+       "fr": "1774",
+       "ht": "1774"
+      },
+      "value": 532,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1775",
+       "fr": "1775",
+       "ht": "1775"
+      },
+      "value": 514,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1776",
+       "fr": "1776",
+       "ht": "1776"
+      },
+      "value": 460,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1777",
+       "fr": "1777",
+       "ht": "1777"
+      },
+      "value": 436,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1778",
+       "fr": "1778",
+       "ht": "1778"
+      },
+      "value": 413,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1779",
+       "fr": "1779",
+       "ht": "1779"
+      },
+      "value": 290,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1780",
+       "fr": "1780",
+       "ht": "1780"
+      },
+      "value": 367,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1781",
+       "fr": "1781",
+       "ht": "1781"
+      },
+      "value": 375,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1782",
+       "fr": "1782",
+       "ht": "1782"
+      },
+      "value": 472,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1783",
+       "fr": "1783",
+       "ht": "1783"
+      },
+      "value": 667,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1784",
+       "fr": "1784",
+       "ht": "1784"
+      },
+      "value": 634,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1785",
+       "fr": "1785",
+       "ht": "1785"
+      },
+      "value": 826,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "The highest year in the list.",
+       "fr": "L'année la plus haute de la liste.",
+       "ht": "Ane ki pi wo nan lis la."
+      }
+     },
+     {
+      "label": {
+       "en": "1786",
+       "fr": "1786",
+       "ht": "1786"
+      },
+      "value": 644,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1787",
+       "fr": "1787",
+       "ht": "1787"
+      },
+      "value": 660,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1788",
+       "fr": "1788",
+       "ht": "1788"
+      },
+      "value": 663,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1789",
+       "fr": "1789",
+       "ht": "1789"
+      },
+      "value": 817,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "The second peak. The French Revolution begins in July.",
+       "fr": "Le second pic. La Révolution française commence en juillet.",
+       "ht": "Dezyèm pik la. Revolisyon fransè a kòmanse an jiyè."
+      }
+     },
+     {
+      "label": {
+       "en": "1790",
+       "fr": "1790",
+       "ht": "1790"
+      },
+      "value": 678,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1791",
+       "fr": "1791",
+       "ht": "1791"
+      },
+      "value": 238,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "Nearly all before September: the North rises on the night of 22 August.",
+       "fr": "Presque tous avant septembre : le Nord se soulève dans la nuit du 22 août.",
+       "ht": "Prèske tout anvan septanm: Nò a leve kanpe nan nuit 22 out la."
+      }
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "kind": "bars",
+    "src": [
+     "eddins-data",
+     "eddins"
+    ],
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "tab": {
+     "en": "Who",
+     "fr": "Qui",
+     "ht": "Kiyès"
+    },
+    "title": {
+     "en": "Men, women, children",
+     "fr": "Hommes, femmes, enfants",
+     "ht": "Gason, fanm, timoun"
+    },
+    "lead": {
+     "en": "Four in five are men, far more than their share of the people held in slavery. Historians point to the trades and errands that took men off the estate, and to the children that women would not leave behind.",
+     "fr": "Quatre sur cinq sont des hommes, bien plus que leur part parmi les esclaves. Les historiens l'expliquent par les métiers et les courses qui menaient les hommes hors de l'habitation, et par les enfants que les femmes ne voulaient pas laisser.",
+     "ht": "Kat sou senk se gason, anpil plis pase pati yo nan mitan esklav yo. Istoryen yo esplike sa ak metye ak komisyon ki te mennen gason yo deyò bitasyon an, e ak timoun fanm yo pa t vle kite dèyè."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Men",
+       "fr": "Hommes",
+       "ht": "Gason"
+      },
+      "value": 10261,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Women",
+       "fr": "Femmes",
+       "ht": "Fanm"
+      },
+      "value": 1853,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Boys",
+       "fr": "Garçons",
+       "ht": "Ti gason"
+      },
+      "value": 513,
+      "tone": "blue",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Girls",
+       "fr": "Filles",
+       "ht": "Ti fi"
+      },
+      "value": 216,
+      "tone": "blue",
+      "src": [
+       "eddins-data"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "origin",
+    "kind": "bars",
+    "src": [
+     "eddins-data"
+    ],
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "tab": {
+     "en": "Origins",
+     "fr": "Origines",
+     "ht": "Orijin"
+    },
+    "title": {
+     "en": "Where the notices say they came from",
+     "fr": "D'où les avis disent qu'ils venaient",
+     "ht": "Ki kote avi yo di yo soti"
+    },
+    "lead": {
+     "en": "7,921 of the 12,861 people, 62%, are given an African “nation”, and half of those are called Congo. The names are the colonists'.",
+     "fr": "7 921 des 12 861 personnes, soit 62 %, reçoivent une « nation » africaine, et la moitié de celles-ci sont dites Congo. Les noms sont ceux des colons.",
+     "ht": "7 921 sou 12 861 moun yo, 62 %, gen yon « nasyon » afriken, e mwatye ladan yo, yo rele yo Kongo. Non yo se pa kolon yo."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "“Congo”",
+       "fr": "« Congo »",
+       "ht": "« Congo »"
+      },
+      "value": 4023,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Born in the colony (“Creole”)",
+       "fr": "Nés dans la colonie (« créoles »)",
+       "ht": "Fèt nan koloni an (« kreyòl »)"
+      },
+      "value": 3714,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "“Mondongue”",
+       "fr": "« Mondongue »",
+       "ht": "« Mondongue »"
+      },
+      "value": 434,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "“Nago”",
+       "fr": "« Nago »",
+       "ht": "« Nago »"
+      },
+      "value": 431,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "“Arada”",
+       "fr": "« Arada »",
+       "ht": "« Arada »"
+      },
+      "value": 372,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "“Ibo”",
+       "fr": "« Ibo »",
+       "ht": "« Ibo »"
+      },
+      "value": 354,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "“Mandingue”",
+       "fr": "« Mandingue »",
+       "ht": "« Mandingue »"
+      },
+      "value": 212,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "“Bambara”",
+       "fr": "« Bambara »",
+       "ht": "« Bambara »"
+      },
+      "value": 178,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Other African “nations”, or none given",
+       "fr": "Autres « nations » africaines, ou non précisée",
+       "ht": "Lòt « nasyon » afriken, oswa yo pa di"
+      },
+      "value": 1917,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "Some fifty other names, from Mozambique to Senegal, and 397 people called only “new”.",
+       "fr": "Une cinquantaine d'autres noms, du Mozambique au Sénégal, et 397 personnes dites seulement « nouveaux ».",
+       "ht": "Anviwon senkant lòt non, depi Mozanbik rive Senegal, ak 397 moun yo rele « nouvo » sèlman."
+      }
+     },
+     {
+      "label": {
+       "en": "Born in another colony",
+       "fr": "Nés dans une autre colonie",
+       "ht": "Fèt nan yon lòt koloni"
+      },
+      "value": 638,
+      "tone": "blue",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "Martinique, Guadeloupe, Jamaica, Curaçao, the Spanish and Portuguese colonies.",
+       "fr": "Martinique, Guadeloupe, Jamaïque, Curaçao, colonies espagnoles et portugaises.",
+       "ht": "Matinik, Gwadloup, Jamayik, Kiraso, koloni panyòl ak pòtigè yo."
+      }
+     },
+     {
+      "label": {
+       "en": "Not said",
+       "fr": "Non précisé",
+       "ht": "Yo pa di"
+      },
+      "value": 588,
+      "tone": "ink",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "Including 51 people called Indian or Carib.",
+       "fr": "Dont 51 personnes dites Indiens ou Caraïbes.",
+       "ht": "Ladan yo 51 moun yo rele Endyen oswa Karayib."
+      }
+     }
+    ]
+   },
+   {
+    "id": "together",
+    "kind": "bars",
+    "src": [
+     "eddins-data"
+    ],
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "legend": [
+     {
+      "label": {
+       "en": "Left alone",
+       "fr": "Partis seuls",
+       "ht": "Pati pou kont yo"
+      },
+      "tone": "red"
+     },
+     {
+      "label": {
+       "en": "Left with others",
+       "fr": "Partis à plusieurs",
+       "ht": "Pati ak lòt moun"
+      },
+      "tone": "gold"
+     }
+    ],
+    "tab": {
+     "en": "Alone or together",
+     "fr": "Seuls ou ensemble",
+     "ht": "Pou kont yo oswa ansanm"
+    },
+    "title": {
+     "en": "Alone, or with others",
+     "fr": "Seuls, ou à plusieurs",
+     "ht": "Pou kont yo, oswa ak lòt moun"
+    },
+    "lead": {
+     "en": "Six in ten left alone. Those who left together were a couple, a mother and her children, shipmates of one “nation”, or part of a work gang.",
+     "fr": "Six sur dix sont partis seuls. Ceux qui sont partis ensemble étaient un couple, une mère et ses enfants, des compagnons d'une même « nation », ou une partie d'un atelier.",
+     "ht": "Sis sou dis pati pou kont yo. Sa ki pati ansanm yo se te yon koup, yon manman ak pitit li, moun menm « nasyon », oswa yon pati nan yon atelye."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Men",
+       "fr": "Hommes",
+       "ht": "Gason"
+      },
+      "value": 10260,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "parts": [
+       6008,
+       4252
+      ]
+     },
+     {
+      "label": {
+       "en": "Women",
+       "fr": "Femmes",
+       "ht": "Fanm"
+      },
+      "value": 1849,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "parts": [
+       1271,
+       578
+      ]
+     },
+     {
+      "label": {
+       "en": "Children",
+       "fr": "Enfants",
+       "ht": "Timoun"
+      },
+      "value": 726,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ],
+      "parts": [
+       487,
+       239
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gone",
+    "kind": "bars",
+    "src": [
+     "eddins-data"
+    ],
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "tab": {
+     "en": "How long",
+     "fr": "Depuis quand",
+     "ht": "Depi kilè"
+    },
+    "title": {
+     "en": "How long they had been gone",
+     "fr": "Depuis combien de temps ils étaient partis",
+     "ht": "Depi konbyen tan yo te pati"
+    },
+    "lead": {
+     "en": "The time between leaving and the day the notice was printed, when the notice says. It is the master's patience that is measured here, as much as the flight.",
+     "fr": "Le temps entre le départ et le jour où l'avis est imprimé, quand l'avis le dit. C'est la patience du maître que l'on mesure ici, autant que la fuite.",
+     "ht": "Tan ki pase ant jou moun nan pati ak jou yo enprime avi a, lè avi a di sa. Se pasyans mèt la n ap mezire la a, menm jan ak mawonaj la."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "A week or less",
+       "fr": "Une semaine ou moins",
+       "ht": "Yon semèn oswa mwens"
+      },
+      "value": 2205,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "2 to 4 weeks",
+       "fr": "2 à 4 semaines",
+       "ht": "2 a 4 semèn"
+      },
+      "value": 3843,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1 to 3 months",
+       "fr": "1 à 3 mois",
+       "ht": "1 a 3 mwa"
+      },
+      "value": 2261,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "3 months to a year",
+       "fr": "3 mois à un an",
+       "ht": "3 mwa a yon ane"
+      },
+      "value": 1308,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "1 to 2 years",
+       "fr": "1 à 2 ans",
+       "ht": "1 a 2 zan"
+      },
+      "value": 163,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "2 years or more",
+       "fr": "2 ans ou plus",
+       "ht": "2 zan oswa plis"
+      },
+      "value": 100,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ],
+      "note": {
+       "en": "Among them Marion, gone about eleven years.",
+       "fr": "Parmi eux Marion, partie depuis environ onze ans.",
+       "ht": "Pami yo Marion, ki pati depi anviwon onz an."
+      }
+     },
+     {
+      "label": {
+       "en": "Not said",
+       "fr": "Non précisé",
+       "ht": "Yo pa di"
+      },
+      "value": 2981,
+      "tone": "ink",
+      "src": [
+       "eddins-data"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "where",
+    "kind": "bars",
+    "src": [
+     "eddins-data"
+    ],
+    "unit": {
+     "en": "people",
+     "fr": "personnes",
+     "ht": "moun"
+    },
+    "tab": {
+     "en": "Where",
+     "fr": "Où",
+     "ht": "Ki kote"
+    },
+    "title": {
+     "en": "The parishes they left",
+     "fr": "Les paroisses qu'ils ont quittées",
+     "ht": "Pawas yo te kite yo"
+    },
+    "lead": {
+     "en": "The parish of the estate or the master, known for three people in four: 5,119 in the North, 4,804 in the West and the South. The three towns with a printing press come first: a master near the newspaper advertised more readily.",
+     "fr": "La paroisse de l'habitation ou du maître, connue pour trois personnes sur quatre : 5 119 dans le Nord, 4 804 dans l'Ouest et le Sud. Les trois villes qui ont une imprimerie viennent en tête : un maître proche du journal y recourait plus volontiers.",
+     "ht": "Pawas bitasyon an oswa mèt la, nou konnen l pou twa moun sou kat: 5 119 nan Nò, 4 804 nan Lwès ak nan Sid. Twa vil ki gen enprimri yo vin an premye: yon mèt ki pre jounal la te sèvi ak li pi fasil."
+    },
+    "data": [
+     {
+      "label": {
+       "en": "Le Cap",
+       "fr": "Le Cap",
+       "ht": "Le Cap"
+      },
+      "value": 1287,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Port-au-Prince",
+       "fr": "Port-au-Prince",
+       "ht": "Port-au-Prince"
+      },
+      "value": 643,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Saint-Marc",
+       "fr": "Saint-Marc",
+       "ht": "Saint-Marc"
+      },
+      "value": 499,
+      "tone": "red",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Léogane",
+       "fr": "Léogane",
+       "ht": "Léogane"
+      },
+      "value": 425,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Gonaïves",
+       "fr": "Gonaïves",
+       "ht": "Gonaïves"
+      },
+      "value": 384,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Dondon",
+       "fr": "Dondon",
+       "ht": "Dondon"
+      },
+      "value": 348,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Arcahaye",
+       "fr": "Arcahaye",
+       "ht": "Arcahaye"
+      },
+      "value": 346,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Jérémie",
+       "fr": "Jérémie",
+       "ht": "Jérémie"
+      },
+      "value": 341,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Artibonite",
+       "fr": "Artibonite",
+       "ht": "Artibonite"
+      },
+      "value": 304,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     },
+     {
+      "label": {
+       "en": "Grande-Rivière",
+       "fr": "Grande-Rivière",
+       "ht": "Grande-Rivière"
+      },
+      "value": 276,
+      "tone": "gold",
+      "src": [
+       "eddins-data"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "disputed": [
+  {
+   "claim": {
+    "en": "How many maroons were there?",
+    "fr": "Combien y avait-il de marrons ?",
+    "ht": "Konbyen mawon ki te genyen?"
+   },
+   "note": {
+    "en": "Jean Fouchard counted 48,000 in the press of 1764–1793, a figure later historians think adds the jail lists to the notices. The Sherbrooke database held 10,772 notices when Eddins built her data set, which names 12,857 people. Notices record only those a master advertised for; no total can be drawn from them.",
+    "fr": "Jean Fouchard en comptait 48 000 dans la presse de 1764–1793, chiffre qui, selon des historiens plus récents, ajoute les listes de geôle aux avis. La base de Sherbrooke réunissait 10 772 avis quand Eddins a établi son jeu de données, qui nomme 12 857 personnes. Les avis ne retiennent que ceux qu'un maître a fait rechercher ; on ne peut en tirer aucun total.",
+    "ht": "Jean Fouchard te konte 48 000 nan laprès 1764–1793; istoryen ki vin apre panse chif sa a ajoute lis prizon yo sou avi yo. Baz Sherbrooke la te gen 10 772 avi lè Eddins bati done li yo, ki nonmen 12 857 moun. Avi yo kenbe sèlman moun yon mèt te fè chèche; nou pa ka rale okenn total ladan yo."
+   }
+  },
+  {
+   "claim": {
+    "en": "Was flight rising before 1791?",
+    "fr": "Les fuites augmentaient-elles avant 1791 ?",
+    "ht": "Èske mawonaj t ap monte anvan 1791?"
+   },
+   "note": {
+    "en": "Eddins finds peaks in 1785 and 1789 and reads them as growing collective action. Jason Daniels finds flight steady or declining once the growth of the enslaved population is taken into account. The count also follows the newspaper, which printed notices on 30 dates in 1766 and on 136 in 1790.",
+    "fr": "Eddins trouve des pics en 1785 et en 1789 et y lit une action collective qui grandit. Jason Daniels trouve des fuites stables ou en baisse une fois prise en compte la croissance de la population esclave. Le compte suit aussi le journal, qui imprime des avis à 30 dates en 1766 et à 136 en 1790.",
+    "ht": "Eddins jwenn pik an 1785 ak 1789 e li wè ladan yo yon aksyon kolektif k ap grandi. Jason Daniels jwenn mawonaj la rete menm jan oswa l ap bese lè ou konte jan kantite esklav yo te grandi. Kont lan swiv jounal la tou, ki enprime avi nan 30 dat an 1766 e nan 136 an 1790."
+   }
+  },
+  {
+   "claim": {
+    "en": "Did the maroons make the revolution of 1791?",
+    "fr": "Les marrons ont-ils fait la révolution de 1791 ?",
+    "ht": "Èske se mawon yo ki fè revolisyon 1791 la?"
+   },
+   "note": {
+    "en": "Jean Fouchard and the Haitian school see a continuous struggle from the first maroons to 1791. Gabriel Debien and David Geggus see mostly short, individual flights, and a rising organised from inside the plantations by drivers and coachmen. Carolyn Fick and Crystal Eddins hold that the short flights built the networks the rising needed.",
+    "fr": "Jean Fouchard et l'école haïtienne voient une lutte continue des premiers marrons à 1791. Gabriel Debien et David Geggus voient surtout des fuites brèves et individuelles, et un soulèvement organisé de l'intérieur des habitations par des commandeurs et des cochers. Carolyn Fick et Crystal Eddins soutiennent que les fuites brèves ont bâti les réseaux dont le soulèvement avait besoin.",
+    "ht": "Jean Fouchard ak lekòl ayisyen an wè yon batay ki pa janm sispann depi premye mawon yo rive 1791. Gabriel Debien ak David Geggus wè sitou mawonaj kout, yon moun alafwa, ak yon soulèvman kòmandè ak kochè òganize anndan bitasyon yo. Carolyn Fick ak Crystal Eddins di se mawonaj kout yo ki bati rezo soulèvman an te bezwen an."
+   }
+  },
+  {
+   "claim": {
+    "en": "What is a “nation”?",
+    "fr": "Qu'est-ce qu'une « nation » ?",
+    "ht": "Kisa yon « nasyon » ye?"
+   },
+   "note": {
+    "en": "The notices sort Africans into “nations” that the colonists named, often after a coast or a port. Historians use them with care: David Geggus and John Thornton disagree on how many of the “Congos” came from the kingdom of Kongo itself, and so on how far its politics and its Christianity shaped the people of Saint-Domingue.",
+    "fr": "Les avis rangent les Africains en « nations » que les colons ont nommées, souvent d'après une côte ou un port. Les historiens les emploient avec prudence : David Geggus et John Thornton ne s'accordent pas sur le nombre de « Congos » venus du royaume du Kongo lui-même, et donc sur la part de sa politique et de son christianisme chez les gens de Saint-Domingue.",
+    "ht": "Avi yo klase Afriken yo nan « nasyon » kolon yo te bay non, souvan dapre yon kòt oswa yon pò. Istoryen yo sèvi ak yo ak prekosyon: David Geggus ak John Thornton pa dakò sou konbyen « Kongo » ki te soti nan wayòm Kongo a menm, kidonk sou ki pati politik li ak krisyanis li te genyen nan moun Sendomeng yo."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "eddins-data",
+   "short": "Eddins, data set",
+   "label": "Crystal Eddins, “Marronnage in Colonial Haiti, 1766–1791”, Journal of Slavery and Data Preservation 4:3 (2023); data on Harvard Dataverse (CC BY-NC-SA 4.0)",
+   "url": "https://doi.org/10.7910/DVN/R7YSRB"
+  },
+  {
+   "id": "marronnage",
+   "short": "marronnage.info",
+   "label": "Jean-Pierre Le Glaunec and Léon Robichaud, Le marronnage dans le monde atlantique, 1760–1848 (Université de Sherbrooke, 2009–; CC BY-NC 2.5 Canada)",
+   "url": "http://www.marronnage.info/fr/index.html"
+  },
+  {
+   "id": "eddins",
+   "short": "Eddins, 2022",
+   "label": "Crystal Nicole Eddins, Rituals, Runaways, and the Haitian Revolution: Collective Action in the African Diaspora (Cambridge University Press, 2022; open access)",
+   "url": "https://www.cambridge.org/core/books/rituals-runaways-and-the-haitian-revolution/2FCBF92A767FD8DE3615602F589C326E"
+  },
+  {
+   "id": "fouchard",
+   "short": "Fouchard, 1972",
+   "label": "Jean Fouchard, Les Marrons de la liberté (1972); in English, The Haitian Maroons: Liberty or Death (Blyden Press, 1981), pp. 106, 118–119",
+   "url": "https://archive.org/details/Fouchard-Maroons"
+  },
+  {
+   "id": "moreau1",
+   "short": "Moreau de Saint-Méry, 1797",
+   "label": "M. L. E. Moreau de Saint-Méry, Description topographique, physique, civile, politique et historique de la partie française de l'isle Saint-Domingue (Philadelphia, 1797), vol. 1 (John Carter Brown Library copy)",
+   "url": "https://archive.org/details/descriptiontopog00more"
+  },
+  {
+   "id": "geggus-kongo",
+   "short": "Geggus, 2024",
+   "label": "David Geggus, “Kongomania and the Haitian Revolution”, The Americas 81:2 (2024), pp. 219–247 (open access, CC BY 4.0)",
+   "url": "https://doi.org/10.1017/tam.2023.85"
+  },
+  {
+   "id": "geggus-review",
+   "short": "Geggus, 2002",
+   "label": "David Geggus, “Marronage, Vodou, and the Slave Revolt of 1791”, in Haitian Revolutionary Studies (Indiana University Press, 2002), pp. 69–80, as quoted in Laurent Dubois's review, H-France Review 3 (2003), no. 7",
+   "url": "https://www.h-france.net/vol3reviews/vol3no7dubois.pdf"
+  },
+  {
+   "id": "popkin",
+   "short": "Popkin, 2012",
+   "label": "Jeremy D. Popkin, A Concise History of the Haitian Revolution (Wiley-Blackwell, 2012), ch. 1, pp. 10–34",
+   "url": "https://catalogimages.wiley.com/images/db/pdf/9781405198202.excerpt.pdf"
+  }
+ ]
+}
